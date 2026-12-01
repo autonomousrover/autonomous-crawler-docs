@@ -9,7 +9,7 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header wrap"><a class="brand" href="../index.html"><img src="../assets/logo.png" width="42" height="42" alt="">Autonomous Crawler</a><nav aria-label="Gallery navigation"><a href="../experiments/">Experiment notes</a><a href="https://github.com/pwdel/autonomous-crawler-lab">Lab repository</a></nav></header>
+  <header class="site-header wrap"><a class="brand" href="../index.html"><img src="../assets/logo.png" width="42" height="42" alt="">Autonomous Crawler</a><nav aria-label="Gallery navigation"><a href="../experiments/">Experiment notes</a><a href="../controller/">Controller wiring</a></nav></header>
   <main class="wrap gallery-main" id="main">
     <div class="gallery-intro"><h1>See the models move.</h1><p>Recorded simulation states and native CAD geometry, with controls to inspect what happened.</p></div>
     <div class="viewer-layout">
@@ -44,7 +44,7 @@
         <figure><a href="posters/crawler.png"><img src="posters/crawler.png" width="1440" height="900" loading="lazy" alt="3-D rendition of the simulated crawler approaching a root obstacle"></a><figcaption><strong>Root crossing</strong><span>Recorded MuJoCo geometry and motion, with a 20 mm obstacle.</span><a href="?mode=mechanics&amp;case=root_0.02">Open replay</a></figcaption></figure>
         <figure><a href="posters/rollover.png"><img src="posters/rollover.png" width="1440" height="900" loading="lazy" alt="3-D rendition of the raised-payload crawler on a cross slope"></a><figcaption><strong>Payload and cross slope</strong><span>A recorded high-center-of-mass case. Geometry is a simplified model.</span><a href="?mode=mechanics&amp;case=cross_25_payload_0.14">Open replay</a></figcaption></figure>
         <figure><a href="posters/navigation.png"><img src="posters/navigation.png" width="1440" height="900" loading="lazy" alt="3-D route replay showing planned and recorded crawler paths"></a><figcaption><strong>Navigation sensitivity</strong><span>Recorded route and pose; explanatory vehicle geometry without contact physics.</span><a href="?mode=navigation&amp;case=nav_sigma_0.5_drop_True">Open replay</a></figcaption></figure>
-        <figure><a href="posters/pcb.png"><img src="posters/pcb.png" width="1440" height="900" loading="lazy" alt="3-D rendition of the native KiCad bare PCB with copper routing"></a><figcaption><strong>Routed carrier board</strong><span>Native KiCad geometry with translucent mask for routing inspection. No assembled modules.</span><a href="?mode=pcb">Rotate the board</a></figcaption></figure>
+        <figure><a href="posters/pcb.png"><img src="posters/pcb.png" width="1440" height="900" loading="lazy" alt="3-D rendition of the native KiCad bare PCB with copper routing"></a><figcaption><strong>Routed carrier board</strong><a href="../controller/">Start with the simpler ESP32 wiring guide</a><span>Native KiCad geometry with translucent mask for routing inspection. No assembled modules.</span><a href="?mode=pcb">Rotate the board</a></figcaption></figure>
       </div>
     </section>
 

@@ -1,0 +1,11 @@
+# ESP32 controller bench guide
+
+The user requests a useful schematic and breadboard layout explaining the ESP32, steering/throttle connection to the exact crawler and remote operation. Publish a new controller section on the existing Pages site. No hardware is attached or confirmed purchased. Use the sourced Redcat Ascent-18 HS brushed model as the explicit worked example; the pending user question can replace this selection.
+
+The stock combined receiver/ESC has no documented throttle input. Keep its motor, servo and mechanics; unplug and retain the stock combined unit. Show a separate mini brushed ESC with a documented RC command lead, specifically INJORA MB100 G2 (MB100-G2) as a candidate subject to connector/current/pulse-level checks. Distinguish it from original MB100 20A and NANO revisions. Stock HX-M4K RER21791 has manufacturer 6 V ratings. Use USB-derived regulated 5 V for ESP32-S3-DevKitC-1 and a 5 V SN74AHCT125N signal buffer; servo gets 6 V from the candidate ESC BEC. Motor and servo current bypass the breadboard. Common ground is required; positive supplies stay separate.
+
+Provide a readable functional schematic, a pin-accurate signal schematic, a numbered breadboard/net list and downloadable SVG/CSV. Show disabled-by-default buffer gating, manual power disconnect and a physical interlock independent of Wi-Fi. Treat it as a supervised bench prototype, without claiming a verified emergency stop or completed independent watchdog.
+
+Explain GPIO7 throttle, GPIO8 steering, GPIO9 permit, GPIO18 stop-switch status, the DevKit header positions, 50 Hz RC pulses, an illustrative 1500 us neutral and restricted 1400–1600 us bench travel. The remote example is phone/laptop → ESP32 SoftAP → local HTTP page → fresh bounded commands → local ESP control loop → ESC/servo. Pages hosts documentation/demo only. No live control from the public site.
+
+An interactive local educational model shows pulse widths, output inhibition, throttle slew, dead-man release, timeout and manual rearm. It is not vehicle dynamics or firmware. Test its control semantics and diagram net connectivity, inspect desktop/mobile rendering, publish and verify the live page. Supply a concrete firmware contract and staged bench procedure rather than claiming untested firmware is installed.

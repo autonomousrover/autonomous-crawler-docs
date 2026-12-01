@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {Controller} from '../control-model.js';
+const packet=(seq,extra={})=>({seq,steer:0,throttle:0,deadman:false,...extra});
+function ready(){const c=new Controller();for(let t=0;t<=3000;t+=50){c.receive(packet(t/50),t);if(t===0)assert.equal(c.arm(t),true);c.tick(t);}assert.equal(c.state,'armed');return c;}
+test('boot is inhibited and non-neutral commands cannot arm',()=>{const c=new Controller();assert.equal(c.outputs().esc,null);c.receive(packet(1,{throttle:1}),0);assert.equal(c.arm(0),false);});
+test('arming requires three seconds of fresh neutral traffic',()=>{const c=new Controller();c.receive(packet(1),0);c.arm(0);assert.equal(c.state,'sync');assert.equal(c.outputs().esc,1500);c.tick(250);assert.equal(c.state,'timeout');assert.equal(c.outputs().esc,1500);assert.equal(c.arm(300),false);});
+test('bounded throttle slews and release goes to neutral immediately',()=>{const c=ready();for(let t=3050;t<=4000;t+=50){c.receive(packet(t/50,{deadman:true,throttle:1,steer:-1}),t);c.tick(t);}assert.equal(c.outputs().esc,1600);assert.equal(c.outputs().servo,1400);c.receive(packet(81,{deadman:false,throttle:1}),4050);c.tick(4050);assert.equal(c.outputs().esc,1500);});
+test('late, duplicate and invalid packets never renew the lease',()=>{const c=ready();assert.equal(c.receive(packet(60),3100),false);assert.equal(c.receive(packet(61,{throttle:NaN}),3100),false);assert.equal(c.receive(packet(62,{steer:2}),3100),false);c.tick(3250);assert.equal(c.state,'timeout');});
+test('link recovery cannot automatically resume motion',()=>{const c=ready();c.tick(3250);c.receive(packet(99,{deadman:true,throttle:1}),3300);c.tick(3300);assert.equal(c.state,'timeout');assert.equal(c.outputs().esc,1500);assert.equal(c.arm(3300),false);});
+test('physical stop cuts output and reclosure still needs manual rearm',()=>{const c=ready();c.setStop(false);assert.equal(c.outputs().esc,null);c.setStop(true);assert.equal(c.state,'disarmed');c.receive(packet(100,{throttle:1,deadman:true}),3100);c.tick(3100);assert.equal(c.outputs().esc,null);assert.equal(c.arm(3100),false);});
+test('soft stop latches neutral without claiming motor power removal',()=>{const c=ready();c.stop();assert.equal(c.state,'stopped');assert.deepEqual(c.outputs(),{esc:1500,servo:1500,permit:true});});
+test('receive-first after a command gap still latches timeout before renewal',()=>{const c=ready();c.receive(packet(61,{deadman:true,throttle:1}),3050);c.tick(3050);assert.equal(c.outputs().esc,1505);c.receive(packet(62,{deadman:true,throttle:1}),4000);c.tick(4000);assert.equal(c.state,'timeout');assert.equal(c.outputs().esc,1500);});

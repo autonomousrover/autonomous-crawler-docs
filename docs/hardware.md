@@ -1,5 +1,7 @@
 # Hardware, calculations, and historical estimates
 
+For the practical steering/throttle bench setup, read the [ESP32 controller guide](../controller/index.html) with its schematic, breadboard and remote-control model. The worked Redcat model and aftermarket ESC remain explicit candidates pending identification and bench measurements.
+
 Current V1 hardware shortlist: [commercial crawlers, ESP32-S3 and DigiKey GNSS references](research/003-v1-hardware-sources.md). Power design and GPIO mapping: [power architecture](research/004-power-controls-sources.md). Executed transients and preliminary carrier: [experiment report](../experiments/electrical-pcb.html). The inventory below preserves the earlier discussion; it is not the current V1 bill of materials.
 
 This is an unvalidated planning inventory derived from the [imported Codex discussion](research/001-initial-codex-research.md). No purchase-ready bill of materials exists. Prices below are earlier assistant estimates, not current vendor quotes.

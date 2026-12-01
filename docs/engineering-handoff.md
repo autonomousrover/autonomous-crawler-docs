@@ -21,6 +21,7 @@ Read the [published experiment index](../experiments/index.html), [version-one v
 | Requirements, assumptions, and unresolved questions | [Requirements](requirements.md) |
 | Vehicle software, navigation alternatives, simulation tools, and interfaces | [Architecture](architecture.md) |
 | Component categories, provisional costs, and mechanical/electrical calculations | [Hardware](hardware.md) |
+| ESP32 steering/throttle schematic, breadboard and remote control | [Controller guide](../controller/index.html), [source record](research/005-controller-bench-sources.md), [verification scope](controller-verification.md) |
 | Original source messages and earlier recommendations | [Codex research archive](research/001-initial-codex-research.md) |
 | Source preservation and future-session context | [Context guidance](research/002-context-preservation.md) |
 

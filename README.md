@@ -14,6 +14,12 @@ The work brings together vehicle mechanics, camera perception, route following, 
 
 **Current stage: numerical engineering experiments.** Hardware choices, performance, radio coverage, and cost estimates remain hypotheses to validate. This repository contains planning documents and the website; the [experiment notebook](https://pwdel.github.io/autonomous-crawler-docs/experiments/) presents executed simulations. Physical measurements and vehicle firmware remain future work.
 
+## ESP32 steering and throttle controller
+
+The [controller guide](https://pwdel.github.io/autonomous-crawler-docs/controller/) explains the ESP32's role, a worked brushed Redcat Ascent-18 HS conversion, a numbered breadboard and signal schematic, and a proposed local Wi-Fi remote. Its interactive command model illustrates arming, bounded pulses and loss of link; it does not control hardware. The owned vehicle/revision and physical compatibility remain unconfirmed.
+
+Run `npm test` for replay/controller tests and `npm run build:controller` to regenerate SVG/CSV from `controller/wiring.json`. No flashed controller firmware is claimed.
+
 ## Start here
 
 Read the [executed simulation reports](https://pwdel.github.io/autonomous-crawler-docs/experiments/) and inspect the [reproducible lab](https://github.com/pwdel/autonomous-crawler-lab).

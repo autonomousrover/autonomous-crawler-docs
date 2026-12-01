@@ -4,8 +4,13 @@
   "type": "module",
   "scripts": {
     "build:visuals": "esbuild visuals/src/player.js --bundle --format=esm --minify --legal-comments=eof --outfile=visuals/player.js",
-    "test": "node --test visuals/tests/*.test.js"
+    "test": "node --test visuals/tests/*.test.js controller/tests/*.test.js",
+    "build:controller": "python3 scripts/build_controller_diagrams.py"
   },
-  "dependencies": { "three": "0.187.0" },
-  "devDependencies": { "esbuild": "0.28.2" }
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
 }
