@@ -1,5 +1,14 @@
 # Project research context
 
+For research planning, notebooks, lineage or Pages work, read `research/README.md`
+and the relevant record in `research/registry.json`; use the installed
+`research-workflow` skills and project roles in `.codex/agents/`. Import lab-owned
+records with `scripts/sync_research.py` from a clean committed lab before publishing.
+Register every public HTML route in `research/pages.json`; preserve stable IDs,
+tool versions and existing URLs. Run `scripts/build_research.py --check` plus
+the Git-object evidence audit before publication. One integration owner writes
+the shared register. See `research/README.md` for the exact commands.
+
 Before architectural, hardware, navigation, perception, or energy-management work, read `docs/engineering-handoff.md` and the relevant topic document it links to. Consult `docs/research/001-initial-codex-research.md` for the original discussion and `docs/research/002-context-preservation.md` for the additional user-provided handoff guidance.
 
 Treat prior assistant recommendations, prices, ranges, and calculations as research hypotheses until independently verified. Keep user-stated requirements separate from proposals and record the evidence behind validated engineering decisions.

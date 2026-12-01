@@ -1,0 +1,31 @@
+name: Validate registered research website
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Read published lab snapshot
+        id: lab
+        run: python3 -c 'import json; print("commit=" + json.load(open("research/lab-import.json"))["commit"])' >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        with:
+          repository: pwdel/autonomous-crawler-lab
+          ref: ${{ steps.lab.outputs.commit }}
+          path: _sources/autonomous-crawler-lab
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - run: python scripts/sync_research.py --lab _sources/autonomous-crawler-lab --check
+      - run: python scripts/check_research.py --source-repo https://github.com/pwdel/autonomous-crawler-lab=_sources/autonomous-crawler-lab
+      - run: python -m unittest discover -s tests -v
+      - run: node --version
+      - run: npm ci --ignore-scripts
+      - run: npm test

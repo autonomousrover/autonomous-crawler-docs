@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "name": "Autonomous Crawler research notebook and history",
+  "output": "history",
+  "repositories": [
+    {
+      "role": "documentation",
+      "url": "https://github.com/pwdel/autonomous-crawler-docs"
+    },
+    {
+      "role": "lab",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab"
+    }
+  ]
+}

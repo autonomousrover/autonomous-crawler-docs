@@ -1,4 +1,4 @@
-Archived from [lab cb2a48455e2b](https://github.com/pwdel/autonomous-crawler-lab/blob/cb2a48455e2b77c56b8cc8e7a0ffbc56f2963171/notes/mission.md).
+Archived from [lab 99981918adf1](https://github.com/pwdel/autonomous-crawler-lab/blob/99981918adf1d8e03c8b143355aa5900b29bafce/notes/mission.md).
 
 # 005 — Motor-trace and compute-energy replay
 

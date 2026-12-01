@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+  "commit": "99981918adf1d8e03c8b143355aa5900b29bafce",
+  "node_ids": [
+    "bench-drive-stop",
+    "evaluate-perception",
+    "lab-carrier-layout-v1",
+    "lab-drive-navigation-v1",
+    "lab-electrical-v1",
+    "lab-energy-compute-v1",
+    "lab-foundation",
+    "lab-mechanics-v1",
+    "lab-mission-replay-v1",
+    "lab-native-pcb-glb-v1",
+    "lab-recorded-replays-v1",
+    "lab-static-renditions-v1",
+    "measure-energy-solar",
+    "measure-platform",
+    "supervised-route-trial",
+    "survey-wireless"
+  ],
+  "notebook_sha256": {
+    "research/notebooks/lab-foundation.md": "a3dd5c81b84e5ca8df6069ea513447131b4c76193f150aa8183bb2df03200921",
+    "research/notebooks/lab-mechanics-v1.md": "c54b8be2419f6f2e9c95817c8756e2572300f7424c12b2b5977ba4f70dfa494d",
+    "research/notebooks/lab-drive-navigation-v1.md": "0173f805fd1d20ecfaa3768e6efaf98c4faa7e604534c59466dcc088bdfa648c",
+    "research/notebooks/lab-energy-compute-v1.md": "267c9b6c73cf921d732564ab8ffa0025bfff5fa17fba2ce5f6d6460aedd57d1b",
+    "research/notebooks/lab-electrical-v1.md": "c07c29b5f27d31519d78e3a5cb7c0da37cc29adec20bc0e5917c8b9db6ef3dda",
+    "research/notebooks/lab-carrier-layout-v1.md": "d28757d5921747237851b046c846b741b77fa99587f820e5cc22700c8c0eb0c9",
+    "research/notebooks/lab-mission-replay-v1.md": "538b85ef82347e79b1dbea333132e9a5ce096a12025ecc54a65a09638025e141",
+    "research/notebooks/lab-recorded-replays-v1.md": "3e21d1ebb7ffa2a46ea17bfdef91e68ea3e5c6242bd7a8afa44c6c288484af9a",
+    "research/notebooks/lab-native-pcb-glb-v1.md": "4101b878c98d7977b40c6d288cd80b4715a9689f5646ceb43b6a21f456de20f2",
+    "research/notebooks/lab-static-renditions-v1.md": "9445d5d41860f41f64deb60b69ba0b408a18baef0f767cc3f12e7d764ff42e0b",
+    "research/notebooks/measure-platform.md": "003f1b956a1479ab3a7564d872e7d4546c37082f6e98f5e0c3d822746b6a1038",
+    "research/notebooks/bench-drive-stop.md": "cd0ba21350013e73f4018186b1484b81b5038ce85ceb820a911a407ef2d8952f",
+    "research/notebooks/measure-energy-solar.md": "ae1406f49934328bae189d04920256ea00782a67b19ecb5f86e29b3c2f8b0bda",
+    "research/notebooks/evaluate-perception.md": "a11e4d1ac25eed3defd3b5ab01780be4d66adfb95511b858740350c5dbc45613",
+    "research/notebooks/survey-wireless.md": "566a80937dbe8d308c7518047743850d45b6d639be2447c617b0f97c14461255",
+    "research/notebooks/supervised-route-trial.md": "4bf522e79d310941ac3bacff3db8bbf9d95fa1a3d92e427abb12556f719b630a"
+  }
+}

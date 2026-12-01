@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "pages": {
+    "index.html": [
+      "project-provenance",
+      "research-site-organization-v1"
+    ],
+    "404.html": [
+      "research-site-organization-v1"
+    ],
+    "controller/index.html": [
+      "v1-controller-guide"
+    ],
+    "visuals/index.html": [
+      "v1-browser-gallery",
+      "lab-recorded-replays-v1",
+      "lab-native-pcb-glb-v1",
+      "lab-static-renditions-v1"
+    ],
+    "experiments/index.html": [
+      "v1-notebook-publication"
+    ],
+    "experiments/mechanics.html": [
+      "lab-mechanics-v1"
+    ],
+    "experiments/drive-navigation.html": [
+      "lab-drive-navigation-v1"
+    ],
+    "experiments/energy-compute.html": [
+      "lab-energy-compute-v1"
+    ],
+    "experiments/electrical-pcb.html": [
+      "lab-electrical-v1",
+      "lab-carrier-layout-v1"
+    ],
+    "experiments/mission.html": [
+      "lab-mission-replay-v1"
+    ],
+    "experiments/hardware-sources.html": [
+      "v1-hardware-shortlist"
+    ],
+    "experiments/power-architecture.html": [
+      "v1-power-architecture"
+    ],
+    "history/index.html": [
+      "research-site-organization-v1"
+    ],
+    "history/graph.html": [
+      "research-site-organization-v1"
+    ]
+  }
+}

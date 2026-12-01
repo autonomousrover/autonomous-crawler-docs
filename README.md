@@ -14,6 +14,19 @@ The work brings together vehicle mechanics, camera perception, route following, 
 
 **Current stage: numerical engineering experiments.** Hardware choices, performance, radio coverage, and cost estimates remain hypotheses to validate. This repository contains planning documents and the website; the [experiment notebook](https://pwdel.github.io/autonomous-crawler-docs/experiments/) presents executed simulations. Physical measurements and vehicle firmware remain future work.
 
+## Research history and build organization
+
+Follow the [directed research history](https://pwdel.github.io/autonomous-crawler-docs/history/graph.html)
+or [stage notebook index](https://pwdel.github.io/autonomous-crawler-docs/history/)
+from the original question through requirements, sourced hardware, executed
+models, CAD and visual exports, publication and planned physical measurements.
+Every existing page includes registered stage facts, recorded tool versions or
+explicit historical gaps, parts/manual references and lineage links.
+
+The [research workflow](research/README.md) explains the lab-first publication
+sequence, stable stage IDs, source/page maps, historical artifact hashes and the
+installed Codex plugin/project agents. Existing public URLs remain available.
+
 ## ESP32 steering and throttle controller
 
 The [controller guide](https://pwdel.github.io/autonomous-crawler-docs/controller/) explains the ESP32's role, a worked brushed Redcat Ascent-18 HS conversion, a numbered breadboard and signal schematic, and a proposed local Wi-Fi remote. Its interactive command model illustrates arming, bounded pulses and loss of link; it does not control hardware. The owned vehicle/revision and physical compatibility remain unconfirmed.

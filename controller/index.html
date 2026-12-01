@@ -10,6 +10,30 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header wrap"><a class="brand" href="../index.html"><img src="../assets/logo.png" width="42" height="42" alt="">Autonomous Crawler</a><nav aria-label="Controller navigation"><a href="../visuals/">Simulation gallery</a><a href="../experiments/">Experiment notes</a></nav></header>
 <main class="wrap report controller-page" id="main">
+<!-- research-stage-facts:start -->
+<section class="research-stage-facts" aria-label="Registered research stage facts">
+<p><a href="../history/graph.html">Directed research history</a> · <a href="../history/index.html">Stage notebooks and next experiments</a></p>
+<details><summary>Research stage facts, tool versions and evidence</summary>
+<h2><a href="../history/stages/v1-controller-guide.html">ESP32 steering/throttle bench proposal and interactive command model</a></h2>
+<p><strong>design · completed</strong> · Evidence: documentation · ID <code>v1-controller-guide</code></p>
+<p>First recorded: <time>2026-12-01T06:45:16-06:00</time>. Record updated: <time>2026-12-01T06:45:16-06:00</time>.</p>
+<h3>Software and versions at this stage</h3><ul>
+<li>No executed toolchain version recorded; historical authoring gaps and draft applicability are stated in the stage note.</li>
+</ul><h3>Parts and manuals</h3><ul>
+<li>Redcat Ascent-18 HS brushed candidate — Received model/revision unconfirmed. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Product reference</a> · <a href="https://images.amainhobbies.com/images/resources/RER43481/Manuals/1-RER4348_Ascent-18_4WD_RTR_Brushed_Rock_Crawler%20-%20Manual.pdf">Manual or datasheet</a></li>
+<li>SparkFun GPS-18037 / u-blox MAX-M10S — MAX-M10S datasheet UBX-20035208 R08; breakout revision unconfirmed. <a href="https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html">Product reference</a> · <a href="https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf">Manual or datasheet</a></li>
+<li>ESP32-S3-DEVKITC-1-N8R8 — v1.1 header allocation; actual board unconfirmed. <a href="https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-DEVKITC-1-N8R8/15295894">Product reference</a> · <a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html">Manual or datasheet</a></li>
+<li>INJORA MB100-G2 brushed ESC candidate — G2, not MB100/NANO; installation unconfirmed. <a href="https://www.injora.com/products/injora-mb100-g2-waterproof-brushed-esc-40a-for-1-24-1-18-rc-crawler-scx24-ax24-trx4m">Product reference</a> · <a href="https://cdn.shopify.com/s/files/1/0279/0034/6416/files/MB100-G2_Instruction_Manual.pdf?v=1777273600">Manual or datasheet</a></li>
+<li>TI SN74AHCT125 buffer candidate — PDIP N package in proposed bench guide. <a href="https://www.ti.com/product/SN74AHCT125">Product reference</a> · <a href="https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf">Manual or datasheet</a></li>
+</ul><p>Retrospective source-backed import. Dates identify committed evidence. Authoring/generator runtime versions were not recorded for this historical stage; no numerical or physical execution is inferred.</p>
+<p>Published sourced candidate wiring, schematic/breadboard diagrams and a tested browser-side command state model.</p>
+<p>Sources:
+<a href="https://github.com/pwdel/autonomous-crawler-docs/blob/3bebb33a976d993d734bd8a403ea0b0cb2c8dd5a/controller/control-model.js">controller/control-model.js at 3bebb33a976d</a>
+. <a href="../history/stages/v1-controller-guide.html">Notebook and 6 registered artifacts</a>.</p>
+<p><a href="../history/stages/v1-hardware-shortlist.html">Earlier: Manufacturer-sourced crawler and electronics shortlist</a> · <a href="../history/stages/v1-power-architecture.html">Earlier: Sourced power, watchdog and signal-allocation proposal</a> · <a href="../history/stages/research-site-organization-v1.html">Later: Research notebook, graph and navigation organization</a></p>
+</details></section>
+<!-- research-stage-facts:end -->
+
 <h1>From ESP32 to steering and throttle.</h1>
 <p class="lead">A wiring-first controller guide, with a breadboard plan you can trace one connection at a time.</p>
 <p class="boundary"><strong>Worked example:</strong> Redcat Ascent-18 HS, brushed RC180 motor and HX-M4K steering servo. The owned vehicle has not been confirmed; match its label and connectors before using this plan. This is a proposed lifted-wheel bench prototype, not a tested installation.</p>

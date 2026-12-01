@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 import markdown
 
 DOCS=Path(__file__).resolve().parents[1]
@@ -17,6 +18,12 @@ status=subprocess.check_output(['git','status','--porcelain'],cwd=lab,text=True)
 if status.strip():
  raise SystemExit('Commit the lab working tree before publishing reports; report content must match its cited snapshot.')
 sha=subprocess.check_output(['git','rev-parse','HEAD'],cwd=lab,text=True).strip()
+def docs_source_sha(source):
+ pinned=subprocess.check_output(['git','log','-1','--format=%H','--',str(source.relative_to(DOCS))],cwd=DOCS,text=True).strip()
+ original=subprocess.check_output(['git','show',pinned+':'+str(source.relative_to(DOCS))],cwd=DOCS)
+ if hashlib.sha256(original).digest()!=hashlib.sha256(source.read_bytes()).digest():
+  raise SystemExit('Commit the source document before publishing its immutable snapshot: '+str(source.relative_to(DOCS)))
+ return pinned
 out=DOCS/'experiments';assets=out/'assets';assets.mkdir(parents=True,exist_ok=True)
 items=[('mechanics','Mechanics and traction',lab/'notes/mechanics.md',lab/'results/mechanics'),
        ('drive-navigation','Drive, steering and navigation',lab/'notes/drive-navigation.md',lab/'results/drive_navigation'),
@@ -33,6 +40,7 @@ def frame(title,body):
 for slug,title,source,figdir in items:
  if not source.exists():continue
  text=source.read_text();is_lab=source.is_relative_to(lab); repo='autonomous-crawler-lab' if is_lab else 'autonomous-crawler-docs';base=lab if is_lab else DOCS
+ source_commit=sha if is_lab else docs_source_sha(source)
  # Resolve every Markdown relative link against its source, then map to Pages images or GitHub.
  used=set()
  def link(match):
@@ -41,7 +49,7 @@ for slug,title,source,figdir in items:
   relative,sep,anchor=target.partition('#');file=(source.parent/relative).resolve()
   if file.suffix.lower() in ('.png','.svg') and file.is_file() and file.is_relative_to(lab):
    dest=slug+'-'+file.name;shutil.copy2(file,assets/dest);used.add(file.name);return f'](assets/{dest})'
-  if file.is_relative_to(base):return f'](https://github.com/pwdel/{repo}/blob/{sha if is_lab else "main"}/{file.relative_to(base).as_posix()}{sep}{anchor})'
+  if file.is_relative_to(base):return f'](https://github.com/pwdel/{repo}/blob/{source_commit}/{file.relative_to(base).as_posix()}{sep}{anchor})'
   return match.group(0)
  text=re.sub(r'\]\(([^)]+)\)',link,text)
  if is_lab:
@@ -66,7 +74,7 @@ for slug,title,source,figdir in items:
   extra.append(f'<figure><img src="assets/{dest}" alt="{html.escape(file.stem.replace("-"," ").replace("_"," "))}"></figure>')
  if extra:body+='<h2>Experiment figures</h2>'+''.join(extra)
  sourcepath=source.relative_to(base).as_posix()
- body+=f'<aside class="source-note">Source: <a href="https://github.com/pwdel/{repo}/blob/{sha if is_lab else "main"}/{sourcepath}">{html.escape(sourcepath)}</a>.'
+ body+=f'<aside class="source-note">Source: <a href="https://github.com/pwdel/{repo}/blob/{source_commit}/{sourcepath}">{html.escape(sourcepath)}</a>.'
  if is_lab:body+=f' Lab snapshot <code>{sha[:12]}</code>. Raw data and inputs are in the lab repository.'
  body+='</aside>'
  (out/(slug+'.html')).write_text(frame(title,body))
@@ -77,3 +85,6 @@ listing+='</div><h2>Reproducibility</h2><p>Run scripts, configurations, tests an
 (out/'index.html').write_text(frame('Experiment notebook',listing))
 (out/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 print(f'Generated {len(manifest)} reports from lab {sha[:12]}')
+if (DOCS/'research/registry.json').is_file():
+ subprocess.run([sys.executable,str(DOCS/'scripts/sync_research.py'),'--lab',str(lab)],check=True)
+ subprocess.run([sys.executable,str(DOCS/'scripts/build_research.py')],check=True)
