@@ -28,7 +28,7 @@ items=[('mechanics','Mechanics and traction',lab/'notes/mechanics.md',lab/'resul
 manifest=[]
 
 def frame(title,body):
- return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{html.escape(title)} — Autonomous Crawler</title><link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/site.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header wrap"><a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="42" height="42">Autonomous Crawler</a><nav aria-label="Notebook navigation"><a href="index.html">Experiments</a><a href="https://github.com/pwdel/autonomous-crawler-lab">Lab repository</a></nav></header><main class="wrap report" id="main">{body}</main><footer class="wrap"><a href="../index.html">Project home</a><a href="https://github.com/pwdel/autonomous-crawler-docs">Documentation repository</a></footer></body></html>'''
+ return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{html.escape(title)} — Autonomous Crawler</title><link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/site.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header wrap"><a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="42" height="42">Autonomous Crawler</a><nav aria-label="Notebook navigation"><a href="index.html">Experiments</a><a href="../visuals/">3-D gallery</a><a href="https://github.com/pwdel/autonomous-crawler-lab">Lab repository</a></nav></header><main class="wrap report" id="main">{body}</main><footer class="wrap"><a href="../index.html">Project home</a><a href="https://github.com/pwdel/autonomous-crawler-docs">Documentation repository</a></footer></body></html>'''
 
 for slug,title,source,figdir in items:
  if not source.exists():continue
@@ -50,6 +50,12 @@ for slug,title,source,figdir in items:
   provenance=f'Archived from [lab {sha[:12]}](https://github.com/pwdel/{repo}/blob/{sha}/{source.relative_to(base).as_posix()}).\n\n'
   archive.write_text(provenance+archived)
  body=markdown.markdown(text,extensions=['tables','fenced_code','toc'])
+ if slug in ('mechanics','drive-navigation','electrical-pcb'):
+  mode={'mechanics':'mechanics','drive-navigation':'navigation','electrical-pcb':'pcb'}[slug]
+  poster={'mechanics':'crawler','drive-navigation':'navigation','electrical-pcb':'pcb'}[slug]
+  end=body.index('</h1>')+5
+  callout=f'<p><a href="../visuals/?mode={mode}">Open the interactive 3-D view</a></p><figure><a href="../visuals/?mode={mode}"><img src="../visuals/posters/{poster}.png" alt="Static 3-D rendition from the recorded simulation or native CAD geometry"></a><figcaption>Geometry rendition; use the linked 3-D viewer to orbit and inspect the source model.</figcaption></figure>'
+  body=body[:end]+callout+body[end:]
  figures=[]
  if figdir and figdir.exists():figures+=sorted(figdir.glob('*.png'))
  if slug=='electrical-pcb':figures+=list((lab/'pcb').glob('carrier-routed.png'))
@@ -65,7 +71,7 @@ for slug,title,source,figdir in items:
  body+='</aside>'
  (out/(slug+'.html')).write_text(frame(title,body))
  manifest.append(dict(slug=slug,title=title,source=sourcepath,source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),lab_commit=sha if is_lab else None))
-listing='<h1>Experiments and engineering notes</h1><p>Executed simulations, assumptions, raw evidence and sourced component research. The models have not been calibrated against a physical crawler.</p><div class="report-list">'
+listing='<h1>Experiments and engineering notes</h1><p><a href="../visuals/">Open the playable 3-D gallery and rendered views</a></p><p>Executed simulations, assumptions, raw evidence and sourced component research. The models have not been calibrated against a physical crawler.</p><div class="report-list">'
 for entry in manifest:listing+=f'<a href="{entry["slug"]}.html">{html.escape(entry["title"])}</a>'
 listing+='</div><h2>Reproducibility</h2><p>Run scripts, configurations, tests and raw results are kept in the <a href="https://github.com/pwdel/autonomous-crawler-lab">experimentation repository</a>. Each experiment links to the lab commit used for this report.</p>'
 (out/'index.html').write_text(frame('Experiment notebook',listing))

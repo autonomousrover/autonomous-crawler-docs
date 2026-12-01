@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulation gallery — Autonomous Crawler</title>
+  <meta name="description" content="Play recorded crawler simulations, explore GNSS route replays and rotate the native KiCad PCB in 3-D. Static 3-D renders and scientific plots are available alongside each view.">
+  <meta name="theme-color" content="#073b25">
+  <link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap"><a class="brand" href="../index.html"><img src="../assets/logo.png" width="42" height="42" alt="">Autonomous Crawler</a><nav aria-label="Gallery navigation"><a href="../experiments/">Experiment notes</a><a href="https://github.com/pwdel/autonomous-crawler-lab">Lab repository</a></nav></header>
+  <main class="wrap gallery-main" id="main">
+    <div class="gallery-intro"><h1>See the models move.</h1><p>Recorded simulation states and native CAD geometry, with controls to inspect what happened.</p></div>
+    <div class="viewer-layout">
+      <div class="viewer-column">
+        <div class="scene-heading"><label for="model-kind">Explore</label><select id="model-kind"><option value="mechanics">Crawler mechanics</option><option value="navigation">Navigation replay</option><option value="pcb">PCB carrier</option></select></div>
+        <div class="viewer-surface" id="viewer" aria-busy="true">
+          <img id="fallback-poster" src="posters/crawler.png" alt="3-D rendition of the crawler model crossing a root obstacle">
+          <p class="viewer-message" id="viewer-message" role="status">Loading the 3-D view…</p>
+          <noscript><p class="no-script">JavaScript is off. The static renders and plots below remain available.</p></noscript>
+        </div>
+        <div class="playback" id="playback-controls">
+          <button id="play" class="button" type="button" disabled>Play</button>
+          <label class="sr-only" for="time">Replay time in seconds</label><input id="time" type="range" min="0" max="4" step="0.002" value="0" disabled>
+          <output id="time-label" for="time">0.00 / 4.00 s</output>
+          <label class="speed-label" for="speed">Speed <select id="speed"><option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+        </div>
+        <div class="view-actions"><button id="reset-view" type="button" disabled>Reset view</button><button id="top-view" type="button" disabled>Top view</button><label><input id="follow" type="checkbox" checked> Follow rover</label><label><input id="wireframe" type="checkbox"> Wireframe</label></div>
+        <p class="interaction-hint">Drag to orbit. Scroll or pinch to zoom. Use two fingers to pan. Focus the view and press Space to play or pause.</p>
+      </div>
+      <aside class="scene-details">
+        <label for="scenario">Recorded scenario</label><select id="scenario" disabled><option>Loading scenarios…</option></select>
+        <h2 id="scene-title">Crawler mechanics</h2><p id="scene-description">Actual geometry poses from the existing MuJoCo experiments. Playback interpolates recorded states; the browser does not rerun physics.</p>
+        <dl class="scene-readings"><div><dt id="metric-1-name">Elapsed time</dt><dd id="metric-1">0.00 s</dd></div><div><dt id="metric-2-name">World tilt</dt><dd id="metric-2">—</dd></div><div><dt id="metric-3-name">Outcome</dt><dd id="metric-3">—</dd></div></dl>
+        <p class="model-boundary" id="model-boundary">A generic mini-crawler with assumed mass, suspension and friction. It has not been calibrated against physical hardware.</p>
+        <a id="report-link" href="../experiments/mechanics.html">Read the experiment</a><br><a id="source-link" href="https://github.com/pwdel/autonomous-crawler-lab">View source data</a>
+        <p class="source-stamp" id="source-stamp"></p>
+      </aside>
+    </div>
+
+    <section class="gallery-section" aria-labelledby="renders-title"><h2 id="renders-title">Rendered views.</h2><p>Static 3-D renditions are available even if your browser cannot display the interactive scenes. Select an image to open it at full size.</p>
+      <div class="render-grid">
+        <figure><a href="posters/crawler.png"><img src="posters/crawler.png" width="1440" height="900" loading="lazy" alt="3-D rendition of the simulated crawler approaching a root obstacle"></a><figcaption><strong>Root crossing</strong><span>Recorded MuJoCo geometry and motion, with a 20 mm obstacle.</span><a href="?mode=mechanics&amp;case=root_0.02">Open replay</a></figcaption></figure>
+        <figure><a href="posters/rollover.png"><img src="posters/rollover.png" width="1440" height="900" loading="lazy" alt="3-D rendition of the raised-payload crawler on a cross slope"></a><figcaption><strong>Payload and cross slope</strong><span>A recorded high-center-of-mass case. Geometry is a simplified model.</span><a href="?mode=mechanics&amp;case=cross_25_payload_0.14">Open replay</a></figcaption></figure>
+        <figure><a href="posters/navigation.png"><img src="posters/navigation.png" width="1440" height="900" loading="lazy" alt="3-D route replay showing planned and recorded crawler paths"></a><figcaption><strong>Navigation sensitivity</strong><span>Recorded route and pose; explanatory vehicle geometry without contact physics.</span><a href="?mode=navigation&amp;case=nav_sigma_0.5_drop_True">Open replay</a></figcaption></figure>
+        <figure><a href="posters/pcb.png"><img src="posters/pcb.png" width="1440" height="900" loading="lazy" alt="3-D rendition of the native KiCad bare PCB with copper routing"></a><figcaption><strong>Routed carrier board</strong><span>Native KiCad geometry with translucent mask for routing inspection. No assembled modules.</span><a href="?mode=pcb">Rotate the board</a></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="plots-title"><h2 id="plots-title">Results that belong on a plot.</h2><p>Energy, deadlines and electrical transients are shown in their original scientific figures.</p>
+      <div class="plot-grid">
+        <figure><a href="../experiments/assets/mechanics-mechanics.png"><img loading="lazy" src="../experiments/assets/mechanics-mechanics.png" alt="Grade, friction and payload-height sensitivity plots"></a><figcaption><a href="../experiments/mechanics.html">Mechanical sensitivity</a></figcaption></figure>
+        <figure><a href="../experiments/assets/drive-navigation-drive-navigation.png"><img loading="lazy" src="../experiments/assets/drive-navigation-drive-navigation.png" alt="Motor speed and route tracking under assumed GNSS noise"></a><figcaption><a href="../experiments/drive-navigation.html">Drive and navigation</a></figcaption></figure>
+        <figure><a href="../experiments/assets/energy-compute-battery_runtime.png"><img loading="lazy" src="../experiments/assets/energy-compute-battery_runtime.png" alt="Battery state of charge under different compute policies"></a><figcaption><a href="../experiments/energy-compute.html">Battery and compute demand</a></figcaption></figure>
+        <figure><a href="../experiments/assets/energy-compute-supervisor_states.png"><img loading="lazy" src="../experiments/assets/energy-compute-supervisor_states.png" alt="Pi power-supervisor states across fault cases"></a><figcaption><a href="../experiments/energy-compute.html">Pi power and restart supervision</a></figcaption></figure>
+        <figure><a href="../experiments/assets/energy-compute-cpu_deadlines.png"><img loading="lazy" src="../experiments/assets/energy-compute-cpu_deadlines.png" alt="CPU scheduling and missed deadlines under increasing load"></a><figcaption><a href="../experiments/energy-compute.html">Compute deadlines</a></figcaption></figure>
+        <figure><a href="../experiments/assets/electrical-pcb-electrical-transients.png"><img loading="lazy" src="../experiments/assets/electrical-pcb-electrical-transients.png" alt="Real ngspice rail droop, inrush and interlock simulations"></a><figcaption><a href="../experiments/electrical-pcb.html">Electrical transients</a></figcaption></figure>
+      </div>
+    </section>
+    <aside class="source-note">All views depict numerical models or preliminary CAD, not a physical vehicle. Model inputs, exporter checks and rendering provenance are recorded in <a href="provenance.json">the gallery provenance</a>. <a href="vendor/THREE-LICENSE.txt">Three.js license</a>.</aside>
+  </main>
+  <footer class="wrap"><a href="../index.html">Project home</a><a href="../experiments/">Engineering notebook</a></footer>
+  <script type="module" src="player.js"></script>
+</body>
+</html>

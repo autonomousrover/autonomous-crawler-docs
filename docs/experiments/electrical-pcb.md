@@ -1,4 +1,4 @@
-Archived from [lab a66a13d70cff](https://github.com/pwdel/autonomous-crawler-lab/blob/a66a13d70cffb086154cdf66b55ad77e7207804f/notes/electrical-pcb.md).
+Archived from [lab cb2a48455e2b](https://github.com/pwdel/autonomous-crawler-lab/blob/cb2a48455e2b77c56b8cc8e7a0ffbc56f2963171/notes/electrical-pcb.md).
 
 # Electrical transients and connector carrier
 
@@ -27,9 +27,9 @@ The 29 A inrush result deliberately excludes current limiting, switch thermal li
 
 ## Native PCB deliverable
 
-[`pcb/crawler-carrier.kicad_pcb`](https://github.com/pwdel/autonomous-crawler-lab/blob/a66a13d70cffb086154cdf66b55ad77e7207804f/pcb/crawler-carrier.kicad_pcb) is a native KiCad two-layer **165 × 100 mm connector interconnect carrier**, generated with `pcbnew`, containing nine footprints, 23 nets, and 102 tracks/vias. The generous rectangular matrix layout is intended for reviewing connectivity, not compact mechanical packaging. It contains six headers and three 100 kΩ pull-down positions. Every intended copper connection is routed. **J1 pin 23 is an intentional unassigned spare.**
+[`pcb/crawler-carrier.kicad_pcb`](https://github.com/pwdel/autonomous-crawler-lab/blob/cb2a48455e2b77c56b8cc8e7a0ffbc56f2963171/pcb/crawler-carrier.kicad_pcb) is a native KiCad two-layer **165 × 100 mm connector interconnect carrier**, generated with `pcbnew`, containing nine footprints, 23 nets, and 102 tracks/vias. The generous rectangular matrix layout is intended for reviewing connectivity, not compact mechanical packaging. It contains six headers and three 100 kΩ pull-down positions. Every intended copper connection is routed. **J1 pin 23 is an intentional unassigned spare.**
 
-An actual KiCad CLI DRC run reported **0 violations and 0 unconnected pads**. The full [`drc-report.txt`](https://github.com/pwdel/autonomous-crawler-lab/blob/a66a13d70cffb086154cdf66b55ad77e7207804f/pcb/drc-report.txt) is preserved, including KiCad's default ignored-check list. No schematic ERC or schematic-to-board parity check was run: the deliverable includes a netlist-generated **SVG connector schematic**, not an editable KiCad schematic. DRC success does not approve the external module circuits, connectors, resistor packages, current capacity, environmental protection, or manufacturing readiness.
+An actual KiCad CLI DRC run reported **0 violations and 0 unconnected pads**. The full [`drc-report.txt`](https://github.com/pwdel/autonomous-crawler-lab/blob/cb2a48455e2b77c56b8cc8e7a0ffbc56f2963171/pcb/drc-report.txt) is preserved, including KiCad's default ignored-check list. No schematic ERC or schematic-to-board parity check was run: the deliverable includes a netlist-generated **SVG connector schematic**, not an editable KiCad schematic. DRC success does not approve the external module circuits, connectors, resistor packages, current capacity, environmental protection, or manufacturing readiness.
 
 The connector footprints are generated and embedded, with a matching local `CrawlerLab.pretty` library and `fp-lib-table`. They are generic 2.54 mm prototyping geometries, not verified manufacturer part footprints or a keyed production connector selection. R1–R3 use generic two-hole positions rather than a selected resistor body. Connector mating orientation, strain relief, actual resistor package, courtyards, mounting holes, mechanical clearance, test points, enclosure, ESD, trace/current/temperature limits, and purchased-part verification remain open. **This is not fabrication ready.**
 
@@ -58,8 +58,8 @@ There is no raw GNSS RF layout on this board. J2 is a module connector: antenna 
 - [`carrier-routed.png`](../../experiments/assets/electrical-pcb-carrier-routed.png): readable projection of native KiCad route geometry; red front copper, blue back copper.
 - [`carrier-routed.svg`](../../experiments/assets/electrical-pcb-carrier-routed.svg): actual KiCad CLI multilayer export.
 - [`connector-schematic.svg`](../../experiments/assets/electrical-pcb-connector-schematic.svg): connector schematic generated from the exact PCB pin map; identical net labels connect.
-- [`carrier.net`](https://github.com/pwdel/autonomous-crawler-lab/blob/a66a13d70cffb086154cdf66b55ad77e7207804f/pcb/carrier.net), [`pin-net-map.csv`](https://github.com/pwdel/autonomous-crawler-lab/blob/a66a13d70cffb086154cdf66b55ad77e7207804f/pcb/pin-net-map.csv), and [`route-geometry.json`](https://github.com/pwdel/autonomous-crawler-lab/blob/a66a13d70cffb086154cdf66b55ad77e7207804f/pcb/route-geometry.json): machine-readable connectivity and geometry.
-- [`carrier.step`](https://github.com/pwdel/autonomous-crawler-lab/blob/a66a13d70cffb086154cdf66b55ad77e7207804f/pcb/carrier.step): real KiCad/Open CASCADE STEP export with board/copper; **no assembled connector/module 3D models**.
+- [`carrier.net`](https://github.com/pwdel/autonomous-crawler-lab/blob/cb2a48455e2b77c56b8cc8e7a0ffbc56f2963171/pcb/carrier.net), [`pin-net-map.csv`](https://github.com/pwdel/autonomous-crawler-lab/blob/cb2a48455e2b77c56b8cc8e7a0ffbc56f2963171/pcb/pin-net-map.csv), and [`route-geometry.json`](https://github.com/pwdel/autonomous-crawler-lab/blob/cb2a48455e2b77c56b8cc8e7a0ffbc56f2963171/pcb/route-geometry.json): machine-readable connectivity and geometry.
+- [`carrier.step`](https://github.com/pwdel/autonomous-crawler-lab/blob/cb2a48455e2b77c56b8cc8e7a0ffbc56f2963171/pcb/carrier.step): real KiCad/Open CASCADE STEP export with board/copper; **no assembled connector/module 3D models**.
 - `tool-version.txt`, `generation.json`, `export-*.log`, `drc-cli-help.txt`: actual tool/version/export records.
 
 From repository root:

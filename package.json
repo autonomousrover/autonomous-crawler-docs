@@ -1,0 +1,11 @@
+{
+  "name": "autonomous-crawler-notebook",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:visuals": "esbuild visuals/src/player.js --bundle --format=esm --minify --legal-comments=eof --outfile=visuals/player.js",
+    "test": "node --test visuals/tests/*.test.js"
+  },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

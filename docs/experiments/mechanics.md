@@ -1,4 +1,4 @@
-Archived from [lab a66a13d70cff](https://github.com/pwdel/autonomous-crawler-lab/blob/a66a13d70cffb086154cdf66b55ad77e7207804f/notes/mechanics.md).
+Archived from [lab cb2a48455e2b](https://github.com/pwdel/autonomous-crawler-lab/blob/cb2a48455e2b77c56b8cc8e7a0ffbc56f2963171/notes/mechanics.md).
 
 # 001 — Mechanics, traction and packaging
 

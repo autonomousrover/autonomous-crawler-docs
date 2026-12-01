@@ -4,7 +4,7 @@
 
 <p align="center">A small rover. A measured path to autonomy.</p>
 
-<p align="center"><a href="https://pwdel.github.io/autonomous-crawler-docs/">Planning website</a> · <a href="docs/engineering-handoff.md">Engineering brief</a> · <a href="https://github.com/pwdel/autonomous-crawler-docs/issues">Engineering questions</a></p>
+<p align="center"><a href="https://pwdel.github.io/autonomous-crawler-docs/">Planning website</a> · <a href="https://pwdel.github.io/autonomous-crawler-docs/visuals/">3-D gallery</a> · <a href="docs/engineering-handoff.md">Engineering brief</a> · <a href="https://github.com/pwdel/autonomous-crawler-docs/issues">Engineering questions</a></p>
 
 ---
 
@@ -52,7 +52,7 @@ Bring a measurement, a reproducible experiment, a useful primary source, or a cl
 
 ## Website
 
-The site is plain HTML and CSS with local images. Preview from this directory:
+The site is static HTML and CSS with local images. The simulation gallery includes a locally bundled Three.js player. Preview from this directory:
 
 ```sh
 python3 -m http.server 8000
@@ -73,3 +73,19 @@ Commit and push the lab first. With the lab virtual environment installed, run:
 ```
 
 The renderer refuses a dirty lab checkout, copies notes into `docs/experiments/`, publishes static HTML and figures in `experiments/`, and pins source links to the lab commit. Commit and push this documentation repository to update Pages. Repository topics and descriptions are configured in GitHub.
+
+## Publish simulation visuals
+
+The [3-D gallery](https://pwdel.github.io/autonomous-crawler-docs/visuals/) contains 21 recorded MuJoCo mechanics cases, eight kinematic navigation replays, an orbitable native KiCad carrier, four static 3-D renditions, and six scientific plots. Playback interpolates exported states; it does not rerun physics in the browser. Navigation vehicle geometry is explanatory. The carrier shows a preliminary bare board.
+
+Commit and push updated lab exports first. With both repositories checked out side by side:
+
+```sh
+python3 scripts/sync_visuals.py --lab ../autonomous-crawler-lab
+npm ci --ignore-scripts
+npm test
+npm run build:visuals
+../autonomous-crawler-lab/.venv/bin/python scripts/build_reports.py --lab ../autonomous-crawler-lab
+```
+
+`sync_visuals.py` requires a clean lab checkout, verifies poster hashes and pins the source commit in `visuals/provenance.json`. It copies the data, native GLB and static renditions. Rendering/export commands and their limits are documented in the lab's `notes/visual-replays.md` and `notes/pcb-3d.md`. Commit the generated bundle and assets; Pages requires no Node runtime or external CDN.

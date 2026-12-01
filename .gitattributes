@@ -2,3 +2,6 @@
 *.png binary
 # Unmodified KiCad exports retain native whitespace as evidence.
 experiments/assets/electrical-pcb-carrier-routed.svg -whitespace
+# Generated Three.js bundle preserves upstream GLSL string whitespace.
+visuals/player.js -whitespace
+*.glb binary
