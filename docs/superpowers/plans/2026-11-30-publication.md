@@ -1,5 +1,7 @@
 # Autonomous Crawler Publication Implementation Plan
 
+Superseded: organization signup is deferred by the user. See `2026-12-01-v1-engineering.md` for personal-account publication and simulation work.
+
 > **For agentic workers:** Use the executing-plans skill to implement this plan task by task. The user has requested implementation and publication in this session; execute inline.
 
 **Goal:** Publish the planning repository and Pages website in a new `autonomous-crawler` GitHub organization owned by `pwdel`, with a simple logo and polished presentation.

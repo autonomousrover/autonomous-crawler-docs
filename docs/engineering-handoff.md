@@ -1,6 +1,6 @@
 # Engineering handoff
 
-Status: research consolidation, 2026-11-30. This document summarizes the [imported Codex discussion](research/001-initial-codex-research.md) and the [additional user guidance](research/002-context-preservation.md). It records proposals for evaluation rather than approved engineering decisions.
+Status: active version-one engineering, 2026-12-01. This document summarizes the [imported Codex discussion](research/001-initial-codex-research.md) and the [additional user guidance](research/002-context-preservation.md). It records proposals for evaluation rather than approved engineering decisions.
 
 ## Purpose and scope
 
@@ -22,7 +22,7 @@ The earlier assistant described a Raspberry Pi, a single camera, and grades up t
 
 ## Decisions and evidence
 
-The user has requested a new GitHub organization they own, named Autonomous Crawler, and a Pages planning repository. The chosen slug is `autonomous-crawler` and the intended repository is `autonomous-crawler.github.io`. A simple crawler logo and polished repository/site presentation are authorized. No specific chassis, navigation stack, positioning radio, panel, battery, or perception model is approved by the available discussion.
+Organization creation is deferred. The user authorizes two public repositories under `pwdel`: `autonomous-crawler-docs` for documentation and Pages, and `autonomous-crawler-lab` for reproducible experiments. They may move into an organization later. Version one uses an ESP32 primary controller, Wi-Fi connectivity, a GPS/GNSS module sourced preferably from DigiKey, and a Raspberry Pi as an externally switched secondary processor. Later cellular connectivity is an extension. Start with inexpensive commercial crawlers and simulate mechanical, energy, computational, drive/control, and PCB integration behavior. Publish experiment notes and update both repositories as work proceeds. Component selection remains provisional until measured hardware confirms model inputs.
 
 Three towers and no GPS are a user-proposed configuration to investigate. Earlier recommendations about radio range and field performance are unvalidated. Preserve the alternative designs until measurements show which can satisfy the route's clearance and availability needs.
 

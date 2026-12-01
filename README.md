@@ -4,7 +4,7 @@
 
 <p align="center">A small rover. A measured path to autonomy.</p>
 
-<p align="center"><a href="https://autonomous-crawler.github.io/">Planning website</a> · <a href="docs/engineering-handoff.md">Engineering brief</a> · <a href="https://github.com/autonomous-crawler/autonomous-crawler.github.io/issues">Engineering questions</a></p>
+<p align="center"><a href="https://pwdel.github.io/autonomous-crawler-docs/">Planning website</a> · <a href="docs/engineering-handoff.md">Engineering brief</a> · <a href="https://github.com/pwdel/autonomous-crawler-docs/issues">Engineering questions</a></p>
 
 ---
 
