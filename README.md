@@ -1,0 +1,63 @@
+<p align="center"><img src="assets/logo.png" alt="Autonomous Crawler: a solar-powered trail rover" width="144" height="144"></p>
+
+<h1 align="center">Autonomous Crawler</h1>
+
+<p align="center">A small rover. A measured path to autonomy.</p>
+
+<p align="center"><a href="https://autonomous-crawler.github.io/">Planning website</a> · <a href="docs/engineering-handoff.md">Engineering brief</a> · <a href="https://github.com/autonomous-crawler/autonomous-crawler.github.io/issues">Engineering questions</a></p>
+
+---
+
+We're planning a solar-powered autonomous RC crawler for rough outdoor trails, using open source tools to explore the design before committing to hardware.
+
+The work brings together vehicle mechanics, camera perception, route following, energy management, and wireless positioning. A connected digital twin will help compare design choices against measurements from the real vehicle and terrain.
+
+**Current stage: research and planning.** Hardware choices, performance, radio coverage, and cost estimates remain hypotheses to validate. This repository contains planning documents and the website; vehicle software and field results will follow as the project develops.
+
+## Start here
+
+| Document | What you'll find |
+| --- | --- |
+| [Engineering handoff](docs/engineering-handoff.md) | Project scope, evidence status, source history, and proposed experiments |
+| [Requirements](docs/requirements.md) | User-stated goals, working assumptions, and questions to resolve |
+| [Architecture](docs/architecture.md) | Navigation alternatives and candidate open source simulation tools |
+| [Hardware](docs/hardware.md) | Component inventory, illustrative calculations, and historical budget estimates |
+| [Research archive](docs/research/001-initial-codex-research.md) | The original six-turn Codex engineering discussion |
+| [Context preservation](docs/research/002-context-preservation.md) | Keeping source discussions and handoffs useful across sessions |
+
+## Research tracks
+
+- **Move:** steering, suspension, traction, stability, and obstacle clearance on rough terrain.
+- **See:** evaluate trail and hazard recognition using real photographs at rover-camera height.
+- **Navigate:** compare mapped routes, camera guidance, and GPS-free positioning with three proposed UWB towers.
+- **Sustain:** measure drive and compute loads, model solar charging, and plan energy reserves.
+- **Connect:** test radio coverage, antenna placement, interruptions, and onboard operation during outages.
+- **Simulate:** connect useful physics, perception, energy, and radio models through shared parameters and repeatable runs.
+
+## Proposed roadmap
+
+- [ ] Measure the vehicle, trail, and operating constraints.
+- [ ] Build a real-image perception benchmark.
+- [ ] Compare a simple vehicle simulation against physical measurements.
+- [ ] Measure the energy budget and solar charging behavior.
+- [ ] Test one ranging-radio pair along the route before expanding to towers.
+- [ ] Run short, supervised navigation experiments and record stop behavior.
+- [ ] Connect calibrated models into repeatable mission experiments.
+
+## Take part
+
+Bring a measurement, a reproducible experiment, a useful primary source, or a clearly framed engineering question. Read the [contribution guide](CONTRIBUTING.md) before proposing a change. Keep requirements, research hypotheses, and measured results distinct.
+
+## Website
+
+The site is plain HTML and CSS with local images. Preview from this directory:
+
+```sh
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000`. GitHub Pages is intended to publish the root of `main`; `.nojekyll` keeps the static files unchanged.
+
+## Provenance
+
+The research archive identifies its original Codex thread and preserves the returned user and assistant messages. The earlier vehicle plan and original ChatGPT transcript have not yet been supplied. Earlier technical recommendations and prices have not been independently verified. See the [source-completeness record](docs/engineering-handoff.md#source-completeness).
