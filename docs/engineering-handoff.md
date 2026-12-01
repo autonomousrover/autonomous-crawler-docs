@@ -10,6 +10,10 @@ The user asked for open source simulation of rough-road driving, solar power, re
 
 The earlier assistant described a Raspberry Pi, a single camera, and grades up to 30 degrees. Those details are consistent across its responses but the underlying vehicle plan was not included in the imported thread. They need user confirmation before becoming requirements.
 
+## Executed V1 notebook
+
+Read the [published experiment index](../experiments/index.html), [version-one verification record](verification.md), and [lab repository](https://github.com/pwdel/autonomous-crawler-lab). The notebook includes mechanics, drive/navigation, solar/battery, switched-compute supervision, task scheduling, electrical transients, a preliminary routed carrier, and a first motor-energy coupling. Each report links to a committed lab snapshot and distinguishes model outcomes from physical validation.
+
 ## Reading map
 
 | Topic | Working record |

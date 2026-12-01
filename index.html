@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Autonomous Crawler — A measured path to autonomy</title>
-  <meta name="description" content="Planning a solar-powered autonomous trail rover. Explore vehicle design, perception, GPS-free navigation, energy management, and open source simulation.">
+  <meta name="description" content="Planning a solar-powered autonomous trail rover. Explore vehicle design, perception, GNSS navigation, energy management, and open source simulation.">
   <meta name="theme-color" content="#073b25">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Autonomous Crawler">
@@ -22,7 +22,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="brand" href="./" aria-label="Autonomous Crawler home"><img src="assets/logo.png" width="42" height="42" alt=""><span>Autonomous Crawler</span></a>
-    <nav aria-label="Main navigation"><a href="#research">Research</a><a href="#fieldwork">Fieldwork</a><a href="#notebook">Notebook</a><a href="https://github.com/pwdel/autonomous-crawler-docs">GitHub</a></nav>
+    <nav aria-label="Main navigation"><a href="#research">Research</a><a href="experiments/index.html">Experiments</a><a href="#notebook">Notebook</a><a href="https://github.com/pwdel/autonomous-crawler-docs">GitHub</a></nav>
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
@@ -34,7 +34,7 @@
       </div>
       <figure class="hero-mark"><img src="assets/logo.png" width="512" height="512" alt="Autonomous Crawler logo: a solar-powered off-road rover with a camera mast"></figure>
     </section>
-    <div class="stage-bar"><div class="wrap stage-content"><strong>Research &amp; planning</strong><span>A working notebook for questions, experiments, and evidence.</span></div></div>
+    <div class="stage-bar"><div class="wrap stage-content"><strong>Research &amp; planning</strong><span>Published simulation results, working assumptions, and the next field measurements.</span></div></div>
     <section class="section wrap project" aria-labelledby="project-title">
       <h2 id="project-title">Small platform.<br>A whole system to understand.</h2>
       <div class="project-copy"><p>The idea is a compact autonomous crawler that can follow an outdoor trail, understand what lies ahead, and manage its energy along the way.</p><p>We’re exploring the complete system: the vehicle, the terrain, the camera, the solar panel, and the radio links. The aim is to use simulation to frame useful experiments, then let real measurements improve the models.</p><p class="note">This is an early engineering project. Proposed hardware, ranges, costs, and capabilities still need validation.</p></div>
@@ -46,7 +46,7 @@
         <div class="tracks">
           <article><h3>Vehicle &amp; terrain</h3><p>Can the crawler steer, climb, and clear obstacles with the proposed payload?</p><span>Traction · stability · packaging</span></article>
           <article><h3>Camera perception</h3><p>Can a rover-height camera distinguish a usable trail from hazards and uncertainty?</p><span>Real imagery · segmentation · latency</span></article>
-          <article><h3>Route &amp; position</h3><p>How accurately can it follow a mapped route, including a proposed GPS-free tower system?</p><span>QGIS · camera guidance · UWB</span></article>
+          <article><h3>Route &amp; position</h3><p>How accurately can it follow a mapped route using GNSS, local sensing, or future positioning towers?</p><span>QGIS · camera guidance · UWB</span></article>
           <article><h3>Solar &amp; energy</h3><p>What balance of driving, computing, and charging makes a mission possible?</p><span>Measured loads · shade · reserves</span></article>
           <article><h3>Wireless links</h3><p>Where do terrain, vegetation, and antenna placement interrupt the connection?</p><span>Coverage · throughput · outages</span></article>
           <article><h3>The digital twin</h3><p>Which models help predict the real vehicle, and which need better measurements?</p><span>Physics · shared parameters · replay</span></article>
@@ -55,7 +55,7 @@
     </section>
     <section class="section wrap" id="fieldwork" aria-labelledby="fieldwork-title">
       <h2 id="fieldwork-title">From an idea to field evidence.</h2>
-      <p class="section-intro">A proposed sequence of small, useful experiments. Field testing has not begun.</p>
+      <p class="section-intro">Computer experiments are underway. Read the results, then use this sequence to validate them on physical hardware.</p>
       <ol class="experiments">
         <li><div><h3>Measure the platform and route</h3><p>Record geometry, mass, trail clearance, slopes, surfaces, and operating limits.</p></div><span>Define the baseline</span></li>
         <li><div><h3>Test the view from the rover</h3><p>Collect trail images, label hazards, and evaluate recognition on separate recording sessions.</p></div><span>Check perception</span></li>
@@ -69,6 +69,8 @@
         <h2 id="notebook-title">The engineering notebook.</h2>
         <p class="section-intro">Read the working documents, follow the assumptions, and bring a better experiment.</p>
         <div class="documents">
+          <a href="experiments/index.html"><strong>Executed experiment reports</strong><span>Mechanics, drive controls, energy, computing and PCB integration</span></a>
+          <a href="experiments/hardware-sources.html"><strong>Hardware and DigiKey shortlist</strong><span>Commercial crawler candidates and exact electronics references</span></a>
           <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/main/docs/engineering-handoff.md"><strong>Engineering handoff</strong><span>The project brief and evidence status</span></a>
           <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/main/docs/requirements.md"><strong>Requirements &amp; questions</strong><span>Goals, assumptions, and decisions ahead</span></a>
           <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/main/docs/architecture.md"><strong>Architecture &amp; simulation</strong><span>Candidate tools and navigation alternatives</span></a>

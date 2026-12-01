@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+# Unmodified KiCad exports retain native whitespace as evidence.
+experiments/assets/electrical-pcb-carrier-routed.svg -whitespace

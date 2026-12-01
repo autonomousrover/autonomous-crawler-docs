@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "mechanics",
+    "title": "Mechanics and traction",
+    "source": "notes/mechanics.md",
+    "source_sha256": "2c3ba8c5e90244ff7d4f537def61e8c0b5412f3121540b3af71771ea90ba45e2",
+    "lab_commit": "a66a13d70cffb086154cdf66b55ad77e7207804f"
+  },
+  {
+    "slug": "drive-navigation",
+    "title": "Drive, steering and navigation",
+    "source": "notes/drive-navigation.md",
+    "source_sha256": "0d3abb2ccb0e7298b20e7bfcc584bf99fa535d00cbb7732577414b8afb15e0b5",
+    "lab_commit": "a66a13d70cffb086154cdf66b55ad77e7207804f"
+  },
+  {
+    "slug": "mission",
+    "title": "Connected motor-energy replay",
+    "source": "notes/mission.md",
+    "source_sha256": "8dd1945d069c82b3d1f0e4b4dfe078a5b8ec7fb62c6e995be540e13a0132029f",
+    "lab_commit": "a66a13d70cffb086154cdf66b55ad77e7207804f"
+  },
+  {
+    "slug": "energy-compute",
+    "title": "Energy and compute supervision",
+    "source": "notes/energy-compute.md",
+    "source_sha256": "2c344ed81c2099cdba785d2b775e89935501e8079b343ccffe72abc9f983a0f0",
+    "lab_commit": "a66a13d70cffb086154cdf66b55ad77e7207804f"
+  },
+  {
+    "slug": "electrical-pcb",
+    "title": "Electrical transients and PCB",
+    "source": "notes/electrical-pcb.md",
+    "source_sha256": "ab8dbd71c870d82d1143fe503609f8d08a6148284c59cfb07fa3206deabd61f2",
+    "lab_commit": "a66a13d70cffb086154cdf66b55ad77e7207804f"
+  },
+  {
+    "slug": "hardware-sources",
+    "title": "Crawler and DigiKey shortlist",
+    "source": "docs/research/003-v1-hardware-sources.md",
+    "source_sha256": "fdd0e2a840bf81ff323879b12a3f18c7aed61ef54fa7fb3ca05271ed792fd3de",
+    "lab_commit": null
+  },
+  {
+    "slug": "power-architecture",
+    "title": "Power architecture and pin map",
+    "source": "docs/research/004-power-controls-sources.md",
+    "source_sha256": "39b4678ca1edfbff56d4ef572c404119434d623ebb2201019ba3b0f7a51a2f8a",
+    "lab_commit": null
+  }
+]

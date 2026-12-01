@@ -1,5 +1,7 @@
 # Hardware, calculations, and historical estimates
 
+Current V1 hardware shortlist: [commercial crawlers, ESP32-S3 and DigiKey GNSS references](research/003-v1-hardware-sources.md). Power design and GPIO mapping: [power architecture](research/004-power-controls-sources.md). Executed transients and preliminary carrier: [experiment report](../experiments/electrical-pcb.html). The inventory below preserves the earlier discussion; it is not the current V1 bill of materials.
+
 This is an unvalidated planning inventory derived from the [imported Codex discussion](research/001-initial-codex-research.md). No purchase-ready bill of materials exists. Prices below are earlier assistant estimates, not current vendor quotes.
 
 ## Candidate components

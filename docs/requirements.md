@@ -12,10 +12,14 @@ Source: [original Codex research](research/001-initial-codex-research.md) and th
 | Prefer open source tools for a full simulation/digital-twin workflow | Explicit research constraint |
 | Simulate rough-road motion, solar usage, photo recognition, antenna connectivity, and sizing | Explicit research scope |
 | Explore staying on a predetermined track using QGIS or another mapping tool | Requested investigation |
-| Consider three solar-powered positioning towers with no GPS over 12 acres | Proposed configuration; feasibility untested |
+| Consider three solar-powered positioning towers with no GPS over 12 acres | Earlier alternative; V1 now assumes GNSS and Wi-Fi |
 | Preserve source discussion and a structured engineering handoff for future sessions | Requested documentation approach |
 
 The phrase “six linear acres” appears in the source. Acres are an area measure; route length and property dimensions must be measured rather than inferred from that phrase.
+
+## Current authorized V1 work
+
+Two public personal repositories, with documentation and Pages in `pwdel/autonomous-crawler-docs` and executable experiments in `pwdel/autonomous-crawler-lab`. ESP32 is primary, GNSS is included, Wi-Fi is available, cellular is a later extension, and the Raspberry Pi is an externally switched secondary system. Research inexpensive commercial crawlers and DigiKey parts; install and run subsystem simulations, vary experiments, record notes and publish updates to both repositories. See the [execution plan](superpowers/plans/2026-12-01-v1-engineering.md) and [reports](../experiments/index.html).
 
 ## Assumptions awaiting confirmation
 

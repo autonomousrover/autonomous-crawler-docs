@@ -12,9 +12,11 @@ We're planning a solar-powered autonomous RC crawler for rough outdoor trails, u
 
 The work brings together vehicle mechanics, camera perception, route following, energy management, and wireless positioning. A connected digital twin will help compare design choices against measurements from the real vehicle and terrain.
 
-**Current stage: research and planning.** Hardware choices, performance, radio coverage, and cost estimates remain hypotheses to validate. This repository contains planning documents and the website; vehicle software and field results will follow as the project develops.
+**Current stage: numerical engineering experiments.** Hardware choices, performance, radio coverage, and cost estimates remain hypotheses to validate. This repository contains planning documents and the website; the [experiment notebook](https://pwdel.github.io/autonomous-crawler-docs/experiments/) presents executed simulations. Physical measurements and vehicle firmware remain future work.
 
 ## Start here
+
+Read the [executed simulation reports](https://pwdel.github.io/autonomous-crawler-docs/experiments/) and inspect the [reproducible lab](https://github.com/pwdel/autonomous-crawler-lab).
 
 | Document | What you'll find |
 | --- | --- |
@@ -61,3 +63,13 @@ Open `http://localhost:8000`. GitHub Pages is intended to publish the root of `m
 ## Provenance
 
 The research archive identifies its original Codex thread and preserves the returned user and assistant messages. The earlier vehicle plan and original ChatGPT transcript have not yet been supplied. Earlier technical recommendations and prices have not been independently verified. See the [source-completeness record](docs/engineering-handoff.md#source-completeness).
+
+## Publish new experiment reports
+
+Commit and push the lab first. With the lab virtual environment installed, run:
+
+```sh
+../autonomous-crawler-lab/.venv/bin/python scripts/build_reports.py --lab ../autonomous-crawler-lab
+```
+
+The renderer refuses a dirty lab checkout, copies notes into `docs/experiments/`, publishes static HTML and figures in `experiments/`, and pins source links to the lab commit. Commit and push this documentation repository to update Pages. Repository topics and descriptions are configured in GitHub.

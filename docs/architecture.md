@@ -1,5 +1,11 @@
 # Candidate architecture and simulation workflow
 
+## Current V1 direction
+
+The user authorizes ESP32 primary control with Wi-Fi and GNSS; the Pi is a secondary computer on a supervised external power path. Read the [sourced power and interface design](research/004-power-controls-sources.md) and [executed experiment notebook](../experiments/index.html). Local control, command freshness and independent drive permission are transport-independent, leaving cellular as a later replacement for Wi-Fi. Current experiments use MuJoCo, SciPy, pvlib, ngspice and KiCad; they have explicit assumptions and are not a calibrated full digital twin. The three-tower GPS-free configuration is an earlier alternative, not the V1 requirement.
+
+## Earlier candidate research
+
 This consolidates proposals from the [original research](research/001-initial-codex-research.md). Tool suitability, interoperability, current releases, and licenses have not been independently verified for this project.
 
 ## Vehicle workflow
