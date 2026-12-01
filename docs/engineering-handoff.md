@@ -18,6 +18,8 @@ Read the [published experiment index](../experiments/index.html), [version-one v
 
 | Topic | Working record |
 | --- | --- |
+| Controller-first experiments and processing/power/location choices | [Experimental program](../experiments/controller-program.html), [new user request](research/006-controller-study-request.md) |
+| Open-source software by experimental role and actual project use | [Software platforms](../software/index.html) |
 | Requirements, assumptions, and unresolved questions | [Requirements](requirements.md) |
 | Vehicle software, navigation alternatives, simulation tools, and interfaces | [Architecture](architecture.md) |
 | Component categories, provisional costs, and mechanical/electrical calculations | [Hardware](hardware.md) |

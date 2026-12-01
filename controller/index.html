@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ESP32 steering and throttle controller | Autonomous Crawler</title>
+<title>EXP-001 ESP32 controller experiment | Autonomous Crawler</title>
 <meta name="description" content="A practical ESP32-S3 controller design for the brushed Redcat Ascent-18 HS: schematic, breadboard wiring, stock motor and servo connections, and local Wi-Fi remote control.">
 <link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="controller.css">
 </head>
@@ -14,6 +14,20 @@
 <section class="research-stage-facts" aria-label="Registered research stage facts">
 <p><a href="../history/graph.html">Directed research history</a> · <a href="../history/index.html">Stage notebooks and next experiments</a></p>
 <details><summary>Research stage facts, tool versions and evidence</summary>
+<h2><a href="../history/stages/controller-command-replay-001.html">EXP-001: controller command freshness and stop-state replay</a></h2>
+<p><strong>simulation · completed</strong> · Evidence: simulation · ID <code>controller-command-replay-001</code></p>
+<p>First recorded: <time>2026-12-01T23:27:26.623038Z</time>. Record updated: <time>2026-12-01T23:31:56.639764Z</time>.</p>
+<h3>Software and versions at this stage</h3><ul>
+<li>Node.js <strong>26.13.1</strong> — host command-state replay. Evidence: results/controller_protocol/run-manifest.json</li>
+</ul><h3>Parts and manuals</h3><ul>
+<li>Redcat Ascent-18 HS brushed candidate — Received model/revision unconfirmed. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Product reference</a> · <a href="https://images.amainhobbies.com/images/resources/RER43481/Manuals/1-RER4348_Ascent-18_4WD_RTR_Brushed_Rock_Crawler%20-%20Manual.pdf">Manual or datasheet</a></li>
+<li>ESP32-S3-DEVKITC-1-N8R8 — v1.1 header allocation; actual board unconfirmed. <a href="https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-DEVKITC-1-N8R8/15295894">Product reference</a> · <a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html">Manual or datasheet</a></li>
+</ul><p>Preregistered before execution at c17bbfbe4dd4fd5e4045e8684c29ce6ef279fb0c. Exact archived model hash and Node runtime are recorded. Parts are contextual candidates, not physically exercised.</p>
+<p>Eight host-model scenarios met declared acceptance checks; 466 event rows preserve timing, rejected traffic and stop/reconnect behavior. No Wi-Fi, firmware, electrical or braking performance is established.</p>
+<p>Sources:
+<a href="https://github.com/pwdel/autonomous-crawler-lab/blob/c17bbfbe4dd4fd5e4045e8684c29ce6ef279fb0c/experiments/controller_protocol.mjs">experiments/controller_protocol.mjs at c17bbfbe4dd4</a> · <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/c17bbfbe4dd4fd5e4045e8684c29ce6ef279fb0c/research/notebooks/controller-command-replay-001.md">research/notebooks/controller-command-replay-001.md at c17bbfbe4dd4</a>
+. <a href="../history/stages/controller-command-replay-001.html">Notebook and 3 registered artifacts</a>.</p>
+<p><a href="../history/stages/controller-platform-baseline.html">Earlier: Controller-centered rover interface baseline</a> · <a href="../history/stages/pi-lifecycle-002.html">Later: EXP-002: scheduled and requested Pi power lifecycle</a> · <a href="../history/stages/gnss-uart-breadboard-003.html">Later: EXP-003: direct ESP32 GNSS UART and breadboard workbench</a> · <a href="../history/stages/camera-capture-options-004.html">Later: EXP-004: Pi camera versus ESP32 camera capture</a> · <a href="../history/stages/controller-study-program.html">Later: Controller-centered experimental program</a></p>
 <h2><a href="../history/stages/v1-controller-guide.html">ESP32 steering/throttle bench proposal and interactive command model</a></h2>
 <p><strong>design · completed</strong> · Evidence: documentation · ID <code>v1-controller-guide</code></p>
 <p>First recorded: <time>2026-12-01T06:45:16-06:00</time>. Record updated: <time>2026-12-01T06:45:16-06:00</time>.</p>
@@ -30,11 +44,14 @@
 <p>Sources:
 <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/3bebb33a976d993d734bd8a403ea0b0cb2c8dd5a/controller/control-model.js">controller/control-model.js at 3bebb33a976d</a>
 . <a href="../history/stages/v1-controller-guide.html">Notebook and 6 registered artifacts</a>.</p>
-<p><a href="../history/stages/v1-hardware-shortlist.html">Earlier: Manufacturer-sourced crawler and electronics shortlist</a> · <a href="../history/stages/v1-power-architecture.html">Earlier: Sourced power, watchdog and signal-allocation proposal</a> · <a href="../history/stages/research-site-organization-v1.html">Later: Research notebook, graph and navigation organization</a></p>
+<p><a href="../history/stages/v1-hardware-shortlist.html">Earlier: Manufacturer-sourced crawler and electronics shortlist</a> · <a href="../history/stages/v1-power-architecture.html">Earlier: Sourced power, watchdog and signal-allocation proposal</a> · <a href="../history/stages/research-site-organization-v1.html">Later: Research notebook, graph and navigation organization</a> · <a href="../history/stages/controller-platform-baseline.html">Later: Controller-centered rover interface baseline</a></p>
 </details></section>
 <!-- research-stage-facts:end -->
 
-<h1>From ESP32 to steering and throttle.</h1>
+<h1>EXP-001 · ESP32 controller experiment</h1>
+<!-- controller-experiment:start -->
+<section data-controller-experiment="EXP-001" class="controller-experiment"><p class="eyebrow">Registered experiment · executed host model</p><h2>EXP-001: command freshness and stop-state replay</h2><p><strong>Question:</strong> Does the published command-state model inhibit startup, require neutral synchronization, expire stale requests and prevent automatic restart?</p><p><strong>Hypothesis:</strong> With synthetic 50 ms ticks, arming requires 3000 ms of fresh neutral requests; a 250 ms gap latches timeout. Reconnect or stop-switch reclosure requires rearm. Software stop requests neutral without asserting motor power removal.</p><p><strong>Method:</strong> Archive the unchanged browser command model, preregister the protocol, then replay eight cases on the host. The exact Node version, input hashes, base commit and raw event rows are linked from the <a href="../history/stages/controller-command-replay-001.html">standard experimental notebook</a>.</p><table class="software-table"><thead><tr><th scope="col">Case</th><th scope="col">Observed model result</th></tr></thead><tbody><tr><th scope="row">startup</th><td>state: disarmed; permit: False — acceptance checks met</td></tr><tr><th scope="row">neutral-synchronization</th><td>first_armed_at_ms: 3000; state: armed — acceptance checks met</td></tr><tr><th scope="row">throttle-and-release</th><td>peak_esc_us: 1600; released_esc_us: 1500 — acceptance checks met</td></tr><tr><th scope="row">link-loss</th><td>timeout_at_ms: 3250; state: timeout — acceptance checks met</td></tr><tr><th scope="row">late-receive</th><td>state: timeout; esc_us: 1500 — acceptance checks met</td></tr><tr><th scope="row">physical-stop</th><td>state: disarmed; permit_after_reclose: False — acceptance checks met</td></tr><tr><th scope="row">soft-stop</th><td>state: stopped; permit: True; esc_us: 1500 — acceptance checks met</td></tr><tr><th scope="row">invalid-traffic</th><td>rejected_packets: 3; state: timeout — acceptance checks met</td></tr></tbody></table><p><strong>Interpretation:</strong> These observations describe this software state model. No ESP32 firmware was flashed, no Wi-Fi link or electrical circuit was modeled, and no physical braking or stop distance was measured.</p><p>The schematic, breadboard and interactive example below remain a proposed bench workbench. <a href="../history/stages/v1-controller-guide.html">The original design entry</a> is retained alongside the new experiment.</p><p><strong>Next:</strong> <a href="../experiments/controller-program.html">EXP-002 Pi power/wake, EXP-003 GNSS, then camera and edge/cloud experiments</a> · <a href="../software/">Open-source software platforms</a>.</p></section>
+<!-- controller-experiment:end -->
 <p class="lead">A wiring-first controller guide, with a breadboard plan you can trace one connection at a time.</p>
 <p class="boundary"><strong>Worked example:</strong> Redcat Ascent-18 HS, brushed RC180 motor and HX-M4K steering servo. The owned vehicle has not been confirmed; match its label and connectors before using this plan. This is a proposed lifted-wheel bench prototype, not a tested installation.</p>
 <nav class="contents" aria-label="On this page"><a href="#system">How it works</a><a href="#vehicle">Vehicle connections</a><a href="#breadboard">Breadboard</a><a href="#remote">Remote control</a><a href="#demo">Try the command model</a><a href="#bench">Bench test</a></nav>

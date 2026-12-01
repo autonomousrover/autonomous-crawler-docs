@@ -23,6 +23,17 @@ flowchart TD
   n21["survey-wireless"]
   n22["supervised-route-trial"]
   n23["research-site-organization-v1"]
+  n24["controller-platform-baseline"]
+  n25["controller-command-replay-001"]
+  n26["pi-lifecycle-002"]
+  n27["gnss-uart-breadboard-003"]
+  n28["camera-capture-options-004"]
+  n29["edge-cloud-hybrid-005"]
+  n30["fresh-observation-fusion-006"]
+  n31["controller-power-layout-007"]
+  n32["controller-integration-review-008"]
+  n33["software-platforms-catalog"]
+  n34["controller-study-program"]
   n0 -->|informs| n1
   n1 -->|informs| n2
   n1 -->|informs| n10
@@ -68,3 +79,26 @@ flowchart TD
   n19 -->|prerequisite_for| n22
   n18 -->|prerequisite_for| n22
   n21 -->|prerequisite_for| n22
+  n24 -->|prerequisite_for| n25
+  n25 -->|prerequisite_for| n26
+  n8 -->|prerequisite_for| n26
+  n7 -->|prerequisite_for| n26
+  n25 -->|prerequisite_for| n27
+  n4 -->|prerequisite_for| n27
+  n25 -->|prerequisite_for| n28
+  n26 -->|prerequisite_for| n28
+  n28 -->|prerequisite_for| n29
+  n26 -->|prerequisite_for| n29
+  n8 -->|prerequisite_for| n29
+  n27 -->|prerequisite_for| n30
+  n29 -->|prerequisite_for| n30
+  n26 -->|prerequisite_for| n31
+  n27 -->|prerequisite_for| n31
+  n28 -->|prerequisite_for| n31
+  n6 -->|prerequisite_for| n31
+  n30 -->|prerequisite_for| n32
+  n31 -->|prerequisite_for| n32
+  n33 -->|informs| n34
+  n16 -->|informs| n24
+  n25 -->|informs| n34
+  n0 -->|informs| n33

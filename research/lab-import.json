@@ -1,10 +1,18 @@
 {
   "schema_version": 1,
   "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-  "commit": "99981918adf1d8e03c8b143355aa5900b29bafce",
+  "commit": "ea2df8973e9ece6291877d6fb122f14630e0b34c",
   "node_ids": [
     "bench-drive-stop",
+    "camera-capture-options-004",
+    "controller-command-replay-001",
+    "controller-integration-review-008",
+    "controller-platform-baseline",
+    "controller-power-layout-007",
+    "edge-cloud-hybrid-005",
     "evaluate-perception",
+    "fresh-observation-fusion-006",
+    "gnss-uart-breadboard-003",
     "lab-carrier-layout-v1",
     "lab-drive-navigation-v1",
     "lab-electrical-v1",
@@ -17,6 +25,7 @@
     "lab-static-renditions-v1",
     "measure-energy-solar",
     "measure-platform",
+    "pi-lifecycle-002",
     "supervised-route-trial",
     "survey-wireless"
   ],
@@ -36,6 +45,15 @@
     "research/notebooks/measure-energy-solar.md": "ae1406f49934328bae189d04920256ea00782a67b19ecb5f86e29b3c2f8b0bda",
     "research/notebooks/evaluate-perception.md": "a11e4d1ac25eed3defd3b5ab01780be4d66adfb95511b858740350c5dbc45613",
     "research/notebooks/survey-wireless.md": "566a80937dbe8d308c7518047743850d45b6d639be2447c617b0f97c14461255",
-    "research/notebooks/supervised-route-trial.md": "4bf522e79d310941ac3bacff3db8bbf9d95fa1a3d92e427abb12556f719b630a"
+    "research/notebooks/supervised-route-trial.md": "4bf522e79d310941ac3bacff3db8bbf9d95fa1a3d92e427abb12556f719b630a",
+    "research/notebooks/controller-platform-baseline.md": "6a15d225c88f3c75ed4b25a765eb192afd97451b0e40fce775069faa4fe7750f",
+    "research/notebooks/controller-command-replay-001.md": "4679d5e6730e51609229bacaaee282def84160d8f1293dbef945d4934c0df444",
+    "research/notebooks/pi-lifecycle-002.md": "691caef909622af34d0e502696f22e29ea1a5ea1119a6bf5f6d4fbee5b1917ab",
+    "research/notebooks/gnss-uart-breadboard-003.md": "ed2a9291cc2c6a3853b82186f0eee085f62e400b54da5fac1872c320ebd2e487",
+    "research/notebooks/camera-capture-options-004.md": "e84864f475201bdb7f6f02eb5a736b026f7f13f90991038efaada362d399a51f",
+    "research/notebooks/edge-cloud-hybrid-005.md": "7e3c5236e5db1c6a68c593be0520cfe9f751b2b548a597213110dfcdc7863e17",
+    "research/notebooks/fresh-observation-fusion-006.md": "51b072d1060f8089544affc8291075ed94c2825d4526318a6a797ca5f1f6c9fb",
+    "research/notebooks/controller-power-layout-007.md": "82f84cfaa8b92b0d7c3e113656f56ca61779d580178e969803de016d2c49d98d",
+    "research/notebooks/controller-integration-review-008.md": "22eebed15b3673e1fb897718df983bcffbc76352a011a726824c1b908c3aa89a"
   }
 }

@@ -14,6 +14,49 @@ sys.path.insert(0,str(ROOT/'scripts'))
 
 
 class ResearchSiteTests(unittest.TestCase):
+    def test_controller_is_framed_as_executed_host_experiment(self):
+        text=(ROOT/'controller/index.html').read_text()
+        self.assertIn('data-controller-experiment="EXP-001"',text)
+        pages=json.loads((ROOT/'research/pages.json').read_text())['pages']
+        self.assertIn('controller-command-replay-001',pages['controller/index.html'])
+        self.assertIn('v1-controller-guide',pages['controller/index.html'])
+
+    def test_software_catalog_and_focused_program_are_generated(self):
+        from build_controller_study import catalog_body,program_body
+        registry=json.loads((ROOT/'research/registry.json').read_text())
+        catalog=json.loads((ROOT/'research/software-platforms.json').read_text())
+        sources=json.loads((ROOT/'research/evidence/software-platform-sources-2026-12-01.json').read_text())
+        body=catalog_body(catalog,sources)
+        self.assertEqual(body.count('data-platform='),len(catalog['platforms']))
+        self.assertIn('4.0.1',body)
+        self.assertIn('Candidate; version not selected',body)
+        program=program_body(registry)
+        self.assertIn('pi-lifecycle-002',program)
+        self.assertIn('gnss-uart-breadboard-003',program)
+        self.assertIn('edge-cloud-hybrid-005',program)
+        self.assertIn('planned',program)
+
+    def test_program_progress_tracks_completed_followup(self):
+        from build_controller_study import program_body
+        registry=json.loads((ROOT/'research/registry.json').read_text())
+        next(n for n in registry['nodes'] if n['id']=='pi-lifecycle-002')['status']='completed'
+        program=program_body(registry)
+        self.assertIn('3 completed; 6 planned',program)
+        self.assertNotIn('EXP-002 through EXP-008 remain planned',program)
+
+    def test_history_build_preserves_unmanaged_files(self):
+        from build_research import publish_history
+        with tempfile.TemporaryDirectory() as directory:
+            output=Path(directory)/'history';output.mkdir()
+            (output/'.research-generated').write_text('owned\n')
+            (output/'index.html').write_bytes(b'old generated page')
+            duplicate=output/'graph 2.html';duplicate.write_bytes(b'user sync copy')
+            expected={Path('.research-generated'):b'owned\n',Path('index.html'):b'new generated page'}
+            publish_history(output,expected,{Path('.research-generated'),Path('index.html')})
+            self.assertEqual(duplicate.read_bytes(),b'user sync copy')
+            self.assertEqual((output/'index.html').read_bytes(),b'new generated page')
+            publish_history(output,expected,set(expected),check=True)
+
     def test_build_and_every_page_registration(self):
         result=subprocess.run([sys.executable,str(ROOT/'scripts/build_research.py'),'--check'],cwd=ROOT,text=True,capture_output=True)
         self.assertEqual(result.returncode,0,result.stdout+result.stderr)

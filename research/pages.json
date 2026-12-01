@@ -9,6 +9,7 @@
       "research-site-organization-v1"
     ],
     "controller/index.html": [
+      "controller-command-replay-001",
       "v1-controller-guide"
     ],
     "visuals/index.html": [
@@ -47,6 +48,12 @@
     ],
     "history/graph.html": [
       "research-site-organization-v1"
+    ],
+    "software/index.html": [
+      "software-platforms-catalog"
+    ],
+    "experiments/controller-program.html": [
+      "controller-study-program"
     ]
   }
 }

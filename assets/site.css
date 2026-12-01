@@ -18,3 +18,9 @@ footer{display:flex;justify-content:space-between;gap:2rem;padding-block:1.7rem;
 .research-stage-facts>p{margin:0 0 .6rem}.research-stage-facts summary{cursor:pointer;font-weight:650}
 .research-stage-facts h2{font-size:1.3rem;margin-top:1.5rem}.research-stage-facts h3{font-size:1rem;margin-top:1rem}
 .research-stage-facts li{margin:.4rem 0}.research-stage-facts details{font-size:.95rem;line-height:1.6}
+.software-table-wrap,.study-graph{overflow:auto;max-width:100%;margin:1.25rem 0}
+.software-table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}
+.software-table td,.software-table th{border:1px solid #b7c9bd;padding:.7rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.experiment-queue>li{padding:.5rem 0 1.25rem;border-bottom:1px solid #d8e0d8}
+.study-graph svg{max-width:none;display:block;font-family:system-ui,sans-serif}
+.controller-experiment{margin:1.5rem 0 2rem;padding:1.25rem;border-left:4px solid #47634f;background:#f4f7f2}

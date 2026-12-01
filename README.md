@@ -16,6 +16,13 @@ The work brings together vehicle mechanics, camera perception, route following, 
 
 ## Research history and build organization
 
+Start with the [controller-centered experiment program](https://pwdel.github.io/autonomous-crawler-docs/experiments/controller-program.html)
+and [open-source software reference](https://pwdel.github.io/autonomous-crawler-docs/software/).
+EXP-001 has executed a host command-state replay; the next registered protocols
+cover Pi wake/power, direct GNSS, camera capture and edge/cloud/hybrid processing.
+They preserve the proposed local ESP32 actuator owner and distinguish future
+physical work from software-model results.
+
 Follow the [directed research history](https://pwdel.github.io/autonomous-crawler-docs/history/graph.html)
 or [stage notebook index](https://pwdel.github.io/autonomous-crawler-docs/history/)
 from the original question through requirements, sourced hardware, executed

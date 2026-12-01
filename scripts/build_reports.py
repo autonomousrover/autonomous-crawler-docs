@@ -79,7 +79,7 @@ for slug,title,source,figdir in items:
  body+='</aside>'
  (out/(slug+'.html')).write_text(frame(title,body))
  manifest.append(dict(slug=slug,title=title,source=sourcepath,source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),lab_commit=sha if is_lab else None))
-listing='<h1>Experiments and engineering notes</h1><p><a href="../visuals/">Open the playable 3-D gallery and rendered views</a></p><p>Executed simulations, assumptions, raw evidence and sourced component research. The models have not been calibrated against a physical crawler.</p><div class="report-list">'
+listing='<h1>Experiments and engineering notes</h1><p><a href="controller-program.html">Controller-centered experiment program</a> · <a href="../controller/">EXP-001 controller workbench</a> · <a href="../software/">Open-source software platforms</a></p><p><a href="../visuals/">Open the playable 3-D gallery and rendered views</a></p><p>Executed simulations, assumptions, raw evidence and sourced component research. The models have not been calibrated against a physical crawler.</p><div class="report-list">'
 for entry in manifest:listing+=f'<a href="{entry["slug"]}.html">{html.escape(entry["title"])}</a>'
 listing+='</div><h2>Reproducibility</h2><p>Run scripts, configurations, tests and raw results are kept in the <a href="https://github.com/pwdel/autonomous-crawler-lab">experimentation repository</a>. Each experiment links to the lab commit used for this report.</p>'
 (out/'index.html').write_text(frame('Experiment notebook',listing))

@@ -2,13 +2,16 @@
   "schema_version": 1,
   "sources": {
     "docs/architecture.md": [
-      "v1-scope"
+      "v1-scope",
+      "software-platforms-catalog"
     ],
     "docs/controller-verification.md": [
-      "v1-controller-guide"
+      "v1-controller-guide",
+      "controller-command-replay-001"
     ],
     "docs/engineering-handoff.md": [
-      "v1-scope"
+      "v1-scope",
+      "controller-study-program"
     ],
     "docs/experiments/drive-navigation.md": [
       "lab-drive-navigation-v1"
@@ -69,6 +72,9 @@
     ],
     "docs/research-reorganization-verification.md": [
       "research-site-organization-v1"
+    ],
+    "docs/research/006-controller-study-request.md": [
+      "controller-study-program"
     ]
   }
 }

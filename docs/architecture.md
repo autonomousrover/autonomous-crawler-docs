@@ -1,5 +1,24 @@
 # Candidate architecture and simulation workflow
 
+## Controller-centered experimental program
+
+The current [software platform reference](../software/index.html) recovers the
+shortlist below and distinguishes tools already used from unselected candidates.
+The [controller-centered program](../experiments/controller-program.html) starts
+with a separately registered host command-state experiment, then plans external
+Pi power/wake, direct GNSS wiring, camera capture, edge/cloud/hybrid processing,
+fresh-observation integration and a combined interface workbench. Each receives
+the same notebook structure and its own evidence boundary.
+
+The ESP32 remains the proposed local actuator owner and can acquire GNSS fixes
+directly. A Pi/camera/server supplies observations or bounded requests. An
+always-on supervisor operates an external switch/latch to restore power to a
+fully-off Pi; OS shutdown and electrical power removal are separate operations.
+Capture cadence, cold-start time, radio/retry energy, inference accuracy and
+observation age are inputs to compare, rather than assumptions that select a
+local or cloud brain in advance. No firmware/hardware or cloud service is
+provisioned by the current host replay or research plan.
+
 ## Current V1 direction
 
 The user authorizes ESP32 primary control with Wi-Fi and GNSS; the Pi is a secondary computer on a supervised external power path. Read the [sourced power and interface design](research/004-power-controls-sources.md) and [executed experiment notebook](../experiments/index.html). Local control, command freshness and independent drive permission are transport-independent, leaving cellular as a later replacement for Wi-Fi. Current experiments use MuJoCo, SciPy, pvlib, ngspice and KiCad; they have explicit assumptions and are not a calibrated full digital twin. The three-tower GPS-free configuration is an earlier alternative, not the V1 requirement.

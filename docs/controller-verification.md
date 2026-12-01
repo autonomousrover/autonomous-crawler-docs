@@ -18,3 +18,17 @@ Verified 2026-12-01. Scope: published design explanation and educational browser
 `npm test`: 19 passing (13 controller tests plus six existing replay tests). `npm run build:controller` regenerates SVG/CSV. A read-only review found a receive-before-expiry defect; its regression failed before the fix and passed after it. Review then found no remaining Important/Critical issues.
 
 Physical qualification remains separate: identify owned hardware, inspect polarity, measure logic levels and endpoints, confirm BEC voltage/current, select rated protection/wiring, test reset/backfeed, implement/verify firmware and an independent watchdog, and measure actual stop/rollback behavior before ground operation.
+
+## Separate registered host experiment
+
+`controller-command-replay-001` now records eight reproducible scenarios and
+466 raw event rows from an unchanged archived copy of the browser state model.
+Its protocol was committed before execution. The notebook records Node.js
+26.13.1, producing-input hashes, raw CSV, summary and execution manifest. It is
+linked from the controller page and the directed graph; the original
+`v1-controller-guide` design entry is retained. The new replay does not expand
+the firmware, RF, circuit or physical-validation claims above.
+
+Follow [EXP-002 through EXP-008](../experiments/controller-program.html) for the
+planned Pi lifecycle, direct-GNSS breadboard, capture, offload, fusion, power
+layout and integration questions.

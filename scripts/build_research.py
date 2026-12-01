@@ -115,11 +115,29 @@ def check_links(paths):
     return broken
 
 
+def publish_history(output,expected,tracked,check=False):
+    """Manage generated/tracked paths while preserving unrelated local sync copies."""
+    managed=set(expected)|set(tracked)
+    actual={p:(output/p).read_bytes() for p in managed if (output/p).is_file()}
+    if check:
+        if actual!=expected: raise ValueError('Research output is stale: history/ generated files')
+        return
+    if output.exists() and not (output/'.research-generated').is_file():
+        raise ValueError('Refusing to replace unowned history directory')
+    for path in set(tracked)-set(expected):
+        (output/path).unlink(missing_ok=True)
+    for path,content in expected.items():
+        target=output/path;target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_bytes(content)
+
+
 def main(check=False):
     project,registry=load(ROOT)
     nodes=validate(ROOT,project,registry)
     pages=json.loads((ROOT/'research/pages.json').read_text())['pages']
     ids={n['id'] for n in nodes}
+    from build_controller_study import generated_pages
+    page_overrides=generated_pages(ROOT,registry)
     tracked=subprocess.check_output(['git','ls-files','*.html'],cwd=ROOT,text=True).splitlines()
     legacy={p for p in tracked if not p.startswith('history/')}
     if legacy-set(pages):
@@ -139,23 +157,19 @@ def main(check=False):
             path.write_text(text)
         expected={p.relative_to(generated):p.read_bytes() for p in generated.rglob('*') if p.is_file()}
         output=ROOT/'history'
-        if check:
-            actual={p.relative_to(output):p.read_bytes() for p in output.rglob('*') if p.is_file()}
-            if actual!=expected: stale.append('history/ generated files')
-        else:
-            if output.exists():
-                if not (output/'.research-generated').is_file():
-                    raise ValueError('Refusing to replace unowned history directory')
-                shutil.rmtree(output)
-            shutil.copytree(generated,output)
+        tracked_history={Path(p).relative_to('history') for p in subprocess.check_output(['git','ls-files','history'],cwd=ROOT,text=True).splitlines()}
+        publish_history(output,expected,tracked_history,check)
+        generated_paths=set(expected)
     for path,owners in pages.items():
         file=ROOT/path
-        current=file.read_text()
-        expected=attach(current,panel(path,owners,registry))
+        current=file.read_text() if file.exists() else ''
+        expected=attach(page_overrides.get(path,current),panel(path,owners,registry))
         if check and current!=expected: stale.append(path+' stage facts')
-        elif not check: file.write_text(expected)
+        elif not check:
+            file.parent.mkdir(parents=True,exist_ok=True)
+            file.write_text(expected)
     if stale: raise ValueError('Research output is stale: '+', '.join(stale))
-    files=sorted({ROOT/p for p in pages}|set((ROOT/'history').rglob('*.html')))
+    files=sorted({ROOT/p for p in pages}|{ROOT/'history'/p for p in generated_paths if p.suffix=='.html'})
     broken=check_links(files)
     if broken: raise ValueError('Broken local research/site links:\n'+'\n'.join(broken))
     return dict(nodes=len(nodes),edges=len(registry['edges']),registered_pages=len(pages),
