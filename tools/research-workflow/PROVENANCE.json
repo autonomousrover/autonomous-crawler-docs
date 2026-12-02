@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/pwdel/vehicle-research-plugins",
-  "commit": "22d3f3699d8d9a4d7a88690391eef2f60d2e7d63",
+  "commit": "d2f7f597074d80cc1882059945da16ee405142b3",
   "plugin": "research-workflow",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "files": {
     "references/research-contract.md": "3df95ba82c625f0de6a1586c378546a51076a810887a849914837c2bf87f8975",
     "references/visual-evidence.md": "1e30a33350873e91327519c2331979aecb811aef21ef3e497f1982d422a75cd1",
@@ -12,19 +12,19 @@
     "agents/research_coordinator.toml": "3ad8e35efe7c2c30c12a2d40626fe7a519adb91a180b96ae2ed4176f0d21f7bf",
     "agents/research_graph_curator.toml": "f249431e43e80774bdcd2ecaa186515e0ed10d31109524b290eca17e68a5d6f7",
     "agents/research_evidence_auditor.toml": "9f12a423330c40d321dfcc17ac2aa089e3b1bcccf4467a677f507720a50c8ffc",
-    "agents/research_pages_curator.toml": "ae0496c9086e8e340e48ed670b6245ea868a889d9aa0b5036be640e1887601e3",
+    "agents/research_pages_curator.toml": "269828167f4390a95e7d688177d0a41f2854d0ce28151ee8d3e9ef37d2b1dd56",
     "agents/README.md": "cc910453fc1318f2e8589f01bd12a8afa87895867cc734112109e1cd850a55c1",
     "scripts/research.py": "aef0f69d57bb0d36364a8d5626c832a8dca15607387fa3b07d54fd05d636bc95",
     "scripts/render.py": "a6ed77c5a62caee79ca4b20d5da06587478662f9d1a62af0818a53bfc60ee18c",
     "scripts/model.py": "84d139490637a358a51c18d13846d46705c8dee7b8c8cc902712bb96f399dc89",
     "templates/notebook.md": "2d082bc637ebbc9cfef3c29b1cd07947ddba044b9426e53319671cdd779e3262",
-    ".codex-plugin/plugin.json": "57439f8b2e2a55e4e13a3940a78598cfb796b0925727d93774b5c6209ab68890",
+    ".codex-plugin/plugin.json": "acc15f87e36087077a8d96df551a097747b4e5564084c16fb154a4a3c7f6517a",
     "skills/evidence-audit/SKILL.md": "d8a79ccde0b6f6814335542c590560099b4a1113fe9b582c2e46095c86af799a",
     "skills/research-plan/SKILL.md": "77e7845f7cef3ffe6a013c5374575d76f2d752a1a210101d1eb29fa909e36fbc",
     "skills/research-graph/SKILL.md": "cd0465d34dac649eacf9227483597dbbb9d5009cffc287acc0d7ad8bdc932c42",
     "skills/research-setup/SKILL.md": "be936fccddd17d708b23e2e3d1f3fdd022747a36c27ac40c74cda0d0e413332a",
     "skills/visual-evidence/SKILL.md": "c999420302c7d4fb687d5bd0bad234700f7ffb949ed461015645587b5ae67813",
-    "skills/experiment-notebook/SKILL.md": "b0b1fd07161175ea19101b9058cbb33923d0e4e8dcfef8e2e8e5530bfff1d3e4",
-    "skills/pages-curator/SKILL.md": "1843b2c514c634b70f766139c0ef2936c72116459d1caa16447e3c496f09a0bd"
+    "skills/experiment-notebook/SKILL.md": "e3f5c6aadae236dd29fc1d2ae067932f0ea9237d896501e8dde814ea1fb37e35",
+    "skills/pages-curator/SKILL.md": "e9eb366cf9a4a33234c244d26443b2cf230871f144d16edc9ec7355b80ff8440"
   }
 }

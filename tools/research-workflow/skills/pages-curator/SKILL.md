@@ -1,6 +1,6 @@
 ---
 name: pages-curator
-description: Use when maintaining engineering GitHub Pages, interactive experiment references, a homepage software index, or preserved showcase and research graph navigation.
+description: Use when maintaining engineering GitHub Pages, interactive experiment references, a homepage software index, preserved showcase and research graph navigation, or publishing a major experiment with an interactive visualization.
 ---
 
 # Curate GitHub Pages research
@@ -27,9 +27,31 @@ Keep a permanent homepage table of open-source simulation software, official
 repo/docs and linked actual experiment usage or N/A. Reconcile recorded tool
 names/versions against the catalog, preserve unused candidates, verify official
 source/license links and restore this table if a layout change removed it.
+Count actual CAD/layout/export/visualization tool execution with source, hashed
+artifact and version evidence, including documentation-kind design/layout/analysis
+stages. Preserve evidence labels: tool use does not upgrade a design to bench
+validation. Plain references, installed packages and proposed tools remain N/A.
+Include older breadboard evidence as related-history/curated links where useful,
+with honest source/date and physical-test boundaries; schematic alone is not bench
+evidence. Keep stable experiment URLs and the full history graph.
+
+On publication of every new major experiment with an interactive visualization,
+trigger project-showcase review and software-table reconciliation as part of the
+same publication. List each major interactive experiment and a reasoned decision
+to feature it or retain the current selection. Retaining the cards still requires
+the review and table update/check. When Engineering Story is present, run its
+`showcase.py plan-publication --proposal FILE --check` in the actual builder or
+publication preflight; follow its publication-plan reference. Recompute the plan
+from current inputs immediately before publishing. A prepared plan is not a
+published edition, even when all blockers are cleared.
 
 Coordinate the showcase curator's selected 3–4 demos with the existing builder.
-Before replacing them, freeze the outgoing set and recover the first source-backed
+Any featured selection/order, preview, headline or claim change must trigger
+outgoing-edition capture automatically. Match actual outgoing presentation/source
+fingerprints against the preserved edition; a stale archive ID cannot satisfy
+this check. If the current confirmed state differs from all archives, preserve
+that source-backed checkpoint before replacement. Never amend an old immutable
+edition to make it match. Before replacing them, freeze the outgoing set and recover the first source-backed
 set, disclosing missing dates/assets. Preserve ordered captions, previews,
 interactive viewers/data, source revisions and an archived homepage. Keep dated
 showcase galleries and their earlier→later replacement graph above the full

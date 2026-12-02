@@ -43,6 +43,16 @@ flowchart TD
   n41["enclosure-complete-opening-013"]
   n42["integrated-engineering-publication-v1"]
   n43["homepage-showcase-publication-v1"]
+  n44["solar-hardware-014"]
+  n45["solar-powerpath-015"]
+  n46["solar-energy-016"]
+  n47["solar-assembly-017"]
+  n48["solar-loaded-018"]
+  n49["solar-feasibility-019"]
+  n50["solar-isolated-load-020"]
+  n51["solar-trace-adjudication-021"]
+  n52["solar-feasibility-022"]
+  n53["solar-showcase-publication-v2"]
   n0 -->|informs| n1
   n1 -->|informs| n2
   n1 -->|informs| n10
@@ -71,6 +81,10 @@ flowchart TD
   n25 -->|informs| n35
   n35 -->|informs| n36
   n36 -->|informs| n42
+  n41 -->|informs| n43
+  n39 -->|informs| n43
+  n37 -->|informs| n43
+  n25 -->|informs| n43
   n2 -->|informs| n5
   n2 -->|informs| n4
   n2 -->|informs| n8
@@ -122,7 +136,17 @@ flowchart TD
   n26 -->|informs| n37
   n27 -->|informs| n37
   n31 -->|informs| n37
-  n41 -->|informs| n43
-  n39 -->|informs| n43
-  n37 -->|informs| n43
-  n25 -->|informs| n43
+  n37 -->|informs| n44
+  n44 -->|informs| n45
+  n45 -->|informs| n46
+  n44 -->|informs| n47
+  n47 -->|informs| n48
+  n48 -->|informs| n49
+  n48 -->|informs| n50
+  n50 -->|informs| n51
+  n51 -->|informs| n52
+  n45 -->|informs| n52
+  n46 -->|informs| n52
+  n47 -->|informs| n52
+  n49 -->|superseded_by| n52
+  n43 -->|informs| n53

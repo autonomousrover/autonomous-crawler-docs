@@ -69,13 +69,26 @@ class GitBatch:
         return b''.join(chunks)
 
 
+def verify_publication_mirrors(root,manifest,content):
+    count=0
+    for row in manifest['copied_files']:
+        target=(root/row['public_path']).resolve()
+        if not target.is_relative_to(root.resolve()):raise ValueError('Publication mirror escapes site')
+        original=content(manifest['source_repository'],manifest['source_commit'],row['source_path'])
+        public=target.read_bytes()
+        if hashlib.sha256(original).hexdigest()!=row['sha256'] or public!=original or len(public)!=row['bytes']:
+            raise ValueError('Publication mirror differs from pinned Git source: '+row['public_path'])
+        count+=1
+    return count
+
+
 def check(root=ROOT,source_repos=None):
     project,registry=load(root)
     validate(root,project,registry)
     own=subprocess.check_output(['git','remote','get-url','origin'],cwd=root,text=True).strip().removesuffix('.git')
     repos={own:root}
     repos.update(source_repos or {})
-    verified=0
+    verified=0;mirrors=0
     with ExitStack() as stack:
         readers={}
         @lru_cache(maxsize=None)
@@ -96,6 +109,8 @@ def check(root=ROOT,source_repos=None):
                 if actual!=artifact['sha256']:
                     raise ValueError(f'Historical artifact hash mismatch: {node["id"]} {artifact["path"]}')
                 verified+=1
+        publication=root/'engineering/assets/publication-manifest.json'
+        if publication.exists():mirrors=verify_publication_mirrors(root,json.loads(publication.read_text()),content)
     source_map=json.loads((root/'research/source-map.json').read_text())['sources']
     ids={n['id'] for n in registry['nodes']}
     tracked=subprocess.check_output(['git','ls-files','-z'],cwd=root).decode().split('\0')
@@ -125,7 +140,7 @@ def check(root=ROOT,source_repos=None):
             if hashlib.sha256((root/path).read_bytes()).hexdigest()!=expected:
                 raise ValueError('Numerical source changed since recorded run: '+path)
     return {'nodes':len(registry['nodes']),'edges':len(registry['edges']),
-            'verified_artifacts':verified,'covered_sources':len(source_map),
+            'verified_artifacts':verified,'verified_mirrors':mirrors,'covered_sources':len(source_map),
             'runtime_version':provenance['version'],'plugin_versions':plugin_versions}
 
 

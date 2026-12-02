@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-  "commit": "53b167513b99206cd3fa0e49d56faf90af969381",
+  "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
   "node_ids": [
     "bench-drive-stop",
     "camera-capture-options-004",
@@ -31,6 +31,15 @@
     "measure-energy-solar",
     "measure-platform",
     "pi-lifecycle-002",
+    "solar-assembly-017",
+    "solar-energy-016",
+    "solar-feasibility-019",
+    "solar-feasibility-022",
+    "solar-hardware-014",
+    "solar-isolated-load-020",
+    "solar-loaded-018",
+    "solar-powerpath-015",
+    "solar-trace-adjudication-021",
     "supervised-route-trial",
     "survey-wireless"
   ],
@@ -64,6 +73,15 @@
     "research/notebooks/enclosure-fit-010.md": "4b98b613334faead34d11b42c1c3938cd5b0333b7af3737b9f196743e57034d1",
     "research/notebooks/loaded-crawler-011.md": "0aa8975eb6738c1bdadf32e5e725a0247d87bdb0cc3e5bb6f2821de7c002cf3f",
     "research/notebooks/enclosure-service-revision-012.md": "a37ddc3401caf08a5605d4187f65119607b61fcebc5705b2fdfb14afb4dc205b",
-    "research/notebooks/enclosure-complete-opening-013.md": "9e4cd03744f056c880f5f88fc466a92c507120e037ad5fe77dd57a9ad67b865f"
+    "research/notebooks/enclosure-complete-opening-013.md": "9e4cd03744f056c880f5f88fc466a92c507120e037ad5fe77dd57a9ad67b865f",
+    "research/notebooks/solar-hardware-014.md": "3b0edfd30ce72cbeb1c2dfa979e75ffb44acb4fa5e143a8665e449c3c8d53e8c",
+    "research/notebooks/solar-powerpath-015.md": "380327a216e7ae81774e4479573f93050cabe0450ce26a49b68ca25d08c35109",
+    "research/notebooks/solar-energy-016.md": "15ecdb790cfcb78a5cb22573faa031821afe4419bdd48d14e15aff87376d3d99",
+    "research/notebooks/solar-assembly-017.md": "5b49d703aeaeed751b43d0546222a63a8a95bae37de5d01c67fb01bd48d11f2d",
+    "research/notebooks/solar-loaded-018.md": "71077a45a595dfda29e469ac203c2c024b53095c3eeaba0b601ac36046b0fcb8",
+    "research/notebooks/solar-feasibility-019.md": "4d57e241582cbc0b8663ecacc27d3ee9fc666d6f387d606920d4f8f3aefe69de",
+    "research/notebooks/solar-isolated-load-020.md": "2707ef5cd12ce93de3df0751444c7e6e43875eecc321650a2660687091999664",
+    "research/notebooks/solar-trace-adjudication-021.md": "a0adb8588b5ad9f7b0b236cd3730abdc7bbcc89c99ee6b38e03644d22f04be58",
+    "research/notebooks/solar-feasibility-022.md": "a25a30fdc1094fc25cb1e186f89c696cb6bc61c822dc5bd33b190a4fdde3cf4a"
   }
 }

@@ -5,7 +5,8 @@
       "project-provenance",
       "research-site-organization-v1",
       "system-milestone-publication-v1",
-      "homepage-showcase-publication-v1"
+      "homepage-showcase-publication-v1",
+      "solar-showcase-publication-v2"
     ],
     "404.html": [
       "research-site-organization-v1"
@@ -50,7 +51,8 @@
     ],
     "history/graph.html": [
       "research-site-organization-v1",
-      "homepage-showcase-publication-v1"
+      "homepage-showcase-publication-v1",
+      "solar-showcase-publication-v2"
     ],
     "software/index.html": [
       "software-platforms-catalog"
@@ -162,6 +164,583 @@
     ],
     "showcase/archive/interactive-engineering-2026-12/engineering/loaded.html": [
       "homepage-showcase-publication-v1"
+    ],
+    "engineering/solar.html": [
+      "solar-hardware-014",
+      "solar-feasibility-022"
+    ],
+    "engineering/solar-cad.html": [
+      "solar-assembly-017"
+    ],
+    "engineering/solar-power.html": [
+      "solar-powerpath-015"
+    ],
+    "engineering/solar-energy.html": [
+      "solar-energy-016"
+    ],
+    "engineering/solar-dynamics.html": [
+      "solar-loaded-018",
+      "solar-isolated-load-020",
+      "solar-trace-adjudication-021"
+    ],
+    "engineering/breadboards.html": [
+      "v1-controller-guide",
+      "gnss-uart-breadboard-003",
+      "integrated-electronics-009"
+    ],
+    "engineering/assets/lab/results/solar-power/viewer.html": [
+      "solar-powerpath-015"
+    ],
+    "engineering/assets/lab/results/solar-energy/index.html": [
+      "solar-energy-016"
+    ],
+    "engineering/assets/lab/web/solar/cad.html": [
+      "solar-assembly-017"
+    ],
+    "engineering/assets/lab/web/solar/dynamics.html": [
+      "solar-loaded-018",
+      "solar-isolated-load-020",
+      "solar-trace-adjudication-021"
+    ],
+    "showcase/archive/pre-solar-f2b6349/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/controller/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/controller/results.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/engineering/electronics.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/engineering/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/engineering/loaded.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/engineering/packaging.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/experiments/controller-program.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/experiments/drive-navigation.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/experiments/electrical-pcb.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/experiments/energy-compute.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/experiments/hardware-sources.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/experiments/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/experiments/mechanics.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/experiments/mission.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/experiments/power-architecture.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/graph.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/bench-drive-stop.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/camera-capture-options-004.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/controller-command-replay-001.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/controller-integration-review-008.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/controller-platform-baseline.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/controller-power-layout-007.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/controller-results-visuals-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/controller-study-program.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/edge-cloud-hybrid-005.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/enclosure-complete-opening-013.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/enclosure-fit-010.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/enclosure-service-revision-012.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/evaluate-perception.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/fresh-observation-fusion-006.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/gnss-uart-breadboard-003.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/homepage-showcase-publication-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/integrated-electronics-009.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/integrated-engineering-publication-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/lab-carrier-layout-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/lab-drive-navigation-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/lab-electrical-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/lab-energy-compute-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/lab-foundation.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/lab-mechanics-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/lab-mission-replay-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/lab-native-pcb-glb-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/lab-recorded-replays-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/lab-static-renditions-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/loaded-crawler-011.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/measure-energy-solar.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/measure-platform.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/pi-lifecycle-002.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/project-provenance.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/research-site-organization-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/software-platforms-catalog.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/supervised-route-trial.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/survey-wireless.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/system-milestone-publication-v1.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/v1-browser-gallery.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/v1-controller-guide.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/v1-hardware-shortlist.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/v1-notebook-publication.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/v1-power-architecture.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/history/stages/v1-scope.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/review/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/showcase/archive/first-planning/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/showcase/archive/interactive-engineering-2026-12/controller/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/showcase/archive/interactive-engineering-2026-12/controller/results.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/showcase/archive/interactive-engineering-2026-12/engineering/electronics.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/showcase/archive/interactive-engineering-2026-12/engineering/loaded.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/showcase/archive/interactive-engineering-2026-12/engineering/packaging.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/showcase/archive/interactive-engineering-2026-12/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/showcase/archive/interactive-engineering-2026-12/showcase/demos/cad.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/showcase/archive/systems-overview/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/showcase/demos/cad.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/software/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/capability-compute-lifecycle.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/capability-controller.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/capability-generation-storage.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/capability-mobility.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/capability-position-perception.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/capability-power-distribution.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/capability-wireless.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/evidence.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/graph.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/product-rover.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/system-communications.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/system-energy.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/system-navigation-compute.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/systems/system-vehicle.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/pre-solar-f2b6349/visuals/index.html": [
+      "enclosure-complete-opening-013",
+      "loaded-crawler-011",
+      "integrated-electronics-009",
+      "controller-command-replay-001"
     ]
   }
 }

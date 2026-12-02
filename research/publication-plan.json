@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "f2b6349fba53043e4f2062a3247899b3f5454253",
+  "confirmed_deployment": {
+    "commit": "f2b6349fba53043e4f2062a3247899b3f5454253",
+    "at": "2026-12-02T17:18:21Z",
+    "evidence": "Successful GitHub Pages deployment8233222626: https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8233222626/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/46932721517/job/143645878173",
+    "checkpoint_id": "pre-solar-f2b6349"
+  },
+  "publication_experiments": [
+    {
+      "node_id": "solar-assembly-017",
+      "major": true,
+      "interactive": {
+        "path": "engineering/solar-cad.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
+          "path": "web/solar/cad.html"
+        }
+      }
+    },
+    {
+      "node_id": "solar-energy-016",
+      "major": true,
+      "interactive": {
+        "path": "engineering/solar-energy.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
+          "path": "results/solar-energy/index.html"
+        }
+      }
+    },
+    {
+      "node_id": "solar-hardware-014",
+      "major": true,
+      "interactive": {
+        "path": "engineering/solar-cad.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
+          "path": "web/solar/cad.html"
+        }
+      }
+    },
+    {
+      "node_id": "solar-isolated-load-020",
+      "major": true,
+      "interactive": {
+        "path": "engineering/solar-dynamics.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
+          "path": "web/solar/dynamics.html"
+        }
+      }
+    },
+    {
+      "node_id": "solar-loaded-018",
+      "major": true,
+      "interactive": {
+        "path": "engineering/solar-dynamics.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
+          "path": "web/solar/dynamics.html"
+        }
+      }
+    },
+    {
+      "node_id": "solar-powerpath-015",
+      "major": true,
+      "interactive": {
+        "path": "engineering/solar-power.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
+          "path": "results/solar-power/viewer.html"
+        }
+      }
+    },
+    {
+      "node_id": "solar-trace-adjudication-021",
+      "major": true,
+      "interactive": {
+        "path": "engineering/solar-dynamics.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
+          "path": "web/solar/dynamics.html"
+        }
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "node_id": "solar-assembly-017",
+      "decision": "retain-current",
+      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+    },
+    {
+      "node_id": "solar-energy-016",
+      "decision": "retain-current",
+      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+    },
+    {
+      "node_id": "solar-hardware-014",
+      "decision": "retain-current",
+      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+    },
+    {
+      "node_id": "solar-isolated-load-020",
+      "decision": "retain-current",
+      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+    },
+    {
+      "node_id": "solar-loaded-018",
+      "decision": "retain-current",
+      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+    },
+    {
+      "node_id": "solar-powerpath-015",
+      "decision": "retain-current",
+      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+    },
+    {
+      "node_id": "solar-trace-adjudication-021",
+      "decision": "retain-current",
+      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+    }
+  ],
+  "software_reconciled": true
+}

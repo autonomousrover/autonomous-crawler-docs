@@ -1,6 +1,6 @@
 {
   "name": "research-workflow",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Organize engineering research, preserve reproducible experiment notebooks, and build a navigable historical research graph for GitHub Pages.",
   "author": {
     "name": "Vehicle Research Project"

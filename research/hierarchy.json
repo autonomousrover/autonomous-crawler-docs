@@ -145,6 +145,12 @@
           "path": "experiments/power-architecture.html",
           "kind": "page",
           "description": "Proposed supervision and electrical interfaces with manufacturer references."
+        },
+        {
+          "label": "Solar feasibility studies",
+          "path": "engineering/solar.html",
+          "kind": "page",
+          "description": "Complete mass, protected power, native packaging and corrected full-load motion; modeled evidence only."
         }
       ]
     },
@@ -197,6 +203,12 @@
           "path": "engineering/loaded.html",
           "kind": "page",
           "description": "All336 cases, inversion/rollback outcomes and terminal coast behavior."
+        },
+        {
+          "label": "Solar feasibility studies",
+          "path": "engineering/solar.html",
+          "kind": "page",
+          "description": "Complete mass, protected power, native packaging and corrected full-load motion; modeled evidence only."
         }
       ]
     },
@@ -939,6 +951,90 @@
         "product-rover"
       ],
       "rationale": "Website presentation/publication history, not new capability evidence."
+    },
+    "solar-hardware-014": {
+      "kind": "reference",
+      "milestones": [
+        "system-energy",
+        "capability-generation-storage",
+        "capability-power-distribution"
+      ],
+      "rationale": "Sourced or modeled evidence with retained failures and hardware unknowns; no physical acceptance gate changed."
+    },
+    "solar-powerpath-015": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-generation-storage",
+        "capability-power-distribution"
+      ],
+      "rationale": "Sourced or modeled evidence with retained failures and hardware unknowns; no physical acceptance gate changed."
+    },
+    "solar-energy-016": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-generation-storage",
+        "capability-power-distribution"
+      ],
+      "rationale": "Sourced or modeled evidence with retained failures and hardware unknowns; no physical acceptance gate changed."
+    },
+    "solar-assembly-017": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Sourced or modeled evidence with retained failures and hardware unknowns; no physical acceptance gate changed."
+    },
+    "solar-loaded-018": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Sourced or modeled evidence with retained failures and hardware unknowns; no physical acceptance gate changed."
+    },
+    "solar-feasibility-019": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover",
+        "system-energy",
+        "system-vehicle"
+      ],
+      "rationale": "Sourced or modeled evidence with retained failures and hardware unknowns; no physical acceptance gate changed."
+    },
+    "solar-isolated-load-020": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Sourced or modeled evidence with retained failures and hardware unknowns; no physical acceptance gate changed."
+    },
+    "solar-trace-adjudication-021": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Sourced or modeled evidence with retained failures and hardware unknowns; no physical acceptance gate changed."
+    },
+    "solar-feasibility-022": {
+      "kind": "reference",
+      "milestones": [
+        "product-rover",
+        "system-energy",
+        "system-vehicle"
+      ],
+      "rationale": "Sourced or modeled evidence with retained failures and hardware unknowns; no physical acceptance gate changed."
+    },
+    "solar-showcase-publication-v2": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover"
+      ],
+      "rationale": "Publication workflow and presentation evidence; no physical capability acceptance."
     }
   }
 }

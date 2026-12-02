@@ -1,5 +1,5 @@
 {
-  "current": "interactive-engineering-2026-12",
+  "current": "pre-solar-f2b6349",
   "nodes": [
     {
       "id": "first-planning",
@@ -27,6 +27,15 @@
         "path": "index.html",
         "repository": "https://github.com/pwdel/autonomous-crawler-docs"
       }
+    },
+    {
+      "id": "pre-solar-f2b6349",
+      "published_at": "2026-12-02T17:18:21Z",
+      "source": {
+        "commit": "f2b6349fba53043e4f2062a3247899b3f5454253",
+        "path": "index.html",
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+      }
     }
   ],
   "edges": [
@@ -38,6 +47,11 @@
     {
       "from": "systems-overview",
       "to": "interactive-engineering-2026-12",
+      "relation": "replaced_by"
+    },
+    {
+      "from": "interactive-engineering-2026-12",
+      "to": "pre-solar-f2b6349",
       "relation": "replaced_by"
     }
   ]

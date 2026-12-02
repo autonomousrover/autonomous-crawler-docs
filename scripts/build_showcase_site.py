@@ -49,6 +49,8 @@ def frozen_pages(root):
     for ref in config['editions']:
         edition=json.loads((root/ref['path']).read_text())
         paths.update(a['path'] for a in [edition['homepage_snapshot']]+edition['assets'] if a['path'].endswith('.html'))
+    publication=root/'engineering/assets/publication-manifest.json'
+    if publication.exists():paths.update(r['public_path']for r in json.loads(publication.read_text())['copied_files']if r['public_path'].endswith('.html'))
     return paths
 
 
@@ -75,7 +77,7 @@ def homepage(text,root,registry):
             parts.append('<button class="button demo-launch" type="button" data-open-cad aria-expanded="false" aria-controls="homepage-cad">Load interactive CAD</button><div id="homepage-cad" class="homepage-cad" hidden data-demo-src="showcase/demos/cad.html"></div>')
         else:parts.append('<a class="demo-action" href="'+card['interactive']['path']+'">Open demonstration <span aria-hidden="true">↗</span></a>')
         parts.append('<p class="demo-evidence"><a href="'+card['experiment_page']+'">Experiment notebook</a> · <a href="history/graph.html">Research history</a></p></div></article>')
-    block=START+'<section class="section wrap demonstrations" id="demonstrations" aria-labelledby="demo-title"><div class="showcase-heading"><h2 id="demo-title">See the rover take shape.</h2><p>Explore the designs, replay the models, and follow each finding back to its experiment.</p></div><div class="demo-grid">'+''.join(parts)+'</div><p class="showcase-boundary">These are engineering models and recorded experiments. Physical system acceptance remains open.</p></section>'+software_table(data)+END
+    block=START+'<section class="section wrap demonstrations" id="demonstrations" aria-labelledby="demo-title"><div class="showcase-heading"><h2 id="demo-title">See the rover take shape.</h2><p>Explore the designs, replay the models, and follow each finding back to its experiment.</p></div><div class="demo-grid">'+''.join(parts)+'</div><p class="showcase-boundary">These are engineering models and recorded experiments. Physical system acceptance remains open.</p></section>'+software_table(data)+'<section class="section wrap" id="earlier-workbench"><h2>Earlier on the workbench.</h2><p>Trace the controller breadboard guide, planned GNSS wiring and integrated logical breadboard into the current design. Diagrams and simulations retain their original evidence scope.</p><p><a class="button" href="engineering/breadboards.html">Explore breadboard research</a></p></section>'+END
     anchor='<!-- milestone-overview:start -->'
     if anchor not in text:raise ValueError('Missing system hierarchy insertion point')
     text=text.replace(anchor,block+'\n'+anchor,1)
@@ -117,6 +119,10 @@ def history(text,root):
 
 
 def cad_demo(root):
+    selection=json.loads((root/'research/showcase-selection.json').read_text())
+    if selection['cards'][0]['node_id']=='solar-assembly-017':
+        page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Explore the complete solar assembly</title><style>body{margin:0;background:#eef2eb}main{padding:.5rem}iframe{width:100%;height:680px;border:0}h1{font:600 1.2rem system-ui}p{font:14px system-ui}</style></head><body><main><h1>Explore the complete solar assembly</h1><iframe src="../../engineering/assets/lab/web/solar/cad.html" title="Native solar CAD with retained fit failures"></iframe><p><a href="../../engineering/solar-cad.html" target="_top">Full experiment, mass table and limitations</a></p></main></body></html>'''
+        return {'showcase/demos/cad.html':page,'showcase/demos/cad.js':'// Native solar viewer is preserved with the pinned lab assets.\n'}
     original=(root/'engineering/packaging.html').read_text()
     select=re.search(r'<select\b[^>]*id="cad-case".*?</select>',original,re.S)[0]
     js=(root/'engineering/assets/cad-viewer.js').read_text().replace("'./vendor/OrbitControls.js'","'../../engineering/assets/vendor/OrbitControls.js'").replace("'assets/lab/'","'../../engineering/assets/lab/'")

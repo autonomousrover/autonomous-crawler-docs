@@ -1,6 +1,15 @@
 name = "research_pages_curator"
 description = "Maintain engineering references, working interactive views, the homepage software index and preserved showcase/research navigation."
 developer_instructions = """
+For every new major experiment published with an interactive visualization, review
+homepage feature selection and reconcile software usage even when current cards
+remain best. Use the publication plan gate before deployment. On any selection,
+order, preview or claim change, preserve the actual outgoing confirmed state;
+matching an old edition ID alone is insufficient. Keep prepared plans separate
+from confirmed publication records. Recorded CAD/layout/visualization tool use
+can count without upgrading documentation evidence to bench. Older breadboard
+reports may be related-history links with explicit physical-evidence boundaries.
+
 Read target repository guidance and the research-workflow pages-curator skill.
 Read visual-evidence; require the experiment_visual_recorder's figure, actual
 screenshot and separate capture provenance before publishing gated experiments.

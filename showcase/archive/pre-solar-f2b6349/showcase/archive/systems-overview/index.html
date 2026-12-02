@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Autonomous Crawler — A measured path to autonomy</title>
+  <meta name="description" content="Planning a solar-powered autonomous trail rover. Explore vehicle design, perception, GNSS navigation, energy management, and open source simulation.">
+  <meta name="theme-color" content="#073b25">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Autonomous Crawler">
+  <meta property="og:description" content="A small rover. A measured path to autonomy. Open engineering notes for a solar-powered trail crawler.">
+  <meta property="og:url" content="https://pwdel.github.io/autonomous-crawler-docs/">
+  <meta property="og:image" content="https://pwdel.github.io/autonomous-crawler-docs/assets/logo.png">
+  <meta property="og:image:alt" content="A compact solar-powered crawler with a camera mast">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://pwdel.github.io/autonomous-crawler-docs/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="https://pwdel.github.io/autonomous-crawler-docs/" aria-label="Autonomous Crawler home"><img src="assets/logo.png" width="42" height="42" alt=""><span>Autonomous Crawler</span></a>
+    <nav aria-label="Main navigation"><a href="index.html">Project</a><a href="https://pwdel.github.io/autonomous-crawler-docs/systems/index.html">Systems</a><a href="https://pwdel.github.io/autonomous-crawler-docs/systems/evidence.html">Evidence</a><a href="https://pwdel.github.io/autonomous-crawler-docs/history/graph.html">History</a></nav>
+  </header>
+  <main id="main">
+
+
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Open engineering, outdoors</p>
+        <h1 id="hero-title">Autonomy, off<br>the beaten path.</h1>
+        <p class="hero-description">Planning a solar-powered trail rover, from open source simulation to measured experiments in the field.</p>
+        <a class="button" href="https://pwdel.github.io/autonomous-crawler-docs/systems/">Explore the systems</a>
+      </div>
+      <figure class="hero-mark"><img src="assets/logo.png" width="512" height="512" alt="Autonomous Crawler logo: a solar-powered off-road rover with a camera mast"></figure>
+    </section>
+    <div class="stage-bar"><div class="wrap stage-content"><strong>Research &amp; planning</strong><span>Published simulation results, working assumptions, and the next field measurements.</span></div></div>
+    <!-- milestone-overview:start --><section class="section wrap milestone-overview" data-milestone-overview aria-labelledby="systems-title"><p class="eyebrow">Product → systems → evidence</p><h2 id="systems-title">One rover. Systems and evidence.</h2><p>Complete a defined outdoor route with verified navigation, power, motion and communications behavior under an agreed operating envelope.</p><p>Product acceptance: <strong>in-progress</strong>. 0/4 system milestones complete. A completed simulation supports its stated model; system readiness follows the acceptance gates below.</p><div class="system-cards"><article><p class="eyebrow">System milestone · in-progress</p><h3><a href="https://pwdel.github.io/autonomous-crawler-docs/systems/system-navigation-compute.html">Navigation and compute</a></h3><p>Turn fresh location and perception into bounded local motion decisions, waking secondary compute only when useful.</p><p>0/3 system acceptance gates met</p></article><article><p class="eyebrow">System milestone · in-progress</p><h3><a href="https://pwdel.github.io/autonomous-crawler-docs/systems/system-energy.html">Energy system</a></h3><p>Supply driving, sensing, computing and communication loads while preserving a measured mission reserve and controlled power transitions.</p><p>0/2 system acceptance gates met</p></article><article><p class="eyebrow">System milestone · in-progress</p><h3><a href="https://pwdel.github.io/autonomous-crawler-docs/systems/system-vehicle.html">Vehicle and motion</a></h3><p>Carry the selected payload, steer and stop predictably within the measured terrain and operating limits.</p><p>0/2 system acceptance gates met</p></article><article><p class="eyebrow">System milestone · in-progress</p><h3><a href="https://pwdel.github.io/autonomous-crawler-docs/systems/system-communications.html">Communications</a></h3><p>Keep operator and optional offboard observation links useful within declared coverage, latency and outage limits while local control retains its deadlines.</p><p>0/2 system acceptance gates met</p></article></div><p><a href="https://pwdel.github.io/autonomous-crawler-docs/systems/">Explore systems and acceptance</a> · <a href="https://pwdel.github.io/autonomous-crawler-docs/systems/graph.html">View milestone hierarchy</a> · <a href="https://pwdel.github.io/autonomous-crawler-docs/systems/evidence.html">Inspect supporting evidence</a></p></section><!-- milestone-overview:end -->
+    <section class="section wrap project" aria-labelledby="project-title">
+      <h2 id="project-title">Small platform.<br>A whole system to understand.</h2>
+      <div class="project-copy"><p>The idea is a compact autonomous crawler that can follow an outdoor trail, understand what lies ahead, and manage its energy along the way.</p><p>We’re exploring the complete system: the vehicle, the terrain, the camera, the solar panel, and the radio links. The aim is to use simulation to frame useful experiments, then let real measurements improve the models.</p><p class="note">This is an early engineering project. Proposed hardware, ranges, costs, and capabilities still need validation.</p></div>
+    </section>
+    <section class="section research-section" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+        <h2 id="research-title">Six connected lines of inquiry.</h2>
+        <p class="section-intro">Each starts with a question we can investigate.</p>
+        <div class="tracks">
+          <article><h3>Vehicle &amp; terrain</h3><p>Can the crawler steer, climb, and clear obstacles with the proposed payload?</p><span>Traction · stability · packaging</span></article>
+          <article><h3>Camera perception</h3><p>Can a rover-height camera distinguish a usable trail from hazards and uncertainty?</p><span>Real imagery · segmentation · latency</span></article>
+          <article><h3>Route &amp; position</h3><p>How accurately can it follow a mapped route using GNSS, local sensing, or future positioning towers?</p><span>QGIS · camera guidance · UWB</span></article>
+          <article><h3>Solar &amp; energy</h3><p>What balance of driving, computing, and charging makes a mission possible?</p><span>Measured loads · shade · reserves</span></article>
+          <article><h3>Wireless links</h3><p>Where do terrain, vegetation, and antenna placement interrupt the connection?</p><span>Coverage · throughput · outages</span></article>
+          <article><h3>The digital twin</h3><p>Which models help predict the real vehicle, and which need better measurements?</p><span>Physics · shared parameters · replay</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" id="fieldwork" aria-labelledby="fieldwork-title">
+      <h2 id="fieldwork-title">From an idea to field evidence.</h2>
+      <p class="section-intro">Computer experiments are underway. Read the results, then use this sequence to validate them on physical hardware.</p>
+      <ol class="experiments">
+        <li><div><h3>Measure the platform and route</h3><p>Record geometry, mass, trail clearance, slopes, surfaces, and operating limits.</p></div><span>Define the baseline</span></li>
+        <li><div><h3>Test the view from the rover</h3><p>Collect trail images, label hazards, and evaluate recognition on separate recording sessions.</p></div><span>Check perception</span></li>
+        <li><div><h3>Compare motion and energy</h3><p>Match a simple vehicle model to physical tests, then measure driving and charging loads.</p></div><span>Calibrate the models</span></li>
+        <li><div><h3>Walk the radio links</h3><p>Test a single ranging pair at actual mounting heights before committing to three solar towers.</p></div><span>Measure coverage</span></li>
+        <li><div><h3>Close the loop</h3><p>Run short, supervised navigation experiments, including uncertainty, lost links, and stopping.</p></div><span>Evaluate the mission</span></li>
+      </ol>
+    </section>
+    <section class="notebook-section" id="notebook" aria-labelledby="notebook-title">
+      <div class="wrap section">
+        <h2 id="notebook-title">The engineering notebook.</h2>
+        <p class="section-intro">Read the working documents, follow the assumptions, and bring a better experiment.</p>
+        <div class="documents"><a href="https://pwdel.github.io/autonomous-crawler-docs/systems/"><strong>Systems and acceptance</strong><span>Product, system and subsystem outcomes with their acceptance gates</span></a><a href="https://pwdel.github.io/autonomous-crawler-docs/systems/evidence.html"><strong>Evidence by system</strong><span>Recorded experiments, integration studies, references and breadcrumbs</span></a><a href="https://pwdel.github.io/autonomous-crawler-docs/history/graph.html"><strong>Historical research process</strong><span>The original directed chronology and notebook history</span></a><a href="https://pwdel.github.io/autonomous-crawler-docs/review/"><strong>Visual evidence review</strong><span>Trace plots, design references and dated browser screenshots</span></a></div>
+        <div class="contribute"><p>Useful contributions start with a source, a measurement, or a question we can test.</p><a href="https://github.com/pwdel/autonomous-crawler-docs/blob/main/CONTRIBUTING.md">Contribution guide</a></div>
+      </div>
+    </section>
+<!-- research-stage-facts:start -->
+<section class="research-stage-facts" aria-label="Registered research stage facts">
+<p><a href="https://pwdel.github.io/autonomous-crawler-docs/history/graph.html">Directed research history</a> · <a href="https://pwdel.github.io/autonomous-crawler-docs/history/index.html">Stage notebooks and next experiments</a></p>
+<details><summary>Research stage facts, tool versions and evidence</summary>
+<h2><a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/project-provenance.html">Original research, source preservation and project questions</a></h2>
+<p><strong>research · completed</strong> · Evidence: documentation · ID <code>project-provenance</code></p>
+<p>First recorded: <time>2026-11-30T23:04:19-06:00</time>. Record updated: <time>2026-11-30T23:04:19-06:00</time>.</p>
+<h3>Software and versions at this stage</h3><ul>
+<li>No executed toolchain version recorded; historical authoring gaps and draft applicability are stated in the stage note.</li>
+</ul><h3>Parts and manuals</h3><ul>
+<li>No stage-specific hardware inventory; see the applicability and evidence note below.</li>
+</ul><p>Retrospective source-backed import. Dates identify committed evidence. Authoring/generator runtime versions were not recorded for this historical stage; no numerical or physical execution is inferred.</p>
+<p>Preserved the six-turn Codex source and distinguished user requirements, assistant hypotheses and missing earlier material.</p>
+<p>Sources:
+<a href="https://github.com/pwdel/autonomous-crawler-docs/blob/adfdef43693a077f6cba73e0c740c4e4809b4bf7/docs/architecture.md">docs/architecture.md at adfdef43693a</a>
+. <a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/project-provenance.html">Notebook and 6 registered artifacts</a>.</p>
+<p><a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/v1-scope.html">Later: V1 scope and two-repository research structure</a> · <a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/software-platforms-catalog.html">Later: Open-source software platform reference</a></p>
+<h2><a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/research-site-organization-v1.html">Research notebook, graph and navigation organization</a></h2>
+<p><strong>analysis · completed</strong> · Evidence: documentation · ID <code>research-site-organization-v1</code></p>
+<p>First recorded: <time>2026-12-01T22:49:44.449237Z</time>. Record updated: <time>2026-12-01T23:00:13.633794Z</time>.</p>
+<h3>Software and versions at this stage</h3><ul>
+<li>Python <strong>3.11.15</strong> — organization/test runtime. Evidence: research/evidence/organization-environment-2026-12-01.json</li>
+<li>Node <strong>26.13.1</strong> — organization/test runtime. Evidence: research/evidence/organization-environment-2026-12-01.json</li>
+</ul><h3>Parts and manuals</h3><ul>
+<li>No stage-specific hardware inventory; see the applicability and evidence note below.</li>
+</ul><p>Administrative/documentation stage; no hardware used. Historical execution versions are preserved on their own stage records.</p>
+<p>Organized the existing research register and generated stage-linked notebook/navigation views; scientific results remain unchanged.</p>
+<p>Sources:
+<a href="https://github.com/pwdel/autonomous-crawler-lab/blob/39a6c8ea15ed375b063f3b95a7478987c1927c85/research/registry.json">research/registry.json at 39a6c8ea15ed</a>
+. <a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/research-site-organization-v1.html">Notebook and 2 registered artifacts</a>.</p>
+<p><a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/v1-browser-gallery.html">Earlier: Recorded 3-D gallery and static renditions publication</a> · <a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/v1-controller-guide.html">Earlier: ESP32 steering/throttle bench proposal and interactive command model</a></p>
+<h2><a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/system-milestone-publication-v1.html">System milestone hierarchy and reader navigation</a></h2>
+<p><strong>analysis · completed</strong> · Evidence: documentation · ID <code>system-milestone-publication-v1</code></p>
+<p>First recorded: <time>2026-12-02T01:43:34.111452Z</time>. Record updated: <time>2026-12-02T02:03:31.121792Z</time>.</p>
+<h3>Software and versions at this stage</h3><ul>
+<li>Python <strong>3.11.15</strong> — hierarchy validation and publication. Evidence: research/evidence/milestone-publishing-env.json</li>
+<li>Engineering Story <strong>0.1.0</strong> — classification, milestone readiness and static system views. Evidence: tools/engineering-story/PROVENANCE.json</li>
+<li>Research Workflow <strong>0.3.0</strong> — notebook, historical graph and provenance publication. Evidence: tools/research-workflow/PROVENANCE.json</li>
+</ul><h3>Parts and manuals</h3><ul>
+<li>No stage-specific hardware inventory; see the applicability and evidence note below.</li>
+</ul><p>Documentation/analysis publication; no hardware was used. Acceptance gates point to original notebooks and their applicable parts/manuals. The target hierarchy is separate from historical execution and no real backlog was generated.</p>
+<p>Published a separate 12-target milestone hierarchy, classified all 37 research records, and organized every public page under Project, Systems, Evidence and History. Only the EXP-001 model gate is passed; physical acceptance remains open.</p>
+<p>Sources:
+<a href="https://github.com/pwdel/autonomous-crawler-docs/blob/4aabe8fd8cfa8767f090505f7bb5ad6589a14e14/research/registry.json">research/registry.json at 4aabe8fd8cfa</a> · <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/b1b93c84b8895878eeb5b98b8d4cc9a983945813/research/registry.json">research/registry.json at b1b93c84b889</a>
+. <a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/system-milestone-publication-v1.html">Notebook and 15 registered artifacts</a>.</p>
+<p><a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/controller-results-visuals-v1.html">Earlier: EXP-001 visual results and publication review</a> · <a href="https://pwdel.github.io/autonomous-crawler-docs/history/stages/integrated-engineering-publication-v1.html">Later: Visual publication of integrated electronics carriage and load studies</a></p>
+</details></section>
+<!-- research-stage-facts:end -->
+</main>
+  <footer class="wrap"><span>Autonomous Crawler</span><a href="https://github.com/pwdel/autonomous-crawler-lab">Follow the project on GitHub</a></footer>
+</body>
+</html>

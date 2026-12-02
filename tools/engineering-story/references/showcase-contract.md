@@ -51,9 +51,13 @@ Place the table itself prominently on the homepage with a stable
 `simulation-software` anchor; it is not merely a link to a buried reference page.
 Include considered but unused tools and display N/A. Usage joins exact software
 aliases to running/completed/failed/superseded simulation/bench/field records
-with a recorded version and evidence pointer. A planned entry, reference link,
+with a recorded version and evidence pointer. Documentation-kind design, layout
+and analysis stages also count when sources, artifacts and all software versions/
+evidence are recorded: this includes actual CAD/layout, export and visualization
+work. Keep their documentation evidence label; using KiCad or rendering Three.js
+does not establish a fabricated board, measured result or a new physics run. A planned entry, reference link,
 installed package or available viewer does not demonstrate experimental use.
-Documentation-only tools remain cataloged but do not count as a simulation run.
+Plain documentation references remain cataloged but do not demonstrate tool execution.
 
 Account for every registry software name in the catalog or `excluded_software`,
 a name→reason map for proprietary tools or unresolved license/source identity.
@@ -70,7 +74,9 @@ A draft JSON object contains:
 | Field | Required meaning |
 | --- | --- |
 | `id` | Permanent lowercase ID, maximum 80 characters |
-| `published_at` | Source-backed ISO timestamp with timezone; null for an unrecoverable historical date |
+| `published_at` | Confirmed source-backed ISO timestamp with timezone; null only for an unrecoverable historical date |
+| `publication_status` | Optional `confirmed` or `recovered`; `prepared` is rejected from recorded history |
+| `presentation` | Optional original ordered display cards before archive path relocation; `record` canonicalizes pinned viewer source/hash, checks claims/content against replay cards, and preserves preview path identity |
 | `recorded_at` | Actual archival timestamp with timezone, distinct from publication |
 | `date_evidence` | Publication source or explicit unknown-date/recovery explanation |
 | `replaces` | Immediately previous edition ID, or null for first recoverable set |
@@ -92,7 +98,10 @@ Known publication dates must remain ordered even across unknown-date imports.
 Each card has `node_id`, `title`, `caption`, `why_featured`, `preview` as
 `{path, sha256}`, `experiment_page` as local canonical notebook/results HTML,
 and `interactive` as `{path, source}`. The interactive source uses the same
-repository/commit/path shape. Explain modeling/measurement scope and actual
+repository/commit/path shape. Site-rendered `scope_label` and `results_page` are
+optional display metadata included in fingerprints; missing legacy values remain
+explicitly unknown rather than inferred. Declared result destinations must exist.
+Explain modeling/measurement scope and actual
 finding in the caption; render scope/status from the frozen experiment metadata.
 The preview must be one of that experiment's registered hashed artifacts.
 `record` freezes the whole experiment record and software catalog and adds the
@@ -113,6 +122,22 @@ and the research graph. Preserve screenshot/figure provenance requirements;
 interactive diagrams supplement the visual evidence policy. If no working
 interactive view exists, prepare and verify one before featuring that experiment.
 
+## Publication gate
+
+Every new major experiment published with an interactive visualization requires
+homepage demonstration review plus software-table reconciliation. Retaining the
+current selection is a valid reasoned outcome; skipping review because no card
+changed is not. See [publication-plan.md](publication-plan.md) for the executable
+read-only gate, fingerprint identity and builder integration.
+
+Every featured selection/order, preview, headline or claim change triggers
+preservation of the actual outgoing confirmed state before replacement. An old
+archive with different copy/source/content cannot satisfy this. Preserve an
+additional source-backed checkpoint rather than rewrite an immutable record.
+Older breadboard work may be related-history links; keep original evidence and
+uncertainties visible rather than claiming schematic/layout images prove bench
+operation.
+
 ## Prepare, publish and preserve
 
 1. Inventory source history and recover the first available feature set. Preserve
@@ -123,9 +148,11 @@ interactive view exists, prepare and verify one before featuring that experiment
 2. Archive the outgoing homepage, captions, order, previews, viewer/data assets
    and source revision before replacement. Existing archives and edition files
    remain unchanged; changed findings/presentation get a new ID.
-3. Prepare proposed cards and index changes. Preview in an isolated project copy
-   using a draft whose date evidence explicitly says local preview/unpublished.
-   Do not commit a preview record as a confirmed publication.
+3. Prepare proposed cards, review decisions and index changes. Run the publication
+   plan gate before replacement. Preview unrecorded proposal output in an isolated
+   copy; a local preview is not a historical unknown-date publication. Never append
+   a prepared edition to confirmed history. `record` rejects explicit `prepared`
+   status; `confirmed` requires a publication timestamp.
 4. Integrate the gallery below the hero, software table near the top, then the
    existing product/system hierarchy. On History place the dated edition galleries
    and directed progression above the full original research graph. Preserve URLs.

@@ -134,6 +134,8 @@ def publish_history(output,expected,tracked,check=False,marker='.research-genera
 def main(check=False):
     project,registry=load(ROOT)
     nodes=validate(ROOT,project,registry)
+    from publication_workflow import enforce
+    enforce(ROOT,registry,check=check)
     pages=json.loads((ROOT/'research/pages.json').read_text())['pages']
     ids={n['id'] for n in nodes}
     sys.path.insert(0,str(ROOT/'tools/engineering-story/scripts'))
@@ -142,6 +144,8 @@ def main(check=False):
     from build_milestone_site import primary_navigation,context,home,evidence_graphs
     from build_showcase_site import homepage,history,frozen_pages,cad_demo,graph_exports,review_page
     frozen=frozen_pages(ROOT)
+    publication=ROOT/'engineering/assets/publication-manifest.json'
+    if publication.exists():frozen.update(r['public_path'] for r in json.loads(publication.read_text())['copied_files'] if r['public_path'].endswith('.html'))
     hierarchy=json.loads((ROOT/'research/hierarchy.json').read_text())
     readiness=assess(registry,hierarchy)
     system_assets=render_milestones(registry,hierarchy,project,readiness)
@@ -190,6 +194,7 @@ def main(check=False):
         publish_history(output,expected,tracked_history,check)
         generated_paths=set(expected)
     for path,owners in pages.items():
+        if path in frozen:continue  # Copied evidence must retain its original bytes and line endings.
         file=ROOT/path
         current=file.read_text() if file.exists() else ''
         expected=prepare(page_overrides.get(path,current),path,owners)

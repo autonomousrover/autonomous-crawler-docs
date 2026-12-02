@@ -11,6 +11,10 @@
     {
       "path": "research/showcases/interactive-engineering-2026-12.json",
       "sha256": "adb3aff431ddb833fae1c5b791a91d20d553aa328903a18241c6889b2ba63500"
+    },
+    {
+      "path": "research/showcases/pre-solar-f2b6349.json",
+      "sha256": "2020c1dac580bcb54cd69fd3d8c3a13c11710c232e952db23c54d5a3d847a056"
     }
   ],
   "output": ".showcase-build",

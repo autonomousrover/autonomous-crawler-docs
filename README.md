@@ -127,3 +127,23 @@ for sixteen full-resolution browser captures of the resulting work. The
 include eight trace figures and all 466 recorded event rows. Rendering is separate
 from the original Node replay; producing versions and hashes are recorded in the
 [visual publication notebook](https://pwdel.github.io/autonomous-crawler-docs/history/stages/controller-results-visuals-v1.html).
+
+
+## Publishing major interactive experiments
+
+The site uses Engineering Story0.3.1 and Research Workflow0.6.0. Keep the producing lab snapshot committed and clean, then sync it and run both engineering adapters against that same full commit.
+
+```sh
+python3 scripts/sync_research.py --lab ../autonomous-crawler-lab
+python3 scripts/build_integrated_engineering.py --lab ../autonomous-crawler-lab --revision FULL_LAB_COMMIT
+python3 scripts/build_solar_engineering.py --lab ../autonomous-crawler-lab --revision FULL_LAB_COMMIT
+python3 scripts/build_research.py
+python3 scripts/build_research.py --check
+python3 scripts/check_research.py --source-repo https://github.com/pwdel/autonomous-crawler-lab=../autonomous-crawler-lab
+```
+
+Before the build, update `research/publication-plan.json` for each new executed interactive experiment, including a completed planned stage. Record a reasoned feature or retain-current decision and reconcile software usage. Update the three or four cards in `research/showcase-selection.json` when the evidence warrants it. Previews must be registered experiment artifacts, with exact hashes and pinned viewer sources.
+
+The builder enforces this review and automatically preserves the confirmed outgoing showcase when the display fingerprint changes. Its deployment source, timestamp and evidence must come from an observed successful Pages deployment. Copies come from Git objects; frozen pages and native viewers retain their original bytes. A prepared plan always reports `published:false`.
+
+After deployment, verify the hosted controls and responsive layout, capture actual pages with source/time/tool provenance, and record the new confirmed edition. Keep that gallery and its directed replacement history above the full research DAG. Do not rewrite prior runs or imply physical validation. Older breadboard evidence remains linked separately from the featured demonstrations.
