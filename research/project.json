@@ -12,5 +12,56 @@
       "url": "https://github.com/pwdel/autonomous-crawler-lab"
     }
   ],
-  "home_page": "index.html"
+  "home_page": "index.html",
+  "visual_policy": {
+    "schema_version": 1,
+    "legacy_ids": [
+      "project-provenance",
+      "v1-scope",
+      "v1-hardware-shortlist",
+      "v1-power-architecture",
+      "v1-notebook-publication",
+      "v1-browser-gallery",
+      "v1-controller-guide",
+      "research-site-organization-v1",
+      "software-platforms-catalog",
+      "controller-study-program",
+      "controller-results-visuals-v1",
+      "system-milestone-publication-v1",
+      "lab-foundation",
+      "lab-mechanics-v1",
+      "lab-drive-navigation-v1",
+      "lab-energy-compute-v1",
+      "lab-electrical-v1",
+      "lab-carrier-layout-v1",
+      "lab-mission-replay-v1",
+      "lab-recorded-replays-v1",
+      "lab-native-pcb-glb-v1",
+      "lab-static-renditions-v1",
+      "measure-platform",
+      "bench-drive-stop",
+      "measure-energy-solar",
+      "evaluate-perception",
+      "survey-wireless",
+      "supervised-route-trial",
+      "controller-platform-baseline",
+      "controller-command-replay-001",
+      "pi-lifecycle-002",
+      "gnss-uart-breadboard-003",
+      "camera-capture-options-004",
+      "edge-cloud-hybrid-005",
+      "fresh-observation-fusion-006",
+      "controller-power-layout-007",
+      "controller-integration-review-008"
+    ],
+    "required_ids": [
+      "lab-mechanics-v1",
+      "lab-drive-navigation-v1",
+      "lab-energy-compute-v1",
+      "lab-electrical-v1",
+      "lab-mission-replay-v1",
+      "lab-recorded-replays-v1",
+      "controller-command-replay-001"
+    ]
+  }
 }

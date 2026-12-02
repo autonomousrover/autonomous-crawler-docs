@@ -93,6 +93,12 @@
           "path": "experiments/drive-navigation.html",
           "kind": "page",
           "description": "Numerical navigation and drive traces retain their assumptions and failed cases."
+        },
+        {
+          "label": "Integrated electronics, full BOM and wiring",
+          "path": "engineering/electronics.html",
+          "kind": "page",
+          "description": "132-reference candidate BOM,429-pin map and nine generic circuit runs; three failed corners retained."
         }
       ]
     },
@@ -179,6 +185,18 @@
           "path": "visuals/index.html",
           "kind": "page",
           "description": "Replay/export views illustrate recorded model and layout evidence."
+        },
+        {
+          "label": "Native carriage CAD and fit revisions",
+          "path": "engineering/packaging.html",
+          "kind": "page",
+          "description": "Inspect exact solids, allocated envelopes and retained failures; actual crawler fit remains unknown."
+        },
+        {
+          "label": "Loaded crawler results and recorded replay",
+          "path": "engineering/loaded.html",
+          "kind": "page",
+          "description": "All336 cases, inversion/rollback outcomes and terminal coast behavior."
         }
       ]
     },
@@ -267,6 +285,12 @@
           "path": "controller/results.html",
           "kind": "page",
           "description": "All eight recorded traces, raw events and immutable sources."
+        },
+        {
+          "label": "Integrated electronics, full BOM and wiring",
+          "path": "engineering/electronics.html",
+          "kind": "page",
+          "description": "132-reference candidate BOM,429-pin map and nine generic circuit runs; three failed corners retained."
         }
       ]
     },
@@ -347,6 +371,12 @@
           "path": "history/stages/pi-lifecycle-002.html",
           "kind": "page",
           "description": "The next controller-centered experiment remains planned."
+        },
+        {
+          "label": "Integrated electronics, full BOM and wiring",
+          "path": "engineering/electronics.html",
+          "kind": "page",
+          "description": "132-reference candidate BOM,429-pin map and nine generic circuit runs; three failed corners retained."
         }
       ]
     },
@@ -421,6 +451,12 @@
           "path": "experiments/assets/electrical-pcb-carrier-routed.svg",
           "kind": "image",
           "description": "Preliminary routed interface carrier; fabrication and electrical behavior remain unverified."
+        },
+        {
+          "label": "Integrated electronics, full BOM and wiring",
+          "path": "engineering/electronics.html",
+          "kind": "page",
+          "description": "132-reference candidate BOM,429-pin map and nine generic circuit runs; three failed corners retained."
         }
       ]
     },
@@ -461,6 +497,18 @@
           "path": "history/stages/bench-drive-stop.html",
           "kind": "page",
           "description": "Planned measured actuation and stopping evidence."
+        },
+        {
+          "label": "Native carriage CAD and fit revisions",
+          "path": "engineering/packaging.html",
+          "kind": "page",
+          "description": "Inspect exact solids, allocated envelopes and retained failures; actual crawler fit remains unknown."
+        },
+        {
+          "label": "Loaded crawler results and recorded replay",
+          "path": "engineering/loaded.html",
+          "kind": "page",
+          "description": "All336 cases, inversion/rollback outcomes and terminal coast behavior."
         }
       ]
     },
@@ -827,6 +875,63 @@
         "system-vehicle"
       ],
       "rationale": "Human-readable traces and publication screenshots of prior results/designs; no model rerun or hardware measurement."
+    },
+    "integrated-electronics-009": {
+      "kind": "integration",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-controller",
+        "capability-position-perception",
+        "capability-compute-lifecycle",
+        "system-energy",
+        "capability-power-distribution"
+      ],
+      "rationale": "Full candidate pin/BOM/lifecycle and generic circuit evidence; measured electrical acceptance remains pending."
+    },
+    "enclosure-fit-010": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility",
+        "system-navigation-compute"
+      ],
+      "rationale": "Native envelope CAD and allocated payload mass, preserving carrier and service-zone failures."
+    },
+    "loaded-crawler-011": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility",
+        "system-energy"
+      ],
+      "rationale": "336 uncalibrated load sensitivity cases; positive drive progress does not establish controlled stopping or physical carrying capability."
+    },
+    "enclosure-service-revision-012": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Retained corrective opening experiment still intersects later-added support ledges."
+    },
+    "enclosure-complete-opening-013": {
+      "kind": "integration",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility",
+        "system-navigation-compute"
+      ],
+      "rationale": "Corrected native operation order passes represented hard/service constraints, with actual vehicle and full RF/thermal/structural gates unknown."
+    },
+    "integrated-engineering-publication-v1": {
+      "kind": "reference",
+      "milestones": [
+        "product-rover",
+        "system-navigation-compute",
+        "system-energy",
+        "system-vehicle"
+      ],
+      "rationale": "Repeatable skill-routed visuals, native CAD and evidence navigation; publication is not new hardware validation."
     }
   }
 }

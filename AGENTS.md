@@ -19,3 +19,10 @@ Before architectural, hardware, navigation, perception, or energy-management wor
 Treat prior assistant recommendations, prices, ranges, and calculations as research hypotheses until independently verified. Keep user-stated requirements separate from proposals and record the evidence behind validated engineering decisions.
 
 When adding research, preserve the supplied source alongside the structured handoff. Record its origin, date, and accessible source URL when available. Label summaries and missing material explicitly. A Codex thread UUID identifies the imported Codex source; it is not a substitute for an original ChatGPT transcript or URL.
+
+Use Research Workflow visual-evidence and experiment_visual_recorder for every new
+stage publication. Keep research/project.json visual_policy enabled; do not add
+new IDs to its legacy exemption list. Completed simulations require a result
+figure and a separate actual screenshot, hashed raw evidence and capture source,
+time and tool provenance. Audit legacy gaps with visual-audit; preserve historical
+software versions when capturing old results later.

@@ -82,6 +82,12 @@
     ],
     "docs/research/008-milestone-navigation-request.md": [
       "system-milestone-publication-v1"
+    ],
+    "docs/research/009-integrated-electronics-packaging-request.md": [
+      "integrated-engineering-publication-v1"
+    ],
+    "scripts/build_integrated_engineering.py": [
+      "integrated-engineering-publication-v1"
     ]
   }
 }

@@ -108,6 +108,25 @@
     ],
     "systems/evidence.html": [
       "system-milestone-publication-v1"
+    ],
+    "engineering/index.html": [
+      "integrated-engineering-publication-v1",
+      "integrated-electronics-009",
+      "enclosure-fit-010",
+      "loaded-crawler-011",
+      "enclosure-service-revision-012",
+      "enclosure-complete-opening-013"
+    ],
+    "engineering/electronics.html": [
+      "integrated-electronics-009"
+    ],
+    "engineering/packaging.html": [
+      "enclosure-fit-010",
+      "enclosure-service-revision-012",
+      "enclosure-complete-opening-013"
+    ],
+    "engineering/loaded.html": [
+      "loaded-crawler-011"
     ]
   }
 }

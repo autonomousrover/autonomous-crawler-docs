@@ -5,7 +5,7 @@ and [milestone graph](https://pwdel.github.io/autonomous-crawler-docs/systems/gr
 `hierarchy.json` classifies every record as evidence, integration, reference or
 breadcrumb beneath product/system/subsystem targets. Acceptance gates derive
 readiness independently of historical execution status. Engineering Story 0.1.0
-provides this overlay; Research Workflow 0.3.0 retains notebook/provenance history.
+provides this overlay; Research Workflow 0.4.0 retains notebook/provenance history.
 The main menu remains Project, Systems, Evidence and History as new evidence grows.
 
 The public [stage index](https://pwdel.github.io/autonomous-crawler-docs/history/)
@@ -58,3 +58,10 @@ Historical unknown authoring/runtime versions are disclosed, not inferred from
 today's machine. The browser gallery's dependency versions come from its
 committed lockfile. Physical measurements remain planned; numerical simulation,
 CAD, replay and publication are separate evidence kinds and stages.
+
+Visual publication uses the visual-evidence skill and experiment_visual_recorder.
+The versioned visual_policy freezes the pre-migration IDs; selected old experiments
+are migrated and every new experiment is automatically gated. Run
+`python3 tools/research-workflow/scripts/research.py --root . visual-audit` before
+publishing. Actual captures and later renders retain separate provenance from
+historical execution versions.
