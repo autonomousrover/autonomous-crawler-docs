@@ -93,6 +93,22 @@ class ExperimentPublicationTests(unittest.TestCase):
         archive(self.root,git(self.root,'rev-parse','HEAD'),'manifest-runtime',interactive=True)
         self.assertEqual((self.root/'showcase/archive/manifest-runtime/future/run-0/results/native/case/assembly-meshes.json.gz').read_bytes(),encoded)
 
+    def test_result_root_dynamic_trace_directory_uses_frozen_runtime_closure(self):
+        from archive_showcase import archive
+        put(self.root,'future/run-0/view.js',"const base=new URL('results/study/',import.meta.url);const url=new URL('traces/'+caseName+'.json.gz',base);")
+        put(self.root,'future/run-0/results/study/traces/case.json.gz',b'Frozen compressed trace')
+        git(self.root,'add','.');git(self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Trace directory relative to result root')
+        archive(self.root,git(self.root,'rev-parse','HEAD'),'result-traces',interactive=True)
+        self.assertEqual((self.root/'showcase/archive/result-traces/future/run-0/results/study/traces/case.json.gz').read_bytes(),b'Frozen compressed trace')
+
+    def test_literal_filename_with_explicit_result_url_base_uses_runtime_closure(self):
+        from archive_showcase import archive
+        put(self.root,'future/run-0/view.js',"const base=new URL('results/study/',import.meta.url);fetch(new URL('summary.json',base));")
+        put(self.root,'future/run-0/results/study/summary.json','{"retained":true}')
+        git(self.root,'add','.');git(self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Explicit result URL base')
+        archive(self.root,git(self.root,'rev-parse','HEAD'),'result-summary',interactive=True)
+        self.assertTrue((self.root/'showcase/archive/result-summary/future/run-0/results/study/summary.json').is_file())
+
     def test_missing_literal_import_cannot_alias_a_gzip_lookup_match(self):
         from archive_showcase import archive
         put(self.root,'future/run-0/view.js',"import './assembly-meshes.json';")

@@ -151,7 +151,8 @@ def review_page(text,root):
         manifest=root/'review'/folder/'capture-manifest.json'
         if not manifest.is_file():continue
         data=json.loads(manifest.read_text())
-        block='<section><h2>'+e(title)+'</h2><p>Actual hosted-page captures. These document publication and working viewers; they are not new hardware tests.</p><div class="review-shots">'
+        section_id='solar-revision-captures' if folder.startswith('solar-') else 'homepage-showcase'
+        block='<section id="'+section_id+'"><h2>'+e(title)+'</h2><p>Actual hosted-page captures. These document publication and working viewers; they are not new hardware tests.</p><div class="review-shots">'
         for capture in data['captures']:
             path=folder+'/'+capture['file']
             block+=f'<figure><a href="{path}"><img src="{path}" alt="{e(capture["context"],quote=True)}" loading="lazy"></a><figcaption>{e(capture["context"])} Captured {e(capture["captured_at"])}. Displayed source: <code>{capture["source"]["commit"][:12]}</code>.</figcaption></figure>'

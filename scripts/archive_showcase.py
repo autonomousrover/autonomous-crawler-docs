@@ -100,10 +100,18 @@ def dependencies(path,content,committed_paths=None,runtime_paths=None):
             # A basename used in manifest lookup/replacement is not a URL
             # relative to this module. Bind it only to real frozen runtime
             # assets (including lossless gzip copies), never to old archives.
-            literal_request=imported or bool(re.search(r'\b(?:fetch|URL)\s*\(\s*[\"\']'+re.escape(value)+r'[\"\']',text))
+            direct_fetch=bool(re.search(r'\bfetch\s*\(\s*[\"\']'+re.escape(value)+r'[\"\']\s*[,)]',text))
+            url_bases=re.findall(r'\bURL\s*\(\s*[\"\']'+re.escape(value)+r'[\"\']\s*,\s*([^)]*)\)',text)
+            module_url=any(base.strip() in {'import.meta.url','document.baseURI','location.href','window.location.href'} for base in url_bases)
+            literal_request=imported or direct_fetch or module_url
             basename=urlsplit(value).path
-            if not exists(target) and not literal_request and '/' not in basename:
-                matches=sorted(p for p in (runtime_paths or ()) if not prior_archive(p) and PurePosixPath(p).name in {basename,basename+'.gz'})
+            if not exists(target) and not literal_request and not basename.startswith(('./','../','/')):
+                if basename.endswith('/'):
+                    # A constructed URL such as new URL('traces/'+name,base)
+                    # is rooted at the frozen result directory, not the module.
+                    matches=sorted(p for p in (runtime_paths or ()) if not prior_archive(p) and '/'+basename in '/'+p)
+                else:
+                    matches=sorted(p for p in (runtime_paths or ()) if not prior_archive(p) and '/' not in basename and PurePosixPath(p).name in {basename,basename+'.gz'})
                 if matches:result.extend(matches);continue
         result.append(target)
     return result
