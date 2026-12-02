@@ -143,4 +143,4 @@ def review_page(text,root):
         path='showcase-2026-12-02/'+capture['file']
         block+=f'<figure><a href="{path}"><img src="{path}" alt="{e(capture["context"],quote=True)}" loading="lazy"></a><figcaption>{e(capture["context"])} Captured {e(capture["captured_at"])}. Displayed source: <code>{capture["source"]["commit"][:12]}</code>.</figcaption></figure>'
     block+='</div><p><a href="showcase-2026-12-02/capture-manifest.json">Capture provenance</a> · <a href="../history/stages/homepage-showcase-publication-v1.html">Publication notebook</a></p></section>'+end
-    return text.replace('</main>',block+'</main>',1)
+    return re.sub(r'(<h1\b[^>]*>.*?</h1>)',lambda m:m[1]+block,text,count=1,flags=re.S)

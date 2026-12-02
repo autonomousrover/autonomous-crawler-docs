@@ -12,6 +12,11 @@ sys.path.insert(0,str(ROOT/'scripts'))
 
 
 class ShowcasePublicationTests(unittest.TestCase):
+    def test_latest_visual_evidence_precedes_legacy_images(self):
+        from build_showcase_site import review_page
+        text=review_page('<main><h1>Visual evidence</h1><img src="old.jpg"></main>',ROOT)
+        self.assertLess(text.index('id="homepage-showcase"'),text.index('src="old.jpg"'))
+
     def test_modern_archive_contains_previews_and_cad_module(self):
         from archive_showcase import archive
         with tempfile.TemporaryDirectory() as directory:
