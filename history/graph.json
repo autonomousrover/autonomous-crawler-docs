@@ -7360,7 +7360,7 @@
       "status": "completed",
       "evidence_kind": "documentation",
       "created_at": "2026-12-02T16:55:20.729935Z",
-      "updated_at": "2026-12-02T17:11:52.581910+00:00",
+      "updated_at": "2026-12-02T17:14:41.689534+00:00",
       "question": "Can visitors reach meaningful demonstrations while preserving the research hierarchy, tool usage and earlier homepage states?",
       "outcome": "Published and browser-verified four linked demonstrations, working on-demand native CAD, an evidence-derived 36-tool index, and source-backed homepage progression. 26 site tests, 11 engineering adapter tests and 19 Node tests passed; existing 469 pinned artifacts remain verified. No new simulation or physical validation.",
       "notebook": "research/notebooks/homepage-showcase-publication-v1.md",
@@ -7395,6 +7395,11 @@
           "repository": "https://github.com/pwdel/autonomous-crawler-docs",
           "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
           "path": "scripts/build_showcase_site.py"
+        },
+        {
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "commit": "757e016e99b000529d0f6c365b91bd04e4111136",
+          "path": "history/graph.html"
         }
       ],
       "artifacts": [
@@ -7420,7 +7425,7 @@
         },
         {
           "path": "review/showcase-2026-12-02/capture-manifest.json",
-          "sha256": "f08d79f026a220fbe5fac2346cc14fd61ec1e521288f874c8eb9a9ff394965f0",
+          "sha256": "6eeeff11c6b523a38fbfd307d98c01e4ec1a98ea2ba4a49a74e0da6d074f3915",
           "description": "Actual hosted page capture source, time, scope and tool provenance."
         },
         {
@@ -7442,6 +7447,11 @@
           "path": "review/showcase-2026-12-02/homepage-mobile.jpg",
           "sha256": "ac7c7a59ecb56a635984391f8a3d6a9d98de1a14b56d3faedb2633daf78c31ea",
           "description": "Actual hosted homepage at 390 by 844 CSS pixels; single-column gallery."
+        },
+        {
+          "path": "review/showcase-2026-12-02/showcase-history.jpg",
+          "sha256": "f4c5e1b91d041b24eec893b227ac86acae0233d13a953a6218a302ab7d3b656b",
+          "description": "Actual local preview of committed presentation history: original planning → systems overview → confirmed interactive showcase, above the unchanged experiment DAG."
         }
       ],
       "metadata_notes": "Website presentation stage. No hardware used. Exact experiment software/parts/manuals remain on the linked source notebooks. Historical deployment dates that cannot be recovered are explicitly unknown.",
@@ -7545,6 +7555,31 @@
               "unknown_reason": "Capture API does not expose browser-engine or screenshot API version"
             },
             "context": "Actual hosted homepage at 390 by 844 CSS pixels; single-column gallery."
+          }
+        },
+        {
+          "kind": "screenshot",
+          "artifact": "review/showcase-2026-12-02/showcase-history.jpg",
+          "alt": "Actual local preview of committed presentation history: original planning → systems overview → confirmed interactive showcase, above the unchanged experiment DAG.",
+          "caption": "Actual local preview of committed presentation history: original planning → systems overview → confirmed interactive showcase, above the unchanged experiment DAG.",
+          "raw_artifacts": [
+            "review/showcase-2026-12-02/capture-manifest.json",
+            "research/evidence/homepage-showcase-v1/showcase-selection.json"
+          ],
+          "capture": {
+            "source": {
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+              "commit": "757e016e99b000529d0f6c365b91bd04e4111136",
+              "path": "history/graph.html"
+            },
+            "captured_at": "2026-12-02T17:14:01.482Z",
+            "method": "browser-screenshot",
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "version": null,
+              "unknown_reason": "Capture API does not expose browser-engine or screenshot API version"
+            },
+            "context": "Actual local preview of committed presentation history: original planning → systems overview → confirmed interactive showcase, above the unchanged experiment DAG."
           }
         }
       ]

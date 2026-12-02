@@ -44,6 +44,16 @@
         "path": "index.html"
       },
       "context": "Actual hosted homepage at 390 by 844 CSS pixels; single-column gallery."
+    },
+    {
+      "file": "showcase-history.jpg",
+      "captured_at": "2026-12-02T17:14:01.482Z",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "757e016e99b000529d0f6c365b91bd04e4111136",
+        "path": "history/graph.html"
+      },
+      "context": "Actual local preview of committed presentation history: original planning → systems overview → confirmed interactive showcase, above the unchanged experiment DAG."
     }
   ]
 }

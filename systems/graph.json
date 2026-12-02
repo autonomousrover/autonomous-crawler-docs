@@ -8256,7 +8256,7 @@
         {
           "description": "Actual hosted page capture source, time, scope and tool provenance.",
           "path": "review/showcase-2026-12-02/capture-manifest.json",
-          "sha256": "f08d79f026a220fbe5fac2346cc14fd61ec1e521288f874c8eb9a9ff394965f0"
+          "sha256": "6eeeff11c6b523a38fbfd307d98c01e4ec1a98ea2ba4a49a74e0da6d074f3915"
         },
         {
           "description": "Actual hosted homepage gallery; existing experiment previews, no new experiment run.",
@@ -8277,6 +8277,11 @@
           "description": "Actual hosted homepage at 390 by 844 CSS pixels; single-column gallery.",
           "path": "review/showcase-2026-12-02/homepage-mobile.jpg",
           "sha256": "ac7c7a59ecb56a635984391f8a3d6a9d98de1a14b56d3faedb2633daf78c31ea"
+        },
+        {
+          "description": "Actual local preview of committed presentation history: original planning \u2192 systems overview \u2192 confirmed interactive showcase, above the unchanged experiment DAG.",
+          "path": "review/showcase-2026-12-02/showcase-history.jpg",
+          "sha256": "f4c5e1b91d041b24eec893b227ac86acae0233d13a953a6218a302ab7d3b656b"
         }
       ],
       "classification": {
@@ -8325,12 +8330,17 @@
           "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
           "path": "scripts/build_showcase_site.py",
           "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+        },
+        {
+          "commit": "757e016e99b000529d0f6c365b91bd04e4111136",
+          "path": "history/graph.html",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs"
         }
       ],
       "stage": "analysis",
       "status": "completed",
       "title": "Interactive project showcase, software index and presentation history",
-      "updated_at": "2026-12-02T17:11:52.581910+00:00",
+      "updated_at": "2026-12-02T17:14:41.689534+00:00",
       "visuals": [
         {
           "alt": "Actual hosted homepage gallery; existing experiment previews, no new experiment run.",
@@ -8418,6 +8428,31 @@
             "source": {
               "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
               "path": "index.html",
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+            },
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "unknown_reason": "Capture API does not expose browser-engine or screenshot API version",
+              "version": null
+            }
+          },
+          "kind": "screenshot",
+          "raw_artifacts": [
+            "review/showcase-2026-12-02/capture-manifest.json",
+            "research/evidence/homepage-showcase-v1/showcase-selection.json"
+          ]
+        },
+        {
+          "alt": "Actual local preview of committed presentation history: original planning \u2192 systems overview \u2192 confirmed interactive showcase, above the unchanged experiment DAG.",
+          "artifact": "review/showcase-2026-12-02/showcase-history.jpg",
+          "caption": "Actual local preview of committed presentation history: original planning \u2192 systems overview \u2192 confirmed interactive showcase, above the unchanged experiment DAG.",
+          "capture": {
+            "captured_at": "2026-12-02T17:14:01.482Z",
+            "context": "Actual local preview of committed presentation history: original planning \u2192 systems overview \u2192 confirmed interactive showcase, above the unchanged experiment DAG.",
+            "method": "browser-screenshot",
+            "source": {
+              "commit": "757e016e99b000529d0f6c365b91bd04e4111136",
+              "path": "history/graph.html",
               "repository": "https://github.com/pwdel/autonomous-crawler-docs"
             },
             "tool": {
