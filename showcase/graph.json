@@ -1,0 +1,44 @@
+{
+  "current": "interactive-engineering-2026-12",
+  "nodes": [
+    {
+      "id": "first-planning",
+      "published_at": null,
+      "source": {
+        "commit": "adfdef43693a077f6cba73e0c740c4e4809b4bf7",
+        "path": "index.html",
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+      }
+    },
+    {
+      "id": "systems-overview",
+      "published_at": null,
+      "source": {
+        "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
+        "path": "index.html",
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+      }
+    },
+    {
+      "id": "interactive-engineering-2026-12",
+      "published_at": "2026-12-02T17:09:28Z",
+      "source": {
+        "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
+        "path": "index.html",
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "first-planning",
+      "to": "systems-overview",
+      "relation": "replaced_by"
+    },
+    {
+      "from": "systems-overview",
+      "to": "interactive-engineering-2026-12",
+      "relation": "replaced_by"
+    }
+  ]
+}

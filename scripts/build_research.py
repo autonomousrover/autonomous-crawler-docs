@@ -140,7 +140,7 @@ def main(check=False):
     from milestones import assess
     from milestone_render import render as render_milestones
     from build_milestone_site import primary_navigation,context,home,evidence_graphs
-    from build_showcase_site import homepage,history,frozen_pages,cad_demo
+    from build_showcase_site import homepage,history,frozen_pages,cad_demo,graph_exports,review_page
     frozen=frozen_pages(ROOT)
     hierarchy=json.loads((ROOT/'research/hierarchy.json').read_text())
     readiness=assess(registry,hierarchy)
@@ -151,7 +151,8 @@ def main(check=False):
     page_overrides.update({'systems/'+p:content.decode() for p,content in system_assets.items() if p.endswith('.html')})
     page_overrides['index.html']=home((ROOT/'index.html').read_text(),hierarchy,readiness)
     page_overrides['index.html']=homepage(page_overrides['index.html'],ROOT,registry)
-    for path,content in cad_demo(ROOT).items():
+    page_overrides['review/index.html']=review_page((ROOT/'review/index.html').read_text(),ROOT)
+    for path,content in dict(cad_demo(ROOT),**graph_exports(ROOT)).items():
         if path.endswith('.html'):page_overrides[path]=content
         else:
             file=ROOT/path

@@ -7,6 +7,10 @@
     {
       "path": "research/showcases/systems-overview.json",
       "sha256": "9d10d02f16d248f34d96abb1db27b6463ec903e89912863e6392caf973cd8d7d"
+    },
+    {
+      "path": "research/showcases/interactive-engineering-2026-12.json",
+      "sha256": "adb3aff431ddb833fae1c5b791a91d20d553aa328903a18241c6889b2ba63500"
     }
   ],
   "output": ".showcase-build",

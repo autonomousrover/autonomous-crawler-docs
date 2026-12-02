@@ -8252,6 +8252,31 @@
           "description": "Immutable initial catalog/selection snapshot; current index may evolve separately.",
           "path": "research/evidence/homepage-showcase-v1/showcase-selection.json",
           "sha256": "10f22a499fc0db3a68aa1f6636788d9ab0926243d4f6dfc862ef97112326fbca"
+        },
+        {
+          "description": "Actual hosted page capture source, time, scope and tool provenance.",
+          "path": "review/showcase-2026-12-02/capture-manifest.json",
+          "sha256": "f08d79f026a220fbe5fac2346cc14fd61ec1e521288f874c8eb9a9ff394965f0"
+        },
+        {
+          "description": "Actual hosted homepage gallery; existing experiment previews, no new experiment run.",
+          "path": "review/showcase-2026-12-02/homepage-gallery.jpg",
+          "sha256": "d70d177fa64dabfe94159c475a50733a4f352ca2569f5b0313de9b2cc52f73ec"
+        },
+        {
+          "description": "Actual hosted homepage with native CAD loaded on demand; geometry is allocated component proxies.",
+          "path": "review/showcase-2026-12-02/homepage-cad.jpg",
+          "sha256": "a3eba0bf301aba78074d728509319a3195b8bb901546d874c203d0e5e35eadf6"
+        },
+        {
+          "description": "Actual hosted software table; usage joins recorded simulation, CAD and visualization stages.",
+          "path": "review/showcase-2026-12-02/software-index.jpg",
+          "sha256": "3fe268d7cb8832ec78c1a10e5bc6fbbe08485ab7f88bb300ab06d4edcf470659"
+        },
+        {
+          "description": "Actual hosted homepage at 390 by 844 CSS pixels; single-column gallery.",
+          "path": "review/showcase-2026-12-02/homepage-mobile.jpg",
+          "sha256": "ac7c7a59ecb56a635984391f8a3d6a9d98de1a14b56d3faedb2633daf78c31ea"
         }
       ],
       "classification": {
@@ -8265,9 +8290,9 @@
       "evidence_kind": "documentation",
       "id": "homepage-showcase-publication-v1",
       "metadata_notes": "Website presentation stage. No hardware used. Exact experiment software/parts/manuals remain on the linked source notebooks. Historical deployment dates that cannot be recovered are explicitly unknown.",
-      "next_steps": "Verify interactive views and archive hashes, publish, then record the confirmed showcase edition.",
+      "next_steps": "Use a new immutable showcase edition when future evidence replaces these highlights; validate viewer dependencies and software usage at each publication.",
       "notebook": "research/notebooks/homepage-showcase-publication-v1.md",
-      "outcome": "Preparing four evidence-linked homepage demonstrations, an evidence-derived software index and preserved source-backed homepage history. No new simulation or physical validation.",
+      "outcome": "Published and browser-verified four linked demonstrations, working on-demand native CAD, an evidence-derived 36-tool index, and source-backed homepage progression. 26 site tests, 11 engineering adapter tests and 19 Node tests passed; existing 469 pinned artifacts remain verified. No new simulation or physical validation.",
       "parts": [],
       "question": "Can visitors reach meaningful demonstrations while preserving the research hierarchy, tool usage and earlier homepage states?",
       "software": [
@@ -8295,12 +8320,119 @@
           "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
           "path": "index.html",
           "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+        },
+        {
+          "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
+          "path": "scripts/build_showcase_site.py",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs"
         }
       ],
       "stage": "analysis",
-      "status": "running",
+      "status": "completed",
       "title": "Interactive project showcase, software index and presentation history",
-      "updated_at": "2026-12-02T16:55:20.729935Z"
+      "updated_at": "2026-12-02T17:11:52.581910+00:00",
+      "visuals": [
+        {
+          "alt": "Actual hosted homepage gallery; existing experiment previews, no new experiment run.",
+          "artifact": "review/showcase-2026-12-02/homepage-gallery.jpg",
+          "caption": "Actual hosted homepage gallery; existing experiment previews, no new experiment run.",
+          "capture": {
+            "captured_at": "2026-12-02T17:10:17.303Z",
+            "context": "Actual hosted homepage gallery; existing experiment previews, no new experiment run.",
+            "method": "browser-screenshot",
+            "source": {
+              "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
+              "path": "index.html",
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+            },
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "unknown_reason": "Capture API does not expose browser-engine or screenshot API version",
+              "version": null
+            }
+          },
+          "kind": "screenshot",
+          "raw_artifacts": [
+            "review/showcase-2026-12-02/capture-manifest.json",
+            "research/evidence/homepage-showcase-v1/showcase-selection.json"
+          ]
+        },
+        {
+          "alt": "Actual hosted homepage with native CAD loaded on demand; geometry is allocated component proxies.",
+          "artifact": "review/showcase-2026-12-02/homepage-cad.jpg",
+          "caption": "Actual hosted homepage with native CAD loaded on demand; geometry is allocated component proxies.",
+          "capture": {
+            "captured_at": "2026-12-02T17:10:30.373Z",
+            "context": "Actual hosted homepage with native CAD loaded on demand; geometry is allocated component proxies.",
+            "method": "browser-screenshot",
+            "source": {
+              "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
+              "path": "index.html",
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+            },
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "unknown_reason": "Capture API does not expose browser-engine or screenshot API version",
+              "version": null
+            }
+          },
+          "kind": "screenshot",
+          "raw_artifacts": [
+            "review/showcase-2026-12-02/capture-manifest.json",
+            "research/evidence/homepage-showcase-v1/showcase-selection.json"
+          ]
+        },
+        {
+          "alt": "Actual hosted software table; usage joins recorded simulation, CAD and visualization stages.",
+          "artifact": "review/showcase-2026-12-02/software-index.jpg",
+          "caption": "Actual hosted software table; usage joins recorded simulation, CAD and visualization stages.",
+          "capture": {
+            "captured_at": "2026-12-02T17:10:30.635Z",
+            "context": "Actual hosted software table; usage joins recorded simulation, CAD and visualization stages.",
+            "method": "browser-screenshot",
+            "source": {
+              "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
+              "path": "index.html",
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+            },
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "unknown_reason": "Capture API does not expose browser-engine or screenshot API version",
+              "version": null
+            }
+          },
+          "kind": "screenshot",
+          "raw_artifacts": [
+            "review/showcase-2026-12-02/capture-manifest.json",
+            "research/evidence/homepage-showcase-v1/showcase-selection.json"
+          ]
+        },
+        {
+          "alt": "Actual hosted homepage at 390 by 844 CSS pixels; single-column gallery.",
+          "artifact": "review/showcase-2026-12-02/homepage-mobile.jpg",
+          "caption": "Actual hosted homepage at 390 by 844 CSS pixels; single-column gallery.",
+          "capture": {
+            "captured_at": "2026-12-02T17:10:42.948Z",
+            "context": "Actual hosted homepage at 390 by 844 CSS pixels; single-column gallery.",
+            "method": "browser-screenshot",
+            "source": {
+              "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
+              "path": "index.html",
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+            },
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "unknown_reason": "Capture API does not expose browser-engine or screenshot API version",
+              "version": null
+            }
+          },
+          "kind": "screenshot",
+          "raw_artifacts": [
+            "review/showcase-2026-12-02/capture-manifest.json",
+            "research/evidence/homepage-showcase-v1/showcase-selection.json"
+          ]
+        }
+      ]
     }
   ],
   "hierarchy_edges": [

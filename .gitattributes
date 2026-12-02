@@ -10,3 +10,5 @@ visuals/player.js -whitespace
 engineering/assets/lab/** -text -whitespace
 # Official paired Three.js source retains upstream whitespace.
 engineering/assets/vendor/*.js -whitespace
+# Frozen homepage/viewer editions preserve exact source bytes, including CSV CRLF.
+showcase/archive/** -text -whitespace

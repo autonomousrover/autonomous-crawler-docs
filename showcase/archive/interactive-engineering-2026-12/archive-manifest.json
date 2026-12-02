@@ -1,0 +1,1167 @@
+{
+  "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+  "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
+  "method": "Exact assets; HTML non-asset hrefs rebased to canonical site. Original homepage bytes retained separately.",
+  "files": [
+    {
+      "source_path": "assets/apple-touch-icon.png",
+      "source_sha256": "1838629e854ce9622ef332a424e844649a01a77b94f7577a4663d197a17c06f1",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/assets/apple-touch-icon.png",
+        "sha256": "1838629e854ce9622ef332a424e844649a01a77b94f7577a4663d197a17c06f1"
+      }
+    },
+    {
+      "source_path": "assets/brand.md",
+      "source_sha256": "13ba7b4f6f34821714c7708de579aea148709f257e3b31fac7dfa3782f4bf45a",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/assets/brand.md",
+        "sha256": "13ba7b4f6f34821714c7708de579aea148709f257e3b31fac7dfa3782f4bf45a"
+      }
+    },
+    {
+      "source_path": "assets/favicon.png",
+      "source_sha256": "c1c18982bbc5de8b980daadd85f33364f722b2f0eb88a8ecf327af36c6aef86a",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/assets/favicon.png",
+        "sha256": "c1c18982bbc5de8b980daadd85f33364f722b2f0eb88a8ecf327af36c6aef86a"
+      }
+    },
+    {
+      "source_path": "assets/logo.png",
+      "source_sha256": "0c28e4f42c87cb1b9f2d351ed0f81874eb1069b235dc15b561d57d16e7d0853c",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/assets/logo.png",
+        "sha256": "0c28e4f42c87cb1b9f2d351ed0f81874eb1069b235dc15b561d57d16e7d0853c"
+      }
+    },
+    {
+      "source_path": "assets/showcase.js",
+      "source_sha256": "a727429fbacb7c588f5e676a6ab4e01ef72ff61f3ffaedc6732c3268e0b91923",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/assets/showcase.js",
+        "sha256": "a727429fbacb7c588f5e676a6ab4e01ef72ff61f3ffaedc6732c3268e0b91923"
+      }
+    },
+    {
+      "source_path": "assets/site.css",
+      "source_sha256": "d4e92f6fc79a99dfb54174e43d7d90858b5fe53683db9fffc2e9c17143078d3f",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/assets/site.css",
+        "sha256": "d4e92f6fc79a99dfb54174e43d7d90858b5fe53683db9fffc2e9c17143078d3f"
+      }
+    },
+    {
+      "source_path": "controller/assets/breadboard.svg",
+      "source_sha256": "1933786a886ab0a5a75984339c207b7e5945aae72cc9d64ebf1004d016867842",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/breadboard.svg",
+        "sha256": "1933786a886ab0a5a75984339c207b7e5945aae72cc9d64ebf1004d016867842"
+      }
+    },
+    {
+      "source_path": "controller/assets/controller-overview.svg",
+      "source_sha256": "261a80816664920e9273c1d3d2412b36ed151764976bb63f79ed014db22376a7",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/controller-overview.svg",
+        "sha256": "261a80816664920e9273c1d3d2412b36ed151764976bb63f79ed014db22376a7"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/invalid-traffic.png",
+      "source_sha256": "eac78ea181621889a161ef1143b3a2dc93bc0b7c165b31fe10c3763b44749afb",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/invalid-traffic.png",
+        "sha256": "eac78ea181621889a161ef1143b3a2dc93bc0b7c165b31fe10c3763b44749afb"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/invalid-traffic.svg",
+      "source_sha256": "50841159ac402077f23217f851f20315fb1e96bc96fef594678554a26cef0497",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/invalid-traffic.svg",
+        "sha256": "50841159ac402077f23217f851f20315fb1e96bc96fef594678554a26cef0497"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/late-receive.png",
+      "source_sha256": "7db62ff407ce041bb5c5576f5563cdecd3d57a9d5285af78dfdd2c774094fcfa",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/late-receive.png",
+        "sha256": "7db62ff407ce041bb5c5576f5563cdecd3d57a9d5285af78dfdd2c774094fcfa"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/late-receive.svg",
+      "source_sha256": "ed6558067ba3606c6171e5d7a37aa51253a11fa9220e9f81fa1057f172aae5df",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/late-receive.svg",
+        "sha256": "ed6558067ba3606c6171e5d7a37aa51253a11fa9220e9f81fa1057f172aae5df"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/link-loss.png",
+      "source_sha256": "8403d7004158180658412c3dbdc1376883ffbb7b8d06fdd7e8f8b6cfe5ec6443",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/link-loss.png",
+        "sha256": "8403d7004158180658412c3dbdc1376883ffbb7b8d06fdd7e8f8b6cfe5ec6443"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/link-loss.svg",
+      "source_sha256": "c751d28d7786690cda9f1ef119bdbe243d61e9aae51af45cff5eb7d01cef8dcc",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/link-loss.svg",
+        "sha256": "c751d28d7786690cda9f1ef119bdbe243d61e9aae51af45cff5eb7d01cef8dcc"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/neutral-synchronization.png",
+      "source_sha256": "43ce9bcd27adf47ff31022f43d47c6583d70664bd5ff2cca0306c81c3783af7e",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/neutral-synchronization.png",
+        "sha256": "43ce9bcd27adf47ff31022f43d47c6583d70664bd5ff2cca0306c81c3783af7e"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/neutral-synchronization.svg",
+      "source_sha256": "ef7c6f9de7bf64b00d080f13c3f1256ba79a5d18c617b7b497fe2d72dfbec9fd",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/neutral-synchronization.svg",
+        "sha256": "ef7c6f9de7bf64b00d080f13c3f1256ba79a5d18c617b7b497fe2d72dfbec9fd"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/physical-stop.png",
+      "source_sha256": "d0393bfa1026624c486b1b812f70c559c243aeecd3dc1780b943594bfc8cc319",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/physical-stop.png",
+        "sha256": "d0393bfa1026624c486b1b812f70c559c243aeecd3dc1780b943594bfc8cc319"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/physical-stop.svg",
+      "source_sha256": "170f6329d3e4084b37591f7fe9f4204f0f7a799d2758051ccdc82067ae82f13a",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/physical-stop.svg",
+        "sha256": "170f6329d3e4084b37591f7fe9f4204f0f7a799d2758051ccdc82067ae82f13a"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/render-manifest.json",
+      "source_sha256": "9de9f13ed0eb2f37962a00c74d0ae5c64a4848afe94a1cefac09ec54cb3f2b9d",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/render-manifest.json",
+        "sha256": "9de9f13ed0eb2f37962a00c74d0ae5c64a4848afe94a1cefac09ec54cb3f2b9d"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/soft-stop.png",
+      "source_sha256": "93ec3ec8b34565212103ad4bcfc4a170222777b8b2fd087b2cbc546e7985ebad",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/soft-stop.png",
+        "sha256": "93ec3ec8b34565212103ad4bcfc4a170222777b8b2fd087b2cbc546e7985ebad"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/soft-stop.svg",
+      "source_sha256": "12eddf8dc02e1ecd13b6a61c4010cc856e37caf9e3a901baa4c0f333eca892f8",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/soft-stop.svg",
+        "sha256": "12eddf8dc02e1ecd13b6a61c4010cc856e37caf9e3a901baa4c0f333eca892f8"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/startup.png",
+      "source_sha256": "a37937db2c6ed8791992438082f9a8707c4ef293d2978c94d2b9e5c801e1be85",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/startup.png",
+        "sha256": "a37937db2c6ed8791992438082f9a8707c4ef293d2978c94d2b9e5c801e1be85"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/startup.svg",
+      "source_sha256": "a60397a0285cd23d6ce2e1f3f465f2afb4c1bba1b5ee6623a306294fa54ede9c",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/startup.svg",
+        "sha256": "a60397a0285cd23d6ce2e1f3f465f2afb4c1bba1b5ee6623a306294fa54ede9c"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/throttle-and-release.png",
+      "source_sha256": "c3982c5fbe94ec398e5b397e8382eeb3f0cc89166211a24f0ae3799ef5f0eece",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/throttle-and-release.png",
+        "sha256": "c3982c5fbe94ec398e5b397e8382eeb3f0cc89166211a24f0ae3799ef5f0eece"
+      }
+    },
+    {
+      "source_path": "controller/assets/results/throttle-and-release.svg",
+      "source_sha256": "2c92d1af7b481c766ba94d2dd8badd55cbb61df81a90e8b1dd3200e549b9a4e4",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/results/throttle-and-release.svg",
+        "sha256": "2c92d1af7b481c766ba94d2dd8badd55cbb61df81a90e8b1dd3200e549b9a4e4"
+      }
+    },
+    {
+      "source_path": "controller/assets/signal-schematic.svg",
+      "source_sha256": "6fea08998fd66d59a22528a87ca7a70ca56b266a8d7d7c9c4e0493bbbb054ea5",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/signal-schematic.svg",
+        "sha256": "6fea08998fd66d59a22528a87ca7a70ca56b266a8d7d7c9c4e0493bbbb054ea5"
+      }
+    },
+    {
+      "source_path": "controller/assets/wiring.csv",
+      "source_sha256": "e865341dada389c32213d2ce81ecd818d0489c1048ca8f075a857bfa8ba9d202",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/assets/wiring.csv",
+        "sha256": "e865341dada389c32213d2ce81ecd818d0489c1048ca8f075a857bfa8ba9d202"
+      }
+    },
+    {
+      "source_path": "controller/control-model.js",
+      "source_sha256": "2f85489f20253654242577d82230baaec4bc32411b58d7fc2a1513979fefb9ee",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/control-model.js",
+        "sha256": "2f85489f20253654242577d82230baaec4bc32411b58d7fc2a1513979fefb9ee"
+      }
+    },
+    {
+      "source_path": "controller/controller.css",
+      "source_sha256": "4a124346bb7dfd37ae894550b58386a2be04cb3da5fc365c0917e47122bc553e",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/controller.css",
+        "sha256": "4a124346bb7dfd37ae894550b58386a2be04cb3da5fc365c0917e47122bc553e"
+      }
+    },
+    {
+      "source_path": "controller/demo.js",
+      "source_sha256": "cdefc872291d274e7654c9a24341535bfa5620c7e7a8fe80379d1c001e9ea4b1",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/demo.js",
+        "sha256": "cdefc872291d274e7654c9a24341535bfa5620c7e7a8fe80379d1c001e9ea4b1"
+      }
+    },
+    {
+      "source_path": "controller/index.html",
+      "source_sha256": "489817b638311b8d68af2405da7804ca0b24f4498be4b49c6c7a6f534c21b36d",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/index.html",
+        "sha256": "c98928bec626f75e64328901a081f44aabb91304279d9c03169ac2da9c19ef5c"
+      }
+    },
+    {
+      "source_path": "controller/results.html",
+      "source_sha256": "7f80072501172376d708cbc101d42195585f447b2eb121dc7692e7121a921b9b",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/results.html",
+        "sha256": "c6c1384c7f2b2e5ec00987d52c3f9050aeebc6bad85800f7a6aa61a2587dbd18"
+      }
+    },
+    {
+      "source_path": "controller/wiring.json",
+      "source_sha256": "425861c63d58d05479dd9b70a785be08768010cffed3be8ef6dc3d19b081a871",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/controller/wiring.json",
+        "sha256": "425861c63d58d05479dd9b70a785be08768010cffed3be8ef6dc3d19b081a871"
+      }
+    },
+    {
+      "source_path": "engineering/assets/cad-viewer.js",
+      "source_sha256": "467343d971b6b005ebed05977e882987c4160fdc3636da92fdf982fb47bdc842",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/cad-viewer.js",
+        "sha256": "467343d971b6b005ebed05977e882987c4160fdc3636da92fdf982fb47bdc842"
+      }
+    },
+    {
+      "source_path": "engineering/assets/engineering.css",
+      "source_sha256": "aafebf8cd5228efc3527a5ba07ee5376794992185708e2e4c5149acb709aaaf4",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/engineering.css",
+        "sha256": "aafebf8cd5228efc3527a5ba07ee5376794992185708e2e4c5149acb709aaaf4"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/configs/integrated-electronics/bom.csv",
+      "source_sha256": "97975c74a8e6de47d413038d823bcf75b2cca840a414e430f8c20efd6aba63d3",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/configs/integrated-electronics/bom.csv",
+        "sha256": "97975c74a8e6de47d413038d823bcf75b2cca840a414e430f8c20efd6aba63d3"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/configs/integrated-electronics/design.json",
+      "source_sha256": "1998cb07f612057f3694099ff85ea8fe568a2876873695cbeb5b44efc6e9539d",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/configs/integrated-electronics/design.json",
+        "sha256": "1998cb07f612057f3694099ff85ea8fe568a2876873695cbeb5b44efc6e9539d"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/configs/integrated-electronics/pin-net-map.csv",
+      "source_sha256": "ebd8b95b59a016ca2b9e3c9e5b73a9078e225a368975313fb6ca5b6a8f4c35a2",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/configs/integrated-electronics/pin-net-map.csv",
+        "sha256": "ebd8b95b59a016ca2b9e3c9e5b73a9078e225a368975313fb6ca5b6a8f4c35a2"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/configs/integrated-electronics/protocol.json",
+      "source_sha256": "e30ba9b2020adfde90e2f44821719c55bc4f870d2025045b12e718ccabced9cb",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/configs/integrated-electronics/protocol.json",
+        "sha256": "e30ba9b2020adfde90e2f44821719c55bc4f870d2025045b12e718ccabced9cb"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/configs/integrated-electronics/source-ledger.json",
+      "source_sha256": "360026efdacf067e2ffff1760a5d9d7aa0e48c2708e15a0e0e7e69a7aead6475",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/configs/integrated-electronics/source-ledger.json",
+        "sha256": "360026efdacf067e2ffff1760a5d9d7aa0e48c2708e15a0e0e7e69a7aead6475"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/configs/packaging/cad-complete-opening-protocol.json",
+      "source_sha256": "c60240d9f7e29ae5bb858fa7be3941c0cffe18d9bfdc5e521f07c18dc24f54b5",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/configs/packaging/cad-complete-opening-protocol.json",
+        "sha256": "c60240d9f7e29ae5bb858fa7be3941c0cffe18d9bfdc5e521f07c18dc24f54b5"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/configs/packaging/cad-protocol.json",
+      "source_sha256": "5ce36bc8a8e9e03a0aa32d70064e630bf48aff604fe769070ac2478f58acda3d",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/configs/packaging/cad-protocol.json",
+        "sha256": "5ce36bc8a8e9e03a0aa32d70064e630bf48aff604fe769070ac2478f58acda3d"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/configs/packaging/cad-service-revision-protocol.json",
+      "source_sha256": "adc1755aaacfa0cb809ed7af222e97bfc099141edc3434ea3225a021396a8904",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/configs/packaging/cad-service-revision-protocol.json",
+        "sha256": "adc1755aaacfa0cb809ed7af222e97bfc099141edc3434ea3225a021396a8904"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/configs/packaging/parts-envelopes.json",
+      "source_sha256": "303d082c3a3ea4a2e51694cd2acdd07bac6fd7e7defb7141eaaf5ede427bc670",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/configs/packaging/parts-envelopes.json",
+        "sha256": "303d082c3a3ea4a2e51694cd2acdd07bac6fd7e7defb7141eaaf5ede427bc670"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/configs/packaging/physics-protocol.json",
+      "source_sha256": "bfc363fc640ffec21a58b4a87b026d43895013148521ac4a39bb35c3eab01e71",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/configs/packaging/physics-protocol.json",
+        "sha256": "bfc363fc640ffec21a58b4a87b026d43895013148521ac4a39bb35c3eab01e71"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/configs/packaging/sources.json",
+      "source_sha256": "29b1485a0349df9946d0874094dea015f2bc84ae48553229a3e8192534ed1d8c",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/configs/packaging/sources.json",
+        "sha256": "29b1485a0349df9946d0874094dea015f2bc84ae48553229a3e8192534ed1d8c"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/execution-context-20261202.json",
+      "source_sha256": "8a86a5a79c287b1ecad9521887947d94beffd15b60f477ffd0110431423cb9dc",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/execution-context-20261202.json",
+        "sha256": "8a86a5a79c287b1ecad9521887947d94beffd15b60f477ffd0110431423cb9dc"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/integrated-electronics/integrated-electronics.png",
+      "source_sha256": "b62a109a7497b2de3272ef1679b0671f1f47a14375d4c1a556c910933fba3c36",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/integrated-electronics/integrated-electronics.png",
+        "sha256": "b62a109a7497b2de3272ef1679b0671f1f47a14375d4c1a556c910933fba3c36"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/integrated-electronics/integrated-electronics.svg",
+      "source_sha256": "0da2341db9f131c7137166787dfbc2b41427b9ea919b427548f510a158685c69",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/integrated-electronics/integrated-electronics.svg",
+        "sha256": "0da2341db9f131c7137166787dfbc2b41427b9ea919b427548f510a158685c69"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/integrated-electronics/logical-breadboard.svg",
+      "source_sha256": "35f70ae11e53c0708551b5939a480061a78f58ff2ebf278c7a08d6a5c0ad11bb",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/integrated-electronics/logical-breadboard.svg",
+        "sha256": "35f70ae11e53c0708551b5939a480061a78f58ff2ebf278c7a08d6a5c0ad11bb"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/integrated-electronics/logical-net-buses.csv",
+      "source_sha256": "ea4e5b5e25ded667d35ce5444fb7a677ad010f9a70f87db18ab2887b9f28502d",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/integrated-electronics/logical-net-buses.csv",
+        "sha256": "ea4e5b5e25ded667d35ce5444fb7a677ad010f9a70f87db18ab2887b9f28502d"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/integrated-electronics/overview.svg",
+      "source_sha256": "9f54ce6be0f798edda5f2c34fd1912ae492e9c1c8be9e461ce2ccac0e2866599",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/integrated-electronics/overview.svg",
+        "sha256": "9f54ce6be0f798edda5f2c34fd1912ae492e9c1c8be9e461ce2ccac0e2866599"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/integrated-electronics/run-manifest.json",
+      "source_sha256": "d84982899f1db4d3a3350dfe20035593baa4e5746f164d3d4fffdf60fe6a7093",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/integrated-electronics/run-manifest.json",
+        "sha256": "d84982899f1db4d3a3350dfe20035593baa4e5746f164d3d4fffdf60fe6a7093"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/integrated-electronics/summary.json",
+      "source_sha256": "b2ea3b1a28c11d35919f0f611d923e6d08da8b61565afb20699c81f13ad450e0",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/integrated-electronics/summary.json",
+        "sha256": "b2ea3b1a28c11d35919f0f611d923e6d08da8b61565afb20699c81f13ad450e0"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/integrated-electronics/versions.txt",
+      "source_sha256": "99c851a23aa8f37a176271566c8adceb23136dceec3c4451360e77e306888940",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/integrated-electronics/versions.txt",
+        "sha256": "99c851a23aa8f37a176271566c8adceb23136dceec3c4451360e77e306888940"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/loaded-crawler/cases.json",
+      "source_sha256": "36bb1c3bc5f9fed8890057f7cb9070ff0410a9b221588aa7dacb659670b0fadf",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/loaded-crawler/cases.json",
+        "sha256": "36bb1c3bc5f9fed8890057f7cb9070ff0410a9b221588aa7dacb659670b0fadf"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/loaded-crawler/loaded-crawler.png",
+      "source_sha256": "429b1d0772a461517dc998ef4a93e7adc59835055cd1d229509721acbb5726c6",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/loaded-crawler/loaded-crawler.png",
+        "sha256": "429b1d0772a461517dc998ef4a93e7adc59835055cd1d229509721acbb5726c6"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/loaded-crawler/manifest.json",
+      "source_sha256": "c7589ec2dac823080382d440cfa0eadd13559e6caa62fa086d543c945b62e25f",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/loaded-crawler/manifest.json",
+        "sha256": "c7589ec2dac823080382d440cfa0eadd13559e6caa62fa086d543c945b62e25f"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/loaded-crawler/payload-input.json",
+      "source_sha256": "c5862a4b5c37a14a8b52ef4b39f293934407acf5f16aa314eff7732d5f3ad5a9",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/loaded-crawler/payload-input.json",
+        "sha256": "c5862a4b5c37a14a8b52ef4b39f293934407acf5f16aa314eff7732d5f3ad5a9"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/loaded-crawler/poster.png",
+      "source_sha256": "b27bc2a90fe6592b67c512f03e9dc9688e6059975fbd27a7a18d2c70a9911216",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/loaded-crawler/poster.png",
+        "sha256": "b27bc2a90fe6592b67c512f03e9dc9688e6059975fbd27a7a18d2c70a9911216"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/loaded-crawler/preview.html.txt",
+      "source_sha256": "e2026c1db7b19db70501cc644bf3663d7e0cc8946f09b0ed8863a57c2054284d",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/loaded-crawler/preview.html.txt",
+        "sha256": "e2026c1db7b19db70501cc644bf3663d7e0cc8946f09b0ed8863a57c2054284d"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/loaded-crawler/protocol.json",
+      "source_sha256": "bfc363fc640ffec21a58b4a87b026d43895013148521ac4a39bb35c3eab01e71",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/loaded-crawler/protocol.json",
+        "sha256": "bfc363fc640ffec21a58b4a87b026d43895013148521ac4a39bb35c3eab01e71"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/loaded-crawler/summary.json",
+      "source_sha256": "a99ca83fb8a4490c0373f5be806280e9601417393ec77fc33190cfe22ad7b2f5",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/loaded-crawler/summary.json",
+        "sha256": "a99ca83fb8a4490c0373f5be806280e9601417393ec77fc33190cfe22ad7b2f5"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/assembly-meshes.json",
+      "source_sha256": "d7540aad46cb6aaff080d3af5e1de06a9c3ec5ab3386a90c840cb4cbe7527bcf",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/assembly-meshes.json",
+        "sha256": "d7540aad46cb6aaff080d3af5e1de06a9c3ec5ab3386a90c840cb4cbe7527bcf"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/assembly.glb",
+      "source_sha256": "7582e1b6582e5746ba16127bd75d98122fd9266f7d8d3f0db58009c40e03684a",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/assembly.glb",
+        "sha256": "7582e1b6582e5746ba16127bd75d98122fd9266f7d8d3f0db58009c40e03684a"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/assembly.step",
+      "source_sha256": "76e620125df16b22c3a31cb0b585d1fecc1fb8409a42a16abd4292a3607be728",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/assembly.step",
+        "sha256": "76e620125df16b22c3a31cb0b585d1fecc1fb8409a42a16abd4292a3607be728"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/base.step",
+      "source_sha256": "bab75458a8d23916909809bfa049beedc9b0704eba7284eceb5a346d68d36094",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/base.step",
+        "sha256": "bab75458a8d23916909809bfa049beedc9b0704eba7284eceb5a346d68d36094"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/base.stl",
+      "source_sha256": "18930427c18a9c5e6aa6b70e6d8423bfa601c829475dee42f14d81ab4eea23bb",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/base.stl",
+        "sha256": "18930427c18a9c5e6aa6b70e6d8423bfa601c829475dee42f14d81ab4eea23bb"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/dimensions-top.svg",
+      "source_sha256": "e9f0cd26a06879ea4cfefaa52ea93d34ec78eb39468f8a2219e4172f2e10b971",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/dimensions-top.svg",
+        "sha256": "e9f0cd26a06879ea4cfefaa52ea93d34ec78eb39468f8a2219e4172f2e10b971"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/export-coordinates.json",
+      "source_sha256": "90aeaad6df45791035034c611c7a267f9332a040c3d0813048c38bc5182c8868",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/export-coordinates.json",
+        "sha256": "90aeaad6df45791035034c611c7a267f9332a040c3d0813048c38bc5182c8868"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/lid.step",
+      "source_sha256": "ced8cc9bf09cc26b7171bc956ee60d0186d5fd0eb80af1ebdf0d25e9dc425534",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/lid.step",
+        "sha256": "ced8cc9bf09cc26b7171bc956ee60d0186d5fd0eb80af1ebdf0d25e9dc425534"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/lid.stl",
+      "source_sha256": "5e59bdd8c24088a3f233d825a04b079ebff50c04aedea35bc4cf430e3ee30e64",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/lid.stl",
+        "sha256": "5e59bdd8c24088a3f233d825a04b079ebff50c04aedea35bc4cf430e3ee30e64"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/report.json",
+      "source_sha256": "fa1e0974a988be7b251a16e5e0daae947cd2fc2032c4152845de193582fa040a",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/report.json",
+        "sha256": "fa1e0974a988be7b251a16e5e0daae947cd2fc2032c4152845de193582fa040a"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/tray.step",
+      "source_sha256": "aa8759e494ab301b7b198b84e0ee44bf9934dac4e6b0ccb6e947eeed91218c4e",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/tray.step",
+        "sha256": "aa8759e494ab301b7b198b84e0ee44bf9934dac4e6b0ccb6e947eeed91218c4e"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/tray.stl",
+      "source_sha256": "eb159591af43649f7626ba71f039e2a24e1ad0511cb54fd99c3f927ae39bff0f",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/custom-two-level-service-v3/tray.stl",
+        "sha256": "eb159591af43649f7626ba71f039e2a24e1ad0511cb54fd99c3f927ae39bff0f"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/payload-for-physics.json",
+      "source_sha256": "3c3798c1b36cc1edae402d4c30f301b60b102cb0e52e89637e2ffb8550150c78",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/payload-for-physics.json",
+        "sha256": "3c3798c1b36cc1edae402d4c30f301b60b102cb0e52e89637e2ffb8550150c78"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/run-manifest.json",
+      "source_sha256": "83b91a0ca4e8bdbc48d3ffa2bb23228d3cde8d112d60945f1a70dbb1c255fa42",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/run-manifest.json",
+        "sha256": "83b91a0ca4e8bdbc48d3ffa2bb23228d3cde8d112d60945f1a70dbb1c255fa42"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-complete-openings/summary.json",
+      "source_sha256": "07af3a1a859887fa839dc3990af97d78c7475c956c2bf395d91bf84962bdbc27",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-complete-openings/summary.json",
+        "sha256": "07af3a1a859887fa839dc3990af97d78c7475c956c2bf395d91bf84962bdbc27"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/assembly-meshes.json",
+      "source_sha256": "cb6000bea3a50a89b06f426b9bcc79e152c59ef7591923f0a9bf4145323c47b1",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/assembly-meshes.json",
+        "sha256": "cb6000bea3a50a89b06f426b9bcc79e152c59ef7591923f0a9bf4145323c47b1"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/assembly.glb",
+      "source_sha256": "61933abc3f70f0a1fcb59186b9ac20e5a8e04f65a4abbc170ac4f778aa0101cc",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/assembly.glb",
+        "sha256": "61933abc3f70f0a1fcb59186b9ac20e5a8e04f65a4abbc170ac4f778aa0101cc"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/assembly.step",
+      "source_sha256": "2cea326f8a86f805e3d39c1aee1b991fa3eb69ee2de5a332d97822157dd8b44d",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/assembly.step",
+        "sha256": "2cea326f8a86f805e3d39c1aee1b991fa3eb69ee2de5a332d97822157dd8b44d"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/base.step",
+      "source_sha256": "415cfa0ee631dbed7d3c4fb7bb4f157c959fdbc88ef5c8f21f80ebf9a869a1f4",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/base.step",
+        "sha256": "415cfa0ee631dbed7d3c4fb7bb4f157c959fdbc88ef5c8f21f80ebf9a869a1f4"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/base.stl",
+      "source_sha256": "28b7d80430f387a8c56c4c3b7ace4043fc3b5357e5773a96039a0132a1bb6b4c",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/base.stl",
+        "sha256": "28b7d80430f387a8c56c4c3b7ace4043fc3b5357e5773a96039a0132a1bb6b4c"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/dimensions-top.svg",
+      "source_sha256": "dab8f28e84952255d6564692b2fba3b8115d7d0a4791d2be9487c54158b73275",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/dimensions-top.svg",
+        "sha256": "dab8f28e84952255d6564692b2fba3b8115d7d0a4791d2be9487c54158b73275"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/export-coordinates.json",
+      "source_sha256": "90aeaad6df45791035034c611c7a267f9332a040c3d0813048c38bc5182c8868",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/export-coordinates.json",
+        "sha256": "90aeaad6df45791035034c611c7a267f9332a040c3d0813048c38bc5182c8868"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/lid.step",
+      "source_sha256": "7a40e55e2c18113f2abbab1218f7b5cac7986754fb07480ae00dc73f2800b718",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/lid.step",
+        "sha256": "7a40e55e2c18113f2abbab1218f7b5cac7986754fb07480ae00dc73f2800b718"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/lid.stl",
+      "source_sha256": "5e59bdd8c24088a3f233d825a04b079ebff50c04aedea35bc4cf430e3ee30e64",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/lid.stl",
+        "sha256": "5e59bdd8c24088a3f233d825a04b079ebff50c04aedea35bc4cf430e3ee30e64"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/report.json",
+      "source_sha256": "2e52cf809af82d04e1c4783b0e36acf35910f3ba1ed8b608a14c04045e41b7c3",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/report.json",
+        "sha256": "2e52cf809af82d04e1c4783b0e36acf35910f3ba1ed8b608a14c04045e41b7c3"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/tray.step",
+      "source_sha256": "80b614094fafbeefd9cfb3c70b2e889c3e8becfb6d912ae83606839c0d2a5754",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/tray.step",
+        "sha256": "80b614094fafbeefd9cfb3c70b2e889c3e8becfb6d912ae83606839c0d2a5754"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/tray.stl",
+      "source_sha256": "eb159591af43649f7626ba71f039e2a24e1ad0511cb54fd99c3f927ae39bff0f",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/custom-two-level-service-v2/tray.stl",
+        "sha256": "eb159591af43649f7626ba71f039e2a24e1ad0511cb54fd99c3f927ae39bff0f"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/payload-for-physics.json",
+      "source_sha256": "3ecc45c770952e555307b83e660b51c0b565a2222791f983026f0a444c54dcb6",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/payload-for-physics.json",
+        "sha256": "3ecc45c770952e555307b83e660b51c0b565a2222791f983026f0a444c54dcb6"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/run-manifest.json",
+      "source_sha256": "cc957c73cd88e725f08b5af5231c27cc171dd93de34ab1ddfbb7eede9f4284da",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/run-manifest.json",
+        "sha256": "cc957c73cd88e725f08b5af5231c27cc171dd93de34ab1ddfbb7eede9f4284da"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging-service-v2/summary.json",
+      "source_sha256": "1cb0084c9175cc417536922f2efff478c7b7811b3da1b6abe273efacb2457280",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging-service-v2/summary.json",
+        "sha256": "1cb0084c9175cc417536922f2efff478c7b7811b3da1b6abe273efacb2457280"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/compact-legacy-failure/assembly-meshes.json",
+      "source_sha256": "03cb9df97b69e0601ecfb610f45d6c12af3476b9f0acee2b739f0d9d3e259c36",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/compact-legacy-failure/assembly-meshes.json",
+        "sha256": "03cb9df97b69e0601ecfb610f45d6c12af3476b9f0acee2b739f0d9d3e259c36"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/compact-legacy-failure/assembly.glb",
+      "source_sha256": "99c881bea500e14882923e35089f2cb929d64a02c78d1976c07f6f6b262bb473",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/compact-legacy-failure/assembly.glb",
+        "sha256": "99c881bea500e14882923e35089f2cb929d64a02c78d1976c07f6f6b262bb473"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/compact-legacy-failure/assembly.step",
+      "source_sha256": "16ddfc9425602839812a0aee8321a698f43db64ff0ad8f1a00c38b0cfa1f7ff3",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/compact-legacy-failure/assembly.step",
+        "sha256": "16ddfc9425602839812a0aee8321a698f43db64ff0ad8f1a00c38b0cfa1f7ff3"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/compact-legacy-failure/base.step",
+      "source_sha256": "bbeb23b2493ffb2088e8086301faa87cc2322f282a706dbcce575dbcfc159b0c",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/compact-legacy-failure/base.step",
+        "sha256": "bbeb23b2493ffb2088e8086301faa87cc2322f282a706dbcce575dbcfc159b0c"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/compact-legacy-failure/base.stl",
+      "source_sha256": "de6cb3be260c5b5abe9eafa554118a6949a47645910370a555dbfa8d6d01bd8d",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/compact-legacy-failure/base.stl",
+        "sha256": "de6cb3be260c5b5abe9eafa554118a6949a47645910370a555dbfa8d6d01bd8d"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/compact-legacy-failure/dimensions-top.svg",
+      "source_sha256": "7e72354fb219594286ab3be8aa5cd5315cf9a845beb8005b274ba69198f876ac",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/compact-legacy-failure/dimensions-top.svg",
+        "sha256": "7e72354fb219594286ab3be8aa5cd5315cf9a845beb8005b274ba69198f876ac"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/compact-legacy-failure/export-coordinates.json",
+      "source_sha256": "1badc028778e920ee6e73ff0e60c8156e82bd957de267332c0d8f20fb8eccc0d",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/compact-legacy-failure/export-coordinates.json",
+        "sha256": "1badc028778e920ee6e73ff0e60c8156e82bd957de267332c0d8f20fb8eccc0d"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/compact-legacy-failure/lid.step",
+      "source_sha256": "76ec9fbcf12ae01e36448e1446d5d06c57076c25f09bd11dedd8a1bd8d2bb756",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/compact-legacy-failure/lid.step",
+        "sha256": "76ec9fbcf12ae01e36448e1446d5d06c57076c25f09bd11dedd8a1bd8d2bb756"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/compact-legacy-failure/lid.stl",
+      "source_sha256": "08e76d2687839714fb2547dd224da2697582f36e48877d7ee84c1a2a82d6520c",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/compact-legacy-failure/lid.stl",
+        "sha256": "08e76d2687839714fb2547dd224da2697582f36e48877d7ee84c1a2a82d6520c"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/compact-legacy-failure/report.json",
+      "source_sha256": "1b70f5111390f12bdf2a6f6493fb3aee2d95f43a7c77e2a8add13a5e30015297",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/compact-legacy-failure/report.json",
+        "sha256": "1b70f5111390f12bdf2a6f6493fb3aee2d95f43a7c77e2a8add13a5e30015297"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/assembly-meshes.json",
+      "source_sha256": "161e1a8f795a90067e532ba4d17cde4e72534020959b7fc4fa47ee60f9f29881",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/assembly-meshes.json",
+        "sha256": "161e1a8f795a90067e532ba4d17cde4e72534020959b7fc4fa47ee60f9f29881"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/assembly.glb",
+      "source_sha256": "992aabb80f1879eb72432edaa67876d43974a4f3305733d0703498d0c3877ad5",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/assembly.glb",
+        "sha256": "992aabb80f1879eb72432edaa67876d43974a4f3305733d0703498d0c3877ad5"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/assembly.step",
+      "source_sha256": "359eee22b952577fe2a97e51efa50082aabe8730c11cfe2670cbe5375fe385b7",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/assembly.step",
+        "sha256": "359eee22b952577fe2a97e51efa50082aabe8730c11cfe2670cbe5375fe385b7"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/base.step",
+      "source_sha256": "9eb029d9c8f17476447262145692287e904eac049a1c2449b635fb4ee2df2919",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/base.step",
+        "sha256": "9eb029d9c8f17476447262145692287e904eac049a1c2449b635fb4ee2df2919"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/base.stl",
+      "source_sha256": "fecf21071dc2eee7b835c93ecbc53372f1f9510f1c15843dcf6e87701f260f70",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/base.stl",
+        "sha256": "fecf21071dc2eee7b835c93ecbc53372f1f9510f1c15843dcf6e87701f260f70"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/dimensions-top.svg",
+      "source_sha256": "7c458c00bbf6aa0b92899c8c8f1985408dea39205807abaa78a209fdeec266e4",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/dimensions-top.svg",
+        "sha256": "7c458c00bbf6aa0b92899c8c8f1985408dea39205807abaa78a209fdeec266e4"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/export-coordinates.json",
+      "source_sha256": "90aeaad6df45791035034c611c7a267f9332a040c3d0813048c38bc5182c8868",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/export-coordinates.json",
+        "sha256": "90aeaad6df45791035034c611c7a267f9332a040c3d0813048c38bc5182c8868"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/lid.step",
+      "source_sha256": "b2347047e4601047778145e9e7e102af48322bcf75c4fc1e142661a3137bbd8e",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/lid.step",
+        "sha256": "b2347047e4601047778145e9e7e102af48322bcf75c4fc1e142661a3137bbd8e"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/lid.stl",
+      "source_sha256": "5e59bdd8c24088a3f233d825a04b079ebff50c04aedea35bc4cf430e3ee30e64",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/lid.stl",
+        "sha256": "5e59bdd8c24088a3f233d825a04b079ebff50c04aedea35bc4cf430e3ee30e64"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/report.json",
+      "source_sha256": "5866c8acab7ba622d2464e76e87e29620bfb0ca38ad2311b9aa80ff00d8b2e8a",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/report.json",
+        "sha256": "5866c8acab7ba622d2464e76e87e29620bfb0ca38ad2311b9aa80ff00d8b2e8a"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/tray.step",
+      "source_sha256": "f5c742c48276345ff69ce53157bcfea7cf3a23d939bb7b54fb7bb92261284c8c",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/tray.step",
+        "sha256": "f5c742c48276345ff69ce53157bcfea7cf3a23d939bb7b54fb7bb92261284c8c"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/custom-two-level-125/tray.stl",
+      "source_sha256": "eb159591af43649f7626ba71f039e2a24e1ad0511cb54fd99c3f927ae39bff0f",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/custom-two-level-125/tray.stl",
+        "sha256": "eb159591af43649f7626ba71f039e2a24e1ad0511cb54fd99c3f927ae39bff0f"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/large-legacy-envelope-only/assembly-meshes.json",
+      "source_sha256": "1d9b2a9ef24c57dc156b8a64c44b2e303a6ff3364d8fc0c37452509b7c41f3df",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/large-legacy-envelope-only/assembly-meshes.json",
+        "sha256": "1d9b2a9ef24c57dc156b8a64c44b2e303a6ff3364d8fc0c37452509b7c41f3df"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/large-legacy-envelope-only/assembly.glb",
+      "source_sha256": "9d6a1d4a566b989353a8f4a1c5e842b824f2c5c0031d51d77c4f690b821632cf",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/large-legacy-envelope-only/assembly.glb",
+        "sha256": "9d6a1d4a566b989353a8f4a1c5e842b824f2c5c0031d51d77c4f690b821632cf"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/large-legacy-envelope-only/assembly.step",
+      "source_sha256": "4d7ba9077f3bf477d2b694512ded0b8f952948f9f7af6b689ee0abecaa128ad9",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/large-legacy-envelope-only/assembly.step",
+        "sha256": "4d7ba9077f3bf477d2b694512ded0b8f952948f9f7af6b689ee0abecaa128ad9"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/large-legacy-envelope-only/base.step",
+      "source_sha256": "d10062d37f76fd16ba50cbbbee7bcf4d1f60e87434d8ff7aa2137576d08565d0",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/large-legacy-envelope-only/base.step",
+        "sha256": "d10062d37f76fd16ba50cbbbee7bcf4d1f60e87434d8ff7aa2137576d08565d0"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/large-legacy-envelope-only/base.stl",
+      "source_sha256": "724769108235f2125e1d70f400aed6ce9115286c4d1e2944c15390317cfac0ae",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/large-legacy-envelope-only/base.stl",
+        "sha256": "724769108235f2125e1d70f400aed6ce9115286c4d1e2944c15390317cfac0ae"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/large-legacy-envelope-only/dimensions-top.svg",
+      "source_sha256": "d79bb465b6066055a789b1f24a6cf32f50e1a2b82df2c0337f9aad45b31eef9b",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/large-legacy-envelope-only/dimensions-top.svg",
+        "sha256": "d79bb465b6066055a789b1f24a6cf32f50e1a2b82df2c0337f9aad45b31eef9b"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/large-legacy-envelope-only/export-coordinates.json",
+      "source_sha256": "1badc028778e920ee6e73ff0e60c8156e82bd957de267332c0d8f20fb8eccc0d",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/large-legacy-envelope-only/export-coordinates.json",
+        "sha256": "1badc028778e920ee6e73ff0e60c8156e82bd957de267332c0d8f20fb8eccc0d"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/large-legacy-envelope-only/lid.step",
+      "source_sha256": "e0ef2595a51d44a432ecf433ad160ca2f88e0ac48c641ce96b320532361211ae",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/large-legacy-envelope-only/lid.step",
+        "sha256": "e0ef2595a51d44a432ecf433ad160ca2f88e0ac48c641ce96b320532361211ae"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/large-legacy-envelope-only/lid.stl",
+      "source_sha256": "62448cf98f4211767d3ad25de98f27a931bfd618ce881dc2043c87db490a7aef",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/large-legacy-envelope-only/lid.stl",
+        "sha256": "62448cf98f4211767d3ad25de98f27a931bfd618ce881dc2043c87db490a7aef"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/large-legacy-envelope-only/report.json",
+      "source_sha256": "d63627325a89054a95f76fceacb6db563266e5bfea6982590ebc13d2f2eec99b",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/large-legacy-envelope-only/report.json",
+        "sha256": "d63627325a89054a95f76fceacb6db563266e5bfea6982590ebc13d2f2eec99b"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/payload-for-physics.json",
+      "source_sha256": "c5862a4b5c37a14a8b52ef4b39f293934407acf5f16aa314eff7732d5f3ad5a9",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/payload-for-physics.json",
+        "sha256": "c5862a4b5c37a14a8b52ef4b39f293934407acf5f16aa314eff7732d5f3ad5a9"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/run-manifest.json",
+      "source_sha256": "b2db58c34068fcc8d0c0cebd0c9fa5762ec2c547a22919397c467d9be6bb5d23",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/run-manifest.json",
+        "sha256": "b2db58c34068fcc8d0c0cebd0c9fa5762ec2c547a22919397c467d9be6bb5d23"
+      }
+    },
+    {
+      "source_path": "engineering/assets/lab/results/packaging/summary.json",
+      "source_sha256": "295bab6e06810bb1e3b712c5efdcb630274d483304cd6371c4d9f340de6bacf4",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/lab/results/packaging/summary.json",
+        "sha256": "295bab6e06810bb1e3b712c5efdcb630274d483304cd6371c4d9f340de6bacf4"
+      }
+    },
+    {
+      "source_path": "engineering/assets/publication-manifest.json",
+      "source_sha256": "e67bbb26ba312a64a5dc95df0a941096d35958642762d945f78da0d71cd5489d",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/publication-manifest.json",
+        "sha256": "e67bbb26ba312a64a5dc95df0a941096d35958642762d945f78da0d71cd5489d"
+      }
+    },
+    {
+      "source_path": "engineering/assets/tables.js",
+      "source_sha256": "dbf8374cff716c4da9d2292dcefbdbd3f2c166cab547d3665004e5ae68783f31",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/tables.js",
+        "sha256": "dbf8374cff716c4da9d2292dcefbdbd3f2c166cab547d3665004e5ae68783f31"
+      }
+    },
+    {
+      "source_path": "engineering/assets/vendor/OrbitControls.js",
+      "source_sha256": "e7fca2fe9e7670a828af9b28084669a5909445b7f36f1f26cee9bf8f2961c32c",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/vendor/OrbitControls.js",
+        "sha256": "e7fca2fe9e7670a828af9b28084669a5909445b7f36f1f26cee9bf8f2961c32c"
+      }
+    },
+    {
+      "source_path": "engineering/assets/vendor/THREE-LICENSE.txt",
+      "source_sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/vendor/THREE-LICENSE.txt",
+        "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+      }
+    },
+    {
+      "source_path": "engineering/assets/vendor/three.core.js",
+      "source_sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/vendor/three.core.js",
+        "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+      }
+    },
+    {
+      "source_path": "engineering/assets/vendor/three.module.js",
+      "source_sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/vendor/three.module.js",
+        "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+      }
+    },
+    {
+      "source_path": "engineering/assets/vendor/vendor-provenance.json",
+      "source_sha256": "b4c4f6f41a1cf14af90d7b7730fbf3893f99914aec595fc41ed4239c86c8e3d0",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/assets/vendor/vendor-provenance.json",
+        "sha256": "b4c4f6f41a1cf14af90d7b7730fbf3893f99914aec595fc41ed4239c86c8e3d0"
+      }
+    },
+    {
+      "source_path": "engineering/electronics.html",
+      "source_sha256": "833fbea930f243c5525e485652a2ebf837b3f55e04d2cbcb86d15bacb6a3fa41",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/electronics.html",
+        "sha256": "3bed28c8f4d3fd9d2399752867e29675039471bf500cc64cd0b68a877c3ad584"
+      }
+    },
+    {
+      "source_path": "engineering/loaded.html",
+      "source_sha256": "2293a292b22cb2f270a49ee132b8081b5c536ac6fdbfe5eab31548b9707c9b2f",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/loaded.html",
+        "sha256": "d3cfab33bd01c608386d626f8d10e8794ab8dd22caf4f1a128e8d8e0d88906c5"
+      }
+    },
+    {
+      "source_path": "engineering/packaging.html",
+      "source_sha256": "21b4f08b723b8114ef1d0a55a223f0e2166cbf3db6075a8051f65f901d16e816",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/engineering/packaging.html",
+        "sha256": "46edc3a0f2c75bf9b9422bd3c5a1a278c2e4bded86d1163602da09b186b4dead"
+      }
+    },
+    {
+      "source_path": "index.html",
+      "source_sha256": "9b3de1bfd5f995a01635cbc80eb4a22c8e6589f713b88172ea2e90b6d5c8af60",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/index.html",
+        "sha256": "a1b6606f2dba29f4ed16867a036e45cef8b46d5f6385862c33b4cc770725bf7c"
+      }
+    },
+    {
+      "source_path": "results/integrated-electronics/overview.svg",
+      "source_sha256": "9f54ce6be0f798edda5f2c34fd1912ae492e9c1c8be9e461ce2ccac0e2866599",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/results/integrated-electronics/overview.svg",
+        "sha256": "9f54ce6be0f798edda5f2c34fd1912ae492e9c1c8be9e461ce2ccac0e2866599"
+      }
+    },
+    {
+      "source_path": "results/loaded-crawler/poster.png",
+      "source_sha256": "b27bc2a90fe6592b67c512f03e9dc9688e6059975fbd27a7a18d2c70a9911216",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/results/loaded-crawler/poster.png",
+        "sha256": "b27bc2a90fe6592b67c512f03e9dc9688e6059975fbd27a7a18d2c70a9911216"
+      }
+    },
+    {
+      "source_path": "results/visual-captures-integrated-20261202/cad-service-v3.jpg",
+      "source_sha256": "26ec7434b85536b05a68f8468e03306a831a0e0b9381d1f60a57eced553ba980",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/results/visual-captures-integrated-20261202/cad-service-v3.jpg",
+        "sha256": "26ec7434b85536b05a68f8468e03306a831a0e0b9381d1f60a57eced553ba980"
+      }
+    },
+    {
+      "source_path": "review/screenshots/case-link-loss.jpg",
+      "source_sha256": "c81d4f877d009b56f1b6b71e0f8b8e8b2451310c833e832430396fb31679a9e5",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/review/screenshots/case-link-loss.jpg",
+        "sha256": "c81d4f877d009b56f1b6b71e0f8b8e8b2451310c833e832430396fb31679a9e5"
+      }
+    },
+    {
+      "source_path": "showcase/demos/cad.html",
+      "source_sha256": "aba00ccd6b0b0759a10deb1c89c14ee6d9e1979615de070bc35df57c34b8e3bb",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/showcase/demos/cad.html",
+        "sha256": "d2d9ff951f374ad541266868854a097d145afebe2c4ae6bed017b80c7e8f7382"
+      }
+    },
+    {
+      "source_path": "showcase/demos/cad.js",
+      "source_sha256": "2e71b2c4a96c3d42b36672fe33772a3f32823ccb2b7a95c3020cef5b6082aef1",
+      "archive": {
+        "path": "showcase/archive/interactive-engineering-2026-12/showcase/demos/cad.js",
+        "sha256": "2e71b2c4a96c3d42b36672fe33772a3f32823ccb2b7a95c3020cef5b6082aef1"
+      }
+    }
+  ]
+}

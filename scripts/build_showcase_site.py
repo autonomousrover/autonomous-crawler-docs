@@ -122,3 +122,25 @@ def cad_demo(root):
     js=(root/'engineering/assets/cad-viewer.js').read_text().replace("'./vendor/OrbitControls.js'","'../../engineering/assets/vendor/OrbitControls.js'").replace("'assets/lab/'","'../../engineering/assets/lab/'")
     page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Explore the native enclosure CAD</title><link rel="stylesheet" href="../../assets/site.css"><style>body{margin:0;background:#eef2eb}.compact-demo>nav{display:none}.cad-demo-main{padding:1rem}.cad-controls{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;font-size:.85rem}#cad-viewer{height:350px;width:100%;touch-action:none}#cad-view-status{font-size:.8rem;line-height:1.4}.cad-demo-main h1{font:600 1.3rem system-ui;letter-spacing:normal;max-width:none}.cad-demo-main input{accent-color:#245f36}</style></head><body class="compact-demo"><main id="main" class="cad-demo-main"><h1>Explore the native enclosure</h1><div class="cad-controls"><label>Design '''+select+'''</label><label><input id="show-lid" type="checkbox">Lid</label><label><input id="show-tray" type="checkbox">Tray</label><label><input id="show-proxies" type="checkbox" checked>Components</label><label><input id="show-keepouts" type="checkbox" checked>Service zones</label><button id="reset-view" type="button">Reset view</button></div><div id="cad-viewer" aria-label="Interactive native CAD; drag to rotate"></div><p id="cad-view-status" role="status">Loading the recorded native CAD mesh.</p><p><a href="../../engineering/packaging.html" target="_top">Full CAD experiment and limitations</a></p></main><script type="importmap">{"imports":{"three":"../../engineering/assets/vendor/three.module.js"}}</script><script type="module" src="cad.js"></script></body></html>'''
     return {'showcase/demos/cad.html':page,'showcase/demos/cad.js':js}
+
+
+def graph_exports(root):
+    editions=presentation(root)['editions']
+    edges=[{'from':a['id'],'to':b['id'],'relation':'replaced_by'} for a,b in zip(editions,editions[1:])]
+    data={'current':editions[-1]['id'] if editions else None,'nodes':[{'id':v['id'],'published_at':v['published_at'],'source':v['source']} for v in editions],'edges':edges}
+    mermaid='graph LR\n'+''.join(f'  {v["id"]}["{v["id"]}"]\n' for v in editions)+''.join(f'  {v["from"]} -->|replaced by| {v["to"]}\n' for v in edges)
+    return {'showcase/graph.json':json.dumps(data,indent=2)+'\n','showcase/graph.mmd':mermaid}
+
+
+def review_page(text,root):
+    manifest=root/'review/showcase-2026-12-02/capture-manifest.json'
+    if not manifest.is_file():return text
+    start='<!-- showcase-captures:start -->';end='<!-- showcase-captures:end -->'
+    text=re.sub(re.escape(start)+'.*?'+re.escape(end), '',text,flags=re.S)
+    data=json.loads(manifest.read_text())
+    block=start+'<section id="homepage-showcase"><h2>Homepage demonstrations and presentation history</h2><p>Actual hosted-page captures. These document the website and its working viewer, rather than a new experiment or hardware test.</p><div class="review-shots">'
+    for capture in data['captures']:
+        path='showcase-2026-12-02/'+capture['file']
+        block+=f'<figure><a href="{path}"><img src="{path}" alt="{e(capture["context"],quote=True)}" loading="lazy"></a><figcaption>{e(capture["context"])} Captured {e(capture["captured_at"])}. Displayed source: <code>{capture["source"]["commit"][:12]}</code>.</figcaption></figure>'
+    block+='</div><p><a href="showcase-2026-12-02/capture-manifest.json">Capture provenance</a> · <a href="../history/stages/homepage-showcase-publication-v1.html">Publication notebook</a></p></section>'+end
+    return text.replace('</main>',block+'</main>',1)

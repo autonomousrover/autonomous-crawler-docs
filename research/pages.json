@@ -65,7 +65,8 @@
     "review/index.html": [
       "controller-results-visuals-v1",
       "system-milestone-publication-v1",
-      "integrated-engineering-publication-v1"
+      "integrated-engineering-publication-v1",
+      "homepage-showcase-publication-v1"
     ],
     "systems/system-communications.html": [
       "system-milestone-publication-v1"
@@ -139,6 +140,27 @@
       "homepage-showcase-publication-v1"
     ],
     "showcase/archive/systems-overview/index.html": [
+      "homepage-showcase-publication-v1"
+    ],
+    "showcase/archive/interactive-engineering-2026-12/controller/results.html": [
+      "homepage-showcase-publication-v1"
+    ],
+    "showcase/archive/interactive-engineering-2026-12/engineering/electronics.html": [
+      "homepage-showcase-publication-v1"
+    ],
+    "showcase/archive/interactive-engineering-2026-12/index.html": [
+      "homepage-showcase-publication-v1"
+    ],
+    "showcase/archive/interactive-engineering-2026-12/engineering/packaging.html": [
+      "homepage-showcase-publication-v1"
+    ],
+    "showcase/archive/interactive-engineering-2026-12/showcase/demos/cad.html": [
+      "homepage-showcase-publication-v1"
+    ],
+    "showcase/archive/interactive-engineering-2026-12/controller/index.html": [
+      "homepage-showcase-publication-v1"
+    ],
+    "showcase/archive/interactive-engineering-2026-12/engineering/loaded.html": [
       "homepage-showcase-publication-v1"
     ]
   }
