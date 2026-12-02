@@ -120,6 +120,9 @@ def history(text,root):
 
 def cad_demo(root):
     selection=json.loads((root/'research/showcase-selection.json').read_text())
+    if selection['cards'][0]['node_id']=='solar-routed-clearance-028':
+        page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Explore the routed solar assembly</title><style>body{margin:0;background:#eef2eb}iframe{width:100%;height:470px;border:0}p{font:13px system-ui;margin:.6rem}a{color:#245d4b}</style></head><body><main><iframe src="../../engineering/assets/lab/web/solar/revision-cad.html?revision=028&amp;compact=1" title="Executed routed solar CAD; six camera and panel variants"></iframe><p><a href="../../engineering/solar-cad.html" target="_top">Full experiment, component masses and limitations</a></p></main></body></html>'''
+        return {'showcase/demos/cad.html':page,'showcase/demos/cad.js':'// Exact native routed CAD is served from pinned lab assets.\n'}
     if selection['cards'][0]['node_id']=='solar-assembly-017':
         page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Explore the complete solar assembly</title><style>body{margin:0;background:#eef2eb}main{padding:.5rem}iframe{width:100%;height:680px;border:0}h1{font:600 1.2rem system-ui}p{font:14px system-ui}</style></head><body><main><h1>Explore the complete solar assembly</h1><iframe src="../../engineering/assets/lab/web/solar/cad.html" title="Native solar CAD with retained fit failures"></iframe><p><a href="../../engineering/solar-cad.html" target="_top">Full experiment, mass table and limitations</a></p></main></body></html>'''
         return {'showcase/demos/cad.html':page,'showcase/demos/cad.js':'// Native solar viewer is preserved with the pinned lab assets.\n'}

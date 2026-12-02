@@ -52,7 +52,15 @@ flowchart TD
   n50["solar-isolated-load-020"]
   n51["solar-trace-adjudication-021"]
   n52["solar-feasibility-022"]
-  n53["solar-showcase-publication-v2"]
+  n53["solar-service-revision-023"]
+  n54["solar-mast-dynamics-024"]
+  n55["solar-revision-decision-025"]
+  n56["solar-revised-energy-026"]
+  n57["solar-showcase-publication-v2"]
+  n58["solar-revision-final-027"]
+  n59["solar-routed-clearance-028"]
+  n60["solar-routed-dynamics-029"]
+  n61["solar-routed-feasibility-030"]
   n0 -->|informs| n1
   n1 -->|informs| n2
   n1 -->|informs| n10
@@ -85,6 +93,7 @@ flowchart TD
   n39 -->|informs| n43
   n37 -->|informs| n43
   n25 -->|informs| n43
+  n43 -->|informs| n57
   n2 -->|informs| n5
   n2 -->|informs| n4
   n2 -->|informs| n8
@@ -149,4 +158,17 @@ flowchart TD
   n46 -->|informs| n52
   n47 -->|informs| n52
   n49 -->|superseded_by| n52
-  n43 -->|informs| n53
+  n52 -->|informs| n53
+  n53 -->|informs| n54
+  n54 -->|informs| n55
+  n55 -->|informs| n56
+  n56 -->|informs| n58
+  n53 -->|informs| n59
+  n59 -->|informs| n60
+  n54 -->|superseded_by| n60
+  n53 -->|informs| n61
+  n56 -->|informs| n61
+  n59 -->|informs| n61
+  n60 -->|informs| n61
+  n55 -->|superseded_by| n61
+  n58 -->|superseded_by| n61

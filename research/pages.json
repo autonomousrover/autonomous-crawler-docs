@@ -166,22 +166,29 @@
       "homepage-showcase-publication-v1"
     ],
     "engineering/solar.html": [
-      "solar-hardware-014",
-      "solar-feasibility-022"
+      "solar-routed-feasibility-030",
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
     ],
     "engineering/solar-cad.html": [
+      "solar-service-revision-023",
+      "solar-routed-clearance-028",
       "solar-assembly-017"
     ],
     "engineering/solar-power.html": [
       "solar-powerpath-015"
     ],
     "engineering/solar-energy.html": [
+      "solar-revised-energy-026",
       "solar-energy-016"
     ],
     "engineering/solar-dynamics.html": [
+      "solar-routed-dynamics-029",
+      "solar-trace-adjudication-021",
       "solar-loaded-018",
-      "solar-isolated-load-020",
-      "solar-trace-adjudication-021"
+      "solar-isolated-load-020"
     ],
     "engineering/breadboards.html": [
       "v1-controller-guide",
@@ -741,6 +748,16 @@
       "loaded-crawler-011",
       "integrated-electronics-009",
       "controller-command-replay-001"
+    ],
+    "engineering/assets/lab/results/solar-revised-energy/index.html": [
+      "solar-revised-energy-026"
+    ],
+    "engineering/assets/lab/web/solar/revision-cad.html": [
+      "solar-service-revision-023",
+      "solar-routed-clearance-028"
+    ],
+    "engineering/assets/lab/web/solar/revision-dynamics.html": [
+      "solar-routed-dynamics-029"
     ]
   }
 }

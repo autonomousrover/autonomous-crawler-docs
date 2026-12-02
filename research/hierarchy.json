@@ -1035,6 +1035,75 @@
         "product-rover"
       ],
       "rationale": "Publication workflow and presentation evidence; no physical capability acceptance."
+    },
+    "solar-service-revision-023": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility",
+        "capability-position-perception"
+      ],
+      "rationale": "Source-backed revision with all failures retained. Modeled geometry and motion criteria do not establish physical vehicle, energy, charging or branch-impact acceptance."
+    },
+    "solar-mast-dynamics-024": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Source-backed revision with all failures retained. Modeled geometry and motion criteria do not establish physical vehicle, energy, charging or branch-impact acceptance."
+    },
+    "solar-revision-decision-025": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover",
+        "system-energy",
+        "system-vehicle"
+      ],
+      "rationale": "Source-backed revision with all failures retained. Modeled geometry and motion criteria do not establish physical vehicle, energy, charging or branch-impact acceptance."
+    },
+    "solar-revised-energy-026": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-generation-storage"
+      ],
+      "rationale": "Source-backed revision with all failures retained. Modeled geometry and motion criteria do not establish physical vehicle, energy, charging or branch-impact acceptance."
+    },
+    "solar-revision-final-027": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover",
+        "system-energy",
+        "system-vehicle"
+      ],
+      "rationale": "Source-backed revision with all failures retained. Modeled geometry and motion criteria do not establish physical vehicle, energy, charging or branch-impact acceptance."
+    },
+    "solar-routed-clearance-028": {
+      "kind": "integration",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility",
+        "capability-position-perception"
+      ],
+      "rationale": "Source-backed revision with all failures retained. Modeled geometry and motion criteria do not establish physical vehicle, energy, charging or branch-impact acceptance."
+    },
+    "solar-routed-dynamics-029": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Source-backed revision with all failures retained. Modeled geometry and motion criteria do not establish physical vehicle, energy, charging or branch-impact acceptance."
+    },
+    "solar-routed-feasibility-030": {
+      "kind": "reference",
+      "milestones": [
+        "product-rover",
+        "system-energy",
+        "system-vehicle"
+      ],
+      "rationale": "Source-backed revision with all failures retained. Modeled geometry and motion criteria do not establish physical vehicle, energy, charging or branch-impact acceptance."
     }
   }
 }

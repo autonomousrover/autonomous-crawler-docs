@@ -91,6 +91,54 @@
           "path": "web/solar/dynamics.html"
         }
       }
+    },
+    {
+      "node_id": "solar-service-revision-023",
+      "major": true,
+      "interactive": {
+        "path": "engineering/solar-cad.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "6618553118a2a04b0a71a9648430219d5cd50bea",
+          "path": "web/solar/revision-cad.html"
+        }
+      }
+    },
+    {
+      "node_id": "solar-revised-energy-026",
+      "major": true,
+      "interactive": {
+        "path": "engineering/solar-energy.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "6618553118a2a04b0a71a9648430219d5cd50bea",
+          "path": "results/solar-revised-energy/index.html"
+        }
+      }
+    },
+    {
+      "node_id": "solar-routed-clearance-028",
+      "major": true,
+      "interactive": {
+        "path": "engineering/solar-cad.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "6618553118a2a04b0a71a9648430219d5cd50bea",
+          "path": "web/solar/revision-cad.html"
+        }
+      }
+    },
+    {
+      "node_id": "solar-routed-dynamics-029",
+      "major": true,
+      "interactive": {
+        "path": "engineering/solar-dynamics.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "6618553118a2a04b0a71a9648430219d5cd50bea",
+          "path": "web/solar/revision-dynamics.html"
+        }
+      }
     }
   ],
   "reviews": [
@@ -128,6 +176,26 @@
       "node_id": "solar-trace-adjudication-021",
       "decision": "retain-current",
       "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+    },
+    {
+      "node_id": "solar-service-revision-023",
+      "decision": "retain-current",
+      "rationale": "Preserve the outgoing demonstrations while preparing source-pinned revised views. The final selection will feature clearance, loaded motion, revised energy and protected power; the failed first routing remains accessible as history."
+    },
+    {
+      "node_id": "solar-revised-energy-026",
+      "decision": "retain-current",
+      "rationale": "Preserve the outgoing demonstrations while preparing source-pinned revised views. The final selection will feature clearance, loaded motion, revised energy and protected power; the failed first routing remains accessible as history."
+    },
+    {
+      "node_id": "solar-routed-clearance-028",
+      "decision": "retain-current",
+      "rationale": "Preserve the outgoing demonstrations while preparing source-pinned revised views. The final selection will feature clearance, loaded motion, revised energy and protected power; the failed first routing remains accessible as history."
+    },
+    {
+      "node_id": "solar-routed-dynamics-029",
+      "decision": "retain-current",
+      "rationale": "Preserve the outgoing demonstrations while preparing source-pinned revised views. The final selection will feature clearance, loaded motion, revised energy and protected power; the failed first routing remains accessible as history."
     }
   ],
   "software_reconciled": true
