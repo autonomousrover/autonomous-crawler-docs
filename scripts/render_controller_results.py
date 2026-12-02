@@ -68,7 +68,7 @@ def render_figures(root=ROOT):
     import matplotlib.pyplot as plt
     rows,summary,origin=load_recording(root)
     out=root/FIGURES;out.mkdir(parents=True,exist_ok=True)
-    plt.rcParams.update({'font.family':'DejaVu Sans','font.size':11,'svg.hashsalt':'exp001-recorded-results'})
+    plt.rcParams.update({'font.family':'DejaVu Sans','font.size':11,'svg.fonttype':'none','svg.hashsalt':'exp001-recorded-results'})
     states=['disarmed','sync','armed','timeout','hardware-stop','stopped']
     for case in summary['scenarios']:
         key=case['id'];r=[row for row in rows if row['scenario']==key]
@@ -87,6 +87,8 @@ def render_figures(root=ROOT):
         for ax in axes: ax.grid(axis='x',alpha=.2);ax.spines[['top','right']].set_visible(False)
         axes[2].set_xlim((-1,1) if min(t)==max(t) else (min(t)-30,max(t)+30))
         fig.savefig(out/(key+'.svg'),metadata={'Date':None,'Description':'Saved host-model output; no hardware measurements.'})
+        svg=out/(key+'.svg')
+        svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
         fig.savefig(out/(key+'.png'),dpi=150)
         plt.close(fig)
     outputs={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.glob('*')) if p.suffix in {'.svg','.png'}}

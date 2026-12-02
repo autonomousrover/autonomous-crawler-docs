@@ -3722,7 +3722,7 @@
       "status": "completed",
       "evidence_kind": "documentation",
       "created_at": "2026-12-02T00:02:29.842850Z",
-      "updated_at": "2026-12-02T00:04:41.658972Z",
+      "updated_at": "2026-12-02T00:05:49.673313Z",
       "question": "Can all eight recorded controller cases and their evidence be inspected visually without confusing replay with hardware execution?",
       "outcome": "Published eight trace figures with PNG/SVG downloads and all 466 unchanged source rows, plus a visual index of the resulting research work. This renders existing evidence without rerunning the model.",
       "notebook": "research/notebooks/controller-results-visuals-v1.md",
@@ -3761,7 +3761,7 @@
         },
         {
           "path": "controller/assets/results/invalid-traffic.svg",
-          "sha256": "f9358f1b416f0a6ba82d3f7780b0f80590f40a779ff32e26c886751e41af7a35",
+          "sha256": "543918032861afd3aded578c66b2a7a220014f4ed45a0a3bc80dac34f1f79be0",
           "description": "Visual publication input, output or reproduction source"
         },
         {
@@ -3771,7 +3771,7 @@
         },
         {
           "path": "controller/assets/results/late-receive.svg",
-          "sha256": "e440baee1e9c450baeab347ddd9d4f8396c3751466d2075f23c41f21f5501a68",
+          "sha256": "fa4014110379a53d8baafa11d25c0fc73da0aca037d8544b87ccc84b742c6d3e",
           "description": "Visual publication input, output or reproduction source"
         },
         {
@@ -3781,7 +3781,7 @@
         },
         {
           "path": "controller/assets/results/link-loss.svg",
-          "sha256": "ba08abfee9268cbc21308098ef7e2fe565c97dfe047de6d316a1784bb2621a02",
+          "sha256": "91c475a7336c34b58e0ed84519ffc32f9e6948d877b6e3c191cadd15bdbf5f8e",
           "description": "Visual publication input, output or reproduction source"
         },
         {
@@ -3791,7 +3791,7 @@
         },
         {
           "path": "controller/assets/results/neutral-synchronization.svg",
-          "sha256": "d7aa53862583aa40a121df5957d4aa45624fbcd5949dec074b8e034574422216",
+          "sha256": "4261e8c55204a286ec4f3a64b039cf032399d0e0e88f55a7481dd16b6c7fa713",
           "description": "Visual publication input, output or reproduction source"
         },
         {
@@ -3801,12 +3801,12 @@
         },
         {
           "path": "controller/assets/results/physical-stop.svg",
-          "sha256": "b5b82d3ea127898f7c7b49f1cf166cef1970df3a435fe107ec9cedfa77561583",
+          "sha256": "5f97edbce652a1bd30c745d42a8ad5afe8bc7dcda0010ce83603ef82e5528450",
           "description": "Visual publication input, output or reproduction source"
         },
         {
           "path": "controller/assets/results/render-manifest.json",
-          "sha256": "9f9fe884af4d95220e2ddf627118cafcb62b2b0ab57b3c1d1ead1f8e4ddda078",
+          "sha256": "86f25368b48f5c3a7a46eb441a06678f0e4295b27beb9b1a530874d1c53fdcd6",
           "description": "Visual publication input, output or reproduction source"
         },
         {
@@ -3816,7 +3816,7 @@
         },
         {
           "path": "controller/assets/results/soft-stop.svg",
-          "sha256": "ef75cf2647a48009ea8eb4e0b7b1f6977814e2a67fe8c7c42cadb3a0e21ca2c7",
+          "sha256": "250a80ec70b8cc5671de3dff2dd0796ffa5be0b1468ffaa59a41ce8ab636025f",
           "description": "Visual publication input, output or reproduction source"
         },
         {
@@ -3826,7 +3826,7 @@
         },
         {
           "path": "controller/assets/results/startup.svg",
-          "sha256": "42994f208f4c7eaa9edced36a98de1c929a1646c30fde6ba99b1d58ab47b328d",
+          "sha256": "eff3e3c6ab81ae768f2343382ac0153f0298f0f3b9173445c5d7e68e0c70d4f3",
           "description": "Visual publication input, output or reproduction source"
         },
         {
@@ -3836,7 +3836,7 @@
         },
         {
           "path": "controller/assets/results/throttle-and-release.svg",
-          "sha256": "1c524b4a87f46dc652ec98538a4f0f13de6f0a81666c0e818ca96566d25d2d4e",
+          "sha256": "dfd4b36b9c67c2d18eb364333fd63f3ba7c7e4360dcf3bd6a864f8e023ae5fa7",
           "description": "Visual publication input, output or reproduction source"
         },
         {
@@ -3866,7 +3866,7 @@
         },
         {
           "path": "scripts/render_controller_results.py",
-          "sha256": "9ee18f818e510df5788c75bfee499708466db15adf7a815fa966402d4d8b5220",
+          "sha256": "cd8624c209c536d26600d631804097082393d6254a691875205081b1049237f3",
           "description": "Visual publication input, output or reproduction source"
         }
       ],
