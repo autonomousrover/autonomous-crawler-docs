@@ -88,7 +88,8 @@ def render_figures(root=ROOT):
         axes[2].set_xlim((-1,1) if min(t)==max(t) else (min(t)-30,max(t)+30))
         fig.savefig(out/(key+'.svg'),metadata={'Date':None,'Description':'Saved host-model output; no hardware measurements.'})
         svg=out/(key+'.svg')
-        svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
+        text=svg.read_text().replace('<style type="text/css">','<style type="text/css">text{font-family:Arial,Helvetica,sans-serif !important}')
+        svg.write_text('\n'.join(line.rstrip() for line in text.splitlines())+'\n')
         fig.savefig(out/(key+'.png'),dpi=150)
         plt.close(fig)
     outputs={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.glob('*')) if p.suffix in {'.svg','.png'}}
