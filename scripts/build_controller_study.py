@@ -88,7 +88,7 @@ def controller_block(node):
     summary=node['result_summary']
     body=START+'\n<section data-controller-experiment="EXP-001" class="controller-experiment"><p class="eyebrow">Registered experiment · executed host model</p><h2>EXP-001: command freshness and stop-state replay</h2>'
     body+='<p><strong>Question:</strong> Does the published command-state model inhibit startup, require neutral synchronization, expire stale requests and prevent automatic restart?</p><p><strong>Hypothesis:</strong> With synthetic 50 ms ticks, arming requires 3000 ms of fresh neutral requests; a 250 ms gap latches timeout. Reconnect or stop-switch reclosure requires rearm. Software stop requests neutral without asserting motor power removal.</p>'
-    body+='<p><strong>Method:</strong> Archive the unchanged browser command model, preregister the protocol, then replay eight cases on the host. The exact Node version, input hashes, base commit and raw event rows are linked from the <a href="../history/stages/controller-command-replay-001.html">standard experimental notebook</a>.</p><table class="software-table"><thead><tr><th scope="col">Case</th><th scope="col">Observed model result</th></tr></thead><tbody>'
+    body+='<p><strong>Method:</strong> Archive the unchanged browser command model, preregister the protocol, then replay eight cases on the host. The exact Node version, input hashes, base commit and raw event rows are linked from the <a href="../history/stages/controller-command-replay-001.html">standard experimental notebook</a>.</p><p><a href="results.html"><strong>View all eight recorded trace plots and raw event tables</strong></a> · <a href="../review/">Screenshots and visual index</a></p><table class="software-table"><thead><tr><th scope="col">Case</th><th scope="col">Observed model result</th></tr></thead><tbody>'
     for case in summary['scenarios']:
         values='; '.join(f'{k}: {v}' for k,v in case['result'].items())
         body+=f'<tr><th scope="row">{e(case["id"])}</th><td>{e(values)} — {"acceptance checks met" if case["passed"] else "acceptance failure"}</td></tr>'
@@ -97,6 +97,8 @@ def controller_block(node):
 
 
 def generated_pages(root,registry):
+    from render_controller_results import load_recording,results_body
+    rows,summary,origin=load_recording(root)
     catalog=json.loads((root/'research/software-platforms.json').read_text())
     sources=json.loads((root/'research/evidence/software-platform-sources-2026-12-01.json').read_text())
     node=next(n for n in registry['nodes'] if n['id']=='controller-command-replay-001')
@@ -107,6 +109,7 @@ def generated_pages(root,registry):
     if BLOCK.search(current): current=BLOCK.sub(lambda _:block,current,count=1)
     else:
         end=current.index('</h1>')+len('</h1>');current=current[:end]+'\n'+block+current[end:]
-    return {'software/index.html':frame('Open-source software platforms',catalog_body(catalog,sources)),
+    return {'controller/results.html':frame('EXP-001 visual results',results_body(rows,summary,origin)),
+            'software/index.html':frame('Open-source software platforms',catalog_body(catalog,sources)),
             'experiments/controller-program.html':frame('Controller-centered experiment program',program_body(registry)),
             'controller/index.html':current}

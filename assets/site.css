@@ -24,3 +24,4 @@ footer{display:flex;justify-content:space-between;gap:2rem;padding-block:1.7rem;
 .experiment-queue>li{padding:.5rem 0 1.25rem;border-bottom:1px solid #d8e0d8}
 .study-graph svg{max-width:none;display:block;font-family:system-ui,sans-serif}
 .controller-experiment{margin:1.5rem 0 2rem;padding:1.25rem;border-left:4px solid #47634f;background:#f4f7f2}
+.report nav[aria-label="Recorded cases"]{flex-wrap:wrap;gap:.65rem 1.1rem;margin-block:1.5rem}.site-header nav{flex-wrap:wrap}.result-case{padding-block:1rem;border-top:1px solid var(--line)}.result-case summary{cursor:pointer;font-weight:650}.review-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:2rem}.review-shots figure{margin:0}.review-shots img{border:1px solid var(--line)}

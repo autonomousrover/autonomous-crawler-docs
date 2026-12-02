@@ -54,6 +54,13 @@
     ],
     "experiments/controller-program.html": [
       "controller-study-program"
+    ],
+    "controller/results.html": [
+      "controller-results-visuals-v1",
+      "controller-command-replay-001"
+    ],
+    "review/index.html": [
+      "controller-results-visuals-v1"
     ]
   }
 }
