@@ -4,24 +4,24 @@
 <p><a href="../history/graph.html">Directed research history</a> · <a href="../history/index.html">Stage notebooks and next experiments</a></p>
 <details><summary>Research stage facts, tool versions and evidence</summary>
 <h2><a href="../history/stages/integrated-engineering-publication-v1.html">Visual publication of integrated electronics carriage and load studies</a></h2>
-<p><strong>analysis · running</strong> · Evidence: documentation · ID <code>integrated-engineering-publication-v1</code></p>
-<p>First recorded: <time>2026-12-02T02:54:25.704719Z</time>. Record updated: <time>2026-12-02T02:58:52.597766Z</time>.</p>
+<p><strong>analysis · completed</strong> · Evidence: documentation · ID <code>integrated-engineering-publication-v1</code></p>
+<p>First recorded: <time>2026-12-02T02:54:25.704719Z</time>. Record updated: <time>2026-12-02T03:30:08.159699Z</time>.</p>
 <h3>Software and versions at this stage</h3><ul>
 <li>Research Workflow <strong>0.4.0</strong> — Validated stage rendering and visual provenance. Evidence: tools/research-workflow/PROVENANCE.json</li>
 <li>Engineering Story <strong>0.1.0</strong> — System milestone and evidence navigation. Evidence: tools/engineering-story/PROVENANCE.json</li>
-<li>Python <strong>3.15.2</strong> — Static publication adapter. Evidence: Publication environment version command</li>
+<li>Python <strong>3.15.2</strong> — Static publication adapter. Evidence: research/evidence/integrated-publishing-env.json</li>
 <li>Three.js <strong>0.187.0</strong> — Native exported-mesh browser viewer. Evidence: engineering/assets/vendor/three.module.js</li>
 </ul><h3>Parts and manuals</h3><ul>
 <li>No stage-specific hardware inventory; see the applicability and evidence note below.</li>
-</ul><p>Publication and later captures preserve exact source revisions; no new physical or numerical experiment is inferred. Native-CAD and scientific producing versions belong to the imported laboratory stages.</p>
-<p>Four engineering pages are prepared: integrated overview, electronics/BOM/pin workbench, native carriage CAD and loaded model outcomes. Seven legacy experimental stages have31 structured visuals. New-stage captures and final link/version checks are pending.</p>
+</ul><p>Publication only; no additional numerical run or hardware measurement. Research Workflow0.4.0 visual-evidence and experiment_visual_recorder govern repeatable capture. Simulation/CAD runtime versions remain in the imported lab records; later capture tool version is explicitly unexposed.</p>
+<p>Four registered engineering pages publish 132 BOM references, 429 component pins, 81 logical buses, nine circuit cases, 20 lifecycle scenarios, six observation checks, five CAD cases across EXP-010/012/013 and 336 load cases. Fifteen actual screenshots preserve the viewed source revisions and capture provenance. Physical vehicle and system acceptance remain unfinished.</p>
 <p>Sources:
-
-. <a href="../history/stages/integrated-engineering-publication-v1.html">Notebook and 0 registered artifacts</a>.</p>
+<a href="https://github.com/pwdel/autonomous-crawler-docs/blob/9ee08ec84aee272f6da3ef1a01d634af2f3975d4/docs/research/009-integrated-electronics-packaging-request.md">docs/research/009-integrated-electronics-packaging-request.md at 9ee08ec84aee</a> · <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/dce1c4fdfb84e03aeab84835af63f141ac6756f1/scripts/build_integrated_engineering.py">scripts/build_integrated_engineering.py at dce1c4fdfb84</a>
+. <a href="../history/stages/integrated-engineering-publication-v1.html">Notebook and 18 registered artifacts</a>.</p>
 <p><a href="../history/stages/system-milestone-publication-v1.html">Earlier: System milestone hierarchy and reader navigation</a></p>
 <h2><a href="../history/stages/integrated-electronics-009.html">EXP-009: full navigation electronics and power lifecycle</a></h2>
-<p><strong>simulation · running</strong> · Evidence: simulation · ID <code>integrated-electronics-009</code></p>
-<p>First recorded: <time>2026-12-02T02:37:50.597770Z</time>. Record updated: <time>2026-12-02T02:51:35.003847Z</time>.</p>
+<p><strong>simulation · completed</strong> · Evidence: simulation · ID <code>integrated-electronics-009</code></p>
+<p>First recorded: <time>2026-12-02T02:37:50.597770Z</time>. Record updated: <time>2026-12-02T03:20:16.562379Z</time>.</p>
 <h3>Software and versions at this stage</h3><ul>
 <li>ngspice <strong>47</strong> — Generic transient circuit engine. Evidence: results/integrated-electronics/versions.txt</li>
 <li>Python <strong>3.11.15</strong> — Host-state and circuit runner. Evidence: results/integrated-electronics/run-manifest.json</li>
@@ -34,15 +34,15 @@
 <li>SparkFun GPS-18037 / u-blox MAX-M10S — MAX-M10S datasheet UBX-20035208 R08; breakout revision unconfirmed. <a href="https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html">Product reference</a> · <a href="https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf">Manual or datasheet</a></li>
 <li>Raspberry Pi Camera Module3 Standard — Standard camera reference; delivered revision unconfirmed. <a href="https://www.raspberrypi.com/products/camera-module-3/">Product reference</a> · <a href="https://datasheets.raspberrypi.com/camera/camera-module-3-standard-mechanical-drawing.pdf">Manual or datasheet</a></li>
 <li>Pololu D24V25F5 #2850 and D24V50F5 #2851 — Catalog assembled module references; purchased revisions and thermal/current behavior unmeasured. <a href="https://www.pololu.com/product/2850">Product reference</a> · <a href="https://www.pololu.com/product/2851/resources">Manual or datasheet</a></li>
-</ul><p>Executed modeled evidence. Awaiting separately captured actual browser screenshot before terminal publication. Original execution source/version preserved. Later capture and plotting do not establish physical hardware capability.</p>
-<p>Executed nine ngspice circuits, twenty host lifecycle scenarios and six observation checks. All20 lifecycle properties and6 observation contracts accepted. Rail tolerance-low, source-sag and6800µF passive discharge failed their declared criteria. The6800µF rail retained2.399V at5s; ideal RC time to0.3V is19.131s. Full132-reference BOM,429-pin map and81logical net buses preserved.</p>
+</ul><p>Executed modeled evidence. Actual result figures and separate browser screenshots captured and inspected; image/source hashes and later capture provenance preserved. Original execution source/version preserved. Later capture and plotting do not establish physical hardware capability.</p>
+<p>Executed nine ngspice 47 circuits, 20 host lifecycle scenarios and six observation checks. All host properties and observation contracts were accepted. The low-tolerance rail, source-sag rail and 6800 µF passive-discharge cases failed their declared criteria. Full 132-reference BOM, 429-pin map and 81 logical buses are preserved. These are generic circuit and host-model results, not assembled hardware validation.</p>
 <p>Sources:
 <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/c6e90041abd9380ba0d806d8d8cfb7c9a7a58bf6/configs/integrated-electronics/protocol.json">configs/integrated-electronics/protocol.json at c6e90041abd9</a>
-. <a href="../history/stages/integrated-electronics-009.html">Notebook and 65 registered artifacts</a>.</p>
-<p><a href="../history/stages/controller-command-replay-001.html">Earlier: EXP-001: controller command freshness and stop-state replay</a> · <a href="../history/stages/enclosure-fit-010.html">Later: EXP-010: electronics carriage and enclosure CAD fit</a></p>
+. <a href="../history/stages/integrated-electronics-009.html">Notebook and 70 registered artifacts</a>.</p>
+<p><a href="../history/stages/controller-command-replay-001.html">Earlier: EXP-001: controller command freshness and stop-state replay</a> · <a href="../history/stages/enclosure-fit-010.html">Later: EXP-010: electronics carriage and enclosure CAD fit</a> · <a href="../history/stages/pi-lifecycle-002.html">Earlier: EXP-002: scheduled and requested Pi power lifecycle</a> · <a href="../history/stages/gnss-uart-breadboard-003.html">Earlier: EXP-003: direct ESP32 GNSS UART and breadboard workbench</a> · <a href="../history/stages/controller-power-layout-007.html">Earlier: EXP-007: integrated power, wake and sensor wiring workbench</a></p>
 <h2><a href="../history/stages/enclosure-fit-010.html">EXP-010: electronics carriage and enclosure CAD fit</a></h2>
-<p><strong>layout · running</strong> · Evidence: simulation · ID <code>enclosure-fit-010</code></p>
-<p>First recorded: <time>2026-12-02T02:37:53.404944Z</time>. Record updated: <time>2026-12-02T02:51:35.070813Z</time>.</p>
+<p><strong>layout · completed</strong> · Evidence: simulation · ID <code>enclosure-fit-010</code></p>
+<p>First recorded: <time>2026-12-02T02:37:53.404944Z</time>. Record updated: <time>2026-12-02T03:21:10.159778Z</time>.</p>
 <h3>Software and versions at this stage</h3><ul>
 <li>build123d <strong>0.13.0</strong> — Native parametric solid CAD and exports. Evidence: results/packaging/run-manifest.json</li>
 <li>cadquery-ocp-novtk <strong>8.0.1.1.0</strong> — OpenCascade geometry kernel bindings. Evidence: results/packaging/run-manifest.json</li>
@@ -54,15 +54,15 @@
 <li>SparkFun GPS-18037 / u-blox MAX-M10S — MAX-M10S datasheet UBX-20035208 R08; breakout revision unconfirmed. <a href="https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html">Product reference</a> · <a href="https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf">Manual or datasheet</a></li>
 <li>Raspberry Pi Camera Module3 Standard — Standard camera reference; delivered revision unconfirmed. <a href="https://www.raspberrypi.com/products/camera-module-3/">Product reference</a> · <a href="https://datasheets.raspberrypi.com/camera/camera-module-3-standard-mechanical-drawing.pdf">Manual or datasheet</a></li>
 <li>Pololu D24V25F5 #2850 and D24V50F5 #2851 — Catalog assembled module references; purchased revisions and thermal/current behavior unmeasured. <a href="https://www.pololu.com/product/2850">Product reference</a> · <a href="https://www.pololu.com/product/2851/resources">Manual or datasheet</a></li>
-</ul><p>Executed modeled evidence. Awaiting separately captured actual browser screenshot before terminal publication. Original execution source/version preserved. Later capture and plotting do not establish physical hardware capability.</p>
-<p>Executed every frozen CAD case. compact-legacy-failure: hard envelopes False, represented keepouts True, allocated mass 109.51464g; large-legacy-envelope-only: hard envelopes True, represented keepouts True, allocated mass 203.69784g; custom-two-level-125: hard envelopes True, represented keepouts False, allocated mass 413.17570g. STEP, printable-only STL, GLB, native mesh data and dimension SVG preserved. Real installation remains indeterminate.</p>
+</ul><p>Executed modeled evidence. Actual result figures and separate browser screenshots captured and inspected; image/source hashes and later capture provenance preserved. Original execution source/version preserved. Later capture and plotting do not establish physical hardware capability.</p>
+<p>Executed all three native CAD cases. The 165 × 100 mm legacy carrier failed the compact shell. The original custom carriage passed allocated hard-part clearance but failed two service-zone intersections. Its modeled payload is 413.1757 g, or 516.469625 g with 25% contingency. Actual stock-box fit and mounting remain unmeasured.</p>
 <p>Sources:
 <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/c6e90041abd9380ba0d806d8d8cfb7c9a7a58bf6/configs/packaging/cad-protocol.json">configs/packaging/cad-protocol.json at c6e90041abd9</a>
-. <a href="../history/stages/enclosure-fit-010.html">Notebook and 35 registered artifacts</a>.</p>
+. <a href="../history/stages/enclosure-fit-010.html">Notebook and 39 registered artifacts</a>.</p>
 <p><a href="../history/stages/integrated-electronics-009.html">Earlier: EXP-009: full navigation electronics and power lifecycle</a> · <a href="../history/stages/loaded-crawler-011.html">Later: EXP-011: CAD-derived payload mobility sensitivity</a> · <a href="../history/stages/enclosure-service-revision-012.html">Later: EXP-012: relieve camera and interlevel cable openings</a></p>
 <h2><a href="../history/stages/loaded-crawler-011.html">EXP-011: CAD-derived payload mobility sensitivity</a></h2>
-<p><strong>simulation · running</strong> · Evidence: simulation · ID <code>loaded-crawler-011</code></p>
-<p>First recorded: <time>2026-12-02T02:37:53.447858Z</time>. Record updated: <time>2026-12-02T02:51:35.134158Z</time>.</p>
+<p><strong>simulation · completed</strong> · Evidence: simulation · ID <code>loaded-crawler-011</code></p>
+<p>First recorded: <time>2026-12-02T02:37:53.447858Z</time>. Record updated: <time>2026-12-02T03:21:10.226846Z</time>.</p>
 <h3>Software and versions at this stage</h3><ul>
 <li>MuJoCo <strong>4.0.1</strong> — Uncalibrated rigid-body/contact numerical model. Evidence: results/loaded-crawler/manifest.json</li>
 <li>Python <strong>3.11.15</strong> — Experiment runner. Evidence: results/loaded-crawler/manifest.json</li>
@@ -75,15 +75,15 @@
 <li>SparkFun GPS-18037 / u-blox MAX-M10S — MAX-M10S datasheet UBX-20035208 R08; breakout revision unconfirmed. <a href="https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html">Product reference</a> · <a href="https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf">Manual or datasheet</a></li>
 <li>Raspberry Pi Camera Module3 Standard — Standard camera reference; delivered revision unconfirmed. <a href="https://www.raspberrypi.com/products/camera-module-3/">Product reference</a> · <a href="https://datasheets.raspberrypi.com/camera/camera-module-3-standard-mechanical-drawing.pdf">Manual or datasheet</a></li>
 <li>Pololu D24V25F5 #2850 and D24V50F5 #2851 — Catalog assembled module references; purchased revisions and thermal/current behavior unmeasured. <a href="https://www.pololu.com/product/2850">Product reference</a> · <a href="https://www.pololu.com/product/2851/resources">Manual or datasheet</a></li>
-</ul><p>Executed modeled evidence. Awaiting separately captured actual browser screenshot before terminal publication. Original execution source/version preserved. Later capture and plotting do not establish physical hardware capability.</p>
-<p>Executed all336 cases using the original EXP-010 CAD payload: nominal0.4131757kg, conservative0.516469625kg; AABB155×90×94mm and weighted CG supplied dynamically. Outcomes234positive_progress,57sustained_inversion,45rollback_or_reverse. No execution errors. XML and every2ms CSV retained. The later opening revision was not rerun; this record retains its exact original payload.</p>
+</ul><p>Executed modeled evidence. Actual result figures and separate browser screenshots captured and inspected; image/source hashes and later capture provenance preserved. Original execution source/version preserved. Later capture and plotting do not establish physical hardware capability.</p>
+<p>Executed all 336 cases with the original EXP-010 payload: 234 positive command-progress outcomes, 57 sustained inversions and 45 rollback/reverse outcomes. No execution errors. The highlighted 20° case gained 0.759 m during drive but ended the zero-torque coast at −3.835 m net progress and 4.250 m/s. This does not establish controlled stopping or real carrying capability. The later CAD revision was not rerun.</p>
 <p>Sources:
 <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/c6e90041abd9380ba0d806d8d8cfb7c9a7a58bf6/configs/packaging/physics-protocol.json">configs/packaging/physics-protocol.json at c6e90041abd9</a>
-. <a href="../history/stages/loaded-crawler-011.html">Notebook and 9 registered artifacts</a>.</p>
+. <a href="../history/stages/loaded-crawler-011.html">Notebook and 12 registered artifacts</a>.</p>
 <p><a href="../history/stages/enclosure-fit-010.html">Earlier: EXP-010: electronics carriage and enclosure CAD fit</a></p>
 <h2><a href="../history/stages/enclosure-service-revision-012.html">EXP-012: relieve camera and interlevel cable openings</a></h2>
-<p><strong>layout · running</strong> · Evidence: simulation · ID <code>enclosure-service-revision-012</code></p>
-<p>First recorded: <time>2026-12-02T02:47:00.241351Z</time>. Record updated: <time>2026-12-02T02:51:35.196103Z</time>.</p>
+<p><strong>layout · completed</strong> · Evidence: simulation · ID <code>enclosure-service-revision-012</code></p>
+<p>First recorded: <time>2026-12-02T02:47:00.241351Z</time>. Record updated: <time>2026-12-02T03:21:10.289109Z</time>.</p>
 <h3>Software and versions at this stage</h3><ul>
 <li>build123d <strong>0.13.0</strong> — Native parametric solid CAD and exports. Evidence: results/packaging-service-v2/run-manifest.json</li>
 <li>cadquery-ocp-novtk <strong>8.0.1.1.0</strong> — OpenCascade geometry kernel bindings. Evidence: results/packaging-service-v2/run-manifest.json</li>
@@ -95,15 +95,15 @@
 <li>SparkFun GPS-18037 / u-blox MAX-M10S — MAX-M10S datasheet UBX-20035208 R08; breakout revision unconfirmed. <a href="https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html">Product reference</a> · <a href="https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf">Manual or datasheet</a></li>
 <li>Raspberry Pi Camera Module3 Standard — Standard camera reference; delivered revision unconfirmed. <a href="https://www.raspberrypi.com/products/camera-module-3/">Product reference</a> · <a href="https://datasheets.raspberrypi.com/camera/camera-module-3-standard-mechanical-drawing.pdf">Manual or datasheet</a></li>
 <li>Pololu D24V25F5 #2850 and D24V50F5 #2851 — Catalog assembled module references; purchased revisions and thermal/current behavior unmeasured. <a href="https://www.pololu.com/product/2850">Product reference</a> · <a href="https://www.pololu.com/product/2851/resources">Manual or datasheet</a></li>
-</ul><p>Executed modeled evidence. Awaiting separately captured actual browser screenshot before terminal publication. Original execution source/version preserved. Later capture and plotting do not establish physical hardware capability.</p>
-<p>Executed every frozen CAD case. custom-two-level-service-v2: hard envelopes True, represented keepouts False, allocated mass 412.74390g. STEP, printable-only STL, GLB, native mesh data and dimension SVG preserved. Real installation remains indeterminate.</p>
+</ul><p>Executed modeled evidence. Actual result figures and separate browser screenshots captured and inspected; image/source hashes and later capture provenance preserved. Original execution source/version preserved. Later capture and plotting do not establish physical hardware capability.</p>
+<p>Executed the preregistered larger-opening case. Hard-part clearance passed, but both service-zone intersections remained because support ledges were added after the opening cut. The allocated mass is 412.7439 g. This failed corrective case and its exact geometry are preserved.</p>
 <p>Sources:
 <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/cf7952d1db5926a54b77d976d95fc5c309d4027b/configs/packaging/cad-service-revision-protocol.json">configs/packaging/cad-service-revision-protocol.json at cf7952d1db59</a>
-. <a href="../history/stages/enclosure-service-revision-012.html">Notebook and 15 registered artifacts</a>.</p>
+. <a href="../history/stages/enclosure-service-revision-012.html">Notebook and 17 registered artifacts</a>.</p>
 <p><a href="../history/stages/enclosure-fit-010.html">Earlier: EXP-010: electronics carriage and enclosure CAD fit</a> · <a href="../history/stages/enclosure-complete-opening-013.html">Later: EXP-013: apply service openings through completed support geometry</a></p>
 <h2><a href="../history/stages/enclosure-complete-opening-013.html">EXP-013: apply service openings through completed support geometry</a></h2>
-<p><strong>layout · running</strong> · Evidence: simulation · ID <code>enclosure-complete-opening-013</code></p>
-<p>First recorded: <time>2026-12-02T02:48:42.696862Z</time>. Record updated: <time>2026-12-02T02:51:35.260516Z</time>.</p>
+<p><strong>layout · completed</strong> · Evidence: simulation · ID <code>enclosure-complete-opening-013</code></p>
+<p>First recorded: <time>2026-12-02T02:48:42.696862Z</time>. Record updated: <time>2026-12-02T03:21:10.352995Z</time>.</p>
 <h3>Software and versions at this stage</h3><ul>
 <li>build123d <strong>0.13.0</strong> — Native parametric solid CAD and exports. Evidence: results/packaging-complete-openings/run-manifest.json</li>
 <li>cadquery-ocp-novtk <strong>8.0.1.1.0</strong> — OpenCascade geometry kernel bindings. Evidence: results/packaging-complete-openings/run-manifest.json</li>
@@ -115,11 +115,11 @@
 <li>SparkFun GPS-18037 / u-blox MAX-M10S — MAX-M10S datasheet UBX-20035208 R08; breakout revision unconfirmed. <a href="https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html">Product reference</a> · <a href="https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf">Manual or datasheet</a></li>
 <li>Raspberry Pi Camera Module3 Standard — Standard camera reference; delivered revision unconfirmed. <a href="https://www.raspberrypi.com/products/camera-module-3/">Product reference</a> · <a href="https://datasheets.raspberrypi.com/camera/camera-module-3-standard-mechanical-drawing.pdf">Manual or datasheet</a></li>
 <li>Pololu D24V25F5 #2850 and D24V50F5 #2851 — Catalog assembled module references; purchased revisions and thermal/current behavior unmeasured. <a href="https://www.pololu.com/product/2850">Product reference</a> · <a href="https://www.pololu.com/product/2851/resources">Manual or datasheet</a></li>
-</ul><p>Executed modeled evidence. Awaiting separately captured actual browser screenshot before terminal publication. Original execution source/version preserved. Later capture and plotting do not establish physical hardware capability.</p>
-<p>Executed every frozen CAD case. custom-two-level-service-v3: hard envelopes True, represented keepouts True, allocated mass 412.39846g. STEP, printable-only STL, GLB, native mesh data and dimension SVG preserved. Real installation remains indeterminate.</p>
+</ul><p>Executed modeled evidence. Actual result figures and separate browser screenshots captured and inspected; image/source hashes and later capture provenance preserved. Original execution source/version preserved. Later capture and plotting do not establish physical hardware capability.</p>
+<p>Executed the corrected native operation order. Allocated hard-part clearance and all represented service-zone checks passed. The modeled mass is 412.39846 g. Actual vehicle fit, all-direction antenna clearance, cable retention, mount strength and enclosed thermal behavior remain unverified.</p>
 <p>Sources:
 <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/e25113502e1741f72d85d6e781743a55ef73efe0/configs/packaging/cad-complete-opening-protocol.json">configs/packaging/cad-complete-opening-protocol.json at e25113502e17</a>
-. <a href="../history/stages/enclosure-complete-opening-013.html">Notebook and 15 registered artifacts</a>.</p>
+. <a href="../history/stages/enclosure-complete-opening-013.html">Notebook and 18 registered artifacts</a>.</p>
 <p><a href="../history/stages/enclosure-service-revision-012.html">Earlier: EXP-012: relieve camera and interlevel cable openings</a></p>
 </details></section>
 <!-- research-stage-facts:end -->

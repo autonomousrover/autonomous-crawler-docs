@@ -1,0 +1,123 @@
+[
+  {
+    "name": "electronics-workbench",
+    "path": "engineering/electronics.html",
+    "context": "Candidate module connectivity and power reference; logical wiring is not a physically assembled breadboard.",
+    "captured_at": "2026-12-02T03:11:12.478Z",
+    "sha256": "db7023997308933e59e833de2b1cf68f13f784aa9a97595cd2edd3eadd9e2ffd",
+    "fullPage": false
+  },
+  {
+    "name": "electronics-results",
+    "path": "engineering/assets/lab/results/integrated-electronics/integrated-electronics.png",
+    "context": "Browser display of the recorded ngspice47 result figure: all nine circuit cases in three panels. Later capture, no rerun.",
+    "captured_at": "2026-12-02T03:11:12.674Z",
+    "sha256": "73a546e0c781c92008b8155a51ceb0ea92397d99d66b308791eef8d1df4d78be",
+    "fullPage": true
+  },
+  {
+    "name": "full-bom",
+    "path": "engineering/electronics.html",
+    "context": "Full132-reference bill of materials table and manufacturer/manual links; screenshot is a viewport into the complete searchable list.",
+    "captured_at": "2026-12-02T03:11:38.956Z",
+    "sha256": "42e2507d8a5fc16609305db52e99b44ef19aa9de51eda0f887019d58e8e3e791",
+    "fullPage": false
+  },
+  {
+    "name": "logical-breadboard",
+    "path": "engineering/assets/lab/results/integrated-electronics/logical-breadboard.svg",
+    "context": "All81logical net buses from429pin references; not physical breadboard rows, soldered assembly, routing or current qualification.",
+    "captured_at": "2026-12-02T03:11:39.260Z",
+    "sha256": "a36352bee4262697c77e09ad769b9f28ed416f4f01d206f37cba55e5a3a8d90c",
+    "fullPage": true
+  },
+  {
+    "name": "cad-service-v3",
+    "path": "engineering/packaging.html",
+    "context": "Selected EXP-013 custom two level service v3, lid/tray hidden, proxies and represented service zones visible; actual native tessellation, not physical fit.",
+    "captured_at": "2026-12-02T03:12:13.787Z",
+    "sha256": "26ec7434b85536b05a68f8468e03306a831a0e0b9381d1f60a57eced553ba980",
+    "fullPage": false
+  },
+  {
+    "name": "cad-compact-failure",
+    "path": "engineering/packaging.html",
+    "context": "Selected compact legacy failure in the committed native viewer; all original failures and unknown installation gates remain in its report.",
+    "captured_at": "2026-12-02T03:12:13.882Z",
+    "sha256": "f769421de349855658c28581d016eeb82074d6853bec0e395a96d1b238f9a04f",
+    "fullPage": false
+  },
+  {
+    "name": "cad-large-comparison",
+    "path": "engineering/packaging.html",
+    "context": "Selected large legacy envelope only in the committed native viewer; all original failures and unknown installation gates remain in its report.",
+    "captured_at": "2026-12-02T03:12:13.981Z",
+    "sha256": "3417912be5d1d79eefbeb66896ca5f097c03c0f5d35cefb48c3e3cffc0891d02",
+    "fullPage": false
+  },
+  {
+    "name": "cad-original-010",
+    "path": "engineering/packaging.html",
+    "context": "Selected custom two level 125 in the committed native viewer; all original failures and unknown installation gates remain in its report.",
+    "captured_at": "2026-12-02T03:12:14.081Z",
+    "sha256": "9a023a22d7f7b6154b3c18ebb44144d532fa5eea91e4823f64bf37f62b33da66",
+    "fullPage": false
+  },
+  {
+    "name": "cad-service-v2",
+    "path": "engineering/packaging.html",
+    "context": "Selected custom two level service v2 in the committed native viewer; all original failures and unknown installation gates remain in its report.",
+    "captured_at": "2026-12-02T03:12:14.181Z",
+    "sha256": "e710f3b1595df34762e7e71cba528d556adb7adc1ef7b779582a2400aaed8a11",
+    "fullPage": false
+  },
+  {
+    "name": "cad-complete-assembly",
+    "path": "engineering/packaging.html",
+    "context": "EXP-013 native enclosure with lid/tray and all allocated electronics proxies visible. Printed geometry and component allocations only; no actual chassis mount or structural test.",
+    "captured_at": "2026-12-02T03:12:14.950Z",
+    "sha256": "707668974909cea9438d33d306e086d65750030c0df6580518e875439501692a",
+    "fullPage": false
+  },
+  {
+    "name": "loaded-coast-end",
+    "path": "engineering/loaded.html",
+    "context": "Paused preselected recorded case grade_b0.6_cad_conservative_s20_mu0.6 at6s after zero-torque coast: net-3.835m, speed4.250m/s. Original413.1757g/516.469625g EXP-010 payload; no revised-carriage rerun.",
+    "captured_at": "2026-12-02T03:12:35.889Z",
+    "sha256": "7fd749853040d359b7ec5f4432de7ee8eb2deb0f4c0e3cd57737819de2b68e8a",
+    "fullPage": false
+  },
+  {
+    "name": "loaded-results",
+    "path": "engineering/assets/lab/results/loaded-crawler/loaded-crawler.png",
+    "context": "Recorded summary plot of all336 retained dynamics cases; kg/metres/degrees/seconds, no physical carrying-capacity claim.",
+    "captured_at": "2026-12-02T03:12:49.736Z",
+    "sha256": "91f8b23b18f4b919dcc9af4359060299c18cf20603fb932fba6643162e1fd735",
+    "fullPage": true
+  },
+  {
+    "name": "milestone-graph",
+    "path": "systems/graph.html",
+    "context": "Committed system hierarchy and engineering evidence navigation; support arrows do not pass physical system acceptance.",
+    "captured_at": "2026-12-02T03:12:49.926Z",
+    "sha256": "ba380ee4bf114a18134e9107860c45591126cf567554300f42b52cdd00b84ed5",
+    "fullPage": true
+  },
+  {
+    "name": "experiment-notebook",
+    "path": "history/stages/enclosure-complete-opening-013.html",
+    "context": "Registered EXP-013 notebook with original producing CAD versions, raw artifacts, result figure and lineage; preview still awaiting final screenshot registration.",
+    "captured_at": "2026-12-02T03:12:50.218Z",
+    "sha256": "29abcb5965db6b881bb4eba6f5a09c2bb4b00b1bf027fb3b435e89aff8c9b537",
+    "fullPage": true
+  },
+  {
+    "name": "engineering-overview",
+    "path": "engineering/index.html",
+    "context": "Overview distinguishes five retained CAD cases, original EXP-010 service failure and latest EXP-013 represented-geometry pass; actual installation remains unverified.",
+    "captured_at": "2026-12-02T03:24:43.422Z",
+    "sha256": "d5a34637e1b200b07fca6d37b76a020e37edc16675d13da5b037a666e5530d2c",
+    "fullPage": true,
+    "source_commit": "dce1c4fdfb84e03aeab84835af63f141ac6756f1"
+  }
+]
