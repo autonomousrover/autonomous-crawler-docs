@@ -1384,44 +1384,95 @@
     {
       "artifacts": [
         {
+          "commit": "e63a313edf76e76b98033e9d624c8bff4f863a0a",
           "description": "Milestone publication source, configuration or producing environment",
           "path": "research/hierarchy.json",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
           "sha256": "a589e6addce6341f3fef92dcd9e7b87df270ca4ec9622251e555b22ed41bb953"
         },
         {
+          "commit": "e63a313edf76e76b98033e9d624c8bff4f863a0a",
           "description": "Milestone publication source, configuration or producing environment",
           "path": "docs/research/008-milestone-navigation-request.md",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
           "sha256": "f455dfe075e0a2aeff761e55fd1ab55c601bc8159ee93ae1e98a19f95393921f"
         },
         {
+          "commit": "e63a313edf76e76b98033e9d624c8bff4f863a0a",
           "description": "Milestone publication source, configuration or producing environment",
           "path": "research/evidence/milestone-publishing-env.json",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
           "sha256": "261aa54ba8b6832fd2e4eca2ab9f634a8e4af8eddbce523d3b33c43177d29ed4"
         },
         {
+          "commit": "e63a313edf76e76b98033e9d624c8bff4f863a0a",
           "description": "Milestone publication source, configuration or producing environment",
           "path": "tools/engineering-story/PROVENANCE.json",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
           "sha256": "675bf88a4febb8fb164fc5364fd5e3bddbffab99312881358b18f51b57c82f03"
         },
         {
+          "commit": "e63a313edf76e76b98033e9d624c8bff4f863a0a",
           "description": "Milestone publication source, configuration or producing environment",
           "path": "tools/research-workflow/PROVENANCE.json",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
           "sha256": "5eb2ce5ae03cda71f7ee8baf0362b636e49fd7629b7f7cba0354b597ec5712fb"
         },
         {
+          "commit": "e63a313edf76e76b98033e9d624c8bff4f863a0a",
           "description": "Milestone publication source, configuration or producing environment",
           "path": "scripts/build_milestone_site.py",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
           "sha256": "d0855ecd5d99a7c66598dc0a512b3e0a32e1bfb7f825de26c1dd97c273867361"
         },
         {
+          "commit": "e63a313edf76e76b98033e9d624c8bff4f863a0a",
           "description": "Milestone publication source, configuration or producing environment",
           "path": "scripts/build_research.py",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
           "sha256": "0b0f9abed37708d2dd84021a2580fe6c9508a662744c12b8f9b7fc8f5eecdf56"
         },
         {
+          "commit": "e63a313edf76e76b98033e9d624c8bff4f863a0a",
           "description": "Verified native plugin reinstall, enabled versions, removed old cache and installed project roles",
           "path": "research/evidence/plugin-release-installation-0.3.0.json",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
           "sha256": "81bf64e2a2db99295444e150f9329cbc647dd773011fe041b9f3268e1ac627b7"
+        },
+        {
+          "description": "Versioned immutable publication screenshot or capture manifest; not experimental measurements",
+          "path": "review/milestones-v0.3.0/capture-manifest.json",
+          "sha256": "78711370f5f4c25b3707c8882fbc31ff5125509f326f3b64bec8cee551bff681"
+        },
+        {
+          "description": "Versioned immutable publication screenshot or capture manifest; not experimental measurements",
+          "path": "review/milestones-v0.3.0/controller-support.jpg",
+          "sha256": "f81fad77d079e521b35e567ccbb29d35f975f21c044f5555ff07757d160f70ba"
+        },
+        {
+          "description": "Versioned immutable publication screenshot or capture manifest; not experimental measurements",
+          "path": "review/milestones-v0.3.0/energy.jpg",
+          "sha256": "ac0d5ff7f8493fb430945490682c8ad6906908c7e6a6b3be28fcf0bddd189af8"
+        },
+        {
+          "description": "Versioned immutable publication screenshot or capture manifest; not experimental measurements",
+          "path": "review/milestones-v0.3.0/milestone-graph.jpg",
+          "sha256": "a9bb26ad7349b47d0518e905a067d4929104e102c1c56321e2f7b59dca8e4d31"
+        },
+        {
+          "description": "Versioned immutable publication screenshot or capture manifest; not experimental measurements",
+          "path": "review/milestones-v0.3.0/project.jpg",
+          "sha256": "f9a8ab95fe4efd275af367c4d3066a64d784716e541861af647a300018988e66"
+        },
+        {
+          "description": "Versioned immutable publication screenshot or capture manifest; not experimental measurements",
+          "path": "review/milestones-v0.3.0/system-cards.jpg",
+          "sha256": "76ac6689ffa7f46238cafb164f088b69450e7bdf745676d44bd88b9e6b848a63"
+        },
+        {
+          "description": "Versioned immutable publication screenshot or capture manifest; not experimental measurements",
+          "path": "review/milestones-v0.3.0/systems.jpg",
+          "sha256": "9dabebf3150a6bebe2efc59ce69ab25fed8ff6280e26c387af1fa44a8e5d1e10"
         }
       ],
       "classification": {
@@ -1485,7 +1536,7 @@
       "stage": "analysis",
       "status": "completed",
       "title": "System milestone hierarchy and reader navigation",
-      "updated_at": "2026-12-02T02:01:01.891735Z"
+      "updated_at": "2026-12-02T02:03:31.121792Z"
     },
     {
       "artifacts": [

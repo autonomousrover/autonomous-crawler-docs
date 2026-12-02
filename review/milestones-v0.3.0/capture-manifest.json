@@ -1,0 +1,74 @@
+{
+  "captured_at": "2026-12-02T02:03:05.493Z",
+  "source_commit": "e63a313edf76e76b98033e9d624c8bff4f863a0a",
+  "scope": "Unaltered browser captures of the committed local publication preview; no new experimental measurements",
+  "capture_tool": "Codex CUA in-app browser",
+  "browser_engine_version": "Not exposed by capture tool",
+  "stylesheet": {
+    "path": "assets/site.css",
+    "sha256": "62dca0a184a6a542f9aa760025afd659d1381f7bfe9b80e6aee2099cadf0f628"
+  },
+  "screenshots": [
+    {
+      "file": "project.jpg",
+      "label": "Project homepage",
+      "source_path": "index.html",
+      "preview_url": "http://127.0.0.1:8765/index.html",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/index.html",
+      "source_sha256": "263e92cda4425a08c9781b804791cec41c263737328db84680870d73a6411b24",
+      "screenshot_sha256": "f9a8ab95fe4efd275af367c4d3066a64d784716e541861af647a300018988e66",
+      "full_page": false
+    },
+    {
+      "file": "systems.jpg",
+      "label": "Product and system overview",
+      "source_path": "systems/index.html",
+      "preview_url": "http://127.0.0.1:8765/systems/index.html",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/systems/index.html",
+      "source_sha256": "5c5c098a274e17b629f65f91064cfeca3d303caf77c1041b9d41cb1c860da640",
+      "screenshot_sha256": "9dabebf3150a6bebe2efc59ce69ab25fed8ff6280e26c387af1fa44a8e5d1e10",
+      "full_page": true
+    },
+    {
+      "file": "energy.jpg",
+      "label": "Energy acceptance and evidence",
+      "source_path": "systems/system-energy.html",
+      "preview_url": "http://127.0.0.1:8765/systems/system-energy.html",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/systems/system-energy.html",
+      "source_sha256": "1413c69811bfca3de7d747fca7c85c7d5f41db941d2d67d226d6fcd05b3d4710",
+      "screenshot_sha256": "ac0d5ff7f8493fb430945490682c8ad6906908c7e6a6b3be28fcf0bddd189af8",
+      "full_page": false
+    },
+    {
+      "file": "milestone-graph.jpg",
+      "label": "Milestone hierarchy and evidence groups",
+      "source_path": "systems/graph.html",
+      "preview_url": "http://127.0.0.1:8765/systems/graph.html",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/systems/graph.html",
+      "source_sha256": "5259c9f4f4e3a20de513319d2bc8696f60cfa14d66d2b97a291365c338efe182",
+      "screenshot_sha256": "a9bb26ad7349b47d0518e905a067d4929104e102c1c56321e2f7b59dca8e4d31",
+      "full_page": true
+    },
+    {
+      "file": "controller-support.jpg",
+      "label": "Expanded controller evidence fan-in",
+      "source_path": "systems/graph.html",
+      "preview_url": "http://127.0.0.1:8765/systems/graph.html",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/systems/graph.html",
+      "source_sha256": "5259c9f4f4e3a20de513319d2bc8696f60cfa14d66d2b97a291365c338efe182",
+      "screenshot_sha256": "f81fad77d079e521b35e567ccbb29d35f975f21c044f5555ff07757d160f70ba",
+      "full_page": true,
+      "interaction": "Expanded Local controller and command path evidence group"
+    },
+    {
+      "file": "system-cards.jpg",
+      "label": "Homepage systems before detailed research",
+      "source_path": "index.html",
+      "preview_url": "http://127.0.0.1:8765/index.html#systems-title",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/index.html#systems-title",
+      "source_sha256": "263e92cda4425a08c9781b804791cec41c263737328db84680870d73a6411b24",
+      "screenshot_sha256": "76ac6689ffa7f46238cafb164f088b69450e7bdf745676d44bd88b9e6b848a63",
+      "full_page": false
+    }
+  ]
+}

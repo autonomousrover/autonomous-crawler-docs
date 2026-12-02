@@ -56,5 +56,17 @@ class MilestoneNavigationTests(unittest.TestCase):
         self.assertIn('data-support-edge="controller-command-replay-001:capability-controller"',text)
         self.assertIn('controller-command-replay-001.html',text)
 
+    def test_finished_system_precedes_unfinished_peer_despite_project_order(self):
+        sys.path.insert(0,str(ROOT/'tools/engineering-story/scripts'))
+        from milestones import assess
+        from milestone_render import render
+        # Synthetic structural fixture, not acceptance evidence for this rover.
+        gate=lambda kind,verdict='pending',evidence=[]:{'id':'gate','criterion':'Synthetic acceptance condition.','minimum_evidence':kind,'verdict':verdict,'evidence':evidence,'rationale':'Synthetic fixture only.'}
+        target=lambda ident,level,parent,order,acceptance:{'id':ident,'title':ident,'level':level,'parent':parent,'order':order,'goal':'Synthetic target.','acceptance':[acceptance]}
+        registry={'nodes':[{'id':'test-bench','title':'Synthetic bench fixture','status':'completed','evidence_kind':'bench'}],'edges':[]}
+        hierarchy={'schema_version':1,'output':'systems','milestones':[target('test-product','product',None,0,gate('field')),target('unfinished-system','system','test-product',0,gate('bench')),target('finished-system','system','test-product',100,gate('bench','pass',['test-bench']))],'classifications':{'test-bench':{'kind':'evidence','milestones':['finished-system'],'rationale':'Synthetic association.'}}}
+        text=render(registry,hierarchy,{'name':'Synthetic project','output':'history'},assess(registry,hierarchy))['index.html'].decode()
+        self.assertLess(text.index('finished-system.html'),text.index('unfinished-system.html'))
+
 
 if __name__=='__main__':unittest.main()
