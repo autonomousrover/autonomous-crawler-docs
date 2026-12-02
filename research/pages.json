@@ -2,11 +2,10 @@
   "schema_version": 1,
   "pages": {
     "index.html": [
-      "project-provenance",
-      "research-site-organization-v1",
-      "system-milestone-publication-v1",
-      "homepage-showcase-publication-v1",
-      "solar-showcase-publication-v2"
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
     ],
     "404.html": [
       "research-site-organization-v1"
@@ -135,8 +134,7 @@
       "loaded-crawler-011"
     ],
     "showcase/demos/cad.html": [
-      "homepage-showcase-publication-v1",
-      "enclosure-complete-opening-013"
+      "solar-routed-clearance-028"
     ],
     "showcase/archive/first-planning/index.html": [
       "homepage-showcase-publication-v1"

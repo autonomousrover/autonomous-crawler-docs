@@ -1,88 +1,92 @@
 {
   "schema_version": 1,
-  "id": "interactive-engineering-2026-12",
+  "id": "solar-integration-2026-12",
   "cards": [
     {
-      "node_id": "enclosure-complete-opening-013",
-      "title": "A home for the rover\u2019s electronics",
-      "caption": "Rotate the native CAD and reveal its component and service zones. Allocated envelopes fit; physical vehicle fit remains unverified.",
-      "scope_label": "CAD study",
-      "why_featured": "Shows integrated design behavior with inspectable source evidence and retained limitations.",
+      "node_id": "solar-routed-clearance-028",
+      "title": "A clearer view of the rover",
+      "caption": "Inspect the upward-facing panel, connected cable loop, compact GPS stalk and centered camera. Compare 100mm, 50mm and folded poses; real installation remains unvalidated.",
+      "scope_label": "Native CAD study",
+      "why_featured": "Shows the latest integrated layout and complete mass accounting, with the failed first routing retained.",
       "preview": {
-        "path": "results/visual-captures-integrated-20261202/cad-service-v3.jpg",
-        "sha256": "26ec7434b85536b05a68f8468e03306a831a0e0b9381d1f60a57eced553ba980"
+        "path": "results/visual-captures-solar-revision-20261202/homepage-cad-preview.jpg",
+        "sha256": "bdc37b24069e1939ad03ecf2be75270abf03cfbc37efa4f85b9d5aaaa9832dbd"
       },
-      "experiment_page": "history/stages/enclosure-complete-opening-013.html",
-      "results_page": "engineering/packaging.html",
+      "experiment_page": "history/stages/solar-routed-clearance-028.html",
+      "results_page": "engineering/solar-cad.html",
       "interactive": {
-        "path": "engineering/packaging.html",
+        "path": "engineering/solar-cad.html",
+        "sha256": "d726ca1fdd33f6aa1067e13d78889f8aeced3ab0c10a3a5fcc10743d2af62d74",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-docs",
-          "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
-          "path": "engineering/packaging.html"
+          "commit": "00ca537bf8410ae9bfaaf97679265eabf838078a",
+          "path": "engineering/solar-cad.html"
         }
       }
     },
     {
-      "node_id": "loaded-crawler-011",
-      "title": "What happens after the drive ends?",
-      "caption": "Replay saved motion, including rollback and rollover. Positive drive progress did not establish controlled stopping.",
-      "scope_label": "Recorded simulation",
-      "why_featured": "Shows integrated design behavior with inspectable source evidence and retained limitations.",
+      "node_id": "solar-routed-dynamics-029",
+      "title": "Can the complete rover climb?",
+      "caption": "Replay the full loaded geometry across 420 recorded cases. 111 meet the stated criteria; representative hills roll back after drive power ends.",
+      "scope_label": "Recorded full-contact simulation",
+      "why_featured": "Makes both mobility successes and failures inspectable with complete payload mass and saved poses.",
       "preview": {
-        "path": "results/loaded-crawler/poster.png",
-        "sha256": "b27bc2a90fe6592b67c512f03e9dc9688e6059975fbd27a7a18d2c70a9911216"
+        "path": "results/visual-captures-solar-revision-20261202/routed-obstacle-10.jpg",
+        "sha256": "814e195cb9d4472a4baf5ee5460b6781d306e99fae3d52aef658057678cc88d6"
       },
-      "experiment_page": "history/stages/loaded-crawler-011.html",
-      "results_page": "engineering/loaded.html",
+      "experiment_page": "history/stages/solar-routed-dynamics-029.html",
+      "results_page": "engineering/solar-dynamics.html",
       "interactive": {
-        "path": "engineering/loaded.html",
+        "path": "engineering/solar-dynamics.html",
+        "sha256": "577adc9898be626680f63cf109eb9680b075b0863933ba061be11291094db855",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-docs",
-          "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
-          "path": "engineering/loaded.html"
+          "commit": "00ca537bf8410ae9bfaaf97679265eabf838078a",
+          "path": "engineering/solar-dynamics.html"
         }
       }
     },
     {
-      "node_id": "integrated-electronics-009",
-      "title": "Follow the power and signal paths",
-      "caption": "Explore candidate wiring, power cases and the full parts list. Logical connections still need physical bench qualification.",
-      "scope_label": "Circuit and host models",
-      "why_featured": "Shows integrated design behavior with inspectable source evidence and retained limitations.",
+      "node_id": "solar-revised-energy-026",
+      "title": "Balance a day of solar power",
+      "caption": "Compare 139 daily schedules with the revised antenna load. 25 complete one modeled day; sunlight, duty cycles and charging remain assumptions.",
+      "scope_label": "Daily energy model",
+      "why_featured": "Connects hardware changes to the power budget and preserves every unmet-demand case.",
       "preview": {
-        "path": "results/integrated-electronics/overview.svg",
-        "sha256": "9f54ce6be0f798edda5f2c34fd1912ae492e9c1c8be9e461ce2ccac0e2866599"
+        "path": "results/solar-revised-energy/energy-comparison.png",
+        "sha256": "5fc0a120a81b4dab59ba0343f4e38ff3e21c353c7d12b11b47e6a90de857eb1d"
       },
-      "experiment_page": "history/stages/integrated-electronics-009.html",
-      "results_page": "engineering/electronics.html",
+      "experiment_page": "history/stages/solar-revised-energy-026.html",
+      "results_page": "engineering/solar-energy.html",
       "interactive": {
-        "path": "engineering/electronics.html",
+        "path": "engineering/solar-energy.html",
+        "sha256": "06c67452574fe68357cd57706a4861c41e02e778d02ddd7c78714e98943afb4c",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-docs",
-          "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
-          "path": "engineering/electronics.html"
+          "commit": "00ca537bf8410ae9bfaaf97679265eabf838078a",
+          "path": "engineering/solar-energy.html"
         }
       }
     },
     {
-      "node_id": "controller-command-replay-001",
-      "title": "See a lost-link stop command",
-      "caption": "Try the host control model and inspect the recorded command traces. Firmware, radio behavior and physical braking remain unmeasured.",
-      "scope_label": "Host software model",
-      "why_featured": "Shows integrated design behavior with inspectable source evidence and retained limitations.",
+      "node_id": "solar-powerpath-015",
+      "title": "Keep control powered through shutdown",
+      "caption": "Explore charging interlocks and reserve failures. The nominal shutdown case passes; the conservative reserve falls below its voltage limit.",
+      "scope_label": "Functional power model",
+      "why_featured": "Keeps computer shutdown and charging limits visible alongside the mechanical and motion studies.",
       "preview": {
-        "path": "review/screenshots/case-link-loss.jpg",
-        "sha256": "c81d4f877d009b56f1b6b71e0f8b8e8b2451310c833e832430396fb31679a9e5"
+        "path": "results/solar-power/reserve.svg",
+        "sha256": "b79f881af54eb00ebba6167ebc0c3da6cf3aeab32d3af17df78352f46c3be424"
       },
-      "experiment_page": "history/stages/controller-command-replay-001.html",
-      "results_page": "controller/index.html",
+      "experiment_page": "history/stages/solar-powerpath-015.html",
+      "results_page": "engineering/solar-power.html",
       "interactive": {
-        "path": "controller/index.html",
+        "path": "engineering/solar-power.html",
+        "sha256": "83533b2f9c8628578f45cebef72ecbf3f19b820cf243d7b8d6adbac284191963",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-docs",
-          "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
-          "path": "controller/index.html"
+          "commit": "00ca537bf8410ae9bfaaf97679265eabf838078a",
+          "path": "engineering/solar-power.html"
         }
       }
     }

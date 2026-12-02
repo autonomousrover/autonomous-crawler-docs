@@ -145,57 +145,57 @@
     {
       "node_id": "solar-assembly-017",
       "decision": "retain-current",
-      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
     },
     {
       "node_id": "solar-energy-016",
       "decision": "retain-current",
-      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
     },
     {
       "node_id": "solar-hardware-014",
       "decision": "retain-current",
-      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
     },
     {
       "node_id": "solar-isolated-load-020",
       "decision": "retain-current",
-      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
     },
     {
       "node_id": "solar-loaded-018",
       "decision": "retain-current",
-      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
     },
     {
       "node_id": "solar-powerpath-015",
-      "decision": "retain-current",
-      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+      "decision": "feature",
+      "rationale": "Keeps computer shutdown and charging limits visible alongside the mechanical and motion studies."
     },
     {
       "node_id": "solar-trace-adjudication-021",
       "decision": "retain-current",
-      "rationale": "Retain the established homepage demonstrations while the user-requested orientation, routed-lead, compact-antenna and elevated-camera revision is prepared. Baseline solar evidence remains accessible through engineering pages and the directed graph."
+      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
     },
     {
       "node_id": "solar-service-revision-023",
       "decision": "retain-current",
-      "rationale": "Preserve the outgoing demonstrations while preparing source-pinned revised views. The final selection will feature clearance, loaded motion, revised energy and protected power; the failed first routing remains accessible as history."
+      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
     },
     {
       "node_id": "solar-revised-energy-026",
-      "decision": "retain-current",
-      "rationale": "Preserve the outgoing demonstrations while preparing source-pinned revised views. The final selection will feature clearance, loaded motion, revised energy and protected power; the failed first routing remains accessible as history."
+      "decision": "feature",
+      "rationale": "Connects hardware changes to the power budget and preserves every unmet-demand case."
     },
     {
       "node_id": "solar-routed-clearance-028",
-      "decision": "retain-current",
-      "rationale": "Preserve the outgoing demonstrations while preparing source-pinned revised views. The final selection will feature clearance, loaded motion, revised energy and protected power; the failed first routing remains accessible as history."
+      "decision": "feature",
+      "rationale": "Shows the latest integrated layout and complete mass accounting, with the failed first routing retained."
     },
     {
       "node_id": "solar-routed-dynamics-029",
-      "decision": "retain-current",
-      "rationale": "Preserve the outgoing demonstrations while preparing source-pinned revised views. The final selection will feature clearance, loaded motion, revised energy and protected power; the failed first routing remains accessible as history."
+      "decision": "feature",
+      "rationale": "Makes both mobility successes and failures inspectable with complete payload mass and saved poses."
     }
   ],
   "software_reconciled": true
