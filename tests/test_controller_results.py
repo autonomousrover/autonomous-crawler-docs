@@ -1,5 +1,6 @@
 """Visual evidence must preserve the actual archived replay, including inhibited outputs."""
 import json
+import hashlib
 from pathlib import Path
 import sys
 import unittest
@@ -23,6 +24,19 @@ class ControllerResultsTests(unittest.TestCase):
         self.assertIn('Inhibited',text)
         self.assertIn('Node 26.13.1',text)
         self.assertIn('not a new simulation',text)
+
+    def test_figures_and_screenshots_match_their_manifests(self):
+        figures=ROOT/'controller/assets/results'
+        manifest=json.loads((figures/'render-manifest.json').read_text())
+        self.assertEqual(len(manifest['output_sha256']),16)
+        for name,digest in manifest['output_sha256'].items():
+            self.assertEqual(hashlib.sha256((figures/name).read_bytes()).hexdigest(),digest)
+        screenshots=ROOT/'review/screenshots'
+        capture=json.loads((screenshots/'capture-manifest.json').read_text())
+        self.assertEqual(len(capture['screenshots']),16)
+        self.assertEqual(sum(s['category']=='Recorded EXP-001 trace' for s in capture['screenshots']),8)
+        for shot in capture['screenshots']:
+            self.assertEqual(hashlib.sha256((screenshots/shot['file']).read_bytes()).hexdigest(),shot['screenshot_sha256'])
 
 
 if __name__=='__main__': unittest.main()

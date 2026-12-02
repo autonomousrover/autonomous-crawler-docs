@@ -3722,9 +3722,9 @@
       "status": "completed",
       "evidence_kind": "documentation",
       "created_at": "2026-12-02T00:02:29.842850Z",
-      "updated_at": "2026-12-02T00:07:10.145514Z",
+      "updated_at": "2026-12-02T00:08:25.152645Z",
       "question": "Can all eight recorded controller cases and their evidence be inspected visually without confusing replay with hardware execution?",
-      "outcome": "Published eight trace figures with PNG/SVG downloads and all 466 unchanged source rows, plus a visual index of the resulting research work. This renders existing evidence without rerunning the model.",
+      "outcome": "Published eight trace figures with PNG/SVG downloads and all 466 unchanged source rows, plus sixteen browser screenshots and a visual index covering controller design, notebooks, software and research graphs. No model rerun.",
       "notebook": "research/notebooks/controller-results-visuals-v1.md",
       "software": [
         {
@@ -3868,10 +3868,95 @@
           "path": "scripts/render_controller_results.py",
           "sha256": "9739a05fbedb1f76fea3a5caebf6f2cfe0611e46fe4239f33932b8285077a6d8",
           "description": "Visual publication input, output or reproduction source"
+        },
+        {
+          "path": "review/screenshots/breadboard.jpg",
+          "sha256": "413dfa5bdb298f906c31814a8f01ae83c584d6f667a2abc8f0229d5a9115c91c",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/capture-manifest.json",
+          "sha256": "697b549ecd119fea0360efe7e364ea899bf38d71fc4754d4ce43415e6793536f",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/case-invalid-traffic.jpg",
+          "sha256": "f58e193d0a0cf707c6dfafef0376fc779e19cac25525c00c3fc746ef1fa6f60e",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/case-late-receive.jpg",
+          "sha256": "0709193722a0747c357124138cc18e64222e6c5aed324c723cbb42fc8b25be1c",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/case-link-loss.jpg",
+          "sha256": "c81d4f877d009b56f1b6b71e0f8b8e8b2451310c833e832430396fb31679a9e5",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/case-neutral-synchronization.jpg",
+          "sha256": "8fac8d63232e96ce8a83ad11549e8ebb020cce41891490ccbe8ddd5cacae427a",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/case-physical-stop.jpg",
+          "sha256": "91746ffecd9056ff2c421c91fd58f07e1e7e8d7dda157b969855447d6c8a2a34",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/case-soft-stop.jpg",
+          "sha256": "a7ed856d59c1f79f85c03e7a3550fce4ede4eab613f936df8c8a897ceb10a055",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/case-startup.jpg",
+          "sha256": "fc5c3bfce415fba0a1dc8e2bf61ee206b870b97410902527f49ada953c653f54",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/case-throttle-and-release.jpg",
+          "sha256": "f60e3472d332d3d99bb322dd71b4caa57f4e2585a9fc4d20c92d87f679578311",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/controller-overview.jpg",
+          "sha256": "95fe01e58204e135a6d1399ffaea63d55ea4843b25981a47d588c109c01175c0",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/controller-page.jpg",
+          "sha256": "5d6371802be3053785e90809ff91ac5725d0b8c132edd33b9bcc03fe3a37a92b",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/history-graph.jpg",
+          "sha256": "89d8674fc16d64bf57e2ba3357440e643f7b84562f9a92e1c1df5b7d36bea14e",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/notebook.jpg",
+          "sha256": "8758ca9bb515954353cb439f211dfd679a497b7646403bf49e97e56f6c786362",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/program.jpg",
+          "sha256": "a7adc393b941653c3b88cfb8608a729aa9ff4cac81282a7023fc5a4a26680cb2",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/results-page.jpg",
+          "sha256": "49c004f6bfb139150f8f1ee78a301c6d5ddedf75c53410d37f385ed4ab4a10ea",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
+        },
+        {
+          "path": "review/screenshots/software.jpg",
+          "sha256": "5a7fcbb6a4753143eea6272bbeea5e9e51eb831b8f8e0edc584a5be6e13519ca",
+          "description": "Unaltered browser screenshot or capture manifest; presentation evidence only"
         }
       ],
       "metadata_notes": "Analysis/publication of existing host traces; no hardware exercised or selected. Parts and manuals belong to the original controller design. Browser-engine version is not exposed by the capture tool; screenshots are presentation references, not experimental telemetry.",
-      "next_steps": "Capture publication screenshots, then review EXP-001 before EXP-002.",
+      "next_steps": "Review the eight EXP-001 traces and proceed to the registered EXP-002 Pi lifecycle protocol.",
       "links": [
         {
           "label": "Recorded visual results",

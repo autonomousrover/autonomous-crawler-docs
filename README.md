@@ -115,3 +115,11 @@ npm run build:visuals
 ```
 
 `sync_visuals.py` requires a clean lab checkout, verifies poster hashes and pins the source commit in `visuals/provenance.json`. It copies the data, native GLB and static renditions. Rendering/export commands and their limits are documented in the lab's `notes/visual-replays.md` and `notes/pcb-3d.md`. Commit the generated bundle and assets; Pages requires no Node runtime or external CDN.
+## Visual experiment review
+
+Open the [visual review and screenshot gallery](https://pwdel.github.io/autonomous-crawler-docs/review/)
+for sixteen full-resolution browser captures of the resulting work. The
+[EXP-001 visual results](https://pwdel.github.io/autonomous-crawler-docs/controller/results.html)
+include eight trace figures and all 466 recorded event rows. Rendering is separate
+from the original Node replay; producing versions and hashes are recorded in the
+[visual publication notebook](https://pwdel.github.io/autonomous-crawler-docs/history/stages/controller-results-visuals-v1.html).

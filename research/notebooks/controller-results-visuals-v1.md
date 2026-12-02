@@ -13,7 +13,7 @@ Byte-identical events.csv, summary.json and run-manifest.json from lab commit ea
 The stage was registered as planned before rendering. Run `MPLCONFIGDIR=/private/tmp/crawler-matplotlib ../autonomous-crawler-lab/.venv/bin/python scripts/render_controller_results.py`, then `python3.11 scripts/build_research.py`. Rendering used Python 3.11.15 and Matplotlib 3.11.2; see the hashed figure manifest. Use the browser to capture the publication screens, saving unaltered JPEGs and source URLs to the visual review page.
 
 ## Observations and raw results
-Eight SVG figures and matching PNG downloads show requested ESC pulses, permit and discrete state. The page preserves all 466 raw rows in case-specific tables. Startup has two records at time zero; physical-stop pulses stay missing rather than becoming zero. The new visual report links to the original notebook, controller overview, breadboard, focused program, software catalog and full historical graph.
+Eight SVG figures and matching PNG downloads show requested ESC pulses, permit and discrete state. The page preserves all 466 raw rows in case-specific tables. Startup has two records at time zero; physical-stop pulses stay missing rather than becoming zero. Sixteen unaltered browser screenshots are saved with capture URLs, source revision and input/output hashes. The new visual report links to the original notebook, controller overview, breadboard, focused program, software catalog and full historical graph.
 
 [Visual results](https://pwdel.github.io/autonomous-crawler-docs/controller/results.html)
 
