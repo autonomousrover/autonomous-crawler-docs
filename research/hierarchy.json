@@ -932,6 +932,13 @@
         "system-vehicle"
       ],
       "rationale": "Repeatable skill-routed visuals, native CAD and evidence navigation; publication is not new hardware validation."
+    },
+    "homepage-showcase-publication-v1": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover"
+      ],
+      "rationale": "Website presentation/publication history, not new capability evidence."
     }
   }
 }

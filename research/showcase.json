@@ -1,0 +1,15 @@
+{
+  "editions": [
+    {
+      "path": "research/showcases/first-planning.json",
+      "sha256": "b8c1b01c8187b8d2ae8bcd48ef2652c2e7f7a96ac9c2eaf15d00fc7e17df01c6"
+    },
+    {
+      "path": "research/showcases/systems-overview.json",
+      "sha256": "9d10d02f16d248f34d96abb1db27b6463ec903e89912863e6392caf973cd8d7d"
+    }
+  ],
+  "output": ".showcase-build",
+  "research_graph": "history/graph.html",
+  "schema_version": 1
+}

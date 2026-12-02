@@ -1,0 +1,75 @@
+"""The homepage is a visitor-facing view of registered evidence."""
+import hashlib
+import json
+from pathlib import Path
+import sys
+import subprocess
+import tempfile
+import unittest
+
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'scripts'))
+
+
+class ShowcasePublicationTests(unittest.TestCase):
+    def test_modern_archive_contains_previews_and_cad_module(self):
+        from archive_showcase import archive
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            files={'index.html':'<main><img src="results/preview.png"></main>',
+                   'assets/site.css':'body{}','engineering/packaging.html':'<main>CAD</main>',
+                   'engineering/loaded.html':'<main>Replay</main>','engineering/electronics.html':'<main>Circuits</main>',
+                   'showcase/demos/cad.html':'<main><script src="cad.js"></script></main>',
+                   'showcase/demos/cad.js':'// synthetic renderer dependency',
+                   'results/preview.png':'synthetic preview bytes',
+                   'research/showcase-selection.json':json.dumps({'cards':[{'preview':{'path':'results/preview.png'}}]})}
+            for path,content in files.items():
+                target=root/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(content)
+            def git(*args):return subprocess.check_output(['git',*args],cwd=root,text=True)
+            git('init','-q');git('add','.');git('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Synthetic archive source')
+            archive(root,git('rev-parse','HEAD').strip(),'modern',interactive=True)
+            for path in ['results/preview.png','showcase/demos/cad.js']:
+                self.assertEqual((root/'showcase/archive/modern'/path).read_bytes(),(root/path).read_bytes())
+
+    def test_gallery_and_software_precede_system_hierarchy(self):
+        from build_showcase_site import homepage
+        registry=json.loads((ROOT/'research/registry.json').read_text())
+        text=homepage((ROOT/'index.html').read_text(),ROOT,registry)
+        self.assertEqual(text.count('data-featured-experiment='),4)
+        self.assertLess(text.index('id="demonstrations"'),text.index('data-milestone-overview'))
+        self.assertLess(text.index('id="simulation-software"'),text.index('data-milestone-overview'))
+        self.assertIn('showcase/demos/cad.html',text)
+        self.assertIn('Load interactive CAD',text)
+        self.assertIn('N/A',text)
+        self.assertIn('history/stages/enclosure-complete-opening-013.html',text)
+
+    def test_usage_is_evidence_derived_and_all_tools_are_accounted_for(self):
+        from build_showcase_site import presentation
+        data=presentation(ROOT)
+        self.assertIn('loaded-crawler-011',data['usage']['mujoco'])
+        self.assertEqual(data['usage']['freecad'],[])
+        self.assertEqual(data['usage']['esp-idf'],[])
+        self.assertIn('enclosure-complete-opening-013',data['usage']['build123d'])
+        self.assertIn('lab-carrier-layout-v1',data['usage']['kicad'])
+        self.assertIn('v1-browser-gallery',data['usage']['three'])
+        self.assertEqual(len(data['selection']['cards']),4)
+
+    def test_history_precedes_original_graph_and_preserves_archives(self):
+        from build_showcase_site import history,frozen_pages
+        original='<main><h1>Directed research history</h1><svg id="original-research-dag"></svg></main>'
+        text=history(original,ROOT)
+        self.assertLess(text.index('id="showcase-history"'),text.index('id="original-research-dag"'))
+        self.assertIn('first-planning',text)
+        self.assertIn('systems-overview',text)
+        self.assertIn('data-showcase-edge="first-planning:systems-overview"',text)
+        self.assertTrue(frozen_pages(ROOT))
+        config=json.loads((ROOT/'research/showcase.json').read_text())
+        for ref in config['editions']:
+            self.assertEqual(hashlib.sha256((ROOT/ref['path']).read_bytes()).hexdigest(),ref['sha256'])
+
+    def test_every_public_route_has_owner_including_frozen_archives(self):
+        from build_showcase_site import frozen_pages
+        pages=json.loads((ROOT/'research/pages.json').read_text())['pages']
+        for path in frozen_pages(ROOT)|{'showcase/demos/cad.html'}:
+            self.assertIn(path,pages,path)
+        self.assertIn('homepage-showcase-publication-v1',pages['index.html'])

@@ -1,0 +1,55 @@
+{
+  "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+  "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
+  "method": "Exact assets; HTML non-asset hrefs rebased to canonical site. Original homepage bytes retained separately.",
+  "files": [
+    {
+      "source_path": "assets/apple-touch-icon.png",
+      "source_sha256": "1838629e854ce9622ef332a424e844649a01a77b94f7577a4663d197a17c06f1",
+      "archive": {
+        "path": "showcase/archive/systems-overview/assets/apple-touch-icon.png",
+        "sha256": "1838629e854ce9622ef332a424e844649a01a77b94f7577a4663d197a17c06f1"
+      }
+    },
+    {
+      "source_path": "assets/brand.md",
+      "source_sha256": "13ba7b4f6f34821714c7708de579aea148709f257e3b31fac7dfa3782f4bf45a",
+      "archive": {
+        "path": "showcase/archive/systems-overview/assets/brand.md",
+        "sha256": "13ba7b4f6f34821714c7708de579aea148709f257e3b31fac7dfa3782f4bf45a"
+      }
+    },
+    {
+      "source_path": "assets/favicon.png",
+      "source_sha256": "c1c18982bbc5de8b980daadd85f33364f722b2f0eb88a8ecf327af36c6aef86a",
+      "archive": {
+        "path": "showcase/archive/systems-overview/assets/favicon.png",
+        "sha256": "c1c18982bbc5de8b980daadd85f33364f722b2f0eb88a8ecf327af36c6aef86a"
+      }
+    },
+    {
+      "source_path": "assets/logo.png",
+      "source_sha256": "0c28e4f42c87cb1b9f2d351ed0f81874eb1069b235dc15b561d57d16e7d0853c",
+      "archive": {
+        "path": "showcase/archive/systems-overview/assets/logo.png",
+        "sha256": "0c28e4f42c87cb1b9f2d351ed0f81874eb1069b235dc15b561d57d16e7d0853c"
+      }
+    },
+    {
+      "source_path": "assets/site.css",
+      "source_sha256": "62dca0a184a6a542f9aa760025afd659d1381f7bfe9b80e6aee2099cadf0f628",
+      "archive": {
+        "path": "showcase/archive/systems-overview/assets/site.css",
+        "sha256": "62dca0a184a6a542f9aa760025afd659d1381f7bfe9b80e6aee2099cadf0f628"
+      }
+    },
+    {
+      "source_path": "index.html",
+      "source_sha256": "76e54041aec661a524b5742c4d865356ab3f3cf25a7a377f7c3317a33af0128b",
+      "archive": {
+        "path": "showcase/archive/systems-overview/index.html",
+        "sha256": "b8c1de1ed9a4fd8813a02c205abb6221191ee28cf725845ebad1b3ca5cc26a9f"
+      }
+    }
+  ]
+}

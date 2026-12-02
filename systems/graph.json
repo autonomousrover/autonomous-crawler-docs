@@ -473,6 +473,30 @@
       "rationale": "This earlier proposed protocol informed the integrated model scope; the standalone planned experiment has not thereby executed.",
       "relation": "informs",
       "to": "integrated-electronics-009"
+    },
+    {
+      "from": "enclosure-complete-opening-013",
+      "rationale": "Existing recorded experiment selected for a visitor-facing showcase; no acceptance claim is promoted.",
+      "relation": "informs",
+      "to": "homepage-showcase-publication-v1"
+    },
+    {
+      "from": "loaded-crawler-011",
+      "rationale": "Existing recorded experiment selected for a visitor-facing showcase; no acceptance claim is promoted.",
+      "relation": "informs",
+      "to": "homepage-showcase-publication-v1"
+    },
+    {
+      "from": "integrated-electronics-009",
+      "rationale": "Existing recorded experiment selected for a visitor-facing showcase; no acceptance claim is promoted.",
+      "relation": "informs",
+      "to": "homepage-showcase-publication-v1"
+    },
+    {
+      "from": "controller-command-replay-001",
+      "rationale": "Existing recorded experiment selected for a visitor-facing showcase; no acceptance claim is promoted.",
+      "relation": "informs",
+      "to": "homepage-showcase-publication-v1"
     }
   ],
   "classified_nodes": [
@@ -8206,6 +8230,77 @@
           ]
         }
       ]
+    },
+    {
+      "artifacts": [
+        {
+          "description": "Website software catalog / primary source metadata / producing environment.",
+          "path": "research/evidence/showcase-publication-environment.json",
+          "sha256": "abb22e8ca5a65216f60ada95141ad7a8969f3ecdd099c1b2da624a2a013160a5"
+        },
+        {
+          "description": "Website software catalog / primary source metadata / producing environment.",
+          "path": "research/evidence/showcase-software-sources-2026-12-02.json",
+          "sha256": "9af6d2572a0a892bc3ab6a03ff82edc40bcb8ab170199a71c4779d77927366be"
+        },
+        {
+          "description": "Immutable initial catalog/selection snapshot; current index may evolve separately.",
+          "path": "research/evidence/homepage-showcase-v1/software.json",
+          "sha256": "0050b0e46278d58b7d6b886b164d9a4b6900dc97f742d1794d027828434f5467"
+        },
+        {
+          "description": "Immutable initial catalog/selection snapshot; current index may evolve separately.",
+          "path": "research/evidence/homepage-showcase-v1/showcase-selection.json",
+          "sha256": "10f22a499fc0db3a68aa1f6636788d9ab0926243d4f6dfc862ef97112326fbca"
+        }
+      ],
+      "classification": {
+        "kind": "breadcrumb",
+        "milestones": [
+          "product-rover"
+        ],
+        "rationale": "Website presentation/publication history, not new capability evidence."
+      },
+      "created_at": "2026-12-02T16:55:20.729935Z",
+      "evidence_kind": "documentation",
+      "id": "homepage-showcase-publication-v1",
+      "metadata_notes": "Website presentation stage. No hardware used. Exact experiment software/parts/manuals remain on the linked source notebooks. Historical deployment dates that cannot be recovered are explicitly unknown.",
+      "next_steps": "Verify interactive views and archive hashes, publish, then record the confirmed showcase edition.",
+      "notebook": "research/notebooks/homepage-showcase-publication-v1.md",
+      "outcome": "Preparing four evidence-linked homepage demonstrations, an evidence-derived software index and preserved source-backed homepage history. No new simulation or physical validation.",
+      "parts": [],
+      "question": "Can visitors reach meaningful demonstrations while preserving the research hierarchy, tool usage and earlier homepage states?",
+      "software": [
+        {
+          "evidence": "research/evidence/showcase-publication-environment.json",
+          "name": "Python",
+          "role": "Site integration and validation",
+          "version": "3.11.15"
+        },
+        {
+          "evidence": "tools/engineering-story/PROVENANCE.json",
+          "name": "Engineering Story",
+          "role": "Showcase contract, usage joins and archive validation",
+          "version": "0.2.0"
+        },
+        {
+          "evidence": "tools/research-workflow/PROVENANCE.json",
+          "name": "Research Workflow",
+          "role": "Notebook and research graph publication",
+          "version": "0.5.0"
+        }
+      ],
+      "sources": [
+        {
+          "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
+          "path": "index.html",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+        }
+      ],
+      "stage": "analysis",
+      "status": "running",
+      "title": "Interactive project showcase, software index and presentation history",
+      "updated_at": "2026-12-02T16:55:20.729935Z"
     }
   ],
   "hierarchy_edges": [
@@ -8938,7 +9033,8 @@
         "supervised-route-trial",
         "controller-integration-review-008",
         "controller-study-program",
-        "integrated-engineering-publication-v1"
+        "integrated-engineering-publication-v1",
+        "homepage-showcase-publication-v1"
       ],
       "total_gates": 2
     },
@@ -9779,6 +9875,12 @@
       "rationale": "Repeatable skill-routed visuals, native CAD and evidence navigation; publication is not new hardware validation.",
       "relation": "supports",
       "to": "system-vehicle"
+    },
+    {
+      "from": "homepage-showcase-publication-v1",
+      "rationale": "Website presentation/publication history, not new capability evidence.",
+      "relation": "supports",
+      "to": "product-rover"
     }
   ]
 }

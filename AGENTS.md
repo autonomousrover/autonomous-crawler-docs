@@ -26,3 +26,11 @@ new IDs to its legacy exemption list. Completed simulations require a result
 figure and a separate actual screenshot, hashed raw evidence and capture source,
 time and tool provenance. Audit legacy gaps with visual-audit; preserve historical
 software versions when capturing old results later.
+
+
+For homepage demonstrations, the software usage table and presentation history,
+use Engineering Story project-showcase with Pages curator. Preserve confirmed
+showcase editions and their declared assets byte-for-byte. The site adapter owns
+homepage/History integration; change the builder rather than generated sections.
+Keep the software table above system cards and showcase history above the full
+research DAG. Usage includes exact-version produced CAD and visualization stages.

@@ -4,7 +4,8 @@
     "index.html": [
       "project-provenance",
       "research-site-organization-v1",
-      "system-milestone-publication-v1"
+      "system-milestone-publication-v1",
+      "homepage-showcase-publication-v1"
     ],
     "404.html": [
       "research-site-organization-v1"
@@ -48,7 +49,8 @@
       "research-site-organization-v1"
     ],
     "history/graph.html": [
-      "research-site-organization-v1"
+      "research-site-organization-v1",
+      "homepage-showcase-publication-v1"
     ],
     "software/index.html": [
       "software-platforms-catalog"
@@ -128,6 +130,16 @@
     ],
     "engineering/loaded.html": [
       "loaded-crawler-011"
+    ],
+    "showcase/demos/cad.html": [
+      "homepage-showcase-publication-v1",
+      "enclosure-complete-opening-013"
+    ],
+    "showcase/archive/first-planning/index.html": [
+      "homepage-showcase-publication-v1"
+    ],
+    "showcase/archive/systems-overview/index.html": [
+      "homepage-showcase-publication-v1"
     ]
   }
 }

@@ -140,6 +140,8 @@ def main(check=False):
     from milestones import assess
     from milestone_render import render as render_milestones
     from build_milestone_site import primary_navigation,context,home,evidence_graphs
+    from build_showcase_site import homepage,history,frozen_pages,cad_demo
+    frozen=frozen_pages(ROOT)
     hierarchy=json.loads((ROOT/'research/hierarchy.json').read_text())
     readiness=assess(registry,hierarchy)
     system_assets=render_milestones(registry,hierarchy,project,readiness)
@@ -148,13 +150,22 @@ def main(check=False):
     page_overrides=generated_pages(ROOT,registry)
     page_overrides.update({'systems/'+p:content.decode() for p,content in system_assets.items() if p.endswith('.html')})
     page_overrides['index.html']=home((ROOT/'index.html').read_text(),hierarchy,readiness)
+    page_overrides['index.html']=homepage(page_overrides['index.html'],ROOT,registry)
+    for path,content in cad_demo(ROOT).items():
+        if path.endswith('.html'):page_overrides[path]=content
+        else:
+            file=ROOT/path
+            if check and (not file.exists() or file.read_text()!=content):raise ValueError('Showcase demo output is stale: '+path)
+            if not check:file.parent.mkdir(parents=True,exist_ok=True);file.write_text(content)
     def prepare(text,path,owners):
+        if path in frozen:return text
+        if path=='history/graph.html':text=history(text,ROOT)
         if path in pages:
             facts=panel(path,owners,registry)
-            if path=='index.html' or path.startswith('systems/'):
+            if path in {'index.html','history/graph.html','showcase/demos/cad.html'} or path.startswith('systems/'):
                 text=re.sub(r'\s*</main>',lambda _:'\n'+facts+'\n</main>',BLOCK.sub('',text),count=1)
             else:text=attach(text,facts)
-        text=context(text,path,owners,hierarchy)
+        if path!='showcase/demos/cad.html':text=context(text,path,owners,hierarchy)
         return primary_navigation(text,path)
     tracked=subprocess.check_output(['git','ls-files','*.html'],cwd=ROOT,text=True).splitlines()
     legacy={p for p in tracked if not p.startswith('history/')}

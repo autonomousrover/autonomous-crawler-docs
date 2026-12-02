@@ -4,8 +4,8 @@ Start with the [system overview](https://pwdel.github.io/autonomous-crawler-docs
 and [milestone graph](https://pwdel.github.io/autonomous-crawler-docs/systems/graph.html).
 `hierarchy.json` classifies every record as evidence, integration, reference or
 breadcrumb beneath product/system/subsystem targets. Acceptance gates derive
-readiness independently of historical execution status. Engineering Story 0.1.0
-provides this overlay; Research Workflow 0.4.0 retains notebook/provenance history.
+readiness independently of historical execution status. Engineering Story 0.2.0
+provides this overlay; Research Workflow 0.5.0 retains notebook/provenance history.
 The main menu remains Project, Systems, Evidence and History as new evidence grows.
 
 The public [stage index](https://pwdel.github.io/autonomous-crawler-docs/history/)
@@ -65,3 +65,21 @@ are migrated and every new experiment is automatically gated. Run
 `python3 tools/research-workflow/scripts/research.py --root . visual-audit` before
 publishing. Actual captures and later renders retain separate provenance from
 historical execution versions.
+
+
+## Homepage demonstrations and preserved editions
+
+Use project-showcase with Pages curator. `research/showcase-selection.json` owns
+the current four highlights; `research/software.json` owns the software catalog.
+The site's adapter includes exact-version produced CAD/layout/visualization
+stages alongside experimental execution when deriving usage. N/A means no
+recorded use; it does not mean a version is installed or recommended.
+
+`research/showcase.json` references immutable edition records and hashes. Archive
+source-backed outgoing pages before replacement with `scripts/archive_showcase.py`.
+Its HTML navigation is rebased; original homepage source bytes and the exact source
+commit are retained separately. Frozen archive HTML remains registered but is
+exempt from regenerated menus/stage panels so its appearance and hashes survive.
+The surrounding History page links source context, notebooks and edition lineage.
+After confirmed deployment, append the new edition using the vendored showcase
+CLI and rebuild History. Never reuse an edition ID or mutate its asset paths.

@@ -1,0 +1,424 @@
+{
+  "assets": [
+    {
+      "path": "showcase/archive/systems-overview/assets/apple-touch-icon.png",
+      "sha256": "1838629e854ce9622ef332a424e844649a01a77b94f7577a4663d197a17c06f1"
+    },
+    {
+      "path": "showcase/archive/systems-overview/assets/brand.md",
+      "sha256": "13ba7b4f6f34821714c7708de579aea148709f257e3b31fac7dfa3782f4bf45a"
+    },
+    {
+      "path": "showcase/archive/systems-overview/assets/favicon.png",
+      "sha256": "c1c18982bbc5de8b980daadd85f33364f722b2f0eb88a8ecf327af36c6aef86a"
+    },
+    {
+      "path": "showcase/archive/systems-overview/assets/logo.png",
+      "sha256": "0c28e4f42c87cb1b9f2d351ed0f81874eb1069b235dc15b561d57d16e7d0853c"
+    },
+    {
+      "path": "showcase/archive/systems-overview/assets/site.css",
+      "sha256": "62dca0a184a6a542f9aa760025afd659d1381f7bfe9b80e6aee2099cadf0f628"
+    },
+    {
+      "path": "showcase/archive/systems-overview/original-homepage.html.txt",
+      "sha256": "76e54041aec661a524b5742c4d865356ab3f3cf25a7a377f7c3317a33af0128b"
+    },
+    {
+      "path": "showcase/archive/systems-overview/archive-manifest.json",
+      "sha256": "bfbd8e0cb7f20ea9785f28d3d87d4099a23334081e35b7bc6314963f5ba8f197"
+    }
+  ],
+  "cards": [],
+  "change_summary": "The outgoing homepage organized the project by systems and acceptance gates; demonstrations were deeper in the site.",
+  "date_evidence": "Source revision dated 2026-12-01T21:44:21-06:00. Exact historical deployment time was not recovered.",
+  "homepage_snapshot": {
+    "path": "showcase/archive/systems-overview/index.html",
+    "sha256": "b8c1de1ed9a4fd8813a02c205abb6221191ee28cf725845ebad1b3ca5cc26a9f"
+  },
+  "id": "systems-overview",
+  "legacy_import": "This historical homepage featured the project illustration rather than a 3\u20134-experiment gallery; its original selection is retained.",
+  "published_at": null,
+  "recorded_at": "2026-12-02T16:56:01.160369+00:00",
+  "replaces": "first-planning",
+  "software_catalog_snapshot": {
+    "excluded_software": {
+      "Engineering Story": "Internal project workflow plugin; not a publicly accessible simulation platform.",
+      "Research Workflow": "Internal project workflow plugin; not a publicly accessible simulation platform."
+    },
+    "schema_version": 1,
+    "tools": [
+      {
+        "documentation_url": "https://build123d.readthedocs.io/",
+        "id": "build123d",
+        "license_evidence": "https://github.com/gumyr/build123d/blob/dev/LICENSE",
+        "matches": [
+          "build123d"
+        ],
+        "name": "build123d",
+        "repository_url": "https://github.com/gumyr/build123d"
+      },
+      {
+        "documentation_url": "https://mujoco.readthedocs.io/",
+        "id": "mujoco",
+        "license_evidence": "https://github.com/google-deepmind/mujoco/blob/main/LICENSE",
+        "matches": [
+          "MuJoCo",
+          "mujoco"
+        ],
+        "name": "MuJoCo",
+        "repository_url": "https://github.com/google-deepmind/mujoco"
+      },
+      {
+        "documentation_url": "https://ngspice.sourceforge.io/docs.html",
+        "id": "ngspice",
+        "license_evidence": "https://github.com/ngspice/ngspice/blob/master/COPYING",
+        "matches": [
+          "ngspice"
+        ],
+        "name": "ngspice",
+        "repository_url": "https://github.com/ngspice/ngspice"
+      },
+      {
+        "documentation_url": "https://docs.kicad.org/",
+        "id": "kicad",
+        "license_evidence": "https://github.com/KiCad/kicad-source-mirror/blob/master/LICENSE",
+        "matches": [
+          "KiCad"
+        ],
+        "name": "KiCad",
+        "repository_url": "https://github.com/KiCad/kicad-source-mirror"
+      },
+      {
+        "documentation_url": "https://threejs.org/docs/",
+        "id": "three",
+        "license_evidence": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+        "matches": [
+          "Three.js",
+          "three"
+        ],
+        "name": "Three.js",
+        "repository_url": "https://github.com/mrdoob/three.js"
+      },
+      {
+        "documentation_url": "https://docs.scipy.org/doc/scipy/",
+        "id": "scipy",
+        "license_evidence": "https://github.com/scipy/scipy/blob/main/LICENSE.txt",
+        "matches": [
+          "SciPy",
+          "scipy"
+        ],
+        "name": "SciPy",
+        "repository_url": "https://github.com/scipy/scipy"
+      },
+      {
+        "documentation_url": "https://pvlib-python.readthedocs.io",
+        "id": "pvlib",
+        "license_evidence": "https://github.com/pvlib/pvlib-python/blob/main/LICENSE",
+        "matches": [
+          "pvlib"
+        ],
+        "name": "pvlib",
+        "repository_url": "https://github.com/pvlib/pvlib-python"
+      },
+      {
+        "documentation_url": "https://matplotlib.org/stable/",
+        "id": "matplotlib",
+        "license_evidence": "https://matplotlib.org/stable/project/license.html",
+        "matches": [
+          "Matplotlib",
+          "matplotlib"
+        ],
+        "name": "Matplotlib",
+        "repository_url": "https://github.com/matplotlib/matplotlib"
+      },
+      {
+        "documentation_url": "https://github.com/espressif/arduino-esp32#readme",
+        "id": "arduino-esp32",
+        "license_evidence": "https://github.com/espressif/arduino-esp32/blob/master/LICENSE.md",
+        "matches": [
+          "Arduino-ESP32"
+        ],
+        "name": "Arduino-ESP32",
+        "repository_url": "https://github.com/espressif/arduino-esp32"
+      },
+      {
+        "documentation_url": "https://developer.blender.org/docs/handbook/contributing/using_git/#github-mirror",
+        "id": "blender",
+        "license_evidence": "https://github.com/blender/blender/blob/main/COPYING",
+        "matches": [
+          "Blender"
+        ],
+        "name": "Blender",
+        "repository_url": "https://github.com/blender/blender"
+      },
+      {
+        "documentation_url": "https://github.com/DLR-RM/BlenderProc#readme",
+        "id": "blenderproc",
+        "license_evidence": "https://github.com/DLR-RM/BlenderProc/blob/main/LICENSE",
+        "matches": [
+          "BlenderProc"
+        ],
+        "name": "BlenderProc",
+        "repository_url": "https://github.com/DLR-RM/BlenderProc"
+      },
+      {
+        "documentation_url": "https://colmap.github.io/",
+        "id": "colmap",
+        "license_evidence": "https://github.com/colmap/colmap/blob/main/LICENSE",
+        "matches": [
+          "COLMAP"
+        ],
+        "name": "COLMAP",
+        "repository_url": "https://github.com/colmap/colmap"
+      },
+      {
+        "documentation_url": "https://www.cvat.ai",
+        "id": "cvat",
+        "license_evidence": "https://github.com/cvat-ai/cvat/blob/develop/LICENSE",
+        "matches": [
+          "CVAT"
+        ],
+        "name": "CVAT",
+        "repository_url": "https://github.com/cvat-ai/cvat"
+      },
+      {
+        "documentation_url": "https://github.com/espressif/esp-idf#readme",
+        "id": "esp-idf",
+        "license_evidence": "https://github.com/espressif/esp-idf/blob/master/LICENSE",
+        "matches": [
+          "ESP-IDF"
+        ],
+        "name": "ESP-IDF",
+        "repository_url": "https://github.com/espressif/esp-idf"
+      },
+      {
+        "documentation_url": "https://fiftyone.ai",
+        "id": "fiftyone",
+        "license_evidence": "https://github.com/voxel51/fiftyone/blob/main/LICENSE",
+        "matches": [
+          "FiftyOne"
+        ],
+        "name": "FiftyOne",
+        "repository_url": "https://github.com/voxel51/fiftyone"
+      },
+      {
+        "documentation_url": "https://www.freecad.org",
+        "id": "freecad",
+        "license_evidence": "https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE",
+        "matches": [
+          "FreeCAD"
+        ],
+        "name": "FreeCAD",
+        "repository_url": "https://github.com/FreeCAD/FreeCAD"
+      },
+      {
+        "documentation_url": "https://gazebosim.org",
+        "id": "gazebo-sim",
+        "license_evidence": "https://github.com/gazebosim/gz-sim/blob/main/LICENSE",
+        "matches": [
+          "Gazebo Sim"
+        ],
+        "name": "Gazebo Sim",
+        "repository_url": "https://github.com/gazebosim/gz-sim"
+      },
+      {
+        "documentation_url": "https://mmsegmentation.readthedocs.io/en/main/",
+        "id": "mmsegmentation",
+        "license_evidence": "https://github.com/open-mmlab/mmsegmentation/blob/main/LICENSE",
+        "matches": [
+          "MMSegmentation"
+        ],
+        "name": "MMSegmentation",
+        "repository_url": "https://github.com/open-mmlab/mmsegmentation"
+      },
+      {
+        "documentation_url": "https://nodejs.org/docs/latest/api/",
+        "id": "node",
+        "license_evidence": "https://github.com/nodejs/node/blob/main/LICENSE",
+        "matches": [
+          "Node",
+          "Node.js"
+        ],
+        "name": "Node.js",
+        "repository_url": "https://github.com/nodejs/node"
+      },
+      {
+        "documentation_url": "https://numpy.org/doc/",
+        "id": "numpy",
+        "license_evidence": "https://github.com/numpy/numpy/blob/main/LICENSE.txt",
+        "matches": [
+          "NumPy",
+          "numpy"
+        ],
+        "name": "NumPy",
+        "repository_url": "https://github.com/numpy/numpy"
+      },
+      {
+        "documentation_url": "https://onnxruntime.ai/docs/",
+        "id": "onnx-runtime",
+        "license_evidence": "https://github.com/microsoft/onnxruntime/blob/main/LICENSE",
+        "matches": [
+          "ONNX Runtime"
+        ],
+        "name": "ONNX Runtime",
+        "repository_url": "https://github.com/microsoft/onnxruntime"
+      },
+      {
+        "documentation_url": "https://github.com/CadQuery/OCP#readme",
+        "id": "opencascade",
+        "license_evidence": "https://github.com/CadQuery/OCP/blob/master/LICENSE",
+        "matches": [
+          "cadquery-ocp-novtk"
+        ],
+        "name": "Open CASCADE Python bindings",
+        "repository_url": "https://github.com/CadQuery/OCP"
+      },
+      {
+        "documentation_url": "https://opencv.org",
+        "id": "opencv",
+        "license_evidence": "https://github.com/opencv/opencv/blob/5.x/LICENSE",
+        "matches": [
+          "OpenCV"
+        ],
+        "name": "OpenCV",
+        "repository_url": "https://github.com/opencv/opencv"
+      },
+      {
+        "documentation_url": "https://github.com/raspberrypi/picamera2#readme",
+        "id": "picamera2",
+        "license_evidence": "https://github.com/raspberrypi/picamera2/blob/main/LICENSE",
+        "matches": [
+          "Picamera2"
+        ],
+        "name": "Picamera2",
+        "repository_url": "https://github.com/raspberrypi/picamera2"
+      },
+      {
+        "documentation_url": "http://projectchrono.org",
+        "id": "project-chrono",
+        "license_evidence": "https://github.com/projectchrono/chrono/blob/main/LICENSE",
+        "matches": [
+          "Project Chrono"
+        ],
+        "name": "Project Chrono",
+        "repository_url": "https://github.com/projectchrono/chrono"
+      },
+      {
+        "documentation_url": "https://www.pybamm.org/",
+        "id": "pybamm",
+        "license_evidence": "https://github.com/pybamm-team/PyBaMM/blob/main/LICENSE.txt",
+        "matches": [
+          "PyBaMM"
+        ],
+        "name": "PyBaMM",
+        "repository_url": "https://github.com/pybamm-team/PyBaMM"
+      },
+      {
+        "documentation_url": "https://docs.python.org/3/",
+        "id": "python",
+        "license_evidence": "https://github.com/python/cpython/blob/main/LICENSE",
+        "matches": [
+          "Python"
+        ],
+        "name": "Python",
+        "repository_url": "https://github.com/python/cpython"
+      },
+      {
+        "documentation_url": "https://qgis.org",
+        "id": "qgis",
+        "license_evidence": "https://github.com/qgis/QGIS/blob/master/COPYING",
+        "matches": [
+          "QGIS"
+        ],
+        "name": "QGIS",
+        "repository_url": "https://github.com/qgis/QGIS"
+      },
+      {
+        "documentation_url": "https://docs.ros.org/",
+        "id": "ros2",
+        "license_evidence": "https://docs.ros.org/en/rolling/The-ROS2-Project/Contributing/Developer-Guide.html#licensing",
+        "matches": [
+          "ROS 2"
+        ],
+        "name": "ROS 2",
+        "repository_url": "https://github.com/ros2/ros2"
+      },
+      {
+        "documentation_url": "https://nvlabs.github.io/sionna/",
+        "id": "sionna-rt",
+        "license_evidence": "https://github.com/NVlabs/sionna-rt/blob/main/LICENSE",
+        "matches": [
+          "Sionna RT"
+        ],
+        "name": "Sionna RT",
+        "repository_url": "https://github.com/NVlabs/sionna-rt"
+      },
+      {
+        "documentation_url": "https://esbuild.github.io/",
+        "id": "esbuild",
+        "license_evidence": "https://github.com/evanw/esbuild/blob/main/LICENSE.md",
+        "matches": [
+          "esbuild"
+        ],
+        "name": "esbuild",
+        "repository_url": "https://github.com/evanw/esbuild"
+      },
+      {
+        "documentation_url": "https://github.com/espressif/esp32-camera#readme",
+        "id": "esp32-camera",
+        "license_evidence": "https://github.com/espressif/esp32-camera/blob/master/LICENSE",
+        "matches": [
+          "esp32-camera"
+        ],
+        "name": "esp32-camera",
+        "repository_url": "https://github.com/espressif/esp32-camera"
+      },
+      {
+        "documentation_url": "https://www.nsnam.org/",
+        "id": "ns-3",
+        "license_evidence": "https://github.com/nsnam/ns-3-dev-git/blob/master/LICENSE",
+        "matches": [
+          "ns-3"
+        ],
+        "name": "ns-3",
+        "repository_url": "https://github.com/nsnam/ns-3-dev-git"
+      },
+      {
+        "documentation_url": "https://www.openems.de/",
+        "id": "openems",
+        "license_evidence": "https://github.com/thliebig/openEMS/blob/master/COPYING",
+        "matches": [
+          "openEMS"
+        ],
+        "name": "openEMS",
+        "repository_url": "https://github.com/thliebig/openEMS"
+      },
+      {
+        "documentation_url": "https://docs.pytest.org/",
+        "id": "pytest",
+        "license_evidence": "https://github.com/pytest-dev/pytest/blob/main/LICENSE",
+        "matches": [
+          "pytest"
+        ],
+        "name": "pytest",
+        "repository_url": "https://github.com/pytest-dev/pytest"
+      },
+      {
+        "documentation_url": "https://github.com/raspberrypi/rpicam-apps#readme",
+        "id": "rpicam-apps",
+        "license_evidence": "https://github.com/raspberrypi/rpicam-apps/blob/main/license.txt",
+        "matches": [
+          "rpicam-apps"
+        ],
+        "name": "rpicam-apps",
+        "repository_url": "https://github.com/raspberrypi/rpicam-apps"
+      }
+    ]
+  },
+  "source": {
+    "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
+    "path": "index.html",
+    "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+  }
+}

@@ -24,6 +24,8 @@ class MilestoneNavigationTests(unittest.TestCase):
         pages=json.loads((ROOT/'research/pages.json').read_text())['pages']
         registry=json.loads((ROOT/'research/registry.json').read_text())
         paths=set(pages)|{'history/stages/'+n['id']+'.html' for n in registry['nodes']}
+        from build_showcase_site import frozen_pages
+        paths-=frozen_pages(ROOT)
         for path in sorted(paths):
             menu=MainMenu();menu.feed((ROOT/path).read_text())
             self.assertEqual(menu.labels,['Project','Systems','Evidence','History'],path)

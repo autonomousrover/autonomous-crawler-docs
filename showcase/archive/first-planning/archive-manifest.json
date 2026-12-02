@@ -1,0 +1,55 @@
+{
+  "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+  "commit": "adfdef43693a077f6cba73e0c740c4e4809b4bf7",
+  "method": "Exact assets; HTML non-asset hrefs rebased to canonical site. Original homepage bytes retained separately.",
+  "files": [
+    {
+      "source_path": "assets/apple-touch-icon.png",
+      "source_sha256": "1838629e854ce9622ef332a424e844649a01a77b94f7577a4663d197a17c06f1",
+      "archive": {
+        "path": "showcase/archive/first-planning/assets/apple-touch-icon.png",
+        "sha256": "1838629e854ce9622ef332a424e844649a01a77b94f7577a4663d197a17c06f1"
+      }
+    },
+    {
+      "source_path": "assets/brand.md",
+      "source_sha256": "13ba7b4f6f34821714c7708de579aea148709f257e3b31fac7dfa3782f4bf45a",
+      "archive": {
+        "path": "showcase/archive/first-planning/assets/brand.md",
+        "sha256": "13ba7b4f6f34821714c7708de579aea148709f257e3b31fac7dfa3782f4bf45a"
+      }
+    },
+    {
+      "source_path": "assets/favicon.png",
+      "source_sha256": "c1c18982bbc5de8b980daadd85f33364f722b2f0eb88a8ecf327af36c6aef86a",
+      "archive": {
+        "path": "showcase/archive/first-planning/assets/favicon.png",
+        "sha256": "c1c18982bbc5de8b980daadd85f33364f722b2f0eb88a8ecf327af36c6aef86a"
+      }
+    },
+    {
+      "source_path": "assets/logo.png",
+      "source_sha256": "0c28e4f42c87cb1b9f2d351ed0f81874eb1069b235dc15b561d57d16e7d0853c",
+      "archive": {
+        "path": "showcase/archive/first-planning/assets/logo.png",
+        "sha256": "0c28e4f42c87cb1b9f2d351ed0f81874eb1069b235dc15b561d57d16e7d0853c"
+      }
+    },
+    {
+      "source_path": "assets/site.css",
+      "source_sha256": "dec9675f06df283055837508580f60e8081d1cc956439f6a3d1ab2177e043f8a",
+      "archive": {
+        "path": "showcase/archive/first-planning/assets/site.css",
+        "sha256": "dec9675f06df283055837508580f60e8081d1cc956439f6a3d1ab2177e043f8a"
+      }
+    },
+    {
+      "source_path": "index.html",
+      "source_sha256": "bda94ed38acb7ed530d8c879ae951fe0666cd0379e44fe9aef5decceb82c0e16",
+      "archive": {
+        "path": "showcase/archive/first-planning/index.html",
+        "sha256": "9d0bed69b768fa554d3ad0484e54efb90cb3f5f0cb873d32d9f226395c821837"
+      }
+    }
+  ]
+}
