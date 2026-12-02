@@ -142,14 +142,20 @@ def graph_exports(root):
 
 
 def review_page(text,root):
-    manifest=root/'review/showcase-2026-12-02/capture-manifest.json'
-    if not manifest.is_file():return text
     start='<!-- showcase-captures:start -->';end='<!-- showcase-captures:end -->'
     text=re.sub(re.escape(start)+'.*?'+re.escape(end), '',text,flags=re.S)
-    data=json.loads(manifest.read_text())
-    block=start+'<section id="homepage-showcase"><h2>Homepage demonstrations and presentation history</h2><p>Actual hosted-page captures. These document the website and its working viewer, rather than a new experiment or hardware test.</p><div class="review-shots">'
-    for capture in data['captures']:
-        path='showcase-2026-12-02/'+capture['file']
-        block+=f'<figure><a href="{path}"><img src="{path}" alt="{e(capture["context"],quote=True)}" loading="lazy"></a><figcaption>{e(capture["context"])} Captured {e(capture["captured_at"])}. Displayed source: <code>{capture["source"]["commit"][:12]}</code>.</figcaption></figure>'
-    block+='</div><p><a href="showcase-2026-12-02/capture-manifest.json">Capture provenance</a> · <a href="../history/stages/homepage-showcase-publication-v1.html">Publication notebook</a></p></section>'+end
-    return re.sub(r'(<h1\b[^>]*>.*?</h1>)',lambda m:m[1]+block,text,count=1,flags=re.S)
+    sections=[]
+    for folder,title,notebook in [
+        ('solar-revision-2026-12-02','Solar revision: live assembly, wiring and motion','solar-showcase-publication-v2'),
+        ('showcase-2026-12-02','Homepage demonstrations and presentation history','homepage-showcase-publication-v1')]:
+        manifest=root/'review'/folder/'capture-manifest.json'
+        if not manifest.is_file():continue
+        data=json.loads(manifest.read_text())
+        block='<section><h2>'+e(title)+'</h2><p>Actual hosted-page captures. These document publication and working viewers; they are not new hardware tests.</p><div class="review-shots">'
+        for capture in data['captures']:
+            path=folder+'/'+capture['file']
+            block+=f'<figure><a href="{path}"><img src="{path}" alt="{e(capture["context"],quote=True)}" loading="lazy"></a><figcaption>{e(capture["context"])} Captured {e(capture["captured_at"])}. Displayed source: <code>{capture["source"]["commit"][:12]}</code>.</figcaption></figure>'
+        block+='</div><p><a href="'+folder+'/capture-manifest.json">Capture provenance</a> · <a href="../history/stages/'+notebook+'.html">Publication notebook</a></p></section>'
+        sections.append(block)
+    if not sections:return text
+    return re.sub(r'(<h1\b[^>]*>.*?</h1>)',lambda m:m[1]+start+''.join(sections)+end,text,count=1,flags=re.S)

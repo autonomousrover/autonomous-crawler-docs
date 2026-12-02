@@ -17,6 +17,9 @@ from check_research import GitBatch
 
 BASE='https://pwdel.github.io/autonomous-crawler-docs/'
 REPOSITORY='https://github.com/pwdel/autonomous-crawler-docs'
+def prior_archive(path):return path=='showcase/archive' or path.startswith('showcase/archive/')
+
+
 ASSET_EXTENSIONS={'.js','.mjs','.json','.css','.svg','.png','.jpg','.jpeg','.webp','.gif','.ico','.woff','.woff2','.ttf','.glb','.gltf','.stl','.obj','.mtl','.csv','.bin','.wasm','.txt','.mp4','.webm'}
 
 
@@ -43,7 +46,7 @@ class References(HTMLParser):
         if tag=='object' and attrs.get('data'):self.values.append(attrs['data'])
 
 
-def dependencies(path,content,committed_paths=None):
+def dependencies(path,content,committed_paths=None,runtime_paths=None):
     if PurePosixPath(path).suffix.lower() not in {'.html','.css','.js','.mjs','.svg'}:return []
     try:text=content.decode('utf-8')
     except UnicodeDecodeError:return []
@@ -94,6 +97,14 @@ def dependencies(path,content,committed_paths=None):
                     if any(posixpath.dirname(p)==parent and p.endswith('.html') for p in committed_paths):
                         candidate=relative(posixpath.join(parent,'index.html'),value)
                         if candidate is not None and exists(candidate):target=candidate;break
+            # A basename used in manifest lookup/replacement is not a URL
+            # relative to this module. Bind it only to real frozen runtime
+            # assets (including lossless gzip copies), never to old archives.
+            literal_request=imported or bool(re.search(r'\b(?:fetch|URL)\s*\(\s*[\"\']'+re.escape(value)+r'[\"\']',text))
+            basename=urlsplit(value).path
+            if not exists(target) and not literal_request and '/' not in basename:
+                matches=sorted(p for p in (runtime_paths or ()) if not prior_archive(p) and PurePosixPath(p).name in {basename,basename+'.gz'})
+                if matches:result.extend(matches);continue
         result.append(target)
     return result
 
@@ -109,14 +120,15 @@ def archive(root,commit,ident,interactive=False,extra_paths=()):
     selected=set();cache={}
     with GitBatch(root) as reader:
         def add(path):
+            if prior_archive(path):return
             if path=='.':path='index.html'
             if path in paths:selected.add(path);return
             if path.rstrip('/')+'/index.html' in paths:selected.add(path.rstrip('/')+'/index.html');return
-            children={p for p in paths if p.startswith(path.rstrip('/')+'/') and '/tests/' not in p}
+            children={p for p in paths if p.startswith(path.rstrip('/')+'/') and '/tests/' not in p and not prior_archive(p)}
             if children:selected.update(children);return
             raise ValueError('Committed archive dependency missing: '+path)
         def add_tree(path):
-            children={p for p in paths if p.startswith(path.rstrip('/')+'/')and '/tests/'not in p}
+            children={p for p in paths if p.startswith(path.rstrip('/')+'/')and '/tests/'not in p and not prior_archive(p)}
             if not children:raise ValueError('Committed viewer tree missing: '+path)
             selected.update(children)
         add('index.html')
@@ -146,7 +158,7 @@ def archive(root,commit,ident,interactive=False,extra_paths=()):
         while set(cache)!=selected:
             for path in sorted(selected-set(cache)):
                 content=reader.read(commit,path);cache[path]=content
-                for dependency in dependencies(path,content,paths):add(dependency)
+                for dependency in dependencies(path,content,paths,selected):add(dependency)
     # Validate the entire closure before creating a destination. Working-tree
     # content never supplies bytes, even if committed paths were edited locally.
     destination.parent.mkdir(parents=True,exist_ok=True)
@@ -164,15 +176,16 @@ def archive(root,commit,ident,interactive=False,extra_paths=()):
                 source_record=write('source-bytes/'+path+'.txt',original)
                 def rebase(match):
                     value=unescape(match[2]);target=relative(path,value)
-                    if target is None or target in selected:return match[0]
+                    if target is None:return match[0]
+                    if not prior_archive(target) and (path!='index.html' or target in selected):return match[0]
                     return match[1]+escape(urljoin(BASE+path,value),quote=True)+match[3]
-                if path=='index.html':content=re.sub(r'(href=[\"\'])(.*?)([\"\'])',rebase,content.decode()).encode()
+                content=re.sub(r'((?:href|src|poster|data-demo-src)=[\"\'])(.*?)([\"\'])',rebase,content.decode()).encode()
             record=write(path,content)
             sources.append({'source_path':path,'source_sha256':hashlib.sha256(original).hexdigest(),'archive':record,
                             **({'original':source_record} if source_record else {})})
         write('original-homepage.html.txt',cache['index.html'])
         write('archive-manifest.json',(json.dumps({'repository':REPOSITORY,'commit':commit,
-            'method':'Exact Git assets and original HTML bytes; replay HTML non-asset hrefs rebased to canonical site.',
+            'method':'Exact Git assets and original HTML bytes; earlier showcase archives are linked canonically, never recursively copied. Homepage non-asset links are rebased to the canonical site.',
             'files':sources},indent=2)+'\n').encode())
         if destination.exists() or destination.is_symlink():raise ValueError('Archive appeared during preparation')
         staging.rename(destination)

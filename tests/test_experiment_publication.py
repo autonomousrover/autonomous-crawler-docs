@@ -82,6 +82,42 @@ class ExperimentPublicationTests(unittest.TestCase):
             archive(self.root,git(self.root,'rev-parse','HEAD'),'invalid',interactive=True)
         self.assertFalse((self.root/'showcase/archive/invalid').exists())
 
+    def test_manifest_lookup_basename_resolves_to_frozen_gzip_runtime_assets(self):
+        import gzip
+        from archive_showcase import archive
+        put(self.root,'future/run-0/view.js',"const original='assembly-meshes.json';const resolved=path.replace(original,file);fetch('data.json');")
+        original=b'{"objects":[{"native":true}]}'
+        encoded=gzip.compress(original,mtime=0)
+        put(self.root,'future/run-0/results/native/case/assembly-meshes.json.gz',encoded)
+        git(self.root,'add','.');git(self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Manifest-backed gzip native mesh')
+        archive(self.root,git(self.root,'rev-parse','HEAD'),'manifest-runtime',interactive=True)
+        self.assertEqual((self.root/'showcase/archive/manifest-runtime/future/run-0/results/native/case/assembly-meshes.json.gz').read_bytes(),encoded)
+
+    def test_missing_literal_import_cannot_alias_a_gzip_lookup_match(self):
+        from archive_showcase import archive
+        put(self.root,'future/run-0/view.js',"import './assembly-meshes.json';")
+        put(self.root,'future/run-0/results/native/assembly-meshes.json.gz',b'Frozen compressed lookup data')
+        git(self.root,'add','.');git(self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Missing strict import with similar data')
+        with self.assertRaisesRegex(ValueError,'missing|Missing'):
+            archive(self.root,git(self.root,'rev-parse','HEAD'),'missing-import',interactive=True)
+        self.assertFalse((self.root/'showcase/archive/missing-import').exists())
+
+    def test_prior_archives_remain_canonical_without_recursive_copy(self):
+        from archive_showcase import archive,BASE
+        old=put(self.root,'showcase/archive/older/index.html','<h1>Immutable older edition</h1>')
+        picture=put(self.root,'showcase/archive/older/preview.png',b'Original older preview')
+        source='<a href="../showcase/archive/older/index.html">Earlier edition</a><img src="../showcase/archive/older/preview.png">'
+        put(self.root,'history/graph.html',source)
+        git(self.root,'add','.');git(self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Earlier edition navigation')
+        result=archive(self.root,git(self.root,'rev-parse','HEAD'),'new-edition',interactive=True)
+        manifest=json.loads((self.root/'showcase/archive/new-edition/archive-manifest.json').read_text())
+        self.assertFalse(any(item['source_path'].startswith('showcase/archive/') for item in manifest['files']))
+        replay=(self.root/'showcase/archive/new-edition/history/graph.html').read_text()
+        self.assertIn(BASE+'showcase/archive/older/index.html',replay)
+        self.assertIn(BASE+'showcase/archive/older/preview.png',replay)
+        self.assertEqual((self.root/'showcase/archive/new-edition/source-bytes/history/graph.html.txt').read_text(),source)
+        for artifact in [old,picture]:self.assertEqual(hashlib.sha256((self.root/artifact['path']).read_bytes()).hexdigest(),artifact['sha256'])
+
     def test_browser_module_base_paths_and_documentation_comments(self):
         from archive_showcase import archive
         put(self.root,'future/run-0/assets/view.js',"/* Example: import 'missing/example.js'; */ const prefix='data/'; fetch(prefix+'trace.json');")
