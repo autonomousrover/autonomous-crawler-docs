@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-12-02T01:54:00.807677+00:00",
+  "python": "3.11.15",
+  "vendored_tool_versions": {
+    "research-workflow": "0.3.0",
+    "engineering-story": "0.1.0"
+  },
+  "marketplace_commit": "1855547f94a6d4eb1bb184cb4e53853fd733cace",
+  "scope": "Documentation and hierarchy publication only; no new simulation or hardware execution",
+  "targets": 12,
+  "classified_records": 37
+}

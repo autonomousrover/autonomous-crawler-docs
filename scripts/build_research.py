@@ -115,14 +115,14 @@ def check_links(paths):
     return broken
 
 
-def publish_history(output,expected,tracked,check=False):
+def publish_history(output,expected,tracked,check=False,marker='.research-generated'):
     """Manage generated/tracked paths while preserving unrelated local sync copies."""
     managed=set(expected)|set(tracked)
     actual={p:(output/p).read_bytes() for p in managed if (output/p).is_file()}
     if check:
         if actual!=expected: raise ValueError('Research output is stale: history/ generated files')
         return
-    if output.exists() and not (output/'.research-generated').is_file():
+    if output.exists() and not (output/marker).is_file():
         raise ValueError('Refusing to replace unowned history directory')
     for path in set(tracked)-set(expected):
         (output/path).unlink(missing_ok=True)
@@ -136,8 +136,26 @@ def main(check=False):
     nodes=validate(ROOT,project,registry)
     pages=json.loads((ROOT/'research/pages.json').read_text())['pages']
     ids={n['id'] for n in nodes}
+    sys.path.insert(0,str(ROOT/'tools/engineering-story/scripts'))
+    from milestones import assess
+    from milestone_render import render as render_milestones
+    from build_milestone_site import primary_navigation,context,home,evidence_graphs
+    hierarchy=json.loads((ROOT/'research/hierarchy.json').read_text())
+    readiness=assess(registry,hierarchy)
+    system_assets=render_milestones(registry,hierarchy,project,readiness)
+    system_assets['graph.html']=evidence_graphs(system_assets['graph.html'].decode(),registry,hierarchy,readiness).encode()
     from build_controller_study import generated_pages
     page_overrides=generated_pages(ROOT,registry)
+    page_overrides.update({'systems/'+p:content.decode() for p,content in system_assets.items() if p.endswith('.html')})
+    page_overrides['index.html']=home((ROOT/'index.html').read_text(),hierarchy,readiness)
+    def prepare(text,path,owners):
+        if path in pages:
+            facts=panel(path,owners,registry)
+            if path=='index.html' or path.startswith('systems/'):
+                text=re.sub(r'\s*</main>',lambda _:'\n'+facts+'\n</main>',BLOCK.sub('',text),count=1)
+            else:text=attach(text,facts)
+        text=context(text,path,owners,hierarchy)
+        return primary_navigation(text,path)
     tracked=subprocess.check_output(['git','ls-files','*.html'],cwd=ROOT,text=True).splitlines()
     legacy={p for p in tracked if not p.startswith('history/')}
     if legacy-set(pages):
@@ -150,10 +168,9 @@ def main(check=False):
         generated=build(ROOT,config,registry,nodes)
         for path in generated.rglob('*.html'):
             logical=Path('history')/path.relative_to(generated)
-            nav=f'<a href="{relative("index.html",logical)}">Project home</a><a href="{relative("experiments/index.html",logical)}">Original reports</a>'
-            text=path.read_text().replace('<nav aria-label="Research navigation">','<nav aria-label="Research navigation">'+nav)
-            if logical.as_posix() in pages:
-                text=attach(text,panel(logical,pages[logical.as_posix()],registry))
+            ident=path.stem if path.parent.name=='stages' else None
+            owners=pages.get(logical.as_posix(),[ident] if ident in ids else [])
+            text=prepare(path.read_text(),logical.as_posix(),owners)
             path.write_text(text)
         expected={p.relative_to(generated):p.read_bytes() for p in generated.rglob('*') if p.is_file()}
         output=ROOT/'history'
@@ -163,12 +180,17 @@ def main(check=False):
     for path,owners in pages.items():
         file=ROOT/path
         current=file.read_text() if file.exists() else ''
-        expected=attach(page_overrides.get(path,current),panel(path,owners,registry))
+        expected=prepare(page_overrides.get(path,current),path,owners)
         if check and current!=expected: stale.append(path+' stage facts')
         elif not check:
             file.parent.mkdir(parents=True,exist_ok=True)
             file.write_text(expected)
     if stale: raise ValueError('Research output is stale: '+', '.join(stale))
+    system_expected={p:(ROOT/'systems'/p).read_bytes() if p.endswith('.html') and not check else (prepare(content.decode(),'systems/'+p,pages['systems/'+p]).encode() if p.endswith('.html') else content) for p,content in system_assets.items()}
+    system_expected['.engineering-story-generated']=b'engineering-story generated output\n'
+    system_expected['generated-files.json']=(json.dumps(sorted(system_expected),indent=2)+'\n').encode()
+    tracked_systems={Path(p).relative_to('systems') for p in subprocess.check_output(['git','ls-files','systems'],cwd=ROOT,text=True).splitlines()}
+    publish_history(ROOT/'systems',{Path(p):v for p,v in system_expected.items()},tracked_systems,check,marker='.engineering-story-generated')
     files=sorted({ROOT/p for p in pages}|{ROOT/'history'/p for p in generated_paths if p.suffix=='.html'})
     broken=check_links(files)
     if broken: raise ValueError('Broken local research/site links:\n'+'\n'.join(broken))

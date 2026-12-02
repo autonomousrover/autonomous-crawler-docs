@@ -35,6 +35,7 @@ flowchart TD
   n33["software-platforms-catalog"]
   n34["controller-study-program"]
   n35["controller-results-visuals-v1"]
+  n36["system-milestone-publication-v1"]
   n0 -->|informs| n1
   n1 -->|informs| n2
   n1 -->|informs| n10
@@ -56,6 +57,12 @@ flowchart TD
   n3 -->|informs| n16
   n15 -->|informs| n23
   n16 -->|informs| n23
+  n33 -->|informs| n34
+  n16 -->|informs| n24
+  n25 -->|informs| n34
+  n0 -->|informs| n33
+  n25 -->|informs| n35
+  n35 -->|informs| n36
   n2 -->|informs| n5
   n2 -->|informs| n4
   n2 -->|informs| n8
@@ -99,8 +106,3 @@ flowchart TD
   n6 -->|prerequisite_for| n31
   n30 -->|prerequisite_for| n32
   n31 -->|prerequisite_for| n32
-  n33 -->|informs| n34
-  n16 -->|informs| n24
-  n25 -->|informs| n34
-  n0 -->|informs| n33
-  n25 -->|informs| n35

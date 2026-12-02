@@ -11,7 +11,8 @@
     ],
     "docs/engineering-handoff.md": [
       "v1-scope",
-      "controller-study-program"
+      "controller-study-program",
+      "system-milestone-publication-v1"
     ],
     "docs/experiments/drive-navigation.md": [
       "lab-drive-navigation-v1"
@@ -78,6 +79,9 @@
     ],
     "docs/research/007-visual-results-review.md": [
       "controller-results-visuals-v1"
+    ],
+    "docs/research/008-milestone-navigation-request.md": [
+      "system-milestone-publication-v1"
     ]
   }
 }

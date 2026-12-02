@@ -3,7 +3,8 @@
   "pages": {
     "index.html": [
       "project-provenance",
-      "research-site-organization-v1"
+      "research-site-organization-v1",
+      "system-milestone-publication-v1"
     ],
     "404.html": [
       "research-site-organization-v1"
@@ -61,6 +62,51 @@
     ],
     "review/index.html": [
       "controller-results-visuals-v1"
+    ],
+    "systems/system-communications.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/product-rover.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/index.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/capability-controller.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/system-vehicle.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/capability-power-distribution.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/graph.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/capability-generation-storage.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/capability-wireless.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/capability-position-perception.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/capability-compute-lifecycle.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/system-navigation-compute.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/system-energy.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/capability-mobility.html": [
+      "system-milestone-publication-v1"
+    ],
+    "systems/evidence.html": [
+      "system-milestone-publication-v1"
     ]
   }
 }

@@ -18,6 +18,7 @@ Read the [published experiment index](../experiments/index.html), [version-one v
 
 | Topic | Working record |
 | --- | --- |
+| Product/system acceptance and supporting research | [System overview](../systems/index.html), [milestone graph](../systems/graph.html), [classified evidence](../systems/evidence.html) |
 | Controller-first experiments and processing/power/location choices | [Experimental program](../experiments/controller-program.html), [new user request](research/006-controller-study-request.md) |
 | Open-source software by experimental role and actual project use | [Software platforms](../software/index.html) |
 | Requirements, assumptions, and unresolved questions | [Requirements](requirements.md) |

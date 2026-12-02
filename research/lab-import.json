@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-  "commit": "ea2df8973e9ece6291877d6fb122f14630e0b34c",
+  "commit": "b1b93c84b8895878eeb5b98b8d4cc9a983945813",
   "node_ids": [
     "bench-drive-stop",
     "camera-capture-options-004",

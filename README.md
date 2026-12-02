@@ -16,7 +16,11 @@ The work brings together vehicle mechanics, camera perception, route following, 
 
 ## Research history and build organization
 
-Start with the [controller-centered experiment program](https://pwdel.github.io/autonomous-crawler-docs/experiments/controller-program.html)
+Start with the [system overview](https://pwdel.github.io/autonomous-crawler-docs/systems/),
+[milestone graph](https://pwdel.github.io/autonomous-crawler-docs/systems/graph.html)
+and [classified evidence](https://pwdel.github.io/autonomous-crawler-docs/systems/evidence.html).
+The main navigation follows Project, Systems, Evidence and History. Detailed work
+includes the [controller-centered experiment program](https://pwdel.github.io/autonomous-crawler-docs/experiments/controller-program.html)
 and [open-source software reference](https://pwdel.github.io/autonomous-crawler-docs/software/).
 EXP-001 has executed a host command-state replay; the next registered protocols
 cover Pi wake/power, direct GNSS, camera capture and edge/cloud/hybrid processing.

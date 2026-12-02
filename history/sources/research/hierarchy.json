@@ -1,0 +1,832 @@
+{
+  "schema_version": 1,
+  "output": "systems",
+  "milestones": [
+    {
+      "id": "product-rover",
+      "title": "Autonomous solar trail rover",
+      "level": "product",
+      "parent": null,
+      "order": 0,
+      "goal": "Complete a defined outdoor route with verified navigation, power, motion and communications behavior under an agreed operating envelope.",
+      "acceptance": [
+        {
+          "id": "mission-envelope",
+          "criterion": "Define and record the actual vehicle, route, terrain, speed, energy reserve, positioning accuracy and permitted interventions before field acceptance.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "integrated-mission",
+          "criterion": "Demonstrate the agreed route and recovery cases against those recorded limits, with synchronized field evidence from all contributing systems.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Visual experiment review",
+          "path": "review/index.html",
+          "kind": "page",
+          "description": "Recorded model traces, proposed diagrams and dated publication screenshots."
+        },
+        {
+          "label": "Coupled mission model",
+          "path": "experiments/assets/mission-mission.png",
+          "kind": "image",
+          "description": "Existing numerical mission replay; not a completed autonomous field mission."
+        }
+      ]
+    },
+    {
+      "id": "system-navigation-compute",
+      "title": "Navigation and compute",
+      "level": "system",
+      "parent": "product-rover",
+      "order": 10,
+      "goal": "Turn fresh location and perception into bounded local motion decisions, waking secondary compute only when useful.",
+      "acceptance": [
+        {
+          "id": "freshness-contract",
+          "criterion": "Define frames, timing, observation-age limits and local command ownership for the selected vehicle and route.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "integrated-navigation",
+          "criterion": "Exercise localization, camera/compute availability, stale observations and local control recovery on an integrated physical bench before route qualification.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "route-qualification",
+          "criterion": "Meet the declared route accuracy, hazard handling and intervention limits on representative terrain.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Recorded controller request trace",
+          "path": "controller/assets/results/throttle-and-release.svg",
+          "kind": "image",
+          "description": "Executed host-model pulse/permit/state trace; no physical speed or braking measurement."
+        },
+        {
+          "label": "Controller study program",
+          "path": "experiments/controller-program.html",
+          "kind": "page",
+          "description": "Detailed protocols remain beneath this system, with execution status shown individually."
+        },
+        {
+          "label": "Navigation models",
+          "path": "experiments/drive-navigation.html",
+          "kind": "page",
+          "description": "Numerical navigation and drive traces retain their assumptions and failed cases."
+        }
+      ]
+    },
+    {
+      "id": "system-energy",
+      "title": "Energy system",
+      "level": "system",
+      "parent": "product-rover",
+      "order": 20,
+      "goal": "Supply driving, sensing, computing and communication loads while preserving a measured mission reserve and controlled power transitions.",
+      "acceptance": [
+        {
+          "id": "measured-budget",
+          "criterion": "Reconcile measured load profiles, battery behavior and solar input with the agreed mission envelope and reserve.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "power-recovery",
+          "criterion": "Demonstrate brownout, low-energy, secondary-compute switching and recovery behavior with actual selected supplies and loads.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Battery runtime model",
+          "path": "experiments/assets/energy-compute-battery_runtime.png",
+          "kind": "image",
+          "description": "Battery cases are numerical scenarios; runtime remains to be calibrated with measured loads."
+        },
+        {
+          "label": "Solar and compute cycles",
+          "path": "experiments/assets/energy-compute-solar_and_pi_cycles.png",
+          "kind": "image",
+          "description": "Solar and Pi duty-cycle simulations use stated assumptions."
+        },
+        {
+          "label": "Power architecture",
+          "path": "experiments/power-architecture.html",
+          "kind": "page",
+          "description": "Proposed supervision and electrical interfaces with manufacturer references."
+        }
+      ]
+    },
+    {
+      "id": "system-vehicle",
+      "title": "Vehicle and motion",
+      "level": "system",
+      "parent": "product-rover",
+      "order": 30,
+      "goal": "Carry the selected payload, steer and stop predictably within the measured terrain and operating limits.",
+      "acceptance": [
+        {
+          "id": "platform-envelope",
+          "criterion": "Measure actual geometry, payload, traction, steering travel, clearances and load/current limits.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "motion-and-stop",
+          "criterion": "Measure command-to-motion, stop/restart, low-traction and slope behavior against preregistered limits on the actual platform.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Mechanics model cases",
+          "path": "experiments/assets/mechanics-mechanics.png",
+          "kind": "image",
+          "description": "Rigid-body cases include adverse outcomes; they do not establish real climb or stopping capability."
+        },
+        {
+          "label": "Recorded 3-D views",
+          "path": "visuals/index.html",
+          "kind": "page",
+          "description": "Replay/export views illustrate recorded model and layout evidence."
+        }
+      ]
+    },
+    {
+      "id": "system-communications",
+      "title": "Communications",
+      "level": "system",
+      "parent": "product-rover",
+      "order": 40,
+      "goal": "Keep operator and optional offboard observation links useful within declared coverage, latency and outage limits while local control retains its deadlines.",
+      "acceptance": [
+        {
+          "id": "link-envelope",
+          "criterion": "Specify authenticated command/observation interfaces, maximum useful age and outage behavior for the selected link.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "coverage-and-outage",
+          "criterion": "Measure range, upload/response age, losses and recovery at intended mounting heights and representative route locations.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Recorded command-gap response",
+          "path": "controller/assets/results/link-loss.svg",
+          "kind": "image",
+          "description": "Host request freshness behavior only; this experiment did not model or measure RF transport."
+        },
+        {
+          "label": "Wireless survey protocol",
+          "path": "history/stages/survey-wireless.html",
+          "kind": "page",
+          "description": "Planned route-level wireless evidence."
+        }
+      ]
+    },
+    {
+      "id": "capability-controller",
+      "title": "Local controller and command path",
+      "level": "subsystem",
+      "parent": "system-navigation-compute",
+      "order": 10,
+      "goal": "Keep startup, command freshness, neutral requests and stop/rearm behavior bounded at the actuator owner.",
+      "acceptance": [
+        {
+          "id": "host-state-contract",
+          "criterion": "Recorded host replay meets all eight declared startup, synchronization, release, freshness and stop/rearm checks.",
+          "minimum_evidence": "simulation",
+          "verdict": "pass",
+          "evidence": [
+            "controller-command-replay-001"
+          ],
+          "rationale": "EXP-001 passed all eight declared checks with 466 preserved event rows; this gate is limited to the archived host state model."
+        },
+        {
+          "id": "physical-outputs",
+          "criterion": "Measure real pulse timing, reset/interlock defaults and actuator response under faults on the selected hardware.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Controller signal and power overview",
+          "path": "controller/assets/controller-overview.svg",
+          "kind": "image",
+          "description": "Proposed controller/ESC/servo interface; hardware installation remains untested."
+        },
+        {
+          "label": "Breadboard proposal",
+          "path": "controller/assets/breadboard.svg",
+          "kind": "image",
+          "description": "Numbered logical breadboard workbench; not a fabricated or qualified vehicle installation."
+        },
+        {
+          "label": "EXP-001 visual results",
+          "path": "controller/results.html",
+          "kind": "page",
+          "description": "All eight recorded traces, raw events and immutable sources."
+        }
+      ]
+    },
+    {
+      "id": "capability-position-perception",
+      "title": "Location and perception",
+      "level": "subsystem",
+      "parent": "system-navigation-compute",
+      "order": 20,
+      "goal": "Provide valid, timestamped position and image observations with known uncertainty and useful age.",
+      "acceptance": [
+        {
+          "id": "sensor-contract",
+          "criterion": "Select camera/GNSS revisions, frames, acquisition timing and observation rejection limits before evaluation.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "sensor-integration",
+          "criterion": "Exercise real fix validity, stale/no-fix behavior, camera capture and observation timing against selected acceptance limits.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Direct GNSS experiment",
+          "path": "history/stages/gnss-uart-breadboard-003.html",
+          "kind": "page",
+          "description": "Planned direct ESP32 UART/breadboard checks."
+        },
+        {
+          "label": "Camera capture comparison",
+          "path": "history/stages/camera-capture-options-004.html",
+          "kind": "page",
+          "description": "Planned Pi versus camera-MCU capture evidence."
+        }
+      ]
+    },
+    {
+      "id": "capability-compute-lifecycle",
+      "title": "On-demand compute lifecycle",
+      "level": "subsystem",
+      "parent": "system-navigation-compute",
+      "order": 30,
+      "goal": "Wake, use, shut down and electrically switch secondary compute with explicit readiness and fault behavior.",
+      "acceptance": [
+        {
+          "id": "lifecycle-policy",
+          "criterion": "Preregister schedule/request, ready/heartbeat/shutdown-complete signals, retry limits and the offboard/local workload comparison.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "switched-compute",
+          "criterion": "Measure selected Pi startup/capture/shutdown timing, power removal, off-domain paths and recovery on a physical bench.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Prior supervisor states",
+          "path": "experiments/assets/energy-compute-supervisor_states.png",
+          "kind": "image",
+          "description": "Prior numerical supervisor fault scenarios, not measured Pi power-cycle behavior."
+        },
+        {
+          "label": "EXP-002 lifecycle protocol",
+          "path": "history/stages/pi-lifecycle-002.html",
+          "kind": "page",
+          "description": "The next controller-centered experiment remains planned."
+        }
+      ]
+    },
+    {
+      "id": "capability-generation-storage",
+      "title": "Solar generation and storage",
+      "level": "subsystem",
+      "parent": "system-energy",
+      "order": 10,
+      "goal": "Characterize actual charging, storage, load duty and reserve across the intended mission conditions.",
+      "acceptance": [
+        {
+          "id": "battery-solar-measurements",
+          "criterion": "Measure solar input, charge behavior, usable battery energy and load profiles with exact hardware/configuration.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "reserve-validation",
+          "criterion": "Demonstrate the agreed reserve and low-energy policy for the intended mission/environment envelope.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Energy and compute report",
+          "path": "experiments/energy-compute.html",
+          "kind": "page",
+          "description": "Preserved PV, battery, workload and duty-cycle model cases."
+        }
+      ]
+    },
+    {
+      "id": "capability-power-distribution",
+      "title": "Power distribution and interfaces",
+      "level": "subsystem",
+      "parent": "system-energy",
+      "order": 20,
+      "goal": "Connect regulators, switching, loads and signal domains without conflicting pins, unsafe off-domain paths or uncontrolled reset behavior.",
+      "acceptance": [
+        {
+          "id": "native-design-review",
+          "criterion": "Review selected parts/manuals, native schematic/layout, current paths, pin map and declared electrical assumptions.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "physical-power-paths",
+          "criterion": "Measure rails, current, startup/discharge and fault behavior of the selected assembled interfaces.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Generic electrical transients",
+          "path": "experiments/assets/electrical-pcb-electrical-transients.png",
+          "kind": "image",
+          "description": "Eight generic ngspice runs are circuit-model evidence; they are not vendor-model or physical validation."
+        },
+        {
+          "label": "Carrier layout",
+          "path": "experiments/assets/electrical-pcb-carrier-routed.svg",
+          "kind": "image",
+          "description": "Preliminary routed interface carrier; fabrication and electrical behavior remain unverified."
+        }
+      ]
+    },
+    {
+      "id": "capability-mobility",
+      "title": "Mechanical platform and actuation",
+      "level": "subsystem",
+      "parent": "system-vehicle",
+      "order": 10,
+      "goal": "Fit and retain the payload while providing measured steering, motion and stop behavior on the actual rover.",
+      "acceptance": [
+        {
+          "id": "geometry-loads",
+          "criterion": "Capture actual vehicle dimensions, payload mounting, wiring/harness fit, current and temperature limits.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "terrain-tests",
+          "criterion": "Measure traction, clearance, steering and stop/restart behavior within the agreed terrain envelope.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Mechanics report",
+          "path": "experiments/mechanics.html",
+          "kind": "page",
+          "description": "Retains 21 modeled cases including negative climb and high-tilt outcomes."
+        },
+        {
+          "label": "Drive/stop bench protocol",
+          "path": "history/stages/bench-drive-stop.html",
+          "kind": "page",
+          "description": "Planned measured actuation and stopping evidence."
+        }
+      ]
+    },
+    {
+      "id": "capability-wireless",
+      "title": "Command and observation links",
+      "level": "subsystem",
+      "parent": "system-communications",
+      "order": 10,
+      "goal": "Exchange authenticated fresh commands and optional image observations while handling losses and unavailable servers locally.",
+      "acceptance": [
+        {
+          "id": "transport-contract",
+          "criterion": "Specify packet identity/order, command lease, observation freshness, authentication and bounded retries.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "link-measurement",
+          "criterion": "Measure actual command/image transport and rejection/recovery under dropouts and route coverage conditions.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "views": [
+        {
+          "label": "Host freshness replay",
+          "path": "controller/results.html",
+          "kind": "page",
+          "description": "Local function-call replay only; no measured Wi-Fi or cloud latency."
+        },
+        {
+          "label": "Offload comparison protocol",
+          "path": "history/stages/edge-cloud-hybrid-005.html",
+          "kind": "page",
+          "description": "Planned local/offboard/hybrid latency and energy comparison."
+        }
+      ]
+    }
+  ],
+  "classifications": {
+    "project-provenance": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover"
+      ],
+      "rationale": "Requirements, provenance or publication context; this record does not independently verify product acceptance."
+    },
+    "v1-scope": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover"
+      ],
+      "rationale": "Requirements, provenance or publication context; this record does not independently verify product acceptance."
+    },
+    "v1-notebook-publication": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover"
+      ],
+      "rationale": "Requirements, provenance or publication context; this record does not independently verify product acceptance."
+    },
+    "research-site-organization-v1": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover"
+      ],
+      "rationale": "Requirements, provenance or publication context; this record does not independently verify product acceptance."
+    },
+    "lab-foundation": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover"
+      ],
+      "rationale": "Requirements, provenance or publication context; this record does not independently verify product acceptance."
+    },
+    "system-milestone-publication-v1": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover"
+      ],
+      "rationale": "Requirements, provenance or publication context; this record does not independently verify product acceptance."
+    },
+    "v1-hardware-shortlist": {
+      "kind": "reference",
+      "milestones": [
+        "product-rover",
+        "system-navigation-compute",
+        "system-energy",
+        "system-vehicle",
+        "system-communications"
+      ],
+      "rationale": "Reusable source/tool/parts references for selecting later experiments; no system performance demonstrated."
+    },
+    "software-platforms-catalog": {
+      "kind": "reference",
+      "milestones": [
+        "product-rover",
+        "system-navigation-compute",
+        "system-energy",
+        "system-vehicle",
+        "system-communications"
+      ],
+      "rationale": "Reusable source/tool/parts references for selecting later experiments; no system performance demonstrated."
+    },
+    "v1-power-architecture": {
+      "kind": "integration",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Proposed cross-domain power/supervision design; acceptance still needs selected-hardware measurements."
+    },
+    "v1-controller-guide": {
+      "kind": "integration",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-controller",
+        "system-vehicle"
+      ],
+      "rationale": "Proposed controller interfaces and local ownership; documentary design completion is not physical qualification."
+    },
+    "controller-platform-baseline": {
+      "kind": "integration",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-controller",
+        "system-vehicle"
+      ],
+      "rationale": "Proposed controller interfaces and local ownership; documentary design completion is not physical qualification."
+    },
+    "v1-browser-gallery": {
+      "kind": "reference",
+      "milestones": [
+        "system-vehicle",
+        "system-navigation-compute",
+        "system-energy"
+      ],
+      "rationale": "Recorded replay and visual publication aids; preserve the producing experiment scope rather than treating a view as new physics."
+    },
+    "lab-recorded-replays-v1": {
+      "kind": "reference",
+      "milestones": [
+        "system-vehicle",
+        "system-navigation-compute",
+        "system-energy"
+      ],
+      "rationale": "Recorded replay and visual publication aids; preserve the producing experiment scope rather than treating a view as new physics."
+    },
+    "lab-static-renditions-v1": {
+      "kind": "reference",
+      "milestones": [
+        "system-vehicle",
+        "system-navigation-compute",
+        "system-energy"
+      ],
+      "rationale": "Recorded replay and visual publication aids; preserve the producing experiment scope rather than treating a view as new physics."
+    },
+    "lab-native-pcb-glb-v1": {
+      "kind": "reference",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution"
+      ],
+      "rationale": "Native layout export for inspection; not fabricated or electrically verified hardware."
+    },
+    "lab-mechanics-v1": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Rigid-body mechanics cases inform payload and terrain questions; adverse modeled outcomes remain visible."
+    },
+    "lab-drive-navigation-v1": {
+      "kind": "integration",
+      "milestones": [
+        "system-navigation-compute",
+        "system-vehicle",
+        "capability-controller",
+        "capability-mobility"
+      ],
+      "rationale": "Cross-component drive/navigation model and watchdog traces; no actual vehicle route or stop has been validated."
+    },
+    "lab-energy-compute-v1": {
+      "kind": "integration",
+      "milestones": [
+        "system-energy",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "PV/battery/compute/supervisor model cases inform energy and wake policies under declared assumptions."
+    },
+    "lab-electrical-v1": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution"
+      ],
+      "rationale": "Generic circuit simulation or native layout evidence; selected-hardware power acceptance remains pending."
+    },
+    "lab-carrier-layout-v1": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution"
+      ],
+      "rationale": "Generic circuit simulation or native layout evidence; selected-hardware power acceptance remains pending."
+    },
+    "lab-mission-replay-v1": {
+      "kind": "integration",
+      "milestones": [
+        "product-rover",
+        "system-energy",
+        "system-navigation-compute",
+        "system-vehicle"
+      ],
+      "rationale": "Coupled motor/compute/panel numerical replay informs mission budgets without demonstrating an autonomous field mission."
+    },
+    "measure-platform": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Planned actual-platform measurements; no result claimed."
+    },
+    "bench-drive-stop": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility",
+        "capability-controller"
+      ],
+      "rationale": "Planned physical drive/stop checks, distinct from the completed host replay."
+    },
+    "measure-energy-solar": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-generation-storage",
+        "capability-power-distribution"
+      ],
+      "rationale": "Planned measured energy and solar evidence for model calibration."
+    },
+    "evaluate-perception": {
+      "kind": "evidence",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-position-perception"
+      ],
+      "rationale": "Planned real-image evaluation and uncertainty characterization."
+    },
+    "survey-wireless": {
+      "kind": "evidence",
+      "milestones": [
+        "system-communications",
+        "capability-wireless"
+      ],
+      "rationale": "Planned coverage and dropout measurements; no radio performance established."
+    },
+    "supervised-route-trial": {
+      "kind": "integration",
+      "milestones": [
+        "product-rover",
+        "system-navigation-compute",
+        "system-vehicle"
+      ],
+      "rationale": "Planned integrated route evidence and recovery review; product acceptance is not yet executed."
+    },
+    "controller-command-replay-001": {
+      "kind": "evidence",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-controller",
+        "capability-wireless"
+      ],
+      "rationale": "Executed eight-case host state replay supports the software freshness/stop contract; it does not measure transport, firmware or braking."
+    },
+    "pi-lifecycle-002": {
+      "kind": "evidence",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-compute-lifecycle",
+        "system-energy"
+      ],
+      "rationale": "Planned focused secondary-compute wake/capture/shutdown simulation."
+    },
+    "gnss-uart-breadboard-003": {
+      "kind": "evidence",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-position-perception"
+      ],
+      "rationale": "Planned direct GNSS UART and logical breadboard replay/workbench."
+    },
+    "camera-capture-options-004": {
+      "kind": "evidence",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-position-perception",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Planned capture-path comparison; camera hardware and runtime remain to be selected/measured."
+    },
+    "edge-cloud-hybrid-005": {
+      "kind": "integration",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-position-perception",
+        "capability-compute-lifecycle",
+        "system-communications",
+        "capability-wireless"
+      ],
+      "rationale": "Planned end-to-end image age, processing, transport and energy comparison."
+    },
+    "fresh-observation-fusion-006": {
+      "kind": "integration",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-position-perception",
+        "capability-controller"
+      ],
+      "rationale": "Planned timestamp/frame/uncertainty contract and local freshness rejection evidence."
+    },
+    "controller-power-layout-007": {
+      "kind": "integration",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-compute-lifecycle",
+        "capability-controller"
+      ],
+      "rationale": "Planned selected-interface wiring, off-domain path and reset/power integration review."
+    },
+    "controller-integration-review-008": {
+      "kind": "integration",
+      "milestones": [
+        "product-rover",
+        "system-navigation-compute",
+        "system-energy",
+        "system-vehicle"
+      ],
+      "rationale": "Planned cross-system decision linking interface choices to actual evidence and next physical measurements."
+    },
+    "controller-study-program": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover",
+        "system-navigation-compute"
+      ],
+      "rationale": "Research sequencing and prerequisite context; protocols are not executed results."
+    },
+    "controller-results-visuals-v1": {
+      "kind": "reference",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-controller",
+        "system-vehicle"
+      ],
+      "rationale": "Human-readable traces and publication screenshots of prior results/designs; no model rerun or hardware measurement."
+    }
+  }
+}

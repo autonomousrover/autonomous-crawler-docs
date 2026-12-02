@@ -1,5 +1,10 @@
 # Project research context
 
+For system milestones, classification, reader navigation or optional epics/stories,
+use Engineering Story and `research/hierarchy.json`. Keep Project, Systems,
+Evidence and History as the main-navigation roles. A completed experiment is
+supporting evidence; only reviewed acceptance gates determine milestone readiness.
+
 For research planning, notebooks, lineage or Pages work, read `research/README.md`
 and the relevant record in `research/registry.json`; use the installed
 `research-workflow` skills and project roles in `.codex/agents/`. Import lab-owned

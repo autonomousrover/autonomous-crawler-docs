@@ -1,5 +1,13 @@
 # Research notebook and directed history
 
+Start with the [system overview](https://pwdel.github.io/autonomous-crawler-docs/systems/)
+and [milestone graph](https://pwdel.github.io/autonomous-crawler-docs/systems/graph.html).
+`hierarchy.json` classifies every record as evidence, integration, reference or
+breadcrumb beneath product/system/subsystem targets. Acceptance gates derive
+readiness independently of historical execution status. Engineering Story 0.1.0
+provides this overlay; Research Workflow 0.3.0 retains notebook/provenance history.
+The main menu remains Project, Systems, Evidence and History as new evidence grows.
+
 The public [stage index](https://pwdel.github.io/autonomous-crawler-docs/history/)
 and [directed graph](https://pwdel.github.io/autonomous-crawler-docs/history/graph.html)
 cover the original source discussion, V1 requirements, hardware/power research,
