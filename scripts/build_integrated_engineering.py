@@ -170,9 +170,12 @@ def overview(s):
     electronics=s.json('results/integrated-electronics/summary.json')
     cad=s.json('results/packaging/summary.json')
     loaded=s.json('results/loaded-crawler/summary.json')
+    cad_revisions=[s.json(path) for path in ['results/packaging-service-v2/summary.json','results/packaging-complete-openings/summary.json']]
+    case_count=sum(len(r['cases']) for r in [cad,*cad_revisions] if r)
+    latest=next((r for r in reversed(cad_revisions) if r),cad)
     body='<p class="lede">Follow the complete chain: a pin-level electronics proposal, a printed carriage study and a loaded crawler sensitivity model. Each study preserves failures and shows what still needs a physical measurement.</p><div class="scope-note"><strong>Research demonstrator.</strong> The owned crawler and its internal mounting space remain unconfirmed. These are host, behavioral circuit, native CAD and rigid-body models; no assembled rover, firmware, stop circuit or payload rating is verified.</div><div class="engineering-cards">'
     entries=[('electronics.html','01 · Electronics','Power, pin networks and lifecycle',f'{len(electronics["circuits"])} circuit cases and {len(electronics["host"]["lifecycle"])} host cases' if electronics else 'Committed results pending'),
-             ('packaging.html','02 · Carriage','Native CAD and conditional fit',f'{len(cad["cases"])} retained geometry cases; stock-box fit unknown' if cad else 'Committed results pending'),
+             ('packaging.html','02 · Carriage','Native CAD and conditional fit',f'{case_count} retained geometry cases; stock-box fit unknown' if cad else 'Committed results pending'),
              ('loaded.html','03 · Loaded crawler','Recorded motion under load',f'{len(loaded)} retained rigid-body cases' if loaded else 'Committed results pending')]
     for href,label,title,status in entries:
         body+=f'<article><p class="eyebrow">{label}</p><h2><a href="{href}">{title}</a></h2><p>{escape(status)}</p></article>'
@@ -180,7 +183,10 @@ def overview(s):
     if cad:
         row=next((c for c in cad['cases'] if c['case_id']=='custom-two-level-125'),None)
         if row:
-            body+=f'<p><strong>Carriage result:</strong> custom hard-envelope fit: {"pass" if row["hard_envelope_pass"] else "fail"}; represented cable/service/RF keepouts: {"pass" if row["represented_keepouts_pass"] else "fail"}. <a href="packaging.html#case-custom-two-level-125">Inspect every failed constraint</a>.</p>'
+            body+=f'<p><strong>Original EXP-010:</strong> custom hard-envelope fit: {"pass" if row["hard_envelope_pass"] else "fail"}; represented cable/service/RF keepouts: {"pass" if row["represented_keepouts_pass"] else "fail"}. <a href="packaging.html#case-custom-two-level-125">Inspect every failed constraint</a>.</p>'
+    if latest and latest is not cad:
+        row=latest['cases'][0]
+        body+=f'<p><strong>Latest EXP-013:</strong> represented hard-envelope fit: {"pass" if row["hard_envelope_pass"] else "fail"}; declared service zones: {"pass" if row["represented_keepouts_pass"] else "fail"}. Actual stock-box fit, full RF, mount strength and thermal gates remain unverified. <a href="packaging.html#case-{escape(row["case_id"],quote=True)}">Inspect the corrective design</a>.</p>'
     return body
 
 

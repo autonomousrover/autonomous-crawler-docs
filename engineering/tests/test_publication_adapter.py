@@ -11,6 +11,21 @@ a=importlib.util.module_from_spec(spec);spec.loader.exec_module(a)
 
 
 class PublicationTests(unittest.TestCase):
+    def test_overview_distinguishes_latest_geometry_from_original_failed_design(self):
+        class Source:
+            def json(self,name,default=None):
+                if name=='results/packaging/summary.json':
+                    return {'cases':[{'case_id':'custom-two-level-125','hard_envelope_pass':True,'represented_keepouts_pass':False},{'case_id':'compact'},{'case_id':'large'}]}
+                if name=='results/packaging-service-v2/summary.json':return {'cases':[{'case_id':'v2'}]}
+                if name=='results/packaging-complete-openings/summary.json':
+                    return {'cases':[{'case_id':'custom-two-level-service-v3','hard_envelope_pass':True,'represented_keepouts_pass':True}]}
+                return default
+        text=a.overview(Source())
+        self.assertIn('5 retained geometry cases',text)
+        self.assertIn('Latest EXP-013',text)
+        self.assertIn('Original EXP-010',text)
+        self.assertIn('case-custom-two-level-service-v3',text)
+
     def test_tables_keep_full_rows_and_escape_source_text(self):
         text=a.table(['Part'],[['&lt;literal&gt;'],['second']], 'sample',True)
         self.assertIn('data-search="sample"',text)

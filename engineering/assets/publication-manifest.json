@@ -563,13 +563,13 @@
   ],
   "renderer": {
     "python": "3.15.2",
-    "script_sha256": "b9df3e89724e9272497d490d46298c18dbe0fd7ba507920cc3aa538521e852d9"
+    "script_sha256": "a31c32b1b14910ba6301078e0abea174d3199d2e1d709d3991ec89d6140f2e5f"
   },
   "viewer": {
     "three": "0.187.0",
     "source_url": "https://registry.npmjs.org/three/-/three-0.187.0.tgz",
     "archive_integrity": "sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA==",
-    "source": "Verified official npm archive",
+    "source": "Previously vendored official archive bytes, reverified against frozen hashes",
     "files": [
       {
         "name": "three.module.js",
