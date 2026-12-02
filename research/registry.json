@@ -1638,7 +1638,7 @@
         {
           "path": "review/showcase-2026-12-02/showcase-history.jpg",
           "sha256": "f4c5e1b91d041b24eec893b227ac86acae0233d13a953a6218a302ab7d3b656b",
-          "description": "Actual local preview of committed presentation history: original planning → systems overview → confirmed interactive showcase, above the unchanged experiment DAG."
+          "description": "Actual local preview of committed presentation history: original planning \u2192 systems overview \u2192 confirmed interactive showcase, above the unchanged experiment DAG."
         }
       ],
       "metadata_notes": "Website presentation stage. No hardware used. Exact experiment software/parts/manuals remain on the linked source notebooks. Historical deployment dates that cannot be recovered are explicitly unknown.",
@@ -1747,8 +1747,8 @@
         {
           "kind": "screenshot",
           "artifact": "review/showcase-2026-12-02/showcase-history.jpg",
-          "alt": "Actual local preview of committed presentation history: original planning → systems overview → confirmed interactive showcase, above the unchanged experiment DAG.",
-          "caption": "Actual local preview of committed presentation history: original planning → systems overview → confirmed interactive showcase, above the unchanged experiment DAG.",
+          "alt": "Actual local preview of committed presentation history: original planning \u2192 systems overview \u2192 confirmed interactive showcase, above the unchanged experiment DAG.",
+          "caption": "Actual local preview of committed presentation history: original planning \u2192 systems overview \u2192 confirmed interactive showcase, above the unchanged experiment DAG.",
           "raw_artifacts": [
             "review/showcase-2026-12-02/capture-manifest.json",
             "research/evidence/homepage-showcase-v1/showcase-selection.json"
@@ -1766,7 +1766,7 @@
               "version": null,
               "unknown_reason": "Capture API does not expose browser-engine or screenshot API version"
             },
-            "context": "Actual local preview of committed presentation history: original planning → systems overview → confirmed interactive showcase, above the unchanged experiment DAG."
+            "context": "Actual local preview of committed presentation history: original planning \u2192 systems overview \u2192 confirmed interactive showcase, above the unchanged experiment DAG."
           }
         }
       ]
@@ -1775,19 +1775,283 @@
       "id": "solar-showcase-publication-v2",
       "title": "Publish solar experiments through the enforced showcase workflow",
       "stage": "analysis",
-      "status": "planned",
-      "evidence_kind": "planned",
+      "status": "completed",
+      "evidence_kind": "documentation",
       "created_at": "2026-12-02T21:26:22.421665Z",
-      "updated_at": "2026-12-02T21:26:22.421665Z",
+      "updated_at": "2026-12-02T23:28:17.495334+00:00",
       "question": "Can the revised interactive engineering studies be published with reconciled software, preserved outgoing views and complete graph navigation?",
-      "outcome": "Planned; no execution or physical validation claimed.",
+      "outcome": "Published four source-linked solar demonstrations and the software usage table, with earlier breadboards accessible from the homepage. The outgoing f2b6349 presentation and the confirmed738728d edition have preserved working viewers and dated graph entries. Six actual hosted desktop/mobile captures verify the corrected CAD, wiring, recorded motion and homepage. This is publication evidence; no hardware was operated.",
       "notebook": "research/notebooks/solar-showcase-publication-v2.md",
-      "software": [],
+      "software": [
+        {
+          "name": "Python",
+          "version": "3.15.2",
+          "role": "Static website generation, source-hash reconciliation and showcase preservation",
+          "evidence": "scripts/build_research.py; scripts/archive_showcase.py; engineering/assets/solar-publication-manifest.json"
+        },
+        {
+          "name": "Three.js",
+          "version": "0.187.0",
+          "role": "Published native CAD and recorded-data viewers; not the numerical engine",
+          "evidence": "engineering/assets/lab/web/solar/vendor/vendor-provenance.json"
+        }
+      ],
       "parts": [],
-      "sources": [],
-      "artifacts": [],
-      "metadata_notes": "Planned stage; toolchain, exact versions and applicable parts/manuals await selection.",
-      "next_steps": "Specify hypothesis, acceptance criteria, environment and source snapshots before execution."
+      "sources": [
+        {
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+          "path": "index.html"
+        },
+        {
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+          "path": "research/showcase-selection.json"
+        },
+        {
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+          "path": "research/publication-plan.json"
+        },
+        {
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+          "path": "tools/research-workflow/PROVENANCE.json"
+        },
+        {
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+          "path": "tools/engineering-story/PROVENANCE.json"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "review/solar-revision-2026-12-02/capture-manifest.json",
+          "sha256": "38857f658b4610fe1d124b42c97245646511aff584061540f221137e6adbe32a",
+          "description": "Actual hosted publication capture, immutable edition or reproducible preservation source; no numerical rerun or hardware test."
+        },
+        {
+          "path": "research/showcases/solar-integration-20261202.json",
+          "sha256": "fd5011c63863920a8862b54bb303a1f4bbe61192235d95483d68914ba5035861",
+          "description": "Actual hosted publication capture, immutable edition or reproducible preservation source; no numerical rerun or hardware test."
+        },
+        {
+          "path": "scripts/archive_showcase.py",
+          "sha256": "6d952d741f5838e8aa592c6cdfb4c650804bd5a52be1d0fadca3b8ee8694ccdd",
+          "description": "Actual hosted publication capture, immutable edition or reproducible preservation source; no numerical rerun or hardware test."
+        },
+        {
+          "path": "scripts/build_showcase_site.py",
+          "sha256": "d98ee65d80ea4f845278094d31a5f03584d7a452874ec8f862e593aff5740bef",
+          "description": "Actual hosted publication capture, immutable edition or reproducible preservation source; no numerical rerun or hardware test."
+        },
+        {
+          "path": "review/solar-revision-2026-12-02/homepage-desktop.jpg",
+          "sha256": "3ae196659b41517d2c9bfc22a25497a81a42136a07d62a9a88645e1705e5d24b",
+          "description": "Actual hosted publication capture, immutable edition or reproducible preservation source; no numerical rerun or hardware test."
+        },
+        {
+          "path": "review/solar-revision-2026-12-02/homepage-interactive.jpg",
+          "sha256": "8307f3670f4f4b96c42cad2068a33013aea02bc7e4f4d5d2f2d562fe916b6e36",
+          "description": "Actual hosted publication capture, immutable edition or reproducible preservation source; no numerical rerun or hardware test."
+        },
+        {
+          "path": "review/solar-revision-2026-12-02/native-cad-live.jpg",
+          "sha256": "f60553f21ebd0e6a5c0d3f65b50145a32c07a122593956ad51003b25f1e99eda",
+          "description": "Actual hosted publication capture, immutable edition or reproducible preservation source; no numerical rerun or hardware test."
+        },
+        {
+          "path": "review/solar-revision-2026-12-02/native-cables-live.jpg",
+          "sha256": "83e016e6c0f21c267e4b2cf3be49cdd415e00d5f02914d8bfba700b5e98fa44f",
+          "description": "Actual hosted publication capture, immutable edition or reproducible preservation source; no numerical rerun or hardware test."
+        },
+        {
+          "path": "review/solar-revision-2026-12-02/motion-live.jpg",
+          "sha256": "96a6429128ac57bd039455117aa7dfcf7e06301b2743ec2ba7403540c0ac96da",
+          "description": "Actual hosted publication capture, immutable edition or reproducible preservation source; no numerical rerun or hardware test."
+        },
+        {
+          "path": "review/solar-revision-2026-12-02/homepage-mobile.jpg",
+          "sha256": "c01ea273ad08ad786ba9311eb8411cb3a0af02e55dfdc07cc43c56751627ba56",
+          "description": "Actual hosted publication capture, immutable edition or reproducible preservation source; no numerical rerun or hardware test."
+        }
+      ],
+      "metadata_notes": "Scientific producing versions remain in the original lab manifests. Browser capture versions are explicitly unexposed and recorded separately. Publication uses an exact committed lab6618553 snapshot; native CAD gzip copies decode to the original Git bytes. Historical unsuccessful layouts and motion remain preserved. No physical system acceptance gate changed.",
+      "next_steps": "Apply the publication gate to future major interactive experiments, reconcile software usage, and preserve the outgoing confirmed showcase before changes. Resolve physical fit, charging, camera coverage and impact limits through separate registered tests.",
+      "links": [
+        {
+          "label": "Homepage demonstrations",
+          "url": "https://pwdel.github.io/autonomous-crawler-docs/"
+        },
+        {
+          "label": "Revised native CAD",
+          "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/solar-cad.html"
+        },
+        {
+          "label": "Full-load motion",
+          "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/solar-dynamics.html"
+        },
+        {
+          "label": "Visual publication review",
+          "url": "https://pwdel.github.io/autonomous-crawler-docs/review/"
+        },
+        {
+          "label": "Directed showcase and research history",
+          "url": "https://pwdel.github.io/autonomous-crawler-docs/history/graph.html"
+        }
+      ],
+      "visuals": [
+        {
+          "kind": "screenshot",
+          "artifact": "review/solar-revision-2026-12-02/homepage-desktop.jpg",
+          "alt": "Actual live Pages homepage: four solar demonstrations, software usage table and breadboard link. Captures document publication, not a new hardware experiment.",
+          "caption": "Actual live Pages homepage: four solar demonstrations, software usage table and breadboard link. Captures document publication, not a new hardware experiment.",
+          "raw_artifacts": [
+            "review/solar-revision-2026-12-02/capture-manifest.json",
+            "research/showcases/solar-integration-20261202.json"
+          ],
+          "capture": {
+            "source": {
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+              "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+              "path": "index.html"
+            },
+            "captured_at": "2026-12-02T23:02:30.576Z",
+            "method": "browser-screenshot",
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "version": null,
+              "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+            },
+            "context": "Actual live Pages homepage: four solar demonstrations, software usage table and breadboard link. Captures document publication, not a new hardware experiment."
+          }
+        },
+        {
+          "kind": "screenshot",
+          "artifact": "review/solar-revision-2026-12-02/homepage-interactive.jpg",
+          "alt": "Actual hosted homepage after Load interactive CAD. The compact028 native assembly loads with all six panel/camera choices and cable-inspection controls.",
+          "caption": "Actual hosted homepage after Load interactive CAD. The compact028 native assembly loads with all six panel/camera choices and cable-inspection controls.",
+          "raw_artifacts": [
+            "review/solar-revision-2026-12-02/capture-manifest.json",
+            "research/showcases/solar-integration-20261202.json"
+          ],
+          "capture": {
+            "source": {
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+              "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+              "path": "index.html"
+            },
+            "captured_at": "2026-12-02T23:02:46.838Z",
+            "method": "browser-screenshot",
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "version": null,
+              "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+            },
+            "context": "Actual hosted homepage after Load interactive CAD. The compact028 native assembly loads with all six panel/camera choices and cable-inspection controls."
+          }
+        },
+        {
+          "kind": "screenshot",
+          "artifact": "review/solar-revision-2026-12-02/native-cad-live.jpg",
+          "alt": "Actual hosted028 CAD: upward-facing P126, connected service loop, compact side GPS stalk and centered100mm camera. Nominal796.3g payload; modeled clearances pass and physical installation remains unvalidated.",
+          "caption": "Actual hosted028 CAD: upward-facing P126, connected service loop, compact side GPS stalk and centered100mm camera. Nominal796.3g payload; modeled clearances pass and physical installation remains unvalidated.",
+          "raw_artifacts": [
+            "review/solar-revision-2026-12-02/capture-manifest.json",
+            "research/showcases/solar-integration-20261202.json"
+          ],
+          "capture": {
+            "source": {
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+              "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+              "path": "engineering/assets/lab/web/solar/revision-cad.html"
+            },
+            "captured_at": "2026-12-02T23:02:57.808Z",
+            "method": "browser-screenshot",
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "version": null,
+              "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+            },
+            "context": "Actual hosted028 CAD: upward-facing P126, connected service loop, compact side GPS stalk and centered100mm camera. Nominal796.3g payload; modeled clearances pass and physical installation remains unvalidated."
+          }
+        },
+        {
+          "kind": "screenshot",
+          "artifact": "review/solar-revision-2026-12-02/native-cables-live.jpg",
+          "alt": "Actual hosted Inspect cables view: panel, lid and tray hidden to expose controller termination, service loop, internal coax and camera FPC.",
+          "caption": "Actual hosted Inspect cables view: panel, lid and tray hidden to expose controller termination, service loop, internal coax and camera FPC.",
+          "raw_artifacts": [
+            "review/solar-revision-2026-12-02/capture-manifest.json",
+            "research/showcases/solar-integration-20261202.json"
+          ],
+          "capture": {
+            "source": {
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+              "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+              "path": "engineering/assets/lab/web/solar/revision-cad.html"
+            },
+            "captured_at": "2026-12-02T23:02:58.207Z",
+            "method": "browser-screenshot",
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "version": null,
+              "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+            },
+            "context": "Actual hosted Inspect cables view: panel, lid and tray hidden to expose controller termination, service loop, internal coax and camera FPC."
+          }
+        },
+        {
+          "kind": "screenshot",
+          "artifact": "review/solar-revision-2026-12-02/motion-live.jpg",
+          "alt": "Actual hosted02920degree hill replay at6seconds, full loaded native geometry1.396kg. The model fails its criteria with4.888m net coast rollback after drive ends; no active brake or physical validation.",
+          "caption": "Actual hosted02920degree hill replay at6seconds, full loaded native geometry1.396kg. The model fails its criteria with4.888m net coast rollback after drive ends; no active brake or physical validation.",
+          "raw_artifacts": [
+            "review/solar-revision-2026-12-02/capture-manifest.json",
+            "research/showcases/solar-integration-20261202.json"
+          ],
+          "capture": {
+            "source": {
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+              "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+              "path": "engineering/assets/lab/web/solar/revision-dynamics.html"
+            },
+            "captured_at": "2026-12-02T23:03:10.909Z",
+            "method": "browser-screenshot",
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "version": null,
+              "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+            },
+            "context": "Actual hosted02920degree hill replay at6seconds, full loaded native geometry1.396kg. The model fails its criteria with4.888m net coast rollback after drive ends; no active brake or physical validation."
+          }
+        },
+        {
+          "kind": "screenshot",
+          "artifact": "review/solar-revision-2026-12-02/homepage-mobile.jpg",
+          "alt": "Actual hosted homepage at390px mobile width. Four linked demonstrations and software index remain navigable without horizontal page overflow.",
+          "caption": "Actual hosted homepage at390px mobile width. Four linked demonstrations and software index remain navigable without horizontal page overflow.",
+          "raw_artifacts": [
+            "review/solar-revision-2026-12-02/capture-manifest.json",
+            "research/showcases/solar-integration-20261202.json"
+          ],
+          "capture": {
+            "source": {
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+              "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+              "path": "index.html"
+            },
+            "captured_at": "2026-12-02T23:03:12.212Z",
+            "method": "browser-screenshot",
+            "tool": {
+              "name": "Codex CUA in-app browser screenshot API",
+              "version": null,
+              "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+            },
+            "context": "Actual hosted homepage at390px mobile width. Four linked demonstrations and software index remain navigable without horizontal page overflow."
+          }
+        }
+      ]
     },
     {
       "id": "lab-foundation",
@@ -5739,7 +6003,7 @@
       "created_at": "2026-12-02T02:37:50.597770Z",
       "updated_at": "2026-12-02T03:20:16.562379Z",
       "question": "Can a complete candidate wiring and power design meet declared rail and lifecycle constraints under faults?",
-      "outcome": "Executed nine ngspice 47 circuits, 20 host lifecycle scenarios and six observation checks. All host properties and observation contracts were accepted. The low-tolerance rail, source-sag rail and 6800 µF passive-discharge cases failed their declared criteria. Full 132-reference BOM, 429-pin map and 81 logical buses are preserved. These are generic circuit and host-model results, not assembled hardware validation.",
+      "outcome": "Executed nine ngspice 47 circuits, 20 host lifecycle scenarios and six observation checks. All host properties and observation contracts were accepted. The low-tolerance rail, source-sag rail and 6800 \u00b5F passive-discharge cases failed their declared criteria. Full 132-reference BOM, 429-pin map and 81 logical buses are preserved. These are generic circuit and host-model results, not assembled hardware validation.",
       "notebook": "research/notebooks/integrated-electronics-009.md",
       "software": [
         {
@@ -6429,7 +6693,7 @@
       "created_at": "2026-12-02T02:37:53.404944Z",
       "updated_at": "2026-12-02T03:21:10.159778Z",
       "question": "Can all candidate navigation electronics fit a declared custom carriage, and what payload mass and CG follow?",
-      "outcome": "Executed all three native CAD cases. The 165 × 100 mm legacy carrier failed the compact shell. The original custom carriage passed allocated hard-part clearance but failed two service-zone intersections. Its modeled payload is 413.1757 g, or 516.469625 g with 25% contingency. Actual stock-box fit and mounting remain unmeasured.",
+      "outcome": "Executed all three native CAD cases. The 165 \u00d7 100 mm legacy carrier failed the compact shell. The original custom carriage passed allocated hard-part clearance but failed two service-zone intersections. Its modeled payload is 413.1757 g, or 516.469625 g with 25% contingency. Actual stock-box fit and mounting remain unmeasured.",
       "notebook": "research/notebooks/enclosure-fit-010.md",
       "software": [
         {
@@ -6871,7 +7135,7 @@
       "created_at": "2026-12-02T02:37:53.447858Z",
       "updated_at": "2026-12-02T03:21:10.226846Z",
       "question": "How does the CAD-derived payload change modeled motion across uncertain base mass, terrain and friction?",
-      "outcome": "Executed all 336 cases with the original EXP-010 payload: 234 positive command-progress outcomes, 57 sustained inversions and 45 rollback/reverse outcomes. No execution errors. The highlighted 20° case gained 0.759 m during drive but ended the zero-torque coast at −3.835 m net progress and 4.250 m/s. This does not establish controlled stopping or real carrying capability. The later CAD revision was not rerun.",
+      "outcome": "Executed all 336 cases with the original EXP-010 payload: 234 positive command-progress outcomes, 57 sustained inversions and 45 rollback/reverse outcomes. No execution errors. The highlighted 20\u00b0 case gained 0.759 m during drive but ended the zero-torque coast at \u22123.835 m net progress and 4.250 m/s. This does not establish controlled stopping or real carrying capability. The later CAD revision was not rerun.",
       "notebook": "research/notebooks/loaded-crawler-011.md",
       "software": [
         {
@@ -9396,7 +9660,7 @@
       "created_at": "2026-12-02T20:09:53.041431Z",
       "updated_at": "2026-12-02T20:32:57.060660+00:00",
       "question": "What size, component-level mass and CG result when the full solar and protected compute system is packaged?",
-      "outcome": "Four native CAD cases retain fit failures. Expanded P126 payload: 886.00652g nominal, 1031.40152g high. P105: 1003.78476g nominal, 1160.07976g high. The expanded shell is 190×130×100mm. Service conflicts, native boolean limitations, unrouted leads and actual chassis fit remain unresolved.",
+      "outcome": "Four native CAD cases retain fit failures. Expanded P126 payload: 886.00652g nominal, 1031.40152g high. P105: 1003.78476g nominal, 1160.07976g high. The expanded shell is 190\u00d7130\u00d7100mm. Service conflicts, native boolean limitations, unrouted leads and actual chassis fit remain unresolved.",
       "notebook": "research/notebooks/solar-assembly-017.md",
       "software": [
         {
@@ -10077,8 +10341,8 @@
         {
           "kind": "figure",
           "artifact": "results/solar-packaging/expanded-solar-custom-P126/dimensions-top.svg",
-          "alt": "Retained result figure with units and model boundaries. Four native CAD cases retain fit failures. Expanded P126 payload: 886.00652g nominal, 1031.40152g high. P105: 1003.78476g nominal, 1160.07976g high. The expanded shell is 190×130×100mm. Service conflicts, native boolean limitations, unrouted leads and actual chassis fit remain unresolved.",
-          "caption": "Retained result figure with units and model boundaries. Four native CAD cases retain fit failures. Expanded P126 payload: 886.00652g nominal, 1031.40152g high. P105: 1003.78476g nominal, 1160.07976g high. The expanded shell is 190×130×100mm. Service conflicts, native boolean limitations, unrouted leads and actual chassis fit remain unresolved.",
+          "alt": "Retained result figure with units and model boundaries. Four native CAD cases retain fit failures. Expanded P126 payload: 886.00652g nominal, 1031.40152g high. P105: 1003.78476g nominal, 1160.07976g high. The expanded shell is 190\u00d7130\u00d7100mm. Service conflicts, native boolean limitations, unrouted leads and actual chassis fit remain unresolved.",
+          "caption": "Retained result figure with units and model boundaries. Four native CAD cases retain fit failures. Expanded P126 payload: 886.00652g nominal, 1031.40152g high. P105: 1003.78476g nominal, 1160.07976g high. The expanded shell is 190\u00d7130\u00d7100mm. Service conflicts, native boolean limitations, unrouted leads and actual chassis fit remain unresolved.",
           "raw_artifacts": [
             "results/solar-packaging/run-manifest.json",
             "results/solar-packaging/summary.json"
@@ -12687,8 +12951,8 @@
         {
           "kind": "screenshot",
           "artifact": "results/visual-captures-solar-20261202/full-collision.jpg",
-          "alt": "Actual desktop replay of the full-geometry 20° hill at the final frame. Total modeled mass is1.486kg. Mount/tire contact restricts motion; labels use the corrected trace analysis.",
-          "caption": "Actual desktop replay of the full-geometry 20° hill at the final frame. Total modeled mass is1.486kg. Mount/tire contact restricts motion; labels use the corrected trace analysis.",
+          "alt": "Actual desktop replay of the full-geometry 20\u00b0 hill at the final frame. Total modeled mass is1.486kg. Mount/tire contact restricts motion; labels use the corrected trace analysis.",
+          "caption": "Actual desktop replay of the full-geometry 20\u00b0 hill at the final frame. Total modeled mass is1.486kg. Mount/tire contact restricts motion; labels use the corrected trace analysis.",
           "raw_artifacts": [
             "results/solar-dynamics/run-manifest.json",
             "results/solar-dynamics/summary.json",
@@ -12707,7 +12971,7 @@
               "version": null,
               "unknown_reason": "Capture API does not expose browserengine or screenshotAPIversion"
             },
-            "context": "Actual desktop replay of the full-geometry 20° hill at the final frame. Total modeled mass is1.486kg. Mount/tire contact restricts motion; labels use the corrected trace analysis."
+            "context": "Actual desktop replay of the full-geometry 20\u00b0 hill at the final frame. Total modeled mass is1.486kg. Mount/tire contact restricts motion; labels use the corrected trace analysis."
           }
         }
       ]
@@ -14618,7 +14882,7 @@
           "manual_url": "https://maxtenawwwstorage.blob.core.windows.net/products/5%2Fdoc%2F100-00028-07.pdf"
         },
         {
-          "name": "Official Raspberry Pi Camera Cable, Standard–Mini, 500 mm",
+          "name": "Official Raspberry Pi Camera Cable, Standard\u2013Mini, 500 mm",
           "revision": "15-pin camera to 22-pin Zero 2 W; 5 g complete-cable allocation, not manufacturer mass. Bend/twist and actual connectors unqualified.",
           "product_url": "https://www.raspberrypi.com/products/camera-cable/",
           "manual_url": "https://www.raspberrypi.com/documentation/accessories/camera.html"
@@ -18219,7 +18483,7 @@
           "manual_url": "https://maxtenawwwstorage.blob.core.windows.net/products/5%2Fdoc%2F100-00028-07.pdf"
         },
         {
-          "name": "Official Raspberry Pi Camera Cable, Standard–Mini, 500 mm",
+          "name": "Official Raspberry Pi Camera Cable, Standard\u2013Mini, 500 mm",
           "revision": "15-pin camera to 22-pin Zero 2 W; 5 g complete-cable allocation, not manufacturer mass. Bend/twist and actual connectors unqualified.",
           "product_url": "https://www.raspberrypi.com/products/camera-cable/",
           "manual_url": "https://www.raspberrypi.com/documentation/accessories/camera.html"
@@ -19713,7 +19977,7 @@
           "manual_url": "https://maxtenawwwstorage.blob.core.windows.net/products/5%2Fdoc%2F100-00028-07.pdf"
         },
         {
-          "name": "Official Raspberry Pi Camera Cable, Standard–Mini, 500 mm",
+          "name": "Official Raspberry Pi Camera Cable, Standard\u2013Mini, 500 mm",
           "revision": "15-pin camera to 22-pin Zero 2 W; 5 g complete-cable allocation, not manufacturer mass. Bend/twist and actual connectors unqualified.",
           "product_url": "https://www.raspberrypi.com/products/camera-cable/",
           "manual_url": "https://www.raspberrypi.com/documentation/accessories/camera.html"
@@ -23503,7 +23767,7 @@
           "manual_url": "https://maxtenawwwstorage.blob.core.windows.net/products/5%2Fdoc%2F100-00028-07.pdf"
         },
         {
-          "name": "Official Raspberry Pi Camera Cable, Standard–Mini, 500 mm",
+          "name": "Official Raspberry Pi Camera Cable, Standard\u2013Mini, 500 mm",
           "revision": "15-pin camera to 22-pin Zero 2 W; 5 g complete-cable allocation, not manufacturer mass. Bend/twist and actual connectors unqualified.",
           "product_url": "https://www.raspberrypi.com/products/camera-cable/",
           "manual_url": "https://www.raspberrypi.com/documentation/accessories/camera.html"
@@ -29186,7 +29450,7 @@
           "manual_url": "https://maxtenawwwstorage.blob.core.windows.net/products/5%2Fdoc%2F100-00028-07.pdf"
         },
         {
-          "name": "Official Raspberry Pi Camera Cable, Standard–Mini, 500 mm",
+          "name": "Official Raspberry Pi Camera Cable, Standard\u2013Mini, 500 mm",
           "revision": "15-pin camera to 22-pin Zero 2 W; 5 g complete-cable allocation, not manufacturer mass. Bend/twist and actual connectors unqualified.",
           "product_url": "https://www.raspberrypi.com/products/camera-cable/",
           "manual_url": "https://www.raspberrypi.com/documentation/accessories/camera.html"

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Publish solar experiments through the enforced showcase workflow</title><style>body{font:17px/1.6 system-ui,sans-serif;color:#1b2936;background:#fafbf9;
+max-width:1120px;margin:auto;padding:24px}a{color:#155b88}nav{display:flex;gap:24px;
+flex-wrap:wrap;border-bottom:1px solid #ccd5d7;padding-bottom:16px}h1{line-height:1.2}
+table{border-collapse:collapse;width:100%;margin:20px 0}td,th{padding:10px;text-align:left;
+border:1px solid #ccd5d7;vertical-align:top}pre{white-space:pre-wrap;background:#eef2f1;
+padding:16px;overflow-wrap:anywhere}svg{max-width:none}svg text{font:14px system-ui}
+.graph{overflow:auto;border:1px solid #ccd5d7}small{color:#455561}.notice{border-left:4px
+solid #af6a16;padding:12px;background:#fff4dc}code{overflow-wrap:anywhere}
+figure{margin:24px 0;padding:16px;border:1px solid #ccd5d7;background:white}
+figure img{display:block;max-width:100%;height:auto;margin:auto}figcaption{margin-top:12px}
+.planned-diagram{max-width:100%;height:auto}</style></head><body>
+<nav aria-label="Main navigation"><a href="../../index.html">Project</a><a href="../../systems/index.html">Systems</a><a href="../../systems/evidence.html">Evidence</a><a href="../graph.html">History</a></nav>
+<main><!-- system-context:start --><p class="system-context">Contributes to: <a href="../../systems/product-rover.html">Autonomous solar trail rover</a>. <a href="../../systems/graph.html">Milestone graph</a></p><!-- system-context:end --><h1>Publish solar experiments through the enforced showcase workflow</h1><p class="notice">planned · planned</p><table><thead><tr><th scope="col">Stage fact</th><th scope="col">Recorded value</th></tr></thead><tbody><tr><td>id</td><td>solar-showcase-publication-v2</td></tr><tr><td>stage</td><td>analysis</td></tr><tr><td>created_at</td><td>2026-12-02T21:26:22.421665Z</td></tr><tr><td>updated_at</td><td>2026-12-02T21:26:22.421665Z</td></tr><tr><td>question</td><td>Can the revised interactive engineering studies be published with reconciled software, preserved outgoing views and complete graph navigation?</td></tr><tr><td>outcome</td><td>Planned; no execution or physical validation claimed.</td></tr><tr><td>metadata_notes</td><td>Planned stage; toolchain, exact versions and applicable parts/manuals await selection.</td></tr></tbody></table><h2>Software and versions</h2><table><thead><tr><th scope="col">Tool</th><th scope="col">Version at this stage</th><th scope="col">Role</th><th scope="col">Evidence</th></tr></thead><tbody></tbody></table><p>No executed toolchain recorded. Planned stage; toolchain, exact versions and applicable parts/manuals await selection.</p><h2>Parts and manuals</h2><table><thead><tr><th scope="col">Part</th><th scope="col">Revision</th><th scope="col">Product</th><th scope="col">Manual</th></tr></thead><tbody></tbody></table><p>No stage-specific parts recorded. Planned stage; toolchain, exact versions and applicable parts/manuals await selection.</p><h2>Pinned source snapshots</h2><ul></ul><h2>Artifacts and input/result hashes</h2><ul></ul><h2>Visual evidence</h2><figure><svg class="planned-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" role="img" aria-label="Planned experiment diagram"><desc>Interactive project showcase, software index and presentation history → Can the revised interactive engineering studies be published with reconciled software, preserved outgoing views and complete graph navigation? → Specify hypothesis, acceptance criteria, environment and source snapshots before execution.</desc><rect x="10" y="15" width="270" height="170" rx="4" fill="#edf3f4" stroke="#426579"/><text x="25" y="45" font-weight="bold">Prerequisite evidence</text><text x="25" y="75">Interactive project showcase,</text><text x="25" y="96">software index and</text><text x="25" y="117">presentation history</text><text x="285" y="100">→</text><rect x="310" y="15" width="270" height="170" rx="4" fill="#edf3f4" stroke="#426579"/><text x="325" y="45" font-weight="bold">Research question</text><text x="325" y="75">Can the revised interactive</text><text x="325" y="96">engineering studies be</text><text x="325" y="117">published with reconciled</text><text x="325" y="138">software, preserved outgoing</text><text x="325" y="159">views and complete graph…</text><text x="585" y="100">→</text><rect x="610" y="15" width="270" height="170" rx="4" fill="#edf3f4" stroke="#426579"/><text x="625" y="45" font-weight="bold">Planned next action</text><text x="625" y="75">Specify hypothesis, acceptance</text><text x="625" y="96">criteria, environment and</text><text x="625" y="117">source snapshots before</text><text x="625" y="138">execution.</text></svg><figcaption>Planned experiment diagram. No execution or measured results. Question: Can the revised interactive engineering studies be published with reconciled software, preserved outgoing views and complete graph navigation?. Planned next action: Specify hypothesis, acceptance criteria, environment and source snapshots before execution.. Prerequisite evidence: <a href="homepage-showcase-publication-v1.html">Interactive project showcase, software index and presentation history</a>. See the notebook for the proposed procedure and acceptance criteria.</figcaption></figure><h2>Related reports and views</h2><ul></ul><h2>Research lineage</h2><ul><li>Earlier: <a href="homepage-showcase-publication-v1.html">Interactive project showcase, software index and presentation history</a> (informs) — Apply the updated plugin to the solar, camera and antenna revision while retaining breadboard history and earlier showcase bytes.</li></ul><h2>Experimental notebook</h2><h1 id="publish-solar-experiments-through-the-enforced-showcase-workflow">Publish solar experiments through the enforced showcase workflow</h1>
+<h2 id="question">Question</h2>
+<p>Can the revised interactive engineering studies be published with reconciled software, preserved outgoing views and complete graph navigation?</p>
+<h2 id="hypothesis">Hypothesis</h2>
+<p>Planned: state the predicted outcome and numerical acceptance criteria before running.</p>
+<h2 id="inputs-and-assumptions">Inputs and assumptions</h2>
+<p>Planned: record units, measured inputs, manufacturer specifications and modeled assumptions separately.</p>
+<p>Record input paths/hashes, random seeds, dataset revisions, hardware revision and environmental conditions.</p>
+<h2 id="procedure">Procedure</h2>
+<p>Planned: record the exact reproduction command, working directory, operating system,</p>
+<p>runtime/package versions, simulator, layout/CAD/3-D software and export versions.</p>
+<p>Attach version-command output or the committed execution manifest as evidence.</p>
+<h2 id="observations-and-raw-results">Observations and raw results</h2>
+<p>Not executed. Link raw data and figures with units, hashes, run IDs and timestamps when available.</p>
+<p>Visual recorder: add a figure and a separate actual experiment/replay screenshot through</p>
+<p>the visual-evidence skill. Record capture source commit/path, time and capture tool</p>
+<p>separately from the original execution versions. Planned work shows diagrams only.</p>
+<h2 id="failures-and-exclusions">Failures and exclusions</h2>
+<p>Not executed. Retain failed runs and explain every exclusion.</p>
+<h2 id="interpretation">Interpretation</h2>
+<p>No result claimed. Distinguish numerical/model findings from bench or field validation.</p>
+<h2 id="limitations">Limitations</h2>
+<p>Planned: state uncertain parameters, unmodeled effects and what this stage cannot establish.</p>
+<h2 id="next-steps">Next steps</h2>
+<p>Specify the next experiment or decision and register its relationship to this stage.</p><h2>Recorded next action</h2><p>Specify hypothesis, acceptance criteria, environment and source snapshots before execution.</p></main><footer><p>Generated from the versioned research registry.
+Simulation evidence describes a model; bench and field evidence are labeled separately.</p></footer></body></html>

@@ -2,10 +2,10 @@
   "schema_version": 1,
   "baseline_commit": "f2b6349fba53043e4f2062a3247899b3f5454253",
   "confirmed_deployment": {
-    "commit": "f2b6349fba53043e4f2062a3247899b3f5454253",
-    "at": "2026-12-02T17:18:21Z",
-    "evidence": "Successful GitHub Pages deployment8233222626: https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8233222626/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/46932721517/job/143645878173",
-    "checkpoint_id": "pre-solar-f2b6349"
+    "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+    "at": "2026-12-02T23:01:17Z",
+    "evidence": "Successful Pages deployment8240935949; https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8240935949/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/46990522706/job/143856239287 ; actual hosted browser captures in review/solar-revision-2026-12-02/capture-manifest.json",
+    "checkpoint_id": "solar-integration-20261202"
   },
   "publication_experiments": [
     {

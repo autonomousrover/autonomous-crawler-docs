@@ -89,7 +89,7 @@ def homepage(text,root,registry):
 def history(text,root):
     data=presentation(root);editions=data['editions']
     text=HBLOCK.sub('',text)
-    labels={'first-planning':'The first planning page','systems-overview':'Systems and evidence','interactive-engineering-2026-12':'Interactive engineering'}
+    labels={'first-planning':'The first planning page','systems-overview':'Systems and evidence','interactive-engineering-2026-12':'Interactive engineering','pre-solar-f2b6349':'Before the solar revision','solar-integration-20261202':'Solar, power and an elevated camera'}
     width=max(720,len(editions)*300)
     graph=f'<div class="showcase-progression"><svg viewBox="0 0 {width} 110" role="img" aria-label="Homepage showcase progression, earlier to later"><defs><marker id="showcase-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#47634f"/></marker></defs>'
     for i,edition in enumerate(editions):

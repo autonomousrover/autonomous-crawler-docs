@@ -68,7 +68,8 @@
       "controller-results-visuals-v1",
       "system-milestone-publication-v1",
       "integrated-engineering-publication-v1",
-      "homepage-showcase-publication-v1"
+      "homepage-showcase-publication-v1",
+      "solar-showcase-publication-v2"
     ],
     "systems/system-communications.html": [
       "system-milestone-publication-v1"
@@ -757,6 +758,678 @@
     ],
     "engineering/assets/lab/web/solar/revision-dynamics.html": [
       "solar-routed-dynamics-029"
+    ],
+    "showcase/archive/solar-integration-20261202/index.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/controller/index.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/controller/results.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/assets/lab/results/solar-energy/index.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/assets/lab/results/solar-power/viewer.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/assets/lab/results/solar-revised-energy/index.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/assets/lab/web/solar/cad.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/assets/lab/web/solar/dynamics.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/assets/lab/web/solar/revision-cad.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/assets/lab/web/solar/revision-dynamics.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/breadboards.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/electronics.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/index.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/loaded.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/packaging.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/solar-cad.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/solar-dynamics.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/solar-energy.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/solar-power.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/engineering/solar.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/experiments/controller-program.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/experiments/drive-navigation.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/experiments/electrical-pcb.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/experiments/energy-compute.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/experiments/hardware-sources.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/experiments/index.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/experiments/mechanics.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/experiments/mission.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/experiments/power-architecture.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/graph.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/index.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/bench-drive-stop.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/camera-capture-options-004.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/controller-command-replay-001.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/controller-integration-review-008.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/controller-platform-baseline.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/controller-power-layout-007.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/controller-results-visuals-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/controller-study-program.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/edge-cloud-hybrid-005.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/enclosure-complete-opening-013.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/enclosure-fit-010.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/enclosure-service-revision-012.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/evaluate-perception.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/fresh-observation-fusion-006.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/gnss-uart-breadboard-003.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/homepage-showcase-publication-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/integrated-electronics-009.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/integrated-engineering-publication-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/lab-carrier-layout-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/lab-drive-navigation-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/lab-electrical-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/lab-energy-compute-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/lab-foundation.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/lab-mechanics-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/lab-mission-replay-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/lab-native-pcb-glb-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/lab-recorded-replays-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/lab-static-renditions-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/loaded-crawler-011.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/measure-energy-solar.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/measure-platform.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/pi-lifecycle-002.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/project-provenance.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/research-site-organization-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/software-platforms-catalog.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-assembly-017.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-energy-016.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-feasibility-019.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-feasibility-022.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-hardware-014.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-isolated-load-020.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-loaded-018.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-mast-dynamics-024.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-powerpath-015.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-revised-energy-026.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-revision-decision-025.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-revision-final-027.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-routed-clearance-028.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-routed-dynamics-029.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-routed-feasibility-030.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-service-revision-023.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-showcase-publication-v2.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/solar-trace-adjudication-021.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/supervised-route-trial.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/survey-wireless.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/system-milestone-publication-v1.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/v1-browser-gallery.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/v1-controller-guide.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/v1-hardware-shortlist.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/v1-notebook-publication.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/v1-power-architecture.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/history/stages/v1-scope.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/review/index.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/showcase/demos/cad.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/software/index.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/capability-compute-lifecycle.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/capability-controller.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/capability-generation-storage.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/capability-mobility.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/capability-position-perception.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/capability-power-distribution.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/capability-wireless.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/evidence.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/graph.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/index.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/product-rover.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/system-communications.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/system-energy.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/system-navigation-compute.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/systems/system-vehicle.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/solar-integration-20261202/visuals/index.html": [
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
     ]
   }
 }

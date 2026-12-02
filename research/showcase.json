@@ -15,6 +15,10 @@
     {
       "path": "research/showcases/pre-solar-f2b6349.json",
       "sha256": "2020c1dac580bcb54cd69fd3d8c3a13c11710c232e952db23c54d5a3d847a056"
+    },
+    {
+      "path": "research/showcases/solar-integration-20261202.json",
+      "sha256": "fd5011c63863920a8862b54bb303a1f4bbe61192235d95483d68914ba5035861"
     }
   ],
   "output": ".showcase-build",
