@@ -39,6 +39,10 @@
     {
       "path": "research/showcases/pre-piwake-dcff38a.json",
       "sha256": "f7f32f9052c3d1176a4f4481692a0a81fb335872a9384b68e10be8277697ec6a"
+    },
+    {
+      "path": "research/showcases/pi-wake-battery-20261203.json",
+      "sha256": "aa1580103fffa49a6905abe12bfcbf76153472a0f51a6607de0e59d6c90fff3a"
     }
   ],
   "output": ".showcase-build",
