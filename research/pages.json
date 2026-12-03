@@ -2123,6 +2123,413 @@
       "solar-routed-dynamics-029",
       "solar-revised-energy-026",
       "solar-powerpath-015"
+    ],
+    "showcase/archive/afton-mission-20261202/controller/index.html": [
+      "controller-command-replay-001",
+      "v1-controller-guide"
+    ],
+    "showcase/archive/afton-mission-20261202/controller/results.html": [
+      "controller-results-visuals-v1",
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/afton/camera.html": [
+      "afton-camera-tunnel-033"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/afton/mission.html": [
+      "afton-rover-replay-034"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/afton/reconstruction.html": [
+      "afton-colmap-032"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/afton/route.html": [
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/afton/terrain.html": [
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/assets/lab/results/solar-energy/index.html": [
+      "solar-energy-016"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/assets/lab/results/solar-power/viewer.html": [
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/assets/lab/results/solar-revised-energy/index.html": [
+      "solar-revised-energy-026"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/assets/lab/web/solar/cad.html": [
+      "solar-assembly-017"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/assets/lab/web/solar/dynamics.html": [
+      "solar-loaded-018",
+      "solar-isolated-load-020",
+      "solar-trace-adjudication-021"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/assets/lab/web/solar/revision-cad.html": [
+      "solar-service-revision-023",
+      "solar-routed-clearance-028"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/assets/lab/web/solar/revision-dynamics.html": [
+      "solar-routed-dynamics-029"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/breadboards.html": [
+      "v1-controller-guide",
+      "gnss-uart-breadboard-003",
+      "integrated-electronics-009"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/electronics.html": [
+      "integrated-electronics-009"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/index.html": [
+      "integrated-engineering-publication-v1",
+      "integrated-electronics-009",
+      "enclosure-fit-010",
+      "loaded-crawler-011",
+      "enclosure-service-revision-012",
+      "enclosure-complete-opening-013"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/loaded.html": [
+      "loaded-crawler-011"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/packaging.html": [
+      "enclosure-fit-010",
+      "enclosure-service-revision-012",
+      "enclosure-complete-opening-013"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/solar-cad.html": [
+      "solar-service-revision-023",
+      "solar-routed-clearance-028",
+      "solar-assembly-017"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/solar-dynamics.html": [
+      "solar-routed-dynamics-029",
+      "solar-trace-adjudication-021",
+      "solar-loaded-018",
+      "solar-isolated-load-020"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/solar-energy.html": [
+      "solar-revised-energy-026",
+      "solar-energy-016"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/solar-power.html": [
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/afton-mission-20261202/engineering/solar.html": [
+      "solar-routed-feasibility-030",
+      "solar-routed-clearance-028",
+      "solar-routed-dynamics-029",
+      "solar-revised-energy-026",
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/afton-mission-20261202/experiments/controller-program.html": [
+      "controller-study-program"
+    ],
+    "showcase/archive/afton-mission-20261202/experiments/drive-navigation.html": [
+      "lab-drive-navigation-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/experiments/electrical-pcb.html": [
+      "lab-electrical-v1",
+      "lab-carrier-layout-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/experiments/energy-compute.html": [
+      "lab-energy-compute-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/experiments/hardware-sources.html": [
+      "v1-hardware-shortlist"
+    ],
+    "showcase/archive/afton-mission-20261202/experiments/index.html": [
+      "v1-notebook-publication"
+    ],
+    "showcase/archive/afton-mission-20261202/experiments/mechanics.html": [
+      "lab-mechanics-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/experiments/mission.html": [
+      "lab-mission-replay-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/experiments/power-architecture.html": [
+      "v1-power-architecture"
+    ],
+    "showcase/archive/afton-mission-20261202/history/graph.html": [
+      "research-site-organization-v1",
+      "homepage-showcase-publication-v1",
+      "solar-showcase-publication-v2"
+    ],
+    "showcase/archive/afton-mission-20261202/history/index.html": [
+      "research-site-organization-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/afton-camera-tunnel-033.html": [
+      "afton-camera-tunnel-033"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/afton-colmap-032.html": [
+      "afton-colmap-032"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/afton-imagery-route-030.html": [
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/afton-rover-replay-034.html": [
+      "afton-rover-replay-034"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/afton-terrain-gis-031.html": [
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/bench-drive-stop.html": [
+      "bench-drive-stop"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/camera-capture-options-004.html": [
+      "camera-capture-options-004"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/controller-command-replay-001.html": [
+      "controller-command-replay-001"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/controller-integration-review-008.html": [
+      "controller-integration-review-008"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/controller-platform-baseline.html": [
+      "controller-platform-baseline"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/controller-power-layout-007.html": [
+      "controller-power-layout-007"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/controller-results-visuals-v1.html": [
+      "controller-results-visuals-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/controller-study-program.html": [
+      "controller-study-program"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/edge-cloud-hybrid-005.html": [
+      "edge-cloud-hybrid-005"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/enclosure-complete-opening-013.html": [
+      "enclosure-complete-opening-013"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/enclosure-fit-010.html": [
+      "enclosure-fit-010"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/enclosure-service-revision-012.html": [
+      "enclosure-service-revision-012"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/evaluate-perception.html": [
+      "evaluate-perception"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/fresh-observation-fusion-006.html": [
+      "fresh-observation-fusion-006"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/gnss-uart-breadboard-003.html": [
+      "gnss-uart-breadboard-003"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/homepage-showcase-publication-v1.html": [
+      "homepage-showcase-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/integrated-electronics-009.html": [
+      "integrated-electronics-009"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/integrated-engineering-publication-v1.html": [
+      "integrated-engineering-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/lab-carrier-layout-v1.html": [
+      "lab-carrier-layout-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/lab-drive-navigation-v1.html": [
+      "lab-drive-navigation-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/lab-electrical-v1.html": [
+      "lab-electrical-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/lab-energy-compute-v1.html": [
+      "lab-energy-compute-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/lab-foundation.html": [
+      "lab-foundation"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/lab-mechanics-v1.html": [
+      "lab-mechanics-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/lab-mission-replay-v1.html": [
+      "lab-mission-replay-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/lab-native-pcb-glb-v1.html": [
+      "lab-native-pcb-glb-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/lab-recorded-replays-v1.html": [
+      "lab-recorded-replays-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/lab-static-renditions-v1.html": [
+      "lab-static-renditions-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/loaded-crawler-011.html": [
+      "loaded-crawler-011"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/measure-energy-solar.html": [
+      "measure-energy-solar"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/measure-platform.html": [
+      "measure-platform"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/pi-lifecycle-002.html": [
+      "pi-lifecycle-002"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/project-provenance.html": [
+      "project-provenance"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/research-site-organization-v1.html": [
+      "research-site-organization-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/software-platforms-catalog.html": [
+      "software-platforms-catalog"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-assembly-017.html": [
+      "solar-assembly-017"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-energy-016.html": [
+      "solar-energy-016"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-feasibility-019.html": [
+      "solar-feasibility-019"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-feasibility-022.html": [
+      "solar-feasibility-022"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-hardware-014.html": [
+      "solar-hardware-014"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-isolated-load-020.html": [
+      "solar-isolated-load-020"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-loaded-018.html": [
+      "solar-loaded-018"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-mast-dynamics-024.html": [
+      "solar-mast-dynamics-024"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-powerpath-015.html": [
+      "solar-powerpath-015"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-revised-energy-026.html": [
+      "solar-revised-energy-026"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-revision-decision-025.html": [
+      "solar-revision-decision-025"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-revision-final-027.html": [
+      "solar-revision-final-027"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-routed-clearance-028.html": [
+      "solar-routed-clearance-028"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-routed-dynamics-029.html": [
+      "solar-routed-dynamics-029"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-routed-feasibility-030.html": [
+      "solar-routed-feasibility-030"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-service-revision-023.html": [
+      "solar-service-revision-023"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-showcase-publication-v2.html": [
+      "solar-showcase-publication-v2"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/solar-trace-adjudication-021.html": [
+      "solar-trace-adjudication-021"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/supervised-route-trial.html": [
+      "supervised-route-trial"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/survey-wireless.html": [
+      "survey-wireless"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/system-milestone-publication-v1.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/v1-browser-gallery.html": [
+      "v1-browser-gallery"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/v1-controller-guide.html": [
+      "v1-controller-guide"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/v1-hardware-shortlist.html": [
+      "v1-hardware-shortlist"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/v1-notebook-publication.html": [
+      "v1-notebook-publication"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/v1-power-architecture.html": [
+      "v1-power-architecture"
+    ],
+    "showcase/archive/afton-mission-20261202/history/stages/v1-scope.html": [
+      "v1-scope"
+    ],
+    "showcase/archive/afton-mission-20261202/index.html": [
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032",
+      "afton-camera-tunnel-033",
+      "afton-rover-replay-034",
+      "homepage-showcase-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/review/index.html": [
+      "controller-results-visuals-v1",
+      "system-milestone-publication-v1",
+      "integrated-engineering-publication-v1",
+      "homepage-showcase-publication-v1",
+      "solar-showcase-publication-v2",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032",
+      "afton-camera-tunnel-033",
+      "afton-rover-replay-034"
+    ],
+    "showcase/archive/afton-mission-20261202/software/index.html": [
+      "software-platforms-catalog"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/capability-compute-lifecycle.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/capability-controller.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/capability-generation-storage.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/capability-mobility.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/capability-position-perception.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/capability-power-distribution.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/capability-wireless.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/evidence.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/graph.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/index.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/product-rover.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/system-communications.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/system-energy.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/system-navigation-compute.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/systems/system-vehicle.html": [
+      "system-milestone-publication-v1"
+    ],
+    "showcase/archive/afton-mission-20261202/visuals/index.html": [
+      "v1-browser-gallery",
+      "lab-recorded-replays-v1",
+      "lab-native-pcb-glb-v1",
+      "lab-static-renditions-v1"
     ]
   }
 }

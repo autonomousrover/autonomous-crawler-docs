@@ -23,6 +23,10 @@
     {
       "path": "research/showcases/pre-afton-57c2622.json",
       "sha256": "957acd6755297f36b004ba6cc67bad8903edfcc70b8317e2c2600f0a1b7b1af8"
+    },
+    {
+      "path": "research/showcases/afton-mission-20261202.json",
+      "sha256": "7a03bf1b438c3061a62ef81ffe130eb926559acb07b00c89309377c005c12543"
     }
   ],
   "output": ".showcase-build",

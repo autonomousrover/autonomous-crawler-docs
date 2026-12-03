@@ -1,0 +1,6 @@
+{
+  "captured_at": "2026-12-01T23:40:36.793293+00:00",
+  "python": "3.11.15",
+  "generator": "scripts/build_controller_study.py",
+  "scope": "Standard-library documentation generation; candidate platforms are not installed or executed by this catalog."
+}

@@ -222,5 +222,20 @@ class PublishedAftonInventoryTests(unittest.TestCase):
         self.assertEqual(missing, [], 'Declared evidence would be absent from deployment')
 
 
+    def test_every_frozen_showcase_asset_is_tracked_for_clean_checkout(self):
+        root = Path(__file__).resolve().parents[1]
+        config = json.loads((root / 'research/showcase.json').read_text())
+        tracked = set(subprocess.check_output(
+            ['git', 'ls-files', '-z'], cwd=root).decode().split('\0'))
+        declared = set()
+        for reference in config['editions']:
+            edition = json.loads((root / reference['path']).read_text())
+            declared.add(reference['path'])
+            declared.add(edition['homepage_snapshot']['path'])
+            declared.update(a['path'] for a in edition['assets'])
+        self.assertEqual(sorted(declared - tracked), [],
+                         'Frozen historical evidence would be absent from deployment')
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -2,10 +2,10 @@
   "schema_version": 1,
   "baseline_commit": "57c262297b0b18eefff0b037e491f31439a850ac",
   "confirmed_deployment": {
-    "commit": "57c262297b0b18eefff0b037e491f31439a850ac",
-    "at": "2026-12-03T00:28:15Z",
-    "evidence": "Successful Pages deployment8242566527; https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8242566527/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47003361751/job/143902070207",
-    "checkpoint_id": "pre-afton-57c2622"
+    "commit": "0b135a5c1ba3971f958d5fb787fd778c1db5cd4d",
+    "at": "2026-12-03T04:50:05Z",
+    "evidence": "Successful GitHub Pages deployment8246887123; https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8246887123/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47037758791/job/144019173973 ; Codex in-app browser verified hosted homepage and replay375-to483 with no console errors.",
+    "checkpoint_id": "afton-mission-20261202"
   },
   "publication_experiments": [
     {

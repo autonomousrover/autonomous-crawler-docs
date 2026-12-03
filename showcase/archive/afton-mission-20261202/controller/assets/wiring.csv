@@ -1,0 +1,86 @@
+ID,Part / purpose,Terminal,Hole or destination
+U1,SN74AHCT125N (PDIP-14),1,E10
+U1,SN74AHCT125N (PDIP-14),2,E11
+U1,SN74AHCT125N (PDIP-14),3,E12
+U1,SN74AHCT125N (PDIP-14),4,E13
+U1,SN74AHCT125N (PDIP-14),5,E14
+U1,SN74AHCT125N (PDIP-14),6,E15
+U1,SN74AHCT125N (PDIP-14),7,E16
+U1,SN74AHCT125N (PDIP-14),14,F10
+U1,SN74AHCT125N (PDIP-14),13,F11
+U1,SN74AHCT125N (PDIP-14),12,F12
+U1,SN74AHCT125N (PDIP-14),11,F13
+U1,SN74AHCT125N (PDIP-14),10,F14
+U1,SN74AHCT125N (PDIP-14),9,F15
+U1,SN74AHCT125N (PDIP-14),8,F16
+Q1,onsemi 2N3904G; permit,C,E22
+Q1,onsemi 2N3904G; permit,B,E23
+Q1,onsemi 2N3904G; permit,E,E24
+Q2,onsemi 2N3904G; physical interlock,C,E28
+Q2,onsemi 2N3904G; physical interlock,B,E29
+Q2,onsemi 2N3904G; physical interlock,E,E30
+R_ESC,220 ohm,a,D12
+R_ESC,220 ohm,b,A18
+R_SERVO,220 ohm,a,D15
+R_SERVO,220 ohm,b,A19
+R_ESC_PD,10k ohm,a,C36
+R_ESC_PD,10k ohm,b,GND
+R_SERVO_PD,10k ohm,a,C38
+R_SERVO_PD,10k ohm,b,GND
+R_OE,10k ohm,a,B10
+R_OE,10k ohm,b,5V
+R_7PD,10k ohm,a,C11
+R_7PD,10k ohm,b,GND
+R_8PD,10k ohm,a,C14
+R_8PD,10k ohm,b,GND
+R_PERMIT,4.7k ohm,a,D20
+R_PERMIT,4.7k ohm,b,A23
+R_Q1_PD,100k ohm,a,C23
+R_Q1_PD,100k ohm,b,GND
+R_INTERLOCK,4.7k ohm,a,D34
+R_INTERLOCK,4.7k ohm,b,A29
+R_Q2_PD,100k ohm,a,C29
+R_Q2_PD,100k ohm,b,GND
+R_STOP_PD,10k ohm,a,C34
+R_STOP_PD,10k ohm,b,GND
+C1,100 nF ceramic,a,J10
+C1,100 nF ceramic,b,J9
+P1,5 V buffer supply,5V,G10
+P2,buffer ground,GND,A16
+P3,local capacitor return,GND,H9
+P4,only ESP board power input; USB ports empty,5V,ESP5V
+P5,logic reference,GND,ESP_GND
+I1,throttle PWM input,ESP7,A11
+I2,steering PWM input,ESP8,A14
+I3,firmware permit,ESP9,A20
+I4,"3V3 through S1b, open when stopped",STOP_OK,A34
+I5,physical interlock status,ESP18,B34
+G1,join active-low enables,A10,A13
+G2,OE to Q1 collector,C10,A22
+G3,Q1 emitter to Q2 collector,A24,A28
+G4,Q2 emitter to ground,GND,A30
+U1,unused 4OE disabled,5V,G11
+U2,unused 3OE disabled,5V,G14
+U3,unused 4A input low,GND,G12
+U4,unused 3A input low,GND,G15
+O1,ESC command lead signal only,ESC_SIGNAL,B36
+O2,stock HX-M4K signal,SERVO_SIGNAL,B38
+O3,buffered ESC signal to connector row,B18,D36
+O4,buffered servo signal to connector row,B19,D38
+EXT1,single regulated logic source; DevKit fed by P4,USB breakout +5V,breadboard 5V rail
+EXT2,logic return,USB breakout GND,logic GND rail
+EXT3,low-current signal reference only,logic GND rail,external ground hub
+EXT4,pack-adjacent fuse; value from load and wire rating,pack main +,F1 input
+EXT5,"properly DC-rated switch, not breadboard",F1 output,S1a input
+EXT6,switched drive branch,S1a output,ESC battery +
+EXT7,rated power harness,pack main -,external ground hub
+EXT8,direct rated motor-current return,ESC battery -,external ground hub
+EXT9,"matched power harness, verify direction",ESC motor A,stock motor terminal A
+EXT10,"matched power harness, verify direction",ESC motor B,stock motor terminal B
+EXT11,"measured 6.0V, no connection to logic 5V",ESC BEC +,servo +
+EXT12,"direct servo-current return, not breadboard",servo -,ESC BEC ground at hub
+EXT13,"signal/BEC reference; ESC grounds internally common, verify",ESC receiver-lead ground,external ground hub
+EXT14,"buffered output O1, identify lead by manual",ESC_SIGNAL,ESC receiver-lead S
+EXT15,buffered output O2,SERVO_SIGNAL,HX-M4K S
+EXT16,"second mechanically linked pole, low current",ESP 3V3 (J1.1),S1b input
+EXT17,feeds I4; never drive this from 5V or pack,S1b output,STOP_OK

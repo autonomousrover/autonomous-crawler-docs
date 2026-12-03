@@ -99,3 +99,8 @@ no original Mapillary photo archive or local COLMAP database is included.
 
 Local publication checks can select the clean pinned lab explicitly with
 `CRAWLER_LAB_REPO=/path/to/autonomous-crawler-lab python3 -m unittest discover -s tests -v`.
+
+For viewers that load nested result paths through helper functions, use
+`scripts/archive_showcase_v2.py`. It preserves the earlier recorded archiver
+and includes only matching assets already in the frozen runtime closure;
+missing static imports still fail.
