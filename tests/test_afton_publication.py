@@ -211,5 +211,16 @@ class AftonSiteDerivativeTests(unittest.TestCase):
 
 
 
+class PublishedAftonInventoryTests(unittest.TestCase):
+    def test_every_declared_public_file_is_tracked_for_clean_checkout(self):
+        root = Path(__file__).resolve().parents[1]
+        manifest = json.loads((root / afton.MANIFEST).read_text())
+        tracked = set(subprocess.check_output(
+            ['git', 'ls-files', '-z'], cwd=root).decode().split('\0'))
+        missing = sorted(item['public_path'] for item in manifest['copied_files']
+                         if item['public_path'] not in tracked)
+        self.assertEqual(missing, [], 'Declared evidence would be absent from deployment')
+
+
 if __name__ == '__main__':
     unittest.main()

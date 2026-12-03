@@ -14,3 +14,6 @@ _sources/
 # Local dependency symlink used for verification.
 /node_modules
 _site/
+
+# Copied experiment run logs are published evidence.
+!/results/afton/**/*.log

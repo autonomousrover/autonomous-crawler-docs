@@ -37,8 +37,10 @@ npm test
 
 The existing report builder also reapplies research navigation. When visual
 exports change, run the existing `sync_visuals.py`/visual build workflow first.
-Commit and push the generated website; GitHub Pages still publishes the root of
-`main`. Preview with `python3 -m http.server 8000` and inspect `/history/graph.html`.
+Commit and push the generated website to `main`; the validated Pages workflow
+publishes its bounded deployment bundle. Preview source pages with
+`python3 -m http.server 8000` and inspect `/history/graph.html`; use the packaged
+preview below when checking deployment URL aliases.
 
 `build_research.py --check` verifies deterministic output, all public HTML route
 registrations and local links/fragments. `check_research.py` verifies historical
