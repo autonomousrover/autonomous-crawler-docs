@@ -1,0 +1,588 @@
+{
+  "checked_at": "2026-12-02T16:55:25.256298+00:00",
+  "method": "Official GitHub repository and license API metadata; per-package/dependency licensing remains independently applicable.",
+  "projects": [
+    {
+      "name": "MuJoCo",
+      "repository": "google-deepmind/mujoco",
+      "homepage": null,
+      "html_url": "https://github.com/google-deepmind/mujoco",
+      "default_branch": "main",
+      "repository_homepage": "https://mujoco.org",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "license_url": "https://github.com/google-deepmind/mujoco/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "Project Chrono",
+      "repository": "projectchrono/chrono",
+      "homepage": null,
+      "html_url": "https://github.com/projectchrono/chrono",
+      "default_branch": "main",
+      "repository_homepage": "http://projectchrono.org",
+      "license": {
+        "key": "bsd-3-clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+        "spdx_id": "BSD-3-Clause",
+        "url": "https://api.github.com/licenses/bsd-3-clause",
+        "node_id": "MDc6TGljZW5zZTU="
+      },
+      "license_url": "https://github.com/projectchrono/chrono/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "ROS 2",
+      "repository": "ros2/ros2",
+      "homepage": null,
+      "html_url": "https://github.com/ros2/ros2",
+      "default_branch": "rolling",
+      "repository_homepage": "https://docs.ros.org",
+      "license": null,
+      "license_url": null,
+      "license_error": "gh: Not Found (HTTP 404)"
+    },
+    {
+      "name": "Gazebo Sim",
+      "repository": "gazebosim/gz-sim",
+      "homepage": null,
+      "html_url": "https://github.com/gazebosim/gz-sim",
+      "default_branch": "main",
+      "repository_homepage": "https://gazebosim.org",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "license_url": "https://github.com/gazebosim/gz-sim/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "FreeCAD",
+      "repository": "FreeCAD/FreeCAD",
+      "homepage": null,
+      "html_url": "https://github.com/FreeCAD/FreeCAD",
+      "default_branch": "main",
+      "repository_homepage": "https://www.freecad.org",
+      "license": {
+        "key": "lgpl-2.1",
+        "name": "GNU Lesser General Public License v2.1",
+        "spdx_id": "LGPL-2.1",
+        "url": "https://api.github.com/licenses/lgpl-2.1",
+        "node_id": "MDc6TGljZW5zZTEx"
+      },
+      "license_url": "https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "Blender",
+      "repository": "blender/blender",
+      "homepage": null,
+      "html_url": "https://github.com/blender/blender",
+      "default_branch": "main",
+      "repository_homepage": "https://developer.blender.org/docs/handbook/contributing/using_git/#github-mirror",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "license_url": "https://github.com/blender/blender/blob/main/COPYING",
+      "license_error": null
+    },
+    {
+      "name": "COLMAP",
+      "repository": "colmap/colmap",
+      "homepage": null,
+      "html_url": "https://github.com/colmap/colmap",
+      "default_branch": "main",
+      "repository_homepage": "https://colmap.github.io/",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "license_url": "https://github.com/colmap/colmap/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "BlenderProc",
+      "repository": "DLR-RM/BlenderProc",
+      "homepage": null,
+      "html_url": "https://github.com/DLR-RM/BlenderProc",
+      "default_branch": "main",
+      "repository_homepage": "",
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0",
+        "node_id": "MDc6TGljZW5zZTk="
+      },
+      "license_url": "https://github.com/DLR-RM/BlenderProc/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "OpenCV",
+      "repository": "opencv/opencv",
+      "homepage": null,
+      "html_url": "https://github.com/opencv/opencv",
+      "default_branch": "5.x",
+      "repository_homepage": "https://opencv.org",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "license_url": "https://github.com/opencv/opencv/blob/5.x/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "CVAT",
+      "repository": "cvat-ai/cvat",
+      "homepage": null,
+      "html_url": "https://github.com/cvat-ai/cvat",
+      "default_branch": "develop",
+      "repository_homepage": "https://www.cvat.ai",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "license_url": "https://github.com/cvat-ai/cvat/blob/develop/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "FiftyOne",
+      "repository": "voxel51/fiftyone",
+      "homepage": null,
+      "html_url": "https://github.com/voxel51/fiftyone",
+      "default_branch": "main",
+      "repository_homepage": "https://fiftyone.ai",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "license_url": "https://github.com/voxel51/fiftyone/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "MMSegmentation",
+      "repository": "open-mmlab/mmsegmentation",
+      "homepage": null,
+      "html_url": "https://github.com/open-mmlab/mmsegmentation",
+      "default_branch": "main",
+      "repository_homepage": "https://mmsegmentation.readthedocs.io/en/main/",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "license_url": "https://github.com/open-mmlab/mmsegmentation/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "ONNX Runtime",
+      "repository": "microsoft/onnxruntime",
+      "homepage": "https://onnxruntime.ai/",
+      "error": "gh: Not Found (HTTP 404)"
+    },
+    {
+      "name": "SciPy",
+      "repository": "scipy/scipy",
+      "homepage": null,
+      "html_url": "https://github.com/scipy/scipy",
+      "default_branch": "main",
+      "repository_homepage": "https://scipy.org",
+      "license": {
+        "key": "bsd-3-clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+        "spdx_id": "BSD-3-Clause",
+        "url": "https://api.github.com/licenses/bsd-3-clause",
+        "node_id": "MDc6TGljZW5zZTU="
+      },
+      "license_url": "https://github.com/scipy/scipy/blob/main/LICENSE.txt",
+      "license_error": null
+    },
+    {
+      "name": "pvlib",
+      "repository": "pvlib/pvlib-python",
+      "homepage": null,
+      "html_url": "https://github.com/pvlib/pvlib-python",
+      "default_branch": "main",
+      "repository_homepage": "https://pvlib-python.readthedocs.io",
+      "license": {
+        "key": "bsd-3-clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+        "spdx_id": "BSD-3-Clause",
+        "url": "https://api.github.com/licenses/bsd-3-clause",
+        "node_id": "MDc6TGljZW5zZTU="
+      },
+      "license_url": "https://github.com/pvlib/pvlib-python/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "PyBaMM",
+      "repository": "pybamm-team/PyBaMM",
+      "homepage": null,
+      "html_url": "https://github.com/pybamm-team/PyBaMM",
+      "default_branch": "main",
+      "repository_homepage": "https://www.pybamm.org/",
+      "license": {
+        "key": "bsd-3-clause",
+        "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+        "spdx_id": "BSD-3-Clause",
+        "url": "https://api.github.com/licenses/bsd-3-clause",
+        "node_id": "MDc6TGljZW5zZTU="
+      },
+      "license_url": "https://github.com/pybamm-team/PyBaMM/blob/main/LICENSE.txt",
+      "license_error": null
+    },
+    {
+      "name": "ngspice",
+      "repository": "ngspice/ngspice",
+      "homepage": "https://ngspice.sourceforge.io/",
+      "html_url": "https://github.com/ngspice/ngspice",
+      "default_branch": "master",
+      "repository_homepage": null,
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "license_url": "https://github.com/ngspice/ngspice/blob/master/COPYING",
+      "license_error": null
+    },
+    {
+      "name": "KiCad",
+      "repository": "KiCad/kicad-source-mirror",
+      "homepage": "https://www.kicad.org/",
+      "html_url": "https://github.com/KiCad/kicad-source-mirror",
+      "default_branch": "master",
+      "repository_homepage": "https://gitlab.com/kicad/code/kicad",
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0",
+        "node_id": "MDc6TGljZW5zZTk="
+      },
+      "license_url": "https://github.com/KiCad/kicad-source-mirror/blob/master/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "QGIS",
+      "repository": "qgis/QGIS",
+      "homepage": null,
+      "html_url": "https://github.com/qgis/QGIS",
+      "default_branch": "master",
+      "repository_homepage": "https://qgis.org",
+      "license": {
+        "key": "gpl-2.0",
+        "name": "GNU General Public License v2.0",
+        "spdx_id": "GPL-2.0",
+        "url": "https://api.github.com/licenses/gpl-2.0",
+        "node_id": "MDc6TGljZW5zZTg="
+      },
+      "license_url": "https://github.com/qgis/QGIS/blob/master/COPYING",
+      "license_error": null
+    },
+    {
+      "name": "Sionna RT",
+      "repository": "NVlabs/sionna-rt",
+      "homepage": null,
+      "html_url": "https://github.com/NVlabs/sionna-rt",
+      "default_branch": "main",
+      "repository_homepage": "https://nvlabs.github.io/sionna/",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "license_url": "https://github.com/NVlabs/sionna-rt/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "ns-3",
+      "repository": "nsnam/ns-3-dev-git",
+      "homepage": "https://www.nsnam.org/",
+      "html_url": "https://github.com/nsnam/ns-3-dev-git",
+      "default_branch": "master",
+      "repository_homepage": "https://www.nsnam.org/",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "license_url": "https://github.com/nsnam/ns-3-dev-git/blob/master/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "openEMS",
+      "repository": "thliebig/openEMS",
+      "homepage": "https://www.openems.de/",
+      "html_url": "https://github.com/thliebig/openEMS",
+      "default_branch": "master",
+      "repository_homepage": "http://openEMS.de",
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0",
+        "node_id": "MDc6TGljZW5zZTk="
+      },
+      "license_url": "https://github.com/thliebig/openEMS/blob/master/COPYING",
+      "license_error": null
+    },
+    {
+      "name": "ESP-IDF",
+      "repository": "espressif/esp-idf",
+      "homepage": null,
+      "html_url": "https://github.com/espressif/esp-idf",
+      "default_branch": "master",
+      "repository_homepage": "",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "license_url": "https://github.com/espressif/esp-idf/blob/master/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "Arduino-ESP32",
+      "repository": "espressif/arduino-esp32",
+      "homepage": null,
+      "html_url": "https://github.com/espressif/arduino-esp32",
+      "default_branch": "master",
+      "repository_homepage": "",
+      "license": {
+        "key": "lgpl-2.1",
+        "name": "GNU Lesser General Public License v2.1",
+        "spdx_id": "LGPL-2.1",
+        "url": "https://api.github.com/licenses/lgpl-2.1",
+        "node_id": "MDc6TGljZW5zZTEx"
+      },
+      "license_url": "https://github.com/espressif/arduino-esp32/blob/master/LICENSE.md",
+      "license_error": null
+    },
+    {
+      "name": "esp32-camera",
+      "repository": "espressif/esp32-camera",
+      "homepage": null,
+      "html_url": "https://github.com/espressif/esp32-camera",
+      "default_branch": "master",
+      "repository_homepage": null,
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "license_url": "https://github.com/espressif/esp32-camera/blob/master/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "Picamera2",
+      "repository": "raspberrypi/picamera2",
+      "homepage": null,
+      "html_url": "https://github.com/raspberrypi/picamera2",
+      "default_branch": "main",
+      "repository_homepage": null,
+      "license": {
+        "key": "bsd-2-clause",
+        "name": "BSD 2-Clause \"Simplified\" License",
+        "spdx_id": "BSD-2-Clause",
+        "url": "https://api.github.com/licenses/bsd-2-clause",
+        "node_id": "MDc6TGljZW5zZTQ="
+      },
+      "license_url": "https://github.com/raspberrypi/picamera2/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "rpicam-apps",
+      "repository": "raspberrypi/rpicam-apps",
+      "homepage": null,
+      "html_url": "https://github.com/raspberrypi/rpicam-apps",
+      "default_branch": "main",
+      "repository_homepage": null,
+      "license": {
+        "key": "bsd-2-clause",
+        "name": "BSD 2-Clause \"Simplified\" License",
+        "spdx_id": "BSD-2-Clause",
+        "url": "https://api.github.com/licenses/bsd-2-clause",
+        "node_id": "MDc6TGljZW5zZTQ="
+      },
+      "license_url": "https://github.com/raspberrypi/rpicam-apps/blob/main/license.txt",
+      "license_error": null
+    },
+    {
+      "name": "Three.js",
+      "repository": "mrdoob/three.js",
+      "homepage": null,
+      "html_url": "https://github.com/mrdoob/three.js",
+      "default_branch": "dev",
+      "repository_homepage": "https://threejs.org/",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "license_url": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "Matplotlib",
+      "repository": "matplotlib/matplotlib",
+      "homepage": null,
+      "html_url": "https://github.com/matplotlib/matplotlib",
+      "default_branch": "main",
+      "repository_homepage": "https://matplotlib.org/stable/",
+      "license": null,
+      "license_url": null,
+      "license_error": "gh: Not Found (HTTP 404)"
+    },
+    {
+      "name": "build123d",
+      "repository": "gumyr/build123d",
+      "html_url": "https://github.com/gumyr/build123d",
+      "default_branch": "dev",
+      "repository_homepage": "",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "license_url": "https://github.com/gumyr/build123d/blob/dev/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "Open CASCADE Python bindings",
+      "repository": "CadQuery/OCP",
+      "html_url": "https://github.com/CadQuery/OCP",
+      "default_branch": "master",
+      "repository_homepage": "",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "license_url": "https://github.com/CadQuery/OCP/blob/master/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "NumPy",
+      "repository": "numpy/numpy",
+      "html_url": "https://github.com/numpy/numpy",
+      "default_branch": "main",
+      "repository_homepage": "https://numpy.org",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "license_url": "https://github.com/numpy/numpy/blob/main/LICENSE.txt",
+      "license_error": null
+    },
+    {
+      "name": "Python",
+      "repository": "python/cpython",
+      "html_url": "https://github.com/python/cpython",
+      "default_branch": "main",
+      "repository_homepage": "https://www.python.org",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "license_url": "https://github.com/python/cpython/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "Node.js",
+      "repository": "nodejs/node",
+      "html_url": "https://github.com/nodejs/node",
+      "default_branch": "main",
+      "repository_homepage": "https://nodejs.org",
+      "license": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "license_url": "https://github.com/nodejs/node/blob/main/LICENSE",
+      "license_error": null
+    },
+    {
+      "name": "esbuild",
+      "repository": "evanw/esbuild",
+      "html_url": "https://github.com/evanw/esbuild",
+      "default_branch": "main",
+      "repository_homepage": "https://esbuild.github.io/",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "license_url": "https://github.com/evanw/esbuild/blob/main/LICENSE.md",
+      "license_error": null
+    },
+    {
+      "name": "pytest",
+      "repository": "pytest-dev/pytest",
+      "html_url": "https://github.com/pytest-dev/pytest",
+      "default_branch": "main",
+      "repository_homepage": "https://pytest.org",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "license_url": "https://github.com/pytest-dev/pytest/blob/main/LICENSE",
+      "license_error": null
+    }
+  ]
+}

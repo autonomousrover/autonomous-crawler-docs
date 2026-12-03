@@ -1,0 +1,59 @@
+{
+  "tool": {
+    "name": "Codex CUA in-app browser screenshot API",
+    "version": null,
+    "unknown_reason": "Capture API does not expose browser-engine or screenshot API version"
+  },
+  "captures": [
+    {
+      "file": "homepage-gallery.jpg",
+      "captured_at": "2026-12-02T17:10:17.303Z",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
+        "path": "index.html"
+      },
+      "context": "Actual hosted homepage gallery; existing experiment previews, no new experiment run."
+    },
+    {
+      "file": "homepage-cad.jpg",
+      "captured_at": "2026-12-02T17:10:30.373Z",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
+        "path": "index.html"
+      },
+      "context": "Actual hosted homepage with native CAD loaded on demand; geometry is allocated component proxies."
+    },
+    {
+      "file": "software-index.jpg",
+      "captured_at": "2026-12-02T17:10:30.635Z",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
+        "path": "index.html"
+      },
+      "context": "Actual hosted software table; usage joins recorded simulation, CAD and visualization stages."
+    },
+    {
+      "file": "homepage-mobile.jpg",
+      "captured_at": "2026-12-02T17:10:42.948Z",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "4dd05e79950aee12661d986dbca8e52a81fe0acf",
+        "path": "index.html"
+      },
+      "context": "Actual hosted homepage at 390 by 844 CSS pixels; single-column gallery."
+    },
+    {
+      "file": "showcase-history.jpg",
+      "captured_at": "2026-12-02T17:14:01.482Z",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "757e016e99b000529d0f6c365b91bd04e4111136",
+        "path": "history/graph.html"
+      },
+      "context": "Actual local preview of committed presentation history: original planning → systems overview → confirmed interactive showcase, above the unchanged experiment DAG."
+    }
+  ]
+}
