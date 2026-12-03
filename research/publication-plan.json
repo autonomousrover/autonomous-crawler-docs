@@ -1,82 +1,82 @@
 {
   "schema_version": 1,
-  "baseline_commit": "bba03e68156d460ff2590fc98a7dd484c7dc9643",
+  "baseline_commit": "dcff38a6f6bef26a281d4d887beaeb2c155f5112",
   "confirmed_deployment": {
-    "commit": "ecc73080f4a58395f8771f7a40a2527e91167aff",
-    "at": "2026-12-03T13:36:31Z",
-    "evidence": "Successful GitHub Pages deployment8257429533 at ecc73080f4a58395f8771f7a40a2527e91167aff. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8257429533/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47116067035 ; live browser operated case selection and confirmed155.9m no-charge result with no console errors.",
-    "checkpoint_id": "afton72-feasibility-20261203"
+    "commit": "dcff38a6f6bef26a281d4d887beaeb2c155f5112",
+    "at": "2026-12-03T13:49:33Z",
+    "evidence": "GitHub Pages deployment8257865599 success2026-12-03T13:49:33Z; https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8257865599/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47119075117",
+    "checkpoint_id": "pre-piwake-dcff38a"
   },
   "publication_experiments": [
     {
-      "node_id": "afton-power-budget-035",
+      "node_id": "pi-wake-control-039",
       "major": true,
       "interactive": {
-        "path": "engineering/afton72/index.html",
+        "path": "engineering/pi-wake-battery/index.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "453285579a7e3648e0df100317afc581e89cf869",
-          "path": "web/afton72/index.html"
+          "commit": "68d50596b0b118aa49c017f410b361ca4baf3750",
+          "path": "engineering/pi-wake-battery/index.html"
         }
       }
     },
     {
-      "node_id": "afton-route-energy-036",
+      "node_id": "battery-mass-screen-040",
       "major": true,
       "interactive": {
-        "path": "engineering/afton72/index.html",
+        "path": "engineering/pi-wake-battery/index.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "453285579a7e3648e0df100317afc581e89cf869",
-          "path": "web/afton72/index.html"
+          "commit": "68d50596b0b118aa49c017f410b361ca4baf3750",
+          "path": "engineering/pi-wake-battery/index.html"
         }
       }
     },
     {
-      "node_id": "afton-solar-mission-037",
+      "node_id": "pi-battery-mission-041",
       "major": true,
       "interactive": {
-        "path": "engineering/afton72/index.html",
+        "path": "engineering/pi-wake-battery/index.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "453285579a7e3648e0df100317afc581e89cf869",
-          "path": "web/afton72/index.html"
+          "commit": "68d50596b0b118aa49c017f410b361ca4baf3750",
+          "path": "engineering/pi-wake-battery/index.html"
         }
       }
     },
     {
-      "node_id": "afton-solar-mission-038",
+      "node_id": "pi-service-priority-042",
       "major": true,
       "interactive": {
-        "path": "engineering/afton72/index.html",
+        "path": "engineering/pi-wake-battery/index.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "453285579a7e3648e0df100317afc581e89cf869",
-          "path": "web/afton72/index.html"
+          "commit": "68d50596b0b118aa49c017f410b361ca4baf3750",
+          "path": "engineering/pi-wake-battery/index.html"
         }
       }
     }
   ],
   "reviews": [
     {
-      "node_id": "afton-power-budget-035",
+      "node_id": "pi-wake-control-039",
       "decision": "retain-current",
-      "rationale": "Feature integrated038mission finding; budgets,route force cases and failed037package remain linked through its notebook and views. Original photographed route,GIS terrain and failed reconstruction remain the other three cards."
+      "rationale": "Feature integrated042service/battery decision alongside the prior038conditional72hfinding and original photographed/GIS evidence.039/040/041remain linked within the new replay and notebooks; source reconstruction032stays preserved in History rather than taking a current card."
     },
     {
-      "node_id": "afton-route-energy-036",
+      "node_id": "battery-mass-screen-040",
       "decision": "retain-current",
-      "rationale": "Feature integrated038mission finding; budgets,route force cases and failed037package remain linked through its notebook and views. Original photographed route,GIS terrain and failed reconstruction remain the other three cards."
+      "rationale": "Feature integrated042service/battery decision alongside the prior038conditional72hfinding and original photographed/GIS evidence.039/040/041remain linked within the new replay and notebooks; source reconstruction032stays preserved in History rather than taking a current card."
     },
     {
-      "node_id": "afton-solar-mission-037",
+      "node_id": "pi-battery-mission-041",
       "decision": "retain-current",
-      "rationale": "Feature integrated038mission finding; budgets,route force cases and failed037package remain linked through its notebook and views. Original photographed route,GIS terrain and failed reconstruction remain the other three cards."
+      "rationale": "Feature integrated042service/battery decision alongside the prior038conditional72hfinding and original photographed/GIS evidence.039/040/041remain linked within the new replay and notebooks; source reconstruction032stays preserved in History rather than taking a current card."
     },
     {
-      "node_id": "afton-solar-mission-038",
+      "node_id": "pi-service-priority-042",
       "decision": "feature",
-      "rationale": "Feature integrated038mission finding; budgets,route force cases and failed037package remain linked through its notebook and views. Original photographed route,GIS terrain and failed reconstruction remain the other three cards."
+      "rationale": "Feature integrated042service/battery decision alongside the prior038conditional72hfinding and original photographed/GIS evidence.039/040/041remain linked within the new replay and notebooks; source reconstruction032stays preserved in History rather than taking a current card."
     }
   ],
   "software_reconciled": true

@@ -8,7 +8,11 @@
       "afton-camera-tunnel-033",
       "afton-rover-replay-034",
       "homepage-showcase-publication-v1",
-      "afton-solar-mission-038"
+      "afton-solar-mission-038",
+      "pi-wake-control-039",
+      "battery-mass-screen-040",
+      "pi-battery-mission-041",
+      "pi-service-priority-042"
     ],
     "404.html": [
       "research-site-organization-v1"
@@ -4015,6 +4019,768 @@
       "afton-colmap-032"
     ],
     "showcase/archive/afton72-feasibility-20261203/visuals/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "engineering/pi-wake-battery/index.html": [
+      "pi-wake-control-039",
+      "battery-mass-screen-040",
+      "pi-battery-mission-041",
+      "pi-service-priority-042"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/controller/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/controller/results.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/afton/camera.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/afton/mission.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/afton/reconstruction.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/afton/route.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/afton/terrain.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/afton72/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/assets/lab/results/solar-energy/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/assets/lab/results/solar-power/viewer.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/assets/lab/results/solar-revised-energy/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/assets/lab/web/solar/cad.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/assets/lab/web/solar/dynamics.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/assets/lab/web/solar/revision-cad.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/assets/lab/web/solar/revision-dynamics.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/breadboards.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/electronics.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/loaded.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/packaging.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/solar-cad.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/solar-dynamics.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/solar-energy.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/solar-power.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/engineering/solar.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/experiments/controller-program.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/experiments/drive-navigation.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/experiments/electrical-pcb.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/experiments/energy-compute.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/experiments/hardware-sources.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/experiments/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/experiments/mechanics.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/experiments/mission.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/experiments/power-architecture.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/graph.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/afton-camera-tunnel-033.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/afton-colmap-032.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/afton-imagery-route-030.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/afton-power-budget-035.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/afton-route-energy-036.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/afton-rover-replay-034.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/afton-solar-mission-037.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/afton-solar-mission-038.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/afton-terrain-gis-031.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/bench-drive-stop.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/camera-capture-options-004.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/controller-command-replay-001.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/controller-integration-review-008.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/controller-platform-baseline.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/controller-power-layout-007.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/controller-results-visuals-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/controller-study-program.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/edge-cloud-hybrid-005.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/enclosure-complete-opening-013.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/enclosure-fit-010.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/enclosure-service-revision-012.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/evaluate-perception.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/fresh-observation-fusion-006.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/gnss-uart-breadboard-003.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/homepage-showcase-publication-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/integrated-electronics-009.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/integrated-engineering-publication-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/lab-carrier-layout-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/lab-drive-navigation-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/lab-electrical-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/lab-energy-compute-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/lab-foundation.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/lab-mechanics-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/lab-mission-replay-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/lab-native-pcb-glb-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/lab-recorded-replays-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/lab-static-renditions-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/loaded-crawler-011.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/measure-energy-solar.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/measure-platform.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/pi-lifecycle-002.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/project-provenance.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/research-site-organization-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/software-platforms-catalog.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-assembly-017.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-energy-016.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-feasibility-019.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-feasibility-022.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-hardware-014.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-isolated-load-020.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-loaded-018.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-mast-dynamics-024.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-powerpath-015.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-revised-energy-026.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-revision-decision-025.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-revision-final-027.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-routed-clearance-028.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-routed-dynamics-029.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-routed-feasibility-030.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-service-revision-023.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-showcase-publication-v2.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/solar-trace-adjudication-021.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/supervised-route-trial.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/survey-wireless.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/system-milestone-publication-v1.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/v1-browser-gallery.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/v1-controller-guide.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/v1-hardware-shortlist.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/v1-notebook-publication.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/v1-power-architecture.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/history/stages/v1-scope.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/review/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/software/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/capability-compute-lifecycle.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/capability-controller.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/capability-generation-storage.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/capability-mobility.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/capability-position-perception.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/capability-power-distribution.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/capability-wireless.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/evidence.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/graph.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/index.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/product-rover.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/system-communications.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/system-energy.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/system-navigation-compute.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/systems/system-vehicle.html": [
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-piwake-dcff38a/visuals/index.html": [
       "afton-solar-mission-038",
       "afton-imagery-route-030",
       "afton-terrain-gis-031",

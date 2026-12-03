@@ -19,3 +19,12 @@ engineering/afton/** -text -whitespace
 # Keep exact new mission data/download bytes from the producing lab snapshot.
 results/afton72/** -text -whitespace
 results/afton72-v2/** -text -whitespace
+
+# Preserve source-pinned study CSV evidence bytes.
+results/pi-wake-battery/*.csv -text
+results/pi-service-priority/*.csv -text
+# Exact native figures and study exports retain producing whitespace.
+results/pi-wake-battery/** -text -whitespace
+results/pi-service-priority/** -text -whitespace
+results/pi-wake-control/** -text -whitespace
+results/battery-mass-screen/** -text -whitespace

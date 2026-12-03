@@ -1185,6 +1185,48 @@
         "capability-compute-lifecycle"
       ],
       "rationale": "State allocation,force-limited climbing and persistent mission energy evidence. Execution does not pass bench/field hardware gates; retained037packaging failure informs038reproducibility."
+    },
+    "pi-wake-control-039": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-compute-lifecycle",
+        "capability-power-distribution"
+      ],
+      "rationale": "Host admission/lifecycle/freshness and fault interface evidence; no qualified switch, motor stop or firmware."
+    },
+    "battery-mass-screen-040": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-generation-storage",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Complete-pack manufacturer/mass/energy screen with installed charging and payload limits unresolved."
+    },
+    "pi-battery-mission-041": {
+      "kind": "evidence",
+      "milestones": [
+        "product-rover",
+        "system-energy",
+        "capability-generation-storage",
+        "capability-compute-lifecycle",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Persistent21d coupled evidence including service starvation and retained comparator continuity defect. No physical gate passed."
+    },
+    "pi-service-priority-042": {
+      "kind": "evidence",
+      "milestones": [
+        "product-rover",
+        "system-energy",
+        "capability-compute-lifecycle",
+        "capability-generation-storage",
+        "capability-mobility"
+      ],
+      "rationale": "Prospective pending-service motor gate; finite-route service improves, sustained synthetic90%service fails; no hardware acceptance."
     }
   }
 }

@@ -35,6 +35,10 @@
     {
       "path": "research/showcases/afton72-feasibility-20261203.json",
       "sha256": "6aa1937e809981fbda4b77ba2e3cde707a30ff05033492f8fe765a8e038b7fc6"
+    },
+    {
+      "path": "research/showcases/pre-piwake-dcff38a.json",
+      "sha256": "f7f32f9052c3d1176a4f4481692a0a81fb335872a9384b68e10be8277697ec6a"
     }
   ],
   "output": ".showcase-build",

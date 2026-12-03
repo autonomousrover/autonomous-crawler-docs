@@ -1,0 +1,548 @@
+{
+  "source_repository": "https://github.com/pwdel/autonomous-crawler-lab",
+  "source_commit": "453285579a7e3648e0df100317afc581e89cf869",
+  "copied_files": [
+    {
+      "source_path": "results/afton-power-budget/budget.json",
+      "public_path": "results/afton-power-budget/budget.json",
+      "source_sha256": "1203846c1fe9c1d9a2bad2844f89a7efa1220d888a71be2f7c5614ac81d2c89d",
+      "public_sha256": "1203846c1fe9c1d9a2bad2844f89a7efa1220d888a71be2f7c5614ac81d2c89d"
+    },
+    {
+      "source_path": "results/afton-power-budget/manifest.json",
+      "public_path": "results/afton-power-budget/manifest.json",
+      "source_sha256": "d5b06644c16e6f5f0b6f37001770beea1f8c487ec0b094e4d3ff76e6ff2bf314",
+      "public_sha256": "d5b06644c16e6f5f0b6f37001770beea1f8c487ec0b094e4d3ff76e6ff2bf314"
+    },
+    {
+      "source_path": "results/afton-power-budget/power-budget.svg",
+      "public_path": "results/afton-power-budget/power-budget.svg",
+      "source_sha256": "e978c553f57a97047ab61050d46539fd1d51963176f7d5129a9c5bda8014572b",
+      "public_sha256": "e978c553f57a97047ab61050d46539fd1d51963176f7d5129a9c5bda8014572b"
+    },
+    {
+      "source_path": "results/afton72-captures/budget.jpg",
+      "public_path": "results/afton72-captures/budget.jpg",
+      "source_sha256": "57dbb6dd6b56c1610edb94530facc9b538947faed0d79de51deb5cc80ef151c9",
+      "public_sha256": "57dbb6dd6b56c1610edb94530facc9b538947faed0d79de51deb5cc80ef151c9"
+    },
+    {
+      "source_path": "results/afton72-captures/capture-session.json",
+      "public_path": "results/afton72-captures/capture-session.json",
+      "source_sha256": "7d00ff3f9fef7f0c8de128d5ae895ae38a85951aeb421e4ab23c2a766cbb795e",
+      "public_sha256": "7d00ff3f9fef7f0c8de128d5ae895ae38a85951aeb421e4ab23c2a766cbb795e"
+    },
+    {
+      "source_path": "results/afton72-captures/climbing-full.jpg",
+      "public_path": "results/afton72-captures/climbing-full.jpg",
+      "source_sha256": "b8026b61b8ea3603cb01bfbec16713523848fad846a16045c2defc8f3c152e8f",
+      "public_sha256": "b8026b61b8ea3603cb01bfbec16713523848fad846a16045c2defc8f3c152e8f"
+    },
+    {
+      "source_path": "results/afton72-captures/climbing.jpg",
+      "public_path": "results/afton72-captures/climbing.jpg",
+      "source_sha256": "8a4dd5dcb23d45f6f8af714c2b12035b8ed66001fd9c8e90010da1d1ee85c9fa",
+      "public_sha256": "8a4dd5dcb23d45f6f8af714c2b12035b8ed66001fd9c8e90010da1d1ee85c9fa"
+    },
+    {
+      "source_path": "results/afton72-captures/initial-failure.jpg",
+      "public_path": "results/afton72-captures/initial-failure.jpg",
+      "source_sha256": "15d5a30a698418ce918816ed6109c9cb1b6ec370679d4568e2891be90566aeb6",
+      "public_sha256": "15d5a30a698418ce918816ed6109c9cb1b6ec370679d4568e2891be90566aeb6"
+    },
+    {
+      "source_path": "results/afton72-captures/mission-charts.jpg",
+      "public_path": "results/afton72-captures/mission-charts.jpg",
+      "source_sha256": "003b67099025d337968a75c9f9db8245822503f5404c09a8cb34ab6b43fa0430",
+      "public_sha256": "003b67099025d337968a75c9f9db8245822503f5404c09a8cb34ab6b43fa0430"
+    },
+    {
+      "source_path": "results/afton72-captures/mission-plots.jpg",
+      "public_path": "results/afton72-captures/mission-plots.jpg",
+      "source_sha256": "c2ad31da2e0173715130f9ea48712743b790f228da0689146fea05fdba1290eb",
+      "public_sha256": "c2ad31da2e0173715130f9ea48712743b790f228da0689146fea05fdba1290eb"
+    },
+    {
+      "source_path": "results/afton72-captures/mission.jpg",
+      "public_path": "results/afton72-captures/mission.jpg",
+      "source_sha256": "3f244d26fe4ed2d1966282110e254fdb20d3b96c4289fb51b02dfece957dd946",
+      "public_sha256": "3f244d26fe4ed2d1966282110e254fdb20d3b96c4289fb51b02dfece957dd946"
+    },
+    {
+      "source_path": "results/afton72-captures/mobile-failure.jpg",
+      "public_path": "results/afton72-captures/mobile-failure.jpg",
+      "source_sha256": "f82df5437ed982d9acf6e0ab38c80df074d15cb5bfe77bfb240ae8f6fa46cd60",
+      "public_sha256": "f82df5437ed982d9acf6e0ab38c80df074d15cb5bfe77bfb240ae8f6fa46cd60"
+    },
+    {
+      "source_path": "results/afton72-captures/power-view.jpg",
+      "public_path": "results/afton72-captures/power-view.jpg",
+      "source_sha256": "6880381bd05ffb8b8c593848de1b11ab38d2e6d0701187b0d13d0bc850054060",
+      "public_sha256": "6880381bd05ffb8b8c593848de1b11ab38d2e6d0701187b0d13d0bc850054060"
+    },
+    {
+      "source_path": "results/afton72-v2/P105-events.json",
+      "public_path": "results/afton72-v2/P105-events.json",
+      "source_sha256": "1e78f5816b1aed0b8c7c844060a59c86836bdad3d734afde7fad814f4f0117db",
+      "public_sha256": "1e78f5816b1aed0b8c7c844060a59c86836bdad3d734afde7fad814f4f0117db"
+    },
+    {
+      "source_path": "results/afton72-v2/P105-steps.csv.gz",
+      "public_path": "results/afton72-v2/P105-steps.csv.gz",
+      "source_sha256": "8f61a8aa98a2dea87f64b427510b8b1685cfa83bc19a0855d6e3ccdbd37ff6d7",
+      "public_sha256": "8f61a8aa98a2dea87f64b427510b8b1685cfa83bc19a0855d6e3ccdbd37ff6d7"
+    },
+    {
+      "source_path": "results/afton72-v2/active_hold-events.json",
+      "public_path": "results/afton72-v2/active_hold-events.json",
+      "source_sha256": "ad60cd7909fc864094946e8dac8edecb65135cf35e0801f12dffe5ae188fbe53",
+      "public_sha256": "ad60cd7909fc864094946e8dac8edecb65135cf35e0801f12dffe5ae188fbe53"
+    },
+    {
+      "source_path": "results/afton72-v2/active_hold-steps.csv.gz",
+      "public_path": "results/afton72-v2/active_hold-steps.csv.gz",
+      "source_sha256": "cf2da4e87c7f1219537d73cd37b2d7e5699cd2bc0f160301f995d3ac19bbf740",
+      "public_sha256": "cf2da4e87c7f1219537d73cd37b2d7e5699cd2bc0f160301f995d3ac19bbf740"
+    },
+    {
+      "source_path": "results/afton72-v2/aged_reserve-events.json",
+      "public_path": "results/afton72-v2/aged_reserve-events.json",
+      "source_sha256": "d63f1004f9f6991b296a7116afa16176d3bcbae0b06c0d35c4a80540b41e0c97",
+      "public_sha256": "d63f1004f9f6991b296a7116afa16176d3bcbae0b06c0d35c4a80540b41e0c97"
+    },
+    {
+      "source_path": "results/afton72-v2/aged_reserve-steps.csv.gz",
+      "public_path": "results/afton72-v2/aged_reserve-steps.csv.gz",
+      "source_sha256": "d90bcd6d095afaac40a1578bf3adcfd6284e1b3bcf4362a73acba4d260b2773a",
+      "public_sha256": "d90bcd6d095afaac40a1578bf3adcfd6284e1b3bcf4362a73acba4d260b2773a"
+    },
+    {
+      "source_path": "results/afton72-v2/always_half_step-events.json",
+      "public_path": "results/afton72-v2/always_half_step-events.json",
+      "source_sha256": "de8483b5dd6d37f6696ad77fbfc7c382b4734005d041982bea9b3aafc9c2f025",
+      "public_sha256": "de8483b5dd6d37f6696ad77fbfc7c382b4734005d041982bea9b3aafc9c2f025"
+    },
+    {
+      "source_path": "results/afton72-v2/always_half_step-steps.csv.gz",
+      "public_path": "results/afton72-v2/always_half_step-steps.csv.gz",
+      "source_sha256": "fb062d62309ab54c4f68c688af98ca677eb473ec9d2008c90410d967d90db45d",
+      "public_sha256": "fb062d62309ab54c4f68c688af98ca677eb473ec9d2008c90410d967d90db45d"
+    },
+    {
+      "source_path": "results/afton72-v2/always_no_charge-events.json",
+      "public_path": "results/afton72-v2/always_no_charge-events.json",
+      "source_sha256": "9bbcec731ea5bc0d6807da98a800ad231d272c4dc878b6e731068db470eade26",
+      "public_sha256": "9bbcec731ea5bc0d6807da98a800ad231d272c4dc878b6e731068db470eade26"
+    },
+    {
+      "source_path": "results/afton72-v2/always_no_charge-steps.csv.gz",
+      "public_path": "results/afton72-v2/always_no_charge-steps.csv.gz",
+      "source_sha256": "d448f6c75abb6dff4146968f81ba45ede61ccc179c3caa5f5abc0580a1e88bff",
+      "public_sha256": "d448f6c75abb6dff4146968f81ba45ede61ccc179c3caa5f5abc0580a1e88bff"
+    },
+    {
+      "source_path": "results/afton72-v2/always_shade20-events.json",
+      "public_path": "results/afton72-v2/always_shade20-events.json",
+      "source_sha256": "997a3e8e4cdc31ce97e8b90ab0fbe21c5b9e513716e4a2b13d259a52e3768c33",
+      "public_sha256": "997a3e8e4cdc31ce97e8b90ab0fbe21c5b9e513716e4a2b13d259a52e3768c33"
+    },
+    {
+      "source_path": "results/afton72-v2/always_shade20-steps.csv.gz",
+      "public_path": "results/afton72-v2/always_shade20-steps.csv.gz",
+      "source_sha256": "e819910a3cfd247542123347e1d5b9f0dcdc633435f2873ed143f915cfd29222",
+      "public_sha256": "e819910a3cfd247542123347e1d5b9f0dcdc633435f2873ed143f915cfd29222"
+    },
+    {
+      "source_path": "results/afton72-v2/always_unshaded-events.json",
+      "public_path": "results/afton72-v2/always_unshaded-events.json",
+      "source_sha256": "834ae5c46026c9466f6e8f47229b59b135417482990c4c3610a3b06482e20fd8",
+      "public_sha256": "834ae5c46026c9466f6e8f47229b59b135417482990c4c3610a3b06482e20fd8"
+    },
+    {
+      "source_path": "results/afton72-v2/always_unshaded-steps.csv.gz",
+      "public_path": "results/afton72-v2/always_unshaded-steps.csv.gz",
+      "source_sha256": "ad6c79dcdfdeb9e62f35e80413ceea77bc3e091be6d723360c91277e362bdd3c",
+      "public_sha256": "ad6c79dcdfdeb9e62f35e80413ceea77bc3e091be6d723360c91277e362bdd3c"
+    },
+    {
+      "source_path": "results/afton72-v2/capacity60-events.json",
+      "public_path": "results/afton72-v2/capacity60-events.json",
+      "source_sha256": "cc96d75d21f216810ed58fb5d8f641b002e512172bd0fd84f34ed9bb64f85497",
+      "public_sha256": "cc96d75d21f216810ed58fb5d8f641b002e512172bd0fd84f34ed9bb64f85497"
+    },
+    {
+      "source_path": "results/afton72-v2/capacity60-steps.csv.gz",
+      "public_path": "results/afton72-v2/capacity60-steps.csv.gz",
+      "source_sha256": "1f6b7f3c5654981ce67fa315ef3dec993d153cbabe693ec028e1a7e546f256f6",
+      "public_sha256": "1f6b7f3c5654981ce67fa315ef3dec993d153cbabe693ec028e1a7e546f256f6"
+    },
+    {
+      "source_path": "results/afton72-v2/capacity80-events.json",
+      "public_path": "results/afton72-v2/capacity80-events.json",
+      "source_sha256": "46db89166df4fa76b3d73be3d045251170bb49d20fd4924a8f2671cb3aa8a075",
+      "public_sha256": "46db89166df4fa76b3d73be3d045251170bb49d20fd4924a8f2671cb3aa8a075"
+    },
+    {
+      "source_path": "results/afton72-v2/capacity80-steps.csv.gz",
+      "public_path": "results/afton72-v2/capacity80-steps.csv.gz",
+      "source_sha256": "938e041839ccd710d8348dd80ae3249d038c4812073c3a00e0d2bc34c81124bd",
+      "public_sha256": "938e041839ccd710d8348dd80ae3249d038c4812073c3a00e0d2bc34c81124bd"
+    },
+    {
+      "source_path": "results/afton72-v2/conservative_mass-events.json",
+      "public_path": "results/afton72-v2/conservative_mass-events.json",
+      "source_sha256": "b35c46539cb1a72d7f369fad5d9be4f6f5a0403a8acee120bafb8d9e12cfb09c",
+      "public_sha256": "b35c46539cb1a72d7f369fad5d9be4f6f5a0403a8acee120bafb8d9e12cfb09c"
+    },
+    {
+      "source_path": "results/afton72-v2/conservative_mass-steps.csv.gz",
+      "public_path": "results/afton72-v2/conservative_mass-steps.csv.gz",
+      "source_sha256": "8831d71b2c2a0c5c13024fe002ef2335e48d2fe93d25affaec2b68940b914bd9",
+      "public_sha256": "8831d71b2c2a0c5c13024fe002ef2335e48d2fe93d25affaec2b68940b914bd9"
+    },
+    {
+      "source_path": "results/afton72-v2/duty_shade20-events.json",
+      "public_path": "results/afton72-v2/duty_shade20-events.json",
+      "source_sha256": "1db80986cc46d247d006e4621acb90fda647d0399195c04b70e0fbb9873a02a4",
+      "public_sha256": "1db80986cc46d247d006e4621acb90fda647d0399195c04b70e0fbb9873a02a4"
+    },
+    {
+      "source_path": "results/afton72-v2/duty_shade20-steps.csv.gz",
+      "public_path": "results/afton72-v2/duty_shade20-steps.csv.gz",
+      "source_sha256": "9dec75da689b1824bcbe46a4c13efe413609cdeac5f11eaa9b1ef78aa38ef02b",
+      "public_sha256": "9dec75da689b1824bcbe46a4c13efe413609cdeac5f11eaa9b1ef78aa38ef02b"
+    },
+    {
+      "source_path": "results/afton72-v2/duty_unshaded-events.json",
+      "public_path": "results/afton72-v2/duty_unshaded-events.json",
+      "source_sha256": "5d469efb22c290ba20eee0aac2d826722bf04442f0499b30daf5b5310fe2a823",
+      "public_sha256": "5d469efb22c290ba20eee0aac2d826722bf04442f0499b30daf5b5310fe2a823"
+    },
+    {
+      "source_path": "results/afton72-v2/duty_unshaded-steps.csv.gz",
+      "public_path": "results/afton72-v2/duty_unshaded-steps.csv.gz",
+      "source_sha256": "e203e0c835fb69732e26f49d2981b3ebec57c334ab75e300363e7dc1f626fb18",
+      "public_sha256": "e203e0c835fb69732e26f49d2981b3ebec57c334ab75e300363e7dc1f626fb18"
+    },
+    {
+      "source_path": "results/afton72-v2/energy_only_bound-events.json",
+      "public_path": "results/afton72-v2/energy_only_bound-events.json",
+      "source_sha256": "f5f5230b073a66ac61bbfe7f1710ee4ece90d423ce2946d6402bb29ee73ba85d",
+      "public_sha256": "f5f5230b073a66ac61bbfe7f1710ee4ece90d423ce2946d6402bb29ee73ba85d"
+    },
+    {
+      "source_path": "results/afton72-v2/energy_only_bound-steps.csv.gz",
+      "public_path": "results/afton72-v2/energy_only_bound-steps.csv.gz",
+      "source_sha256": "fd1c501e958fb90bc6b92ef5f189f140753183cd5bd44103332bd66c8bc53a67",
+      "public_sha256": "fd1c501e958fb90bc6b92ef5f189f140753183cd5bd44103332bd66c8bc53a67"
+    },
+    {
+      "source_path": "results/afton72-v2/glider_mass_1p8kg-events.json",
+      "public_path": "results/afton72-v2/glider_mass_1p8kg-events.json",
+      "source_sha256": "6f5729f47ff350a11977f1734b3bfc5d45352f87592d9138d9649320a9c10b9a",
+      "public_sha256": "6f5729f47ff350a11977f1734b3bfc5d45352f87592d9138d9649320a9c10b9a"
+    },
+    {
+      "source_path": "results/afton72-v2/glider_mass_1p8kg-steps.csv.gz",
+      "public_path": "results/afton72-v2/glider_mass_1p8kg-steps.csv.gz",
+      "source_sha256": "fbc98f5954c11b6dd7a7c7dc4384593512a390ae0d110747920714fd7d4bd3d4",
+      "public_sha256": "fbc98f5954c11b6dd7a7c7dc4384593512a390ae0d110747920714fd7d4bd3d4"
+    },
+    {
+      "source_path": "results/afton72-v2/low_torque-events.json",
+      "public_path": "results/afton72-v2/low_torque-events.json",
+      "source_sha256": "5e9ed8b7521735633b0fce91c4cee1aaccf629ac1acb2336bcac9fa0fd43b718",
+      "public_sha256": "5e9ed8b7521735633b0fce91c4cee1aaccf629ac1acb2336bcac9fa0fd43b718"
+    },
+    {
+      "source_path": "results/afton72-v2/low_torque-steps.csv.gz",
+      "public_path": "results/afton72-v2/low_torque-steps.csv.gz",
+      "source_sha256": "ab0b2b9ebf8518e145a15a0109cce7c36a87704f1f1718761a8614289355676d",
+      "public_sha256": "ab0b2b9ebf8518e145a15a0109cce7c36a87704f1f1718761a8614289355676d"
+    },
+    {
+      "source_path": "results/afton72-v2/low_traction-events.json",
+      "public_path": "results/afton72-v2/low_traction-events.json",
+      "source_sha256": "3ac8deb0c5edbc173ef670ede3e32a8e6c763e20b3b46ddebecece0485a6fec5",
+      "public_sha256": "3ac8deb0c5edbc173ef670ede3e32a8e6c763e20b3b46ddebecece0485a6fec5"
+    },
+    {
+      "source_path": "results/afton72-v2/low_traction-steps.csv.gz",
+      "public_path": "results/afton72-v2/low_traction-steps.csv.gz",
+      "source_sha256": "0380fe245252661d561d92d35596313c8a26804233c6c7611b625ad7645ed55c",
+      "public_sha256": "0380fe245252661d561d92d35596313c8a26804233c6c7611b625ad7645ed55c"
+    },
+    {
+      "source_path": "results/afton72-v2/manifest.json",
+      "public_path": "results/afton72-v2/manifest.json",
+      "source_sha256": "b9fef3c421f9307493677531f4cd3598e0e4aa37fef16ced2079696f261dc5ae",
+      "public_sha256": "b9fef3c421f9307493677531f4cd3598e0e4aa37fef16ced2079696f261dc5ae"
+    },
+    {
+      "source_path": "results/afton72-v2/mission.svg",
+      "public_path": "results/afton72-v2/mission.svg",
+      "source_sha256": "be64a48e52e5e8d3568194747e3fa94c0d98c24c67b53ce58369ca4d820d5dd6",
+      "public_sha256": "be64a48e52e5e8d3568194747e3fa94c0d98c24c67b53ce58369ca4d820d5dd6"
+    },
+    {
+      "source_path": "results/afton72-v2/no_brake-events.json",
+      "public_path": "results/afton72-v2/no_brake-events.json",
+      "source_sha256": "f5fd3a1e1e5b9c84934a462fd836dcc9b78b2d4fe1121551090913301094bbdc",
+      "public_sha256": "f5fd3a1e1e5b9c84934a462fd836dcc9b78b2d4fe1121551090913301094bbdc"
+    },
+    {
+      "source_path": "results/afton72-v2/no_brake-steps.csv.gz",
+      "public_path": "results/afton72-v2/no_brake-steps.csv.gz",
+      "source_sha256": "49e29ae96a101e5c60c195317cf6e4ef27d248c0fb2de4801a6e1d38ed664d9a",
+      "public_sha256": "49e29ae96a101e5c60c195317cf6e4ef27d248c0fb2de4801a6e1d38ed664d9a"
+    },
+    {
+      "source_path": "results/afton72-v2/pi2W-events.json",
+      "public_path": "results/afton72-v2/pi2W-events.json",
+      "source_sha256": "2001de4eb2a0e3b77bbf66814eac32af3267526cdf59901292f91284cae581d4",
+      "public_sha256": "2001de4eb2a0e3b77bbf66814eac32af3267526cdf59901292f91284cae581d4"
+    },
+    {
+      "source_path": "results/afton72-v2/pi2W-steps.csv.gz",
+      "public_path": "results/afton72-v2/pi2W-steps.csv.gz",
+      "source_sha256": "62e5efcbb087938b9286d42a92abfa48b01bba5bf03aec4c5999b3f4b3305e6d",
+      "public_sha256": "62e5efcbb087938b9286d42a92abfa48b01bba5bf03aec4c5999b3f4b3305e6d"
+    },
+    {
+      "source_path": "results/afton72-v2/pi6W-events.json",
+      "public_path": "results/afton72-v2/pi6W-events.json",
+      "source_sha256": "098b8a4869f982c1048b735347e61f8a1fff016571e69cf210b134de72fd143c",
+      "public_sha256": "098b8a4869f982c1048b735347e61f8a1fff016571e69cf210b134de72fd143c"
+    },
+    {
+      "source_path": "results/afton72-v2/pi6W-steps.csv.gz",
+      "public_path": "results/afton72-v2/pi6W-steps.csv.gz",
+      "source_sha256": "99a6e42f67ce86dc623af182d651ec452164d50c977a4161e9b851de70d83f49",
+      "public_sha256": "99a6e42f67ce86dc623af182d651ec452164d50c977a4161e9b851de70d83f49"
+    },
+    {
+      "source_path": "results/afton72-v2/raw_grade-events.json",
+      "public_path": "results/afton72-v2/raw_grade-events.json",
+      "source_sha256": "9890c1aafb896d68ce8fe181eadacf3c1f064ca789e43313d6f4a624d3cf451f",
+      "public_sha256": "9890c1aafb896d68ce8fe181eadacf3c1f064ca789e43313d6f4a624d3cf451f"
+    },
+    {
+      "source_path": "results/afton72-v2/raw_grade-steps.csv.gz",
+      "public_path": "results/afton72-v2/raw_grade-steps.csv.gz",
+      "source_sha256": "3cec93ed3434743f839f411b3e1be0ecd9b669ebf969603dedbef2490bd1bd24",
+      "public_sha256": "3cec93ed3434743f839f411b3e1be0ecd9b669ebf969603dedbef2490bd1bd24"
+    },
+    {
+      "source_path": "results/afton72-v2/reproduction-inputs.json",
+      "public_path": "results/afton72-v2/reproduction-inputs.json",
+      "source_sha256": "2e2b29bc24bec8af5d1b1b10cf0590dd7a5a472b324f65f728c54ebc314be27e",
+      "public_sha256": "2e2b29bc24bec8af5d1b1b10cf0590dd7a5a472b324f65f728c54ebc314be27e"
+    },
+    {
+      "source_path": "results/afton72-v2/summary.json",
+      "public_path": "results/afton72-v2/summary.json",
+      "source_sha256": "f86733ee0d5d69282f2002a86faa5ca383dd3a03afdbf598717111f6c3811756",
+      "public_sha256": "f86733ee0d5d69282f2002a86faa5ca383dd3a03afdbf598717111f6c3811756"
+    },
+    {
+      "source_path": "results/afton72-v2/viewer-data.json",
+      "public_path": "results/afton72-v2/viewer-data.json",
+      "source_sha256": "451ceb889a2527ca8a1937c1e0fede80a33e8d006cf910388c35a751896db02f",
+      "public_sha256": "451ceb889a2527ca8a1937c1e0fede80a33e8d006cf910388c35a751896db02f"
+    },
+    {
+      "source_path": "results/afton72-v2/zero_initial-events.json",
+      "public_path": "results/afton72-v2/zero_initial-events.json",
+      "source_sha256": "1865e221f67d5ee366417e155c71395f552227d623c4189ac6afdcddf81243ff",
+      "public_sha256": "1865e221f67d5ee366417e155c71395f552227d623c4189ac6afdcddf81243ff"
+    },
+    {
+      "source_path": "results/afton72-v2/zero_initial-steps.csv.gz",
+      "public_path": "results/afton72-v2/zero_initial-steps.csv.gz",
+      "source_sha256": "6d6f5fe4e86c8dae9d09a999e698276ba88d8a82c3b15cf00c03abff14162c51",
+      "public_sha256": "6d6f5fe4e86c8dae9d09a999e698276ba88d8a82c3b15cf00c03abff14162c51"
+    },
+    {
+      "source_path": "results/afton72/P105.csv",
+      "public_path": "results/afton72/P105.csv",
+      "source_sha256": "ad64096eed2b2074f547c5e1d4c86afc1b14281ba045a607f61716feb44f7658",
+      "public_sha256": "ad64096eed2b2074f547c5e1d4c86afc1b14281ba045a607f61716feb44f7658"
+    },
+    {
+      "source_path": "results/afton72/active_hold.csv",
+      "public_path": "results/afton72/active_hold.csv",
+      "source_sha256": "bfade00553421a6401298ee935411527925e0056947aa3007c71a67e32f358de",
+      "public_sha256": "bfade00553421a6401298ee935411527925e0056947aa3007c71a67e32f358de"
+    },
+    {
+      "source_path": "results/afton72/aged_reserve.csv",
+      "public_path": "results/afton72/aged_reserve.csv",
+      "source_sha256": "9023dae22beee4c35b2ff4fb64c8bdc2dc8d7b1b722f1020b9b6b2b28e82971d",
+      "public_sha256": "9023dae22beee4c35b2ff4fb64c8bdc2dc8d7b1b722f1020b9b6b2b28e82971d"
+    },
+    {
+      "source_path": "results/afton72/always_half_step.csv",
+      "public_path": "results/afton72/always_half_step.csv",
+      "source_sha256": "a35a054578c5b9559b81f292595b4f84f693c2181aa25c0f896180f90ada7f8c",
+      "public_sha256": "a35a054578c5b9559b81f292595b4f84f693c2181aa25c0f896180f90ada7f8c"
+    },
+    {
+      "source_path": "results/afton72/always_no_charge.csv",
+      "public_path": "results/afton72/always_no_charge.csv",
+      "source_sha256": "5a7281a9c0729b72fdc58b2345fb6652430e5a7d3a8d3892a5dc7094afa970a2",
+      "public_sha256": "5a7281a9c0729b72fdc58b2345fb6652430e5a7d3a8d3892a5dc7094afa970a2"
+    },
+    {
+      "source_path": "results/afton72/always_shade20.csv",
+      "public_path": "results/afton72/always_shade20.csv",
+      "source_sha256": "4f4485dd2864a94fe8eb0db743f283098846a7a2386cac85c0d081120c86066b",
+      "public_sha256": "4f4485dd2864a94fe8eb0db743f283098846a7a2386cac85c0d081120c86066b"
+    },
+    {
+      "source_path": "results/afton72/always_unshaded.csv",
+      "public_path": "results/afton72/always_unshaded.csv",
+      "source_sha256": "b69d1bffd0291f4e5d92cca8b87b500f70fcfad8d1f9c9d73d06b01083fbb35c",
+      "public_sha256": "b69d1bffd0291f4e5d92cca8b87b500f70fcfad8d1f9c9d73d06b01083fbb35c"
+    },
+    {
+      "source_path": "results/afton72/capacity60.csv",
+      "public_path": "results/afton72/capacity60.csv",
+      "source_sha256": "c4567b0634fd1be19421d5a4e002c6c3f827879426d723d5ecb64b9635fada89",
+      "public_sha256": "c4567b0634fd1be19421d5a4e002c6c3f827879426d723d5ecb64b9635fada89"
+    },
+    {
+      "source_path": "results/afton72/capacity80.csv",
+      "public_path": "results/afton72/capacity80.csv",
+      "source_sha256": "c61e158ef9e5eac903bbd4b0c18d6208074a320b7708ad26341d6aa4e8918cc3",
+      "public_sha256": "c61e158ef9e5eac903bbd4b0c18d6208074a320b7708ad26341d6aa4e8918cc3"
+    },
+    {
+      "source_path": "results/afton72/conservative_mass.csv",
+      "public_path": "results/afton72/conservative_mass.csv",
+      "source_sha256": "efe04f6a5ce38a98e4de10ae9a8845d30c642989c36ca25962fdb65c86ad8e0c",
+      "public_sha256": "efe04f6a5ce38a98e4de10ae9a8845d30c642989c36ca25962fdb65c86ad8e0c"
+    },
+    {
+      "source_path": "results/afton72/duty_shade20.csv",
+      "public_path": "results/afton72/duty_shade20.csv",
+      "source_sha256": "baff88241c4a4aebfd1eade36dc74cad4adefa07c6547bc9297ca39d6bcd0e96",
+      "public_sha256": "baff88241c4a4aebfd1eade36dc74cad4adefa07c6547bc9297ca39d6bcd0e96"
+    },
+    {
+      "source_path": "results/afton72/duty_unshaded.csv",
+      "public_path": "results/afton72/duty_unshaded.csv",
+      "source_sha256": "a9d44f8930837d56de4ca2d9b0671fc98d05847f1a9801a9cbc25dc13f9436fb",
+      "public_sha256": "a9d44f8930837d56de4ca2d9b0671fc98d05847f1a9801a9cbc25dc13f9436fb"
+    },
+    {
+      "source_path": "results/afton72/energy_only_bound.csv",
+      "public_path": "results/afton72/energy_only_bound.csv",
+      "source_sha256": "ffd3efb3b89b067a97983a8ae465fb6b4a70461652571b5534fb8733edce6d4c",
+      "public_sha256": "ffd3efb3b89b067a97983a8ae465fb6b4a70461652571b5534fb8733edce6d4c"
+    },
+    {
+      "source_path": "results/afton72/execution-failure.txt",
+      "public_path": "results/afton72/execution-failure.txt",
+      "source_sha256": "ec1793f6dc9732cd25fada2e66077e17b5f13b1a3813a4cad03406158ef210d7",
+      "public_sha256": "ec1793f6dc9732cd25fada2e66077e17b5f13b1a3813a4cad03406158ef210d7"
+    },
+    {
+      "source_path": "results/afton72/glider_mass_1p8kg.csv",
+      "public_path": "results/afton72/glider_mass_1p8kg.csv",
+      "source_sha256": "80d36a75f5ece43fe396fa5784a7d229a8911e1ac52c4b89c926d222ab910db5",
+      "public_sha256": "80d36a75f5ece43fe396fa5784a7d229a8911e1ac52c4b89c926d222ab910db5"
+    },
+    {
+      "source_path": "results/afton72/low_torque.csv",
+      "public_path": "results/afton72/low_torque.csv",
+      "source_sha256": "701caa64636732e41c69524952fc81ac1ba53ef85b3c9d39356867463b4ae18d",
+      "public_sha256": "701caa64636732e41c69524952fc81ac1ba53ef85b3c9d39356867463b4ae18d"
+    },
+    {
+      "source_path": "results/afton72/low_traction.csv",
+      "public_path": "results/afton72/low_traction.csv",
+      "source_sha256": "afd35f3d2fc7a27d8c0d8855d7c247077c509bb8ff74b51b16714d3cca6a1365",
+      "public_sha256": "afd35f3d2fc7a27d8c0d8855d7c247077c509bb8ff74b51b16714d3cca6a1365"
+    },
+    {
+      "source_path": "results/afton72/mission.svg",
+      "public_path": "results/afton72/mission.svg",
+      "source_sha256": "582db313b0e3d7706a80878ccf181ce70720da2eedba521a1e4c53abee3fe252",
+      "public_sha256": "582db313b0e3d7706a80878ccf181ce70720da2eedba521a1e4c53abee3fe252"
+    },
+    {
+      "source_path": "results/afton72/no_brake.csv",
+      "public_path": "results/afton72/no_brake.csv",
+      "source_sha256": "549a75900578baf94383ab0a34f6d47f6b61170bb98623dd1d4eb021d38ff007",
+      "public_sha256": "549a75900578baf94383ab0a34f6d47f6b61170bb98623dd1d4eb021d38ff007"
+    },
+    {
+      "source_path": "results/afton72/pi2W.csv",
+      "public_path": "results/afton72/pi2W.csv",
+      "source_sha256": "c86864f00f0e833c7ff867851b73aa5c08f6a7b587faaeb6d3b791edd487c43f",
+      "public_sha256": "c86864f00f0e833c7ff867851b73aa5c08f6a7b587faaeb6d3b791edd487c43f"
+    },
+    {
+      "source_path": "results/afton72/pi6W.csv",
+      "public_path": "results/afton72/pi6W.csv",
+      "source_sha256": "69bee0a116c8b3b0077fd3a9e357e0d8d43ad91703ed42b9d2bae749738fe93b",
+      "public_sha256": "69bee0a116c8b3b0077fd3a9e357e0d8d43ad91703ed42b9d2bae749738fe93b"
+    },
+    {
+      "source_path": "results/afton72/raw_grade.csv",
+      "public_path": "results/afton72/raw_grade.csv",
+      "source_sha256": "b43200c17fdf91cc4459111291d6e3e06baf1d505bce2760ac0aea1d1b15bbac",
+      "public_sha256": "b43200c17fdf91cc4459111291d6e3e06baf1d505bce2760ac0aea1d1b15bbac"
+    },
+    {
+      "source_path": "results/afton72/recovery-manifest.json",
+      "public_path": "results/afton72/recovery-manifest.json",
+      "source_sha256": "c949587330ee7c6878532fd40d612079c6b9ea380c33dca62974793e5c999b3e",
+      "public_sha256": "c949587330ee7c6878532fd40d612079c6b9ea380c33dca62974793e5c999b3e"
+    },
+    {
+      "source_path": "results/afton72/solar-reference.csv",
+      "public_path": "results/afton72/solar-reference.csv",
+      "source_sha256": "fab66aec8b3fc557b588f9c866eb8636cabd60e0eed93f58236bf19da8a270d6",
+      "public_sha256": "fab66aec8b3fc557b588f9c866eb8636cabd60e0eed93f58236bf19da8a270d6"
+    },
+    {
+      "source_path": "results/afton72/summary.json",
+      "public_path": "results/afton72/summary.json",
+      "source_sha256": "331466ae0ca6062b36053782e85fc2ad0a306dd07f1832a1cdf53bf179b8ba3c",
+      "public_sha256": "331466ae0ca6062b36053782e85fc2ad0a306dd07f1832a1cdf53bf179b8ba3c"
+    },
+    {
+      "source_path": "results/afton72/viewer-data.json",
+      "public_path": "results/afton72/viewer-data.json",
+      "source_sha256": "85f2a653b2b203954f476b88ae559d34fda5bf720064e6687c7faff4ef9b0533",
+      "public_sha256": "85f2a653b2b203954f476b88ae559d34fda5bf720064e6687c7faff4ef9b0533"
+    },
+    {
+      "source_path": "results/afton72/zero_initial.csv",
+      "public_path": "results/afton72/zero_initial.csv",
+      "source_sha256": "23dd8d9d12fdd4ef9712d42e68c7b66794e62dd50eee0212a5069fb9a8957985",
+      "public_sha256": "23dd8d9d12fdd4ef9712d42e68c7b66794e62dd50eee0212a5069fb9a8957985"
+    },
+    {
+      "source_path": "web/afton72/index.html",
+      "public_path": "engineering/afton72/index.html",
+      "source_sha256": "56f1b05294e539720aa434d6eebe4a0d5e77e9199f9f03af663670872f6a34d2",
+      "public_sha256": "79ea2aa497235d4058fc4a0d130da6af3738e2d555f74d3e883b4ae784eb9605"
+    },
+    {
+      "source_path": "web/afton72/style.css",
+      "public_path": "engineering/afton72/style.css",
+      "source_sha256": "dd9aac3be1958691c14a1cdefeed90f777ec9bad9eee3869dec8b837e4dbcb22",
+      "public_sha256": "dd9aac3be1958691c14a1cdefeed90f777ec9bad9eee3869dec8b837e4dbcb22"
+    },
+    {
+      "source_path": "web/afton72/viewer.js",
+      "public_path": "engineering/afton72/viewer.js",
+      "source_sha256": "192b7b13aa981293639eb2905875366acb977fab68fc86cfc3cae358aaba222c",
+      "public_sha256": "192b7b13aa981293639eb2905875366acb977fab68fc86cfc3cae358aaba222c"
+    }
+  ],
+  "boundary": "Byte-exact data/downloads copied from immutable lab commit; site navigation may decorate HTML later.",
+  "site_transformation": "scripts/build_research.py adds primary navigation,stage facts and milestone context to HTML only."
+}

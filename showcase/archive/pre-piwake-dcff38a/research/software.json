@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "tools": [
+    {
+      "id": "build123d",
+      "name": "build123d",
+      "matches": [
+        "build123d"
+      ],
+      "repository_url": "https://github.com/gumyr/build123d",
+      "documentation_url": "https://build123d.readthedocs.io/",
+      "license_evidence": "https://github.com/gumyr/build123d/blob/dev/LICENSE",
+      "overview": "Parametric CAD in Python"
+    },
+    {
+      "id": "mujoco",
+      "name": "MuJoCo",
+      "matches": [
+        "MuJoCo",
+        "mujoco"
+      ],
+      "repository_url": "https://github.com/google-deepmind/mujoco",
+      "documentation_url": "https://mujoco.readthedocs.io/",
+      "license_evidence": "https://github.com/google-deepmind/mujoco/blob/main/LICENSE",
+      "overview": "Robot physics simulation"
+    },
+    {
+      "id": "ngspice",
+      "name": "ngspice",
+      "matches": [
+        "ngspice"
+      ],
+      "repository_url": "https://github.com/ngspice/ngspice",
+      "documentation_url": "https://ngspice.sourceforge.io/docs.html",
+      "license_evidence": "https://github.com/ngspice/ngspice/blob/master/COPYING",
+      "overview": "Electronic circuit simulation"
+    },
+    {
+      "id": "kicad",
+      "name": "KiCad",
+      "matches": [
+        "KiCad"
+      ],
+      "repository_url": "https://github.com/KiCad/kicad-source-mirror",
+      "documentation_url": "https://docs.kicad.org/",
+      "license_evidence": "https://github.com/KiCad/kicad-source-mirror/blob/master/LICENSE",
+      "overview": "Circuit schematics and PCB layout"
+    },
+    {
+      "id": "three",
+      "name": "Three.js",
+      "matches": [
+        "Three.js",
+        "three"
+      ],
+      "repository_url": "https://github.com/mrdoob/three.js",
+      "documentation_url": "https://threejs.org/docs/",
+      "license_evidence": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+      "overview": "Interactive 3D browser graphics"
+    },
+    {
+      "id": "scipy",
+      "name": "SciPy",
+      "matches": [
+        "SciPy",
+        "scipy"
+      ],
+      "repository_url": "https://github.com/scipy/scipy",
+      "documentation_url": "https://docs.scipy.org/doc/scipy/",
+      "license_evidence": "https://github.com/scipy/scipy/blob/main/LICENSE.txt",
+      "overview": "Scientific computing and optimization"
+    },
+    {
+      "id": "pvlib",
+      "name": "pvlib",
+      "matches": [
+        "pvlib"
+      ],
+      "repository_url": "https://github.com/pvlib/pvlib-python",
+      "documentation_url": "https://pvlib-python.readthedocs.io",
+      "license_evidence": "https://github.com/pvlib/pvlib-python/blob/main/LICENSE",
+      "overview": "Solar power modeling"
+    },
+    {
+      "id": "matplotlib",
+      "name": "Matplotlib",
+      "matches": [
+        "Matplotlib",
+        "matplotlib"
+      ],
+      "repository_url": "https://github.com/matplotlib/matplotlib",
+      "documentation_url": "https://matplotlib.org/stable/",
+      "license_evidence": "https://matplotlib.org/stable/project/license.html",
+      "overview": "Scientific charts and plots"
+    },
+    {
+      "id": "arduino-esp32",
+      "name": "Arduino-ESP32",
+      "matches": [
+        "Arduino-ESP32"
+      ],
+      "repository_url": "https://github.com/espressif/arduino-esp32",
+      "documentation_url": "https://github.com/espressif/arduino-esp32#readme",
+      "license_evidence": "https://github.com/espressif/arduino-esp32/blob/master/LICENSE.md",
+      "overview": "Arduino framework for ESP32"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "matches": [
+        "Blender"
+      ],
+      "repository_url": "https://github.com/blender/blender",
+      "documentation_url": "https://developer.blender.org/docs/handbook/contributing/using_git/#github-mirror",
+      "license_evidence": "https://github.com/blender/blender/blob/main/COPYING",
+      "overview": "3D modeling and rendering"
+    },
+    {
+      "id": "blenderproc",
+      "name": "BlenderProc",
+      "matches": [
+        "BlenderProc"
+      ],
+      "repository_url": "https://github.com/DLR-RM/BlenderProc",
+      "documentation_url": "https://github.com/DLR-RM/BlenderProc#readme",
+      "license_evidence": "https://github.com/DLR-RM/BlenderProc/blob/main/LICENSE",
+      "overview": "Synthetic image dataset generation"
+    },
+    {
+      "id": "colmap",
+      "name": "COLMAP",
+      "matches": [
+        "COLMAP"
+      ],
+      "repository_url": "https://github.com/colmap/colmap",
+      "documentation_url": "https://colmap.github.io/",
+      "license_evidence": "https://github.com/colmap/colmap/blob/main/LICENSE",
+      "overview": "3D reconstruction from photographs"
+    },
+    {
+      "id": "cvat",
+      "name": "CVAT",
+      "matches": [
+        "CVAT"
+      ],
+      "repository_url": "https://github.com/cvat-ai/cvat",
+      "documentation_url": "https://www.cvat.ai",
+      "license_evidence": "https://github.com/cvat-ai/cvat/blob/develop/LICENSE",
+      "overview": "Image and video labeling"
+    },
+    {
+      "id": "esp-idf",
+      "name": "ESP-IDF",
+      "matches": [
+        "ESP-IDF"
+      ],
+      "repository_url": "https://github.com/espressif/esp-idf",
+      "documentation_url": "https://github.com/espressif/esp-idf#readme",
+      "license_evidence": "https://github.com/espressif/esp-idf/blob/master/LICENSE",
+      "overview": "ESP32 firmware development framework"
+    },
+    {
+      "id": "fiftyone",
+      "name": "FiftyOne",
+      "matches": [
+        "FiftyOne"
+      ],
+      "repository_url": "https://github.com/voxel51/fiftyone",
+      "documentation_url": "https://fiftyone.ai",
+      "license_evidence": "https://github.com/voxel51/fiftyone/blob/main/LICENSE",
+      "overview": "Visual dataset inspection"
+    },
+    {
+      "id": "freecad",
+      "name": "FreeCAD",
+      "matches": [
+        "FreeCAD"
+      ],
+      "repository_url": "https://github.com/FreeCAD/FreeCAD",
+      "documentation_url": "https://www.freecad.org",
+      "license_evidence": "https://github.com/FreeCAD/FreeCAD/blob/main/LICENSE",
+      "overview": "Parametric mechanical CAD"
+    },
+    {
+      "id": "gazebo-sim",
+      "name": "Gazebo Sim",
+      "matches": [
+        "Gazebo Sim"
+      ],
+      "repository_url": "https://github.com/gazebosim/gz-sim",
+      "documentation_url": "https://gazebosim.org",
+      "license_evidence": "https://github.com/gazebosim/gz-sim/blob/main/LICENSE",
+      "overview": "Robot and sensor simulation"
+    },
+    {
+      "id": "mmsegmentation",
+      "name": "MMSegmentation",
+      "matches": [
+        "MMSegmentation"
+      ],
+      "repository_url": "https://github.com/open-mmlab/mmsegmentation",
+      "documentation_url": "https://mmsegmentation.readthedocs.io/en/main/",
+      "license_evidence": "https://github.com/open-mmlab/mmsegmentation/blob/main/LICENSE",
+      "overview": "Image segmentation models"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "matches": [
+        "Node",
+        "Node.js"
+      ],
+      "repository_url": "https://github.com/nodejs/node",
+      "documentation_url": "https://nodejs.org/docs/latest/api/",
+      "license_evidence": "https://github.com/nodejs/node/blob/main/LICENSE",
+      "overview": "JavaScript runtime"
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "matches": [
+        "NumPy",
+        "numpy"
+      ],
+      "repository_url": "https://github.com/numpy/numpy",
+      "documentation_url": "https://numpy.org/doc/",
+      "license_evidence": "https://github.com/numpy/numpy/blob/main/LICENSE.txt",
+      "overview": "Numerical arrays and calculations"
+    },
+    {
+      "id": "onnx-runtime",
+      "name": "ONNX Runtime",
+      "matches": [
+        "ONNX Runtime"
+      ],
+      "repository_url": "https://github.com/microsoft/onnxruntime",
+      "documentation_url": "https://onnxruntime.ai/docs/",
+      "license_evidence": "https://github.com/microsoft/onnxruntime/blob/main/LICENSE",
+      "overview": "Machine learning model inference"
+    },
+    {
+      "id": "opencascade",
+      "name": "Open CASCADE Python bindings",
+      "matches": [
+        "cadquery-ocp-novtk"
+      ],
+      "repository_url": "https://github.com/CadQuery/OCP",
+      "documentation_url": "https://github.com/CadQuery/OCP#readme",
+      "license_evidence": "https://github.com/CadQuery/OCP/blob/master/LICENSE",
+      "overview": "CAD geometry engine bindings"
+    },
+    {
+      "id": "opencv",
+      "name": "OpenCV",
+      "matches": [
+        "OpenCV"
+      ],
+      "repository_url": "https://github.com/opencv/opencv",
+      "documentation_url": "https://opencv.org",
+      "license_evidence": "https://github.com/opencv/opencv/blob/5.x/LICENSE",
+      "overview": "Computer vision and image processing"
+    },
+    {
+      "id": "picamera2",
+      "name": "Picamera2",
+      "matches": [
+        "Picamera2"
+      ],
+      "repository_url": "https://github.com/raspberrypi/picamera2",
+      "documentation_url": "https://github.com/raspberrypi/picamera2#readme",
+      "license_evidence": "https://github.com/raspberrypi/picamera2/blob/main/LICENSE",
+      "overview": "Raspberry Pi camera library"
+    },
+    {
+      "id": "project-chrono",
+      "name": "Project Chrono",
+      "matches": [
+        "Project Chrono"
+      ],
+      "repository_url": "https://github.com/projectchrono/chrono",
+      "documentation_url": "http://projectchrono.org",
+      "license_evidence": "https://github.com/projectchrono/chrono/blob/main/LICENSE",
+      "overview": "Vehicle and mechanical dynamics simulation"
+    },
+    {
+      "id": "pybamm",
+      "name": "PyBaMM",
+      "matches": [
+        "PyBaMM"
+      ],
+      "repository_url": "https://github.com/pybamm-team/PyBaMM",
+      "documentation_url": "https://www.pybamm.org/",
+      "license_evidence": "https://github.com/pybamm-team/PyBaMM/blob/main/LICENSE.txt",
+      "overview": "Battery behavior modeling"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "matches": [
+        "Python"
+      ],
+      "repository_url": "https://github.com/python/cpython",
+      "documentation_url": "https://docs.python.org/3/",
+      "license_evidence": "https://github.com/python/cpython/blob/main/LICENSE",
+      "overview": "General purpose programming language"
+    },
+    {
+      "id": "qgis",
+      "name": "QGIS",
+      "matches": [
+        "QGIS"
+      ],
+      "repository_url": "https://github.com/qgis/QGIS",
+      "documentation_url": "https://qgis.org",
+      "license_evidence": "https://github.com/qgis/QGIS/blob/master/COPYING",
+      "overview": "Mapping and geographic analysis"
+    },
+    {
+      "id": "ros2",
+      "name": "ROS 2",
+      "matches": [
+        "ROS 2"
+      ],
+      "repository_url": "https://github.com/ros2/ros2",
+      "documentation_url": "https://docs.ros.org/",
+      "license_evidence": "https://docs.ros.org/en/rolling/The-ROS2-Project/Contributing/Developer-Guide.html#licensing",
+      "overview": "Robot software integration framework"
+    },
+    {
+      "id": "sionna-rt",
+      "name": "Sionna RT",
+      "matches": [
+        "Sionna RT"
+      ],
+      "repository_url": "https://github.com/NVlabs/sionna-rt",
+      "documentation_url": "https://nvlabs.github.io/sionna/",
+      "license_evidence": "https://github.com/NVlabs/sionna-rt/blob/main/LICENSE",
+      "overview": "Radio propagation ray tracing"
+    },
+    {
+      "id": "esbuild",
+      "name": "esbuild",
+      "matches": [
+        "esbuild"
+      ],
+      "repository_url": "https://github.com/evanw/esbuild",
+      "documentation_url": "https://esbuild.github.io/",
+      "license_evidence": "https://github.com/evanw/esbuild/blob/main/LICENSE.md",
+      "overview": "JavaScript bundling and compilation"
+    },
+    {
+      "id": "esp32-camera",
+      "name": "esp32-camera",
+      "matches": [
+        "esp32-camera"
+      ],
+      "repository_url": "https://github.com/espressif/esp32-camera",
+      "documentation_url": "https://github.com/espressif/esp32-camera#readme",
+      "license_evidence": "https://github.com/espressif/esp32-camera/blob/master/LICENSE",
+      "overview": "ESP32 camera drivers"
+    },
+    {
+      "id": "ns-3",
+      "name": "ns-3",
+      "matches": [
+        "ns-3"
+      ],
+      "repository_url": "https://github.com/nsnam/ns-3-dev-git",
+      "documentation_url": "https://www.nsnam.org/",
+      "license_evidence": "https://github.com/nsnam/ns-3-dev-git/blob/master/LICENSE",
+      "overview": "Network simulation"
+    },
+    {
+      "id": "openems",
+      "name": "openEMS",
+      "matches": [
+        "openEMS"
+      ],
+      "repository_url": "https://github.com/thliebig/openEMS",
+      "documentation_url": "https://www.openems.de/",
+      "license_evidence": "https://github.com/thliebig/openEMS/blob/master/COPYING",
+      "overview": "Electromagnetic field simulation"
+    },
+    {
+      "id": "pytest",
+      "name": "pytest",
+      "matches": [
+        "pytest"
+      ],
+      "repository_url": "https://github.com/pytest-dev/pytest",
+      "documentation_url": "https://docs.pytest.org/",
+      "license_evidence": "https://github.com/pytest-dev/pytest/blob/main/LICENSE",
+      "overview": "Python test framework"
+    },
+    {
+      "id": "rpicam-apps",
+      "name": "rpicam-apps",
+      "matches": [
+        "rpicam-apps"
+      ],
+      "repository_url": "https://github.com/raspberrypi/rpicam-apps",
+      "documentation_url": "https://github.com/raspberrypi/rpicam-apps#readme",
+      "license_evidence": "https://github.com/raspberrypi/rpicam-apps/blob/main/license.txt",
+      "overview": "Raspberry Pi camera applications"
+    },
+    {
+      "id": "gdal",
+      "name": "GDAL",
+      "overview": "Geospatial data transformation",
+      "matches": [
+        "GDAL"
+      ],
+      "repository_url": "https://github.com/OSGeo/gdal",
+      "documentation_url": "https://gdal.org/",
+      "license_evidence": "https://github.com/OSGeo/gdal/blob/master/LICENSE.TXT"
+    },
+    {
+      "id": "pillow",
+      "name": "Pillow",
+      "overview": "Image resizing and conversion",
+      "matches": [
+        "Pillow"
+      ],
+      "repository_url": "https://github.com/python-pillow/Pillow",
+      "documentation_url": "https://pillow.readthedocs.io/",
+      "license_evidence": "https://github.com/python-pillow/Pillow/blob/main/LICENSE"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "overview": "Browser testing and screenshots",
+      "matches": [
+        "Playwright"
+      ],
+      "repository_url": "https://github.com/microsoft/playwright",
+      "documentation_url": "https://playwright.dev/",
+      "license_evidence": "https://github.com/microsoft/playwright/blob/main/LICENSE"
+    },
+    {
+      "id": "pandas",
+      "name": "pandas",
+      "matches": [
+        "pandas"
+      ],
+      "repository_url": "https://github.com/pandas-dev/pandas",
+      "documentation_url": "https://pandas.pydata.org/docs/",
+      "license_evidence": "https://github.com/pandas-dev/pandas/blob/main/LICENSE",
+      "overview": "Time series and data tables"
+    },
+    {
+      "id": "h5py",
+      "name": "h5py",
+      "matches": [
+        "h5py"
+      ],
+      "repository_url": "https://github.com/h5py/h5py",
+      "documentation_url": "https://docs.h5py.org/",
+      "license_evidence": "https://github.com/h5py/h5py/blob/master/LICENSE",
+      "overview": "HDF5 scientific data access"
+    }
+  ],
+  "excluded_software": {
+    "Engineering Story": "Internal project workflow plugin; not a publicly accessible simulation platform.",
+    "Research Workflow": "Internal project workflow plugin; not a publicly accessible simulation platform.",
+    "Mapillary Graph API": "Proprietary imagery service, not an open-source simulation platform. Imagery is separately CC BY-SA4.0; API and per-image provenance are linked in the Afton source experiment."
+  }
+}
