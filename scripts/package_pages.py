@@ -103,8 +103,8 @@ def rewrite_css(text,page,aliases):
     return CSS_URL.sub(replace,text)
 
 class HTMLTransport(HTMLParser):
-    def __init__(self,text,page,aliases):
-        super().__init__(convert_charrefs=False);self.text=text;self.page=page;self.aliases=aliases;self.changes=[];self.head=None
+    def __init__(self,text,page,aliases,runtime_path=RUNTIME):
+        super().__init__(convert_charrefs=False);self.text=text;self.page=page;self.aliases=aliases;self.runtime_path=runtime_path;self.changes=[];self.head=None
         self.in_style=False
         self.lines=[0]
         self.lines.extend(m.end() for m in re.finditer('\n',text))
@@ -145,7 +145,7 @@ class HTMLTransport(HTMLParser):
             self.changes.append((start,start+len(data),public))
     def render(self):
         self.feed(self.text)
-        runtime=posixpath.relpath(RUNTIME,posixpath.dirname(self.page)or'.')
+        runtime=posixpath.relpath(self.runtime_path,posixpath.dirname(self.page)or'.')
         injection='<script src="'+runtime+'"></script>'
         where=self.head if self.head is not None else 0
         self.changes.append((where,where,injection))
@@ -155,11 +155,12 @@ class HTMLTransport(HTMLParser):
 
 def build(root,output,source='HEAD',max_bytes=LIMIT):
     root=Path(root).resolve();commit=git(root,'rev-parse','--verify',str(source)+'^{commit}').decode().strip();tree=entries(root,commit)
+    runtime_path='assets/pages-transport-'+commit+'.js'
     selected={p:m for p,m in tree.items() if PurePosixPath(p).parts[0]not in EXCLUDED}
     for path,meta in selected.items():
         if meta['mode']not in {'100644','100755'}:raise ValueError('Tracked symlink or unsupported file mode: '+path)
     if 'scripts/pages_transport_runtime.js'not in tree:raise ValueError('Commit the deployment runtime before packaging a pinned source')
-    if any(p in selected for p in [RUNTIME,MANIFEST,MARKER]):raise ValueError('Reserved generated deployment path exists in source')
+    if any(p in selected for p in [RUNTIME,runtime_path,MANIFEST,MARKER]):raise ValueError('Reserved generated deployment path exists in source')
     output=safe_output(root,output);pool=output/'assets/preserved';pool.mkdir(parents=True,exist_ok=True)
     aliases={};assets=[];transformed=[];oid_pool={};hash_pool={};copied={};blob=GitBlobs(root)
     try:
@@ -181,7 +182,7 @@ def build(root,output,source='HEAD',max_bytes=LIMIT):
             target=output/path;target.parent.mkdir(parents=True,exist_ok=True);suffix=PurePosixPath(path).suffix.lower();oid=meta['oid']
             if suffix in {'.html','.css'}:
                 raw=blob.read(oid);text=raw.decode('utf-8')
-                public=(HTMLTransport(text,path,aliases).render() if suffix=='.html'else rewrite_css(text,path,aliases)).encode('utf-8')
+                public=(HTMLTransport(text,path,aliases,runtime_path).render() if suffix=='.html'else rewrite_css(text,path,aliases)).encode('utf-8')
                 target.write_bytes(public)
                 if raw!=public:transformed.append({'path':path,'bytes_original':len(raw),'bytes_public':len(public),'original_sha256':sha(raw),'public_sha256':sha(public)})
             elif oid in copied:shutil.copyfile(copied[oid],target)
@@ -192,11 +193,13 @@ def build(root,output,source='HEAD',max_bytes=LIMIT):
         marker='/*__PAGES_TRANSPORT_CONFIG__*/ null'
         if runtime.count(marker)!=1:raise ValueError('Invalid pinned runtime config marker')
         runtime=runtime.replace(marker,json.dumps({'aliases':aliases},separators=(',',':'),ensure_ascii=True))
+        (output/runtime_path).write_text(runtime,encoding='utf-8')
+        # Compatibility for HTML cached before versioned bootstrap URLs.
         (output/RUNTIME).write_text(runtime,encoding='utf-8')
     finally:blob.close()
     counts={'source_files':len(selected),'source_bytes':sum(m['bytes']for m in selected.values()),'pooled_original_paths':len(aliases),'unique_pool_files':len(hash_pool),'transformed_files':len(transformed),'bundle_bytes':0}
     manifest={'schema_version':1,'source_commit':commit,'source_kind':'Tracked Git blobs only; no working or untracked bytes','aliases':aliases,'assets':assets,'transformed':transformed,'counts':counts,
-              'transport_policy':{'threshold_bytes':THRESHOLD,'extensions':sorted(LEAVES),'excluded_root_directories':sorted(EXCLUDED),'queries':'Preserved with fragments; aliases match normalized same-origin site-relative path only','payloads':'Byte-identical; no recompression, JSON rewriting or image conversion','archives':'Repository archive bytes remain unchanged. Deployment HTML/CSS are declared transport variants; source Git blobs retain scientific evidence. All HTML URLs remain stable.','runtime':'Synchronous classic bootstrap before page scripts, same-origin known GET/HEAD fetch/Request/XHR aliases and dynamic image src aliases; no external CDN/service worker/service.'}}
+              'transport_policy':{'runtime_path':runtime_path,'legacy_runtime_path':RUNTIME,'threshold_bytes':THRESHOLD,'extensions':sorted(LEAVES),'excluded_root_directories':sorted(EXCLUDED),'queries':'Preserved with fragments; aliases match normalized same-origin site-relative path only','payloads':'Byte-identical; no recompression, JSON rewriting or image conversion','archives':'Repository archive bytes remain unchanged. Deployment HTML/CSS are declared transport variants; source Git blobs retain scientific evidence. All HTML URLs remain stable.','runtime':'Synchronous classic bootstrap before page scripts, same-origin known GET/HEAD fetch/Request/XHR aliases and dynamic image src aliases; no external CDN/service worker/service.'}}
     # Include the manifest itself in the recorded budget, converging its digit count.
     for _ in range(4):
         (output/MANIFEST).write_text(json.dumps(manifest,indent=2,ensure_ascii=True)+'\n')

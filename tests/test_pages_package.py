@@ -47,12 +47,27 @@ class PagesPackageTests(unittest.TestCase):
         self.build();m=json.loads((self.out/'assets/pages-transport-manifest.json').read_text());pool=m['aliases']['assets/data.json']
         html=(self.out/'index.html').read_text();archive=(self.out/'showcase/archive/edition/page.html').read_text()
         self.assertIn(f'src="{pool}?v=3"',html);self.assertIn(f'href="{pool}#raw"',html)
-        self.assertLess(html.index('assets/pages-transport.js'),html.index('type="module"'))
+        self.assertLess(html.index(m['transport_policy']['runtime_path']),html.index('type="module"'))
         self.assertIn('src="../../../'+pool+'"',archive)
         self.assertIn('url("'+pool.removeprefix('assets/')+'?v=3")',(self.out/'assets/style.css').read_text())
         self.assertIn('showcase/archive/edition/page.html',html)
         transformed={r['path']:r for r in m['transformed']};self.assertIn('index.html',transformed);self.assertIn('assets/style.css',transformed)
         self.assertEqual(transformed['index.html']['public_sha256'],hashlib.sha256((self.out/'index.html').read_bytes()).hexdigest())
+    def test_bootstrap_url_changes_between_deployments_to_avoid_stale_alias_maps(self):
+        first = self.build()
+        before = first['transport_policy'].get('runtime_path')
+        self.assertEqual(before, 'assets/pages-transport-' + self.source + '.js')
+        self.assertIn('src="' + before + '"', (self.out / 'index.html').read_text())
+        self.write('showcase/archive/new/data.json', self.asset)
+        self.git('add', '.'); self.git('commit', '-qm', 'new archive aliases')
+        self.source = self.git('rev-parse', 'HEAD').strip()
+        second = self.build(); after = second['transport_policy']['runtime_path']
+        self.assertNotEqual(before, after)
+        self.assertIn('src="' + after + '"', (self.out / 'index.html').read_text())
+        self.assertIn('showcase/archive/new/data.json', (self.out / after).read_text())
+        self.assertEqual((self.out / after).read_bytes(),
+                         (self.out / 'assets/pages-transport.js').read_bytes())
+
     def test_inline_css_and_inline_script_are_handled_in_their_own_contexts(self):
         original=b"<html><head><style>.x{background:url(assets/data.json)}</style><script>const template='<img src=\"assets/data.json\">';</script></head><body style=\"background:url('assets/data.json')\"></body></html>"
         self.write('inline.html',original);self.git('add','.');self.git('commit','-qm','inline fixture');self.source=self.git('rev-parse','HEAD').strip()

@@ -104,3 +104,7 @@ For viewers that load nested result paths through helper functions, use
 `scripts/archive_showcase_v2.py`. It preserves the earlier recorded archiver
 and includes only matching assets already in the frozen runtime closure;
 missing static imports still fail.
+
+Each packaged HTML page uses a bootstrap filename pinned to the deployment
+commit, so a browser cannot reuse an older deployment’s asset map for a new
+edition. The original bootstrap path remains available for earlier cached HTML.
