@@ -2,10 +2,10 @@
   "schema_version": 1,
   "baseline_commit": "bba03e68156d460ff2590fc98a7dd484c7dc9643",
   "confirmed_deployment": {
-    "commit": "bba03e68156d460ff2590fc98a7dd484c7dc9643",
-    "at": "2026-12-03T05:05:22Z",
-    "evidence": "GitHub Pages workflow47039636613 succeeded at bba03e68156d460ff2590fc98a7dd484c7dc9643; API pages status built. https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47039636613",
-    "checkpoint_id": "pre-afton72-bba03e6"
+    "commit": "ecc73080f4a58395f8771f7a40a2527e91167aff",
+    "at": "2026-12-03T13:36:31Z",
+    "evidence": "Successful GitHub Pages deployment8257429533 at ecc73080f4a58395f8771f7a40a2527e91167aff. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8257429533/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47116067035 ; live browser operated case selection and confirmed155.9m no-charge result with no console errors.",
+    "checkpoint_id": "afton72-feasibility-20261203"
   },
   "publication_experiments": [
     {

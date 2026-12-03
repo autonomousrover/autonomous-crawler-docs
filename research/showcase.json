@@ -31,6 +31,10 @@
     {
       "path": "research/showcases/pre-afton72-bba03e6.json",
       "sha256": "c786312526fa86e214da128097fde930e66383353bc7365fb22a351b57cd7b9e"
+    },
+    {
+      "path": "research/showcases/afton72-feasibility-20261203.json",
+      "sha256": "6aa1937e809981fbda4b77ba2e3cde707a30ff05033492f8fe765a8e038b7fc6"
     }
   ],
   "output": ".showcase-build",

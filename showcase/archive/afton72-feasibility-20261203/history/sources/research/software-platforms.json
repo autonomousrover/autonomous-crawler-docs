@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "scope": "Project shortlist recovered from docs/architecture.md and the original six-turn research archive, extended for controller/camera work; not an exhaustive software directory",
+  "platforms": [
+    {
+      "name": "MuJoCo",
+      "repository": "google-deepmind/mujoco",
+      "category": "Vehicle mechanics",
+      "role": "Rigid-body contact and terrain sensitivity",
+      "status": "used",
+      "version": "4.0.1",
+      "evidence": "lab-mechanics-v1"
+    },
+    {
+      "name": "Project Chrono",
+      "repository": "projectchrono/chrono",
+      "category": "Vehicle mechanics",
+      "role": "Candidate vehicle/terrain dynamics and higher-fidelity contact",
+      "status": "candidate"
+    },
+    {
+      "name": "ROS 2",
+      "repository": "ros2/ros2",
+      "category": "Robot integration",
+      "role": "Messages, transforms, nodes and recording; pair with a simulator",
+      "status": "candidate"
+    },
+    {
+      "name": "Gazebo Sim",
+      "repository": "gazebosim/gz-sim",
+      "category": "Robot integration",
+      "role": "Candidate integrated worlds, sensors and robot dynamics",
+      "status": "candidate"
+    },
+    {
+      "name": "FreeCAD",
+      "repository": "FreeCAD/FreeCAD",
+      "category": "Mechanical CAD",
+      "role": "Parametric packaging and component fit",
+      "status": "candidate"
+    },
+    {
+      "name": "Blender",
+      "repository": "blender/blender",
+      "category": "Mechanical CAD",
+      "role": "Scene preparation and rendering; geometry is not calibration",
+      "status": "candidate"
+    },
+    {
+      "name": "COLMAP",
+      "repository": "colmap/colmap",
+      "category": "Scene reconstruction",
+      "role": "Reconstruct scene geometry from photographs",
+      "status": "candidate"
+    },
+    {
+      "name": "BlenderProc",
+      "repository": "DLR-RM/BlenderProc",
+      "category": "Scene reconstruction",
+      "role": "Generate synthetic views and labels",
+      "status": "candidate"
+    },
+    {
+      "name": "OpenCV",
+      "repository": "opencv/opencv",
+      "category": "Perception and inference",
+      "role": "Image preprocessing, geometry and visual evaluation",
+      "status": "candidate"
+    },
+    {
+      "name": "CVAT",
+      "repository": "cvat-ai/cvat",
+      "category": "Perception and inference",
+      "role": "Annotate versioned rover-height images",
+      "status": "candidate"
+    },
+    {
+      "name": "FiftyOne",
+      "repository": "voxel51/fiftyone",
+      "category": "Perception and inference",
+      "role": "Inspect datasets and compare errors",
+      "status": "candidate"
+    },
+    {
+      "name": "MMSegmentation",
+      "repository": "open-mmlab/mmsegmentation",
+      "category": "Perception and inference",
+      "role": "Candidate semantic-segmentation experiments",
+      "status": "candidate"
+    },
+    {
+      "name": "ONNX Runtime",
+      "repository": "microsoft/onnxruntime",
+      "category": "Perception and inference",
+      "role": "Compare inference deployments on selected edge/server hardware",
+      "status": "candidate",
+      "homepage": "https://onnxruntime.ai/"
+    },
+    {
+      "name": "SciPy",
+      "repository": "scipy/scipy",
+      "category": "Numerical models",
+      "role": "ODE integration for motor/control experiments",
+      "status": "used",
+      "version": "1.17.1",
+      "evidence": "lab-drive-navigation-v1"
+    },
+    {
+      "name": "pvlib",
+      "repository": "pvlib/pvlib-python",
+      "category": "Energy and battery",
+      "role": "Solar irradiance and PV output modeling",
+      "status": "used",
+      "version": "0.16.1",
+      "evidence": "lab-energy-compute-v1"
+    },
+    {
+      "name": "PyBaMM",
+      "repository": "pybamm-team/PyBaMM",
+      "category": "Energy and battery",
+      "role": "Candidate electrochemical battery dynamics",
+      "status": "candidate"
+    },
+    {
+      "name": "ngspice",
+      "repository": "ngspice/ngspice",
+      "category": "Electrical and layout",
+      "role": "Circuit transients, rails and inrush",
+      "status": "used",
+      "version": "47",
+      "evidence": "lab-electrical-v1",
+      "homepage": "https://ngspice.sourceforge.io/"
+    },
+    {
+      "name": "KiCad",
+      "repository": "KiCad/kicad-source-mirror",
+      "category": "Electrical and layout",
+      "role": "Schematic/PCB connectivity, DRC and native CAD exports",
+      "status": "used",
+      "version": "10.0.8",
+      "evidence": "lab-carrier-layout-v1",
+      "homepage": "https://www.kicad.org/"
+    },
+    {
+      "name": "QGIS",
+      "repository": "qgis/QGIS",
+      "category": "Maps and navigation",
+      "role": "Route/corridor preparation and geospatial log review",
+      "status": "candidate"
+    },
+    {
+      "name": "Sionna RT",
+      "repository": "NVlabs/sionna-rt",
+      "category": "Radio and networks",
+      "role": "Candidate scene-based propagation/ray tracing",
+      "status": "candidate"
+    },
+    {
+      "name": "ns-3",
+      "repository": "nsnam/ns-3-dev-git",
+      "category": "Radio and networks",
+      "role": "Candidate packet, delay and loss experiments",
+      "status": "candidate",
+      "homepage": "https://www.nsnam.org/"
+    },
+    {
+      "name": "openEMS",
+      "repository": "thliebig/openEMS",
+      "category": "Radio and networks",
+      "role": "Candidate electromagnetic/antenna analysis",
+      "status": "candidate",
+      "homepage": "https://www.openems.de/"
+    },
+    {
+      "name": "ESP-IDF",
+      "repository": "espressif/esp-idf",
+      "category": "Controller and camera software",
+      "role": "ESP32 firmware framework and test tooling, not a whole-board electrical simulator",
+      "status": "candidate"
+    },
+    {
+      "name": "Arduino-ESP32",
+      "repository": "espressif/arduino-esp32",
+      "category": "Controller and camera software",
+      "role": "Alternative ESP32 programming framework",
+      "status": "candidate"
+    },
+    {
+      "name": "esp32-camera",
+      "repository": "espressif/esp32-camera",
+      "category": "Controller and camera software",
+      "role": "Camera capture driver; verify PSRAM, sensor and pin budget",
+      "status": "candidate"
+    },
+    {
+      "name": "Picamera2",
+      "repository": "raspberrypi/picamera2",
+      "category": "Controller and camera software",
+      "role": "Pi camera capture/control for a local perception experiment",
+      "status": "candidate"
+    },
+    {
+      "name": "rpicam-apps",
+      "repository": "raspberrypi/rpicam-apps",
+      "category": "Controller and camera software",
+      "role": "Pi camera capture and reproducible capture commands",
+      "status": "candidate"
+    },
+    {
+      "name": "Three.js",
+      "repository": "mrdoob/three.js",
+      "category": "Presentation",
+      "role": "Recorded replay and native CAD viewer; does not run vehicle physics",
+      "status": "used",
+      "version": "0.187.0",
+      "evidence": "v1-browser-gallery"
+    },
+    {
+      "name": "Matplotlib",
+      "repository": "matplotlib/matplotlib",
+      "category": "Presentation",
+      "role": "Scientific figures and headless renditions",
+      "status": "used",
+      "version": "3.11.2",
+      "evidence": "lab-static-renditions-v1"
+    }
+  ]
+}

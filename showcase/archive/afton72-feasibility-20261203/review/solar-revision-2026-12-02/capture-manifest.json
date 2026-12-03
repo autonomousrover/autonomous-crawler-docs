@@ -1,0 +1,113 @@
+{
+  "source_commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+  "captures": [
+    {
+      "file": "homepage-desktop.jpg",
+      "captured_at": "2026-12-02T23:02:30.576Z",
+      "context": "Actual live Pages homepage: four solar demonstrations, software usage table and breadboard link. Captures document publication, not a new hardware experiment.",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+        "path": "index.html"
+      },
+      "method": "browser-screenshot",
+      "tool": {
+        "name": "Codex CUA in-app browser screenshot API",
+        "version": null,
+        "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+      },
+      "sha256": "3ae196659b41517d2c9bfc22a25497a81a42136a07d62a9a88645e1705e5d24b",
+      "source_sha256": "1e22b6d1f8c6e6cc7c0b118217e8fe69cbaf8aaa7119416e603acaeefb5b13d3"
+    },
+    {
+      "file": "homepage-interactive.jpg",
+      "captured_at": "2026-12-02T23:02:46.838Z",
+      "context": "Actual hosted homepage after Load interactive CAD. The compact028 native assembly loads with all six panel/camera choices and cable-inspection controls.",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+        "path": "index.html"
+      },
+      "method": "browser-screenshot",
+      "tool": {
+        "name": "Codex CUA in-app browser screenshot API",
+        "version": null,
+        "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+      },
+      "sha256": "8307f3670f4f4b96c42cad2068a33013aea02bc7e4f4d5d2f2d562fe916b6e36",
+      "source_sha256": "1e22b6d1f8c6e6cc7c0b118217e8fe69cbaf8aaa7119416e603acaeefb5b13d3"
+    },
+    {
+      "file": "native-cad-live.jpg",
+      "captured_at": "2026-12-02T23:02:57.808Z",
+      "context": "Actual hosted028 CAD: upward-facing P126, connected service loop, compact side GPS stalk and centered100mm camera. Nominal796.3g payload; modeled clearances pass and physical installation remains unvalidated.",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+        "path": "engineering/assets/lab/web/solar/revision-cad.html"
+      },
+      "method": "browser-screenshot",
+      "tool": {
+        "name": "Codex CUA in-app browser screenshot API",
+        "version": null,
+        "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+      },
+      "sha256": "f60553f21ebd0e6a5c0d3f65b50145a32c07a122593956ad51003b25f1e99eda",
+      "source_sha256": "511de05e2c4cbdee73b70b0c612ebcbf46db01ecd63df5f15b955a9cf43d8394"
+    },
+    {
+      "file": "native-cables-live.jpg",
+      "captured_at": "2026-12-02T23:02:58.207Z",
+      "context": "Actual hosted Inspect cables view: panel, lid and tray hidden to expose controller termination, service loop, internal coax and camera FPC.",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+        "path": "engineering/assets/lab/web/solar/revision-cad.html"
+      },
+      "method": "browser-screenshot",
+      "tool": {
+        "name": "Codex CUA in-app browser screenshot API",
+        "version": null,
+        "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+      },
+      "sha256": "83e016e6c0f21c267e4b2cf3be49cdd415e00d5f02914d8bfba700b5e98fa44f",
+      "source_sha256": "511de05e2c4cbdee73b70b0c612ebcbf46db01ecd63df5f15b955a9cf43d8394"
+    },
+    {
+      "file": "motion-live.jpg",
+      "captured_at": "2026-12-02T23:03:10.909Z",
+      "context": "Actual hosted02920degree hill replay at6seconds, full loaded native geometry1.396kg. The model fails its criteria with4.888m net coast rollback after drive ends; no active brake or physical validation.",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+        "path": "engineering/assets/lab/web/solar/revision-dynamics.html"
+      },
+      "method": "browser-screenshot",
+      "tool": {
+        "name": "Codex CUA in-app browser screenshot API",
+        "version": null,
+        "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+      },
+      "sha256": "96a6429128ac57bd039455117aa7dfcf7e06301b2743ec2ba7403540c0ac96da",
+      "source_sha256": "00c5f643cb2570cfc00fdd4fe02f1eacd5b3eb2423a13340620ae62a97b346d3"
+    },
+    {
+      "file": "homepage-mobile.jpg",
+      "captured_at": "2026-12-02T23:03:12.212Z",
+      "context": "Actual hosted homepage at390px mobile width. Four linked demonstrations and software index remain navigable without horizontal page overflow.",
+      "source": {
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+        "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
+        "path": "index.html"
+      },
+      "method": "browser-screenshot",
+      "tool": {
+        "name": "Codex CUA in-app browser screenshot API",
+        "version": null,
+        "unknown_reason": "Capture API does not expose browser build or screenshot API version"
+      },
+      "sha256": "c01ea273ad08ad786ba9311eb8411cb3a0af02e55dfdc07cc43c56751627ba56",
+      "source_sha256": "1e22b6d1f8c6e6cc7c0b118217e8fe69cbaf8aaa7119416e603acaeefb5b13d3"
+    }
+  ]
+}
