@@ -2574,8 +2574,10 @@
           "sha256": "6d952d741f5838e8aa592c6cdfb4c650804bd5a52be1d0fadca3b8ee8694ccdd"
         },
         {
+          "commit": "7518dab5ecbb6199de6d0356044b4c4f841a2026",
           "description": "Actual hosted publication capture, immutable edition or reproducible preservation source; no numerical rerun or hardware test.",
           "path": "scripts/build_showcase_site.py",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
           "sha256": "d98ee65d80ea4f845278094d31a5f03584d7a452874ec8f862e593aff5740bef"
         },
         {
@@ -2691,7 +2693,7 @@
       "stage": "analysis",
       "status": "completed",
       "title": "Publish solar experiments through the enforced showcase workflow",
-      "updated_at": "2026-12-02T23:28:17.495334+00:00",
+      "updated_at": "2026-12-03T00:24:41.551222Z",
       "visuals": [
         {
           "alt": "Actual live Pages homepage: four solar demonstrations, software usage table and breadboard link. Captures document publication, not a new hardware experiment.",
