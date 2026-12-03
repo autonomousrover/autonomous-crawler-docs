@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "id": "afton-virtual-mission-2026-12",
+  "id": "afton72-feasibility-20261203",
   "cards": [
     {
-      "node_id": "afton-rover-replay-034",
-      "title": "A rover on the Afton climb",
-      "caption": "Watch the current full CAD payload follow the terrain with synchronized third-person, camera and source-photo views.",
-      "scope_label": "Ideal kinematic terrain replay",
-      "why_featured": "Makes the first real-route mission inspectable while preserving source evidence and reconstruction limitations.",
+      "node_id": "afton-solar-mission-038",
+      "title": "Can solar power the Afton climb?",
+      "caption": "The modeled rover completes187.5m with charging and ideal parking, but its Pi is powered for only3.5of72hours. Explore the failure cases.",
+      "scope_label": "Conditional solar/energy/motion simulation",
+      "why_featured": "Connects route progress to state-resolved electrical demand and solar availability while retaining failed cases and hardware qualification limits.",
       "preview": {
-        "path": "results/afton/captures/mission-preview.jpg",
-        "sha256": "7bbbb8fbfe659ccea6a9c8702095851c380d7d64b5f9be6e42176dbf3728f413"
+        "path": "results/afton72-captures/mission-plots.jpg",
+        "sha256": "c2ad31da2e0173715130f9ea48712743b790f228da0689146fea05fdba1290eb"
       },
-      "experiment_page": "history/stages/afton-rover-replay-034.html",
-      "results_page": "engineering/afton/mission.html",
+      "experiment_page": "history/stages/afton-solar-mission-038.html",
+      "results_page": "engineering/afton72/index.html",
       "interactive": {
-        "path": "engineering/afton/mission.html",
+        "path": "engineering/afton72/index.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
-          "path": "web/afton/mission.html"
+          "commit": "453285579a7e3648e0df100317afc581e89cf869",
+          "path": "web/afton72/index.html"
         }
       }
     },

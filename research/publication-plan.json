@@ -1,99 +1,82 @@
 {
   "schema_version": 1,
-  "baseline_commit": "57c262297b0b18eefff0b037e491f31439a850ac",
+  "baseline_commit": "bba03e68156d460ff2590fc98a7dd484c7dc9643",
   "confirmed_deployment": {
-    "commit": "0b135a5c1ba3971f958d5fb787fd778c1db5cd4d",
-    "at": "2026-12-03T04:50:05Z",
-    "evidence": "Successful GitHub Pages deployment8246887123; https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8246887123/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47037758791/job/144019173973 ; Codex in-app browser verified hosted homepage and replay375-to483 with no console errors.",
-    "checkpoint_id": "afton-mission-20261202"
+    "commit": "bba03e68156d460ff2590fc98a7dd484c7dc9643",
+    "at": "2026-12-03T05:05:22Z",
+    "evidence": "GitHub Pages workflow47039636613 succeeded at bba03e68156d460ff2590fc98a7dd484c7dc9643; API pages status built. https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47039636613",
+    "checkpoint_id": "pre-afton72-bba03e6"
   },
   "publication_experiments": [
     {
-      "node_id": "afton-imagery-route-030",
+      "node_id": "afton-power-budget-035",
       "major": true,
       "interactive": {
-        "path": "engineering/afton/route.html",
+        "path": "engineering/afton72/index.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
-          "path": "web/afton/route.html"
+          "commit": "453285579a7e3648e0df100317afc581e89cf869",
+          "path": "web/afton72/index.html"
         }
       }
     },
     {
-      "node_id": "afton-terrain-gis-031",
+      "node_id": "afton-route-energy-036",
       "major": true,
       "interactive": {
-        "path": "engineering/afton/terrain.html",
+        "path": "engineering/afton72/index.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
-          "path": "web/afton/terrain.html"
+          "commit": "453285579a7e3648e0df100317afc581e89cf869",
+          "path": "web/afton72/index.html"
         }
       }
     },
     {
-      "node_id": "afton-colmap-032",
+      "node_id": "afton-solar-mission-037",
       "major": true,
       "interactive": {
-        "path": "engineering/afton/reconstruction.html",
+        "path": "engineering/afton72/index.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
-          "path": "web/afton/reconstruction.html"
+          "commit": "453285579a7e3648e0df100317afc581e89cf869",
+          "path": "web/afton72/index.html"
         }
       }
     },
     {
-      "node_id": "afton-camera-tunnel-033",
+      "node_id": "afton-solar-mission-038",
       "major": true,
       "interactive": {
-        "path": "engineering/afton/camera.html",
+        "path": "engineering/afton72/index.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
-          "path": "web/afton/camera.html"
-        }
-      }
-    },
-    {
-      "node_id": "afton-rover-replay-034",
-      "major": true,
-      "interactive": {
-        "path": "engineering/afton/mission.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
-          "path": "web/afton/mission.html"
+          "commit": "453285579a7e3648e0df100317afc581e89cf869",
+          "path": "web/afton72/index.html"
         }
       }
     }
   ],
   "reviews": [
     {
-      "node_id": "afton-imagery-route-030",
-      "decision": "feature",
-      "rationale": "Featured in the four main demonstrations."
-    },
-    {
-      "node_id": "afton-terrain-gis-031",
-      "decision": "feature",
-      "rationale": "Featured in the four main demonstrations."
-    },
-    {
-      "node_id": "afton-colmap-032",
-      "decision": "feature",
-      "rationale": "Featured in the four main demonstrations."
-    },
-    {
-      "node_id": "afton-camera-tunnel-033",
+      "node_id": "afton-power-budget-035",
       "decision": "retain-current",
-      "rationale": "Camera presets remain prominent in the ordered five-phase homepage series; the four main demonstrations emphasize the full rover, source route, measured terrain and reconstruction boundary."
+      "rationale": "Feature integrated038mission finding; budgets,route force cases and failed037package remain linked through its notebook and views. Original photographed route,GIS terrain and failed reconstruction remain the other three cards."
     },
     {
-      "node_id": "afton-rover-replay-034",
+      "node_id": "afton-route-energy-036",
+      "decision": "retain-current",
+      "rationale": "Feature integrated038mission finding; budgets,route force cases and failed037package remain linked through its notebook and views. Original photographed route,GIS terrain and failed reconstruction remain the other three cards."
+    },
+    {
+      "node_id": "afton-solar-mission-037",
+      "decision": "retain-current",
+      "rationale": "Feature integrated038mission finding; budgets,route force cases and failed037package remain linked through its notebook and views. Original photographed route,GIS terrain and failed reconstruction remain the other three cards."
+    },
+    {
+      "node_id": "afton-solar-mission-038",
       "decision": "feature",
-      "rationale": "Featured in the four main demonstrations."
+      "rationale": "Feature integrated038mission finding; budgets,route force cases and failed037package remain linked through its notebook and views. Original photographed route,GIS terrain and failed reconstruction remain the other three cards."
     }
   ],
   "software_reconciled": true

@@ -68,7 +68,7 @@ class ShowcasePublicationTests(unittest.TestCase):
         from unittest.mock import patch
         import build_showcase_site as site
         data=json.loads((ROOT/'research/showcase-selection.json').read_text())
-        self.assertEqual(data['cards'][0]['node_id'],'afton-rover-replay-034')
+        self.assertEqual(data['cards'][0]['node_id'],'afton-solar-mission-038')
         self.assertEqual(site.cad_demo(ROOT),{})
 
     def test_usage_is_evidence_derived_and_all_tools_are_accounted_for(self):

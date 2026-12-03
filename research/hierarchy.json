@@ -1146,6 +1146,45 @@
         "capability-mobility"
       ],
       "rationale": "Real-route source processing and ideal replay evidence. Sparse reconstruction,uncertain photo positioning and uncalibrated terrain/vehicle limits remain explicit; no field or autonomous acceptance gate is passed."
+    },
+    "afton-power-budget-035": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-generation-storage",
+        "capability-power-distribution",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "State allocation,force-limited climbing and persistent mission energy evidence. Execution does not pass bench/field hardware gates; retained037packaging failure informs038reproducibility."
+    },
+    "afton-route-energy-036": {
+      "kind": "evidence",
+      "milestones": [
+        "system-vehicle",
+        "capability-mobility",
+        "system-energy"
+      ],
+      "rationale": "State allocation,force-limited climbing and persistent mission energy evidence. Execution does not pass bench/field hardware gates; retained037packaging failure informs038reproducibility."
+    },
+    "afton-solar-mission-037": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "State allocation,force-limited climbing and persistent mission energy evidence. Execution does not pass bench/field hardware gates; retained037packaging failure informs038reproducibility."
+    },
+    "afton-solar-mission-038": {
+      "kind": "evidence",
+      "milestones": [
+        "product-rover",
+        "system-energy",
+        "capability-generation-storage",
+        "system-vehicle",
+        "capability-mobility",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "State allocation,force-limited climbing and persistent mission energy evidence. Execution does not pass bench/field hardware gates; retained037packaging failure informs038reproducibility."
     }
   }
 }

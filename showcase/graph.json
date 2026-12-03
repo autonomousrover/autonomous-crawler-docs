@@ -1,5 +1,5 @@
 {
-  "current": "afton-mission-20261202",
+  "current": "pre-afton72-bba03e6",
   "nodes": [
     {
       "id": "first-planning",
@@ -63,6 +63,15 @@
         "path": "index.html",
         "repository": "https://github.com/pwdel/autonomous-crawler-docs"
       }
+    },
+    {
+      "id": "pre-afton72-bba03e6",
+      "published_at": "2026-12-03T05:05:22Z",
+      "source": {
+        "commit": "bba03e68156d460ff2590fc98a7dd484c7dc9643",
+        "path": "index.html",
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+      }
     }
   ],
   "edges": [
@@ -94,6 +103,11 @@
     {
       "from": "pre-afton-57c2622",
       "to": "afton-mission-20261202",
+      "relation": "replaced_by"
+    },
+    {
+      "from": "afton-mission-20261202",
+      "to": "pre-afton72-bba03e6",
       "relation": "replaced_by"
     }
   ]

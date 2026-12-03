@@ -110,21 +110,43 @@ class ExperimentPublicationTests(unittest.TestCase):
         self.assertTrue((self.root/'showcase/archive/result-summary/future/run-0/results/study/summary.json').is_file())
 
     def test_nested_data_argument_resolves_only_inside_frozen_runtime_closure(self):
-        from archive_showcase_v2 import archive
-        put(self.root,'future/run-0/view.js',"const base=new URL('results/study/',import.meta.url);async function data(path){return fetch(new URL(path,base));}data('terrain/profile.json');")
-        put(self.root,'future/run-0/results/study/terrain/profile.json','{"retained":true}')
+        from archive_showcase import archive
+        put(self.root,'future/run-0/view.js',"const base=new URL('../../results/study/',import.meta.url);async function data(path){return fetch(new URL(path,base));}data('terrain/profile.json');")
+        put(self.root,'results/study/terrain/profile.json','{"retained":true}')
         git(self.root,'add','.');git(self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Nested helper result path')
         archive(self.root,git(self.root,'rev-parse','HEAD'),'nested-result',interactive=True)
-        self.assertEqual((self.root/'showcase/archive/nested-result/future/run-0/results/study/terrain/profile.json').read_text(),'{"retained":true}')
+        self.assertEqual((self.root/'showcase/archive/nested-result/results/study/terrain/profile.json').read_text(),'{"retained":true}')
 
-    def test_nested_v2_lookup_cannot_replace_a_missing_static_import(self):
-        from archive_showcase_v2 import archive
+    def test_nested_lookup_cannot_replace_a_missing_static_import(self):
+        from archive_showcase import archive
         put(self.root,'future/run-0/view.js',"import './terrain/profile.json';")
         put(self.root,'future/run-0/results/study/terrain/profile.json','{"retained":true}')
         git(self.root,'add','.');git(self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Missing strict nested import')
         with self.assertRaisesRegex(ValueError,'missing|Missing'):
             archive(self.root,git(self.root,'rev-parse','HEAD'),'invalid-nested-import',interactive=True)
         self.assertFalse((self.root/'showcase/archive/invalid-nested-import').exists())
+
+    def test_missing_direct_fetch_cannot_alias_nested_helper_data(self):
+        from archive_showcase import archive
+        put(self.root,'future/run-0/view.js',"fetch('terrain/profile.json');")
+        put(self.root,'future/run-0/results/study/terrain/profile.json','{"retained":true}')
+        git(self.root,'add','.')
+        git(self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid',
+            'commit','-qm','Missing strict direct fetch with similar helper data')
+        with self.assertRaisesRegex(ValueError,'missing|Missing'):
+            archive(self.root,git(self.root,'rev-parse','HEAD'),'invalid-direct-fetch',interactive=True)
+        self.assertFalse((self.root/'showcase/archive/invalid-direct-fetch').exists())
+
+    def test_missing_html_href_cannot_alias_nested_helper_data(self):
+        from archive_showcase import archive
+        put(self.root,'future/run-0/view.html','<a href="terrain/profile.json">Missing direct data link</a>')
+        put(self.root,'future/run-0/results/study/terrain/profile.json','{"retained":true}')
+        git(self.root,'add','.')
+        git(self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid',
+            'commit','-qm','Missing strict href with similar helper data')
+        with self.assertRaisesRegex(ValueError,'missing|Missing'):
+            archive(self.root,git(self.root,'rev-parse','HEAD'),'invalid-href',interactive=True)
+        self.assertFalse((self.root/'showcase/archive/invalid-href').exists())
 
     def test_missing_literal_import_cannot_alias_a_gzip_lookup_match(self):
         from archive_showcase import archive
