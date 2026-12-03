@@ -32,6 +32,17 @@ class PagesPackageTests(unittest.TestCase):
         self.assertTrue(SCRIPT.exists(),'package_pages implementation is missing')
         spec=importlib.util.spec_from_file_location('package_pages',SCRIPT);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
         return module.build(self.root,self.out,source=self.source,**kw)
+    def test_medium_native_traces_pool_across_showcase_editions(self):
+        payload=b'native trace bytes\r\n'*2000
+        self.write('results/native.csv.gz',payload)
+        self.write('showcase/archive/edition/native.csv.gz',payload)
+        self.git('add','.');self.git('commit','-qm','medium exact evidence')
+        self.source=self.git('rev-parse','HEAD').strip()
+        result=self.build();aliases=result['aliases']
+        self.assertIn('results/native.csv.gz',aliases)
+        self.assertEqual(aliases['results/native.csv.gz'],aliases['showcase/archive/edition/native.csv.gz'])
+        self.assertEqual((self.out/aliases['results/native.csv.gz']).read_bytes(),payload)
+
     def test_pinned_binary_identity_dedupe_and_source_archive_preservation(self):
         original=(self.root/'showcase/archive/edition/page.html').read_bytes()
         self.write('assets/data.json',b'working edit');self.write('untracked-original.jpg',b'private original')

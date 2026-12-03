@@ -20,7 +20,8 @@ from urllib.parse import unquote, urlsplit, urlunsplit
 
 EXCLUDED={'.github','tests','tools','scripts','_sources','node_modules','.git'}
 LEAVES={'.json','.gz','.txt','.step','.stl','.glb','.png','.jpg','.jpeg','.webp','.gif','.csv','.tif','.gpkg','.npz','.pdf','.bin'}
-THRESHOLD=128*1024
+# Medium native traces recur in many immutable editions; share exact bytes too.
+THRESHOLD=16*1024
 DOWNLOADS={'.tif','.gpkg','.npz','.step','.stl','.glb','.gz','.bin','.pdf','.csv'}
 LIMIT=900_000_000
 MARKER='.pages-package-owned.json'
