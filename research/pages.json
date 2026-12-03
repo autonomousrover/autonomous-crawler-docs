@@ -7,7 +7,8 @@
       "afton-colmap-032",
       "afton-camera-tunnel-033",
       "afton-rover-replay-034",
-      "homepage-showcase-publication-v1"
+      "homepage-showcase-publication-v1",
+      "afton-solar-mission-038"
     ],
     "404.html": [
       "research-site-organization-v1"
@@ -2530,6 +2531,738 @@
       "lab-recorded-replays-v1",
       "lab-native-pcb-glb-v1",
       "lab-static-renditions-v1"
+    ],
+    "engineering/afton72/index.html": [
+      "afton-power-budget-035",
+      "afton-route-energy-036",
+      "afton-solar-mission-037",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/index.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/controller/index.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/controller/results.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/afton/camera.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/afton/mission.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/afton/reconstruction.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/afton/route.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/afton/terrain.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/assets/lab/results/solar-energy/index.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/assets/lab/results/solar-power/viewer.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/assets/lab/results/solar-revised-energy/index.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/assets/lab/web/solar/cad.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/assets/lab/web/solar/dynamics.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/assets/lab/web/solar/revision-cad.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/assets/lab/web/solar/revision-dynamics.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/breadboards.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/electronics.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/index.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/loaded.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/packaging.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/solar-cad.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/solar-dynamics.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/solar-energy.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/solar-power.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/engineering/solar.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/experiments/controller-program.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/experiments/drive-navigation.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/experiments/electrical-pcb.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/experiments/energy-compute.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/experiments/hardware-sources.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/experiments/index.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/experiments/mechanics.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/experiments/mission.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/experiments/power-architecture.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/graph.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/index.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/afton-camera-tunnel-033.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/afton-colmap-032.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/afton-imagery-route-030.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/afton-rover-replay-034.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/afton-terrain-gis-031.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/bench-drive-stop.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/camera-capture-options-004.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/controller-command-replay-001.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/controller-integration-review-008.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/controller-platform-baseline.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/controller-power-layout-007.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/controller-results-visuals-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/controller-study-program.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/edge-cloud-hybrid-005.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/enclosure-complete-opening-013.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/enclosure-fit-010.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/enclosure-service-revision-012.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/evaluate-perception.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/fresh-observation-fusion-006.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/gnss-uart-breadboard-003.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/homepage-showcase-publication-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/integrated-electronics-009.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/integrated-engineering-publication-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/lab-carrier-layout-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/lab-drive-navigation-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/lab-electrical-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/lab-energy-compute-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/lab-foundation.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/lab-mechanics-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/lab-mission-replay-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/lab-native-pcb-glb-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/lab-recorded-replays-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/lab-static-renditions-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/loaded-crawler-011.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/measure-energy-solar.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/measure-platform.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/pi-lifecycle-002.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/project-provenance.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/research-site-organization-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/software-platforms-catalog.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-assembly-017.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-energy-016.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-feasibility-019.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-feasibility-022.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-hardware-014.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-isolated-load-020.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-loaded-018.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-mast-dynamics-024.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-powerpath-015.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-revised-energy-026.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-revision-decision-025.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-revision-final-027.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-routed-clearance-028.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-routed-dynamics-029.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-routed-feasibility-030.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-service-revision-023.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-showcase-publication-v2.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/solar-trace-adjudication-021.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/supervised-route-trial.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/survey-wireless.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/system-milestone-publication-v1.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/v1-browser-gallery.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/v1-controller-guide.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/v1-hardware-shortlist.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/v1-notebook-publication.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/v1-power-architecture.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/history/stages/v1-scope.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/review/index.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/software/index.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/capability-compute-lifecycle.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/capability-controller.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/capability-generation-storage.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/capability-mobility.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/capability-position-perception.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/capability-power-distribution.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/capability-wireless.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/evidence.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/graph.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/index.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/product-rover.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/system-communications.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/system-energy.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/system-navigation-compute.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/systems/system-vehicle.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
+    ],
+    "showcase/archive/pre-afton72-bba03e6/visuals/index.html": [
+      "afton-rover-replay-034",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032"
     ]
   }
 }

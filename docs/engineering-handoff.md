@@ -51,3 +51,11 @@ These are proposed experiments, not executed tests. Numerical pass/fail limits d
 ## Source completeness
 
 The available Codex export contains six conversation turns. User and assistant messages are preserved; tools and internal reasoning are excluded. The original ChatGPT conversation, the earlier vehicle plan, any podcast transcript, and a public provenance URL remain unavailable. Add those sources separately when supplied, retaining their origin rather than attributing them to this Codex thread.
+
+## Afton72-hour feasibility, December3,2026
+
+The [audited mission](../history/stages/afton-solar-mission-038.html) now couples state power, official terrain, bounded motor/traction and location/date-specific clear-sky solar input. The [interactive replay](../engineering/afton72/index.html) retains21cases and exact per-step energy/phase ledgers.
+
+Conditional reference outcome:187.5m uphill and33.93m rise completed with assumed charging and ideal parking. This does not establish continuous operation: the always-requested awake Pi is powered for3.50of72hours. The charging-inhibited control stops near156m; low torque,low traction,powered holding,no brake and aged reserve fail separately. The [power budget](../history/stages/afton-power-budget-035.html) and [route study](../history/stages/afton-route-energy-036.html) expose assumptions. The [failed packaging attempt037](../history/stages/afton-solar-mission-037.html) remains preserved.
+
+Priority hardware work is battery/charging/protection and shutdown qualification, unpowered slope holding, measured state currents and duty switching, actual motor/gearing/traction calibration, then route shading. No bench/field acceptance gate is passed by this study. Original trail photos remain local.

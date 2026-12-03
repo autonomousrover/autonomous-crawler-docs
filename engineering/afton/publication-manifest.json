@@ -3178,19 +3178,19 @@
       "inputs": [
         {
           "path": "scripts/build_research.py",
-          "sha256": "67919105c0060236d4aa38b096a8beb430267ca5e5dde5bb72c2fa58205a4290"
+          "sha256": "9c963fd85ce7739bfd8a0de4a48c57e9840caaf463ea8c3532c5c9b897e610f1"
         },
         {
           "path": "research/registry.json",
-          "sha256": "49ebe9acb3dfbadd082e9479a95e036685d22ee303b3922cc9c4d9f755c68f3f"
+          "sha256": "9f9beb8b3dc8d4ecb9de335664eb0e3266783380457a050e2225448c79566b9f"
         },
         {
           "path": "research/pages.json",
-          "sha256": "ee8a7f5497948d2f3f44ff9b41ee9837998c98710c12967f4965b824bc57ba9b"
+          "sha256": "0d101a7e5dbafe55742557f7efb68b396fe0319f0db251a84ce8eb0dd8d9452a"
         },
         {
           "path": "research/hierarchy.json",
-          "sha256": "47c1b353343814bddd5df726579c31b58a73f1cb0cc859d4a4664358dc4294bf"
+          "sha256": "b25378c7d0f32cf8801cf6a8fecf547cb9851387c304b67efcf39abe96e7c2a7"
         },
         {
           "path": "assets/afton-integration.css",
@@ -3207,19 +3207,19 @@
       "inputs": [
         {
           "path": "scripts/build_research.py",
-          "sha256": "67919105c0060236d4aa38b096a8beb430267ca5e5dde5bb72c2fa58205a4290"
+          "sha256": "9c963fd85ce7739bfd8a0de4a48c57e9840caaf463ea8c3532c5c9b897e610f1"
         },
         {
           "path": "research/registry.json",
-          "sha256": "49ebe9acb3dfbadd082e9479a95e036685d22ee303b3922cc9c4d9f755c68f3f"
+          "sha256": "9f9beb8b3dc8d4ecb9de335664eb0e3266783380457a050e2225448c79566b9f"
         },
         {
           "path": "research/pages.json",
-          "sha256": "ee8a7f5497948d2f3f44ff9b41ee9837998c98710c12967f4965b824bc57ba9b"
+          "sha256": "0d101a7e5dbafe55742557f7efb68b396fe0319f0db251a84ce8eb0dd8d9452a"
         },
         {
           "path": "research/hierarchy.json",
-          "sha256": "47c1b353343814bddd5df726579c31b58a73f1cb0cc859d4a4664358dc4294bf"
+          "sha256": "b25378c7d0f32cf8801cf6a8fecf547cb9851387c304b67efcf39abe96e7c2a7"
         },
         {
           "path": "assets/afton-integration.css",
@@ -3236,19 +3236,19 @@
       "inputs": [
         {
           "path": "scripts/build_research.py",
-          "sha256": "67919105c0060236d4aa38b096a8beb430267ca5e5dde5bb72c2fa58205a4290"
+          "sha256": "9c963fd85ce7739bfd8a0de4a48c57e9840caaf463ea8c3532c5c9b897e610f1"
         },
         {
           "path": "research/registry.json",
-          "sha256": "49ebe9acb3dfbadd082e9479a95e036685d22ee303b3922cc9c4d9f755c68f3f"
+          "sha256": "9f9beb8b3dc8d4ecb9de335664eb0e3266783380457a050e2225448c79566b9f"
         },
         {
           "path": "research/pages.json",
-          "sha256": "ee8a7f5497948d2f3f44ff9b41ee9837998c98710c12967f4965b824bc57ba9b"
+          "sha256": "0d101a7e5dbafe55742557f7efb68b396fe0319f0db251a84ce8eb0dd8d9452a"
         },
         {
           "path": "research/hierarchy.json",
-          "sha256": "47c1b353343814bddd5df726579c31b58a73f1cb0cc859d4a4664358dc4294bf"
+          "sha256": "b25378c7d0f32cf8801cf6a8fecf547cb9851387c304b67efcf39abe96e7c2a7"
         },
         {
           "path": "assets/afton-integration.css",
@@ -3265,19 +3265,19 @@
       "inputs": [
         {
           "path": "scripts/build_research.py",
-          "sha256": "67919105c0060236d4aa38b096a8beb430267ca5e5dde5bb72c2fa58205a4290"
+          "sha256": "9c963fd85ce7739bfd8a0de4a48c57e9840caaf463ea8c3532c5c9b897e610f1"
         },
         {
           "path": "research/registry.json",
-          "sha256": "49ebe9acb3dfbadd082e9479a95e036685d22ee303b3922cc9c4d9f755c68f3f"
+          "sha256": "9f9beb8b3dc8d4ecb9de335664eb0e3266783380457a050e2225448c79566b9f"
         },
         {
           "path": "research/pages.json",
-          "sha256": "ee8a7f5497948d2f3f44ff9b41ee9837998c98710c12967f4965b824bc57ba9b"
+          "sha256": "0d101a7e5dbafe55742557f7efb68b396fe0319f0db251a84ce8eb0dd8d9452a"
         },
         {
           "path": "research/hierarchy.json",
-          "sha256": "47c1b353343814bddd5df726579c31b58a73f1cb0cc859d4a4664358dc4294bf"
+          "sha256": "b25378c7d0f32cf8801cf6a8fecf547cb9851387c304b67efcf39abe96e7c2a7"
         },
         {
           "path": "assets/afton-integration.css",
@@ -3289,24 +3289,24 @@
       "source_path": "web/afton/mission.html",
       "public_path": "engineering/afton/mission.html",
       "source_sha256": "56ebb670bc1dcbbbcdc50c693bd0a3a9d1da84b87b448d2f38ec0884770e48df",
-      "public_sha256": "602ea4364412bfb9885dd600cb2443550e8ff96ac0bfd9272f33c2997ddd974f",
+      "public_sha256": "eb6b5b9ad6de14f150b76f8d1df98517ee727922d4ccb9e7221531f2d3bfa129",
       "transformation": "Research stage facts, system context and navigation added by scripts/build_research.py",
       "inputs": [
         {
           "path": "scripts/build_research.py",
-          "sha256": "67919105c0060236d4aa38b096a8beb430267ca5e5dde5bb72c2fa58205a4290"
+          "sha256": "9c963fd85ce7739bfd8a0de4a48c57e9840caaf463ea8c3532c5c9b897e610f1"
         },
         {
           "path": "research/registry.json",
-          "sha256": "49ebe9acb3dfbadd082e9479a95e036685d22ee303b3922cc9c4d9f755c68f3f"
+          "sha256": "9f9beb8b3dc8d4ecb9de335664eb0e3266783380457a050e2225448c79566b9f"
         },
         {
           "path": "research/pages.json",
-          "sha256": "ee8a7f5497948d2f3f44ff9b41ee9837998c98710c12967f4965b824bc57ba9b"
+          "sha256": "0d101a7e5dbafe55742557f7efb68b396fe0319f0db251a84ce8eb0dd8d9452a"
         },
         {
           "path": "research/hierarchy.json",
-          "sha256": "47c1b353343814bddd5df726579c31b58a73f1cb0cc859d4a4664358dc4294bf"
+          "sha256": "b25378c7d0f32cf8801cf6a8fecf547cb9851387c304b67efcf39abe96e7c2a7"
         },
         {
           "path": "assets/afton-integration.css",

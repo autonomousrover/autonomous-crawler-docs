@@ -66,6 +66,14 @@ def dependencies(path,content,committed_paths=None,runtime_paths=None):
     if path.endswith('.css'):
         values.extend(re.findall(r'url\(\s*[\"\']?([^\"\')\s]+)',text))
         values.extend(re.findall(r'@import\s+[\"\']([^\"\']+)',text))
+    # A helper's argument may be relative to a literal result URL base rather
+    # than its module. Resolve those bases before dependency traversal: their
+    # result trees may not yet have entered the selected runtime closure.
+    declared_bases=[]
+    for value,base in re.findall(r'\bURL\s*\(\s*[\"\']([^\"\']+/)[\"\']\s*,\s*([^)]*)\)',text):
+        if base.strip() in {'import.meta.url','document.baseURI','location.href','window.location.href'}:
+            candidate=relative(path,value)
+            if candidate is not None:declared_bases.append(candidate)
     # Static imports, fetch(), new URL(), manifest paths and base directories.
     # Dynamic path construction also needs the owning viewer tree or --extra-path.
     for match in re.finditer(r'[\"\']([^\"\'\n]+)[\"\']',text):
@@ -106,12 +114,18 @@ def dependencies(path,content,committed_paths=None,runtime_paths=None):
             literal_request=imported or direct_fetch or module_url
             basename=urlsplit(value).path
             if not exists(target) and not literal_request and not basename.startswith(('./','../','/')):
+                based=[relative(posixpath.join(base,'index.html'),basename) for base in declared_bases]
+                based=[candidate for candidate in based if candidate is not None and exists(candidate)]
+                if based:result.extend(based);continue
                 if basename.endswith('/'):
                     # A constructed URL such as new URL('traces/'+name,base)
                     # is rooted at the frozen result directory, not the module.
                     matches=sorted(p for p in (runtime_paths or ()) if not prior_archive(p) and '/'+basename in '/'+p)
                 else:
-                    matches=sorted(p for p in (runtime_paths or ()) if not prior_archive(p) and '/' not in basename and PurePosixPath(p).name in {basename,basename+'.gz'})
+                    # Helper arguments can be nested paths relative to a declared
+                    # result base. Resolve only against the frozen runtime closure;
+                    # literal imports/fetches above remain strict.
+                    matches=sorted(p for p in (runtime_paths or ()) if not prior_archive(p) and any(p.endswith('/'+candidate) for candidate in {basename,basename+'.gz'}))
                 if matches:result.extend(matches);continue
         result.append(target)
     return result

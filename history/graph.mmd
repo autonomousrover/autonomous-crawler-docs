@@ -66,6 +66,10 @@ flowchart TD
   n64["afton-colmap-032"]
   n65["afton-camera-tunnel-033"]
   n66["afton-rover-replay-034"]
+  n67["afton-power-budget-035"]
+  n68["afton-route-energy-036"]
+  n69["afton-solar-mission-037"]
+  n70["afton-solar-mission-038"]
   n0 -->|informs| n1
   n1 -->|informs| n2
   n1 -->|informs| n10
@@ -185,3 +189,12 @@ flowchart TD
   n59 -->|prerequisite_for| n66
   n63 -->|prerequisite_for| n66
   n62 -->|prerequisite_for| n65
+  n56 -->|informs| n67
+  n66 -->|informs| n68
+  n68 -->|informs| n69
+  n67 -->|prerequisite_for| n69
+  n45 -->|informs| n69
+  n69 -->|informs| n70
+  n67 -->|prerequisite_for| n70
+  n68 -->|prerequisite_for| n70
+  n60 -->|informs| n68

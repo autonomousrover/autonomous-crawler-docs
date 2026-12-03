@@ -435,6 +435,28 @@
       "repository_url": "https://github.com/microsoft/playwright",
       "documentation_url": "https://playwright.dev/",
       "license_evidence": "https://github.com/microsoft/playwright/blob/main/LICENSE"
+    },
+    {
+      "id": "pandas",
+      "name": "pandas",
+      "matches": [
+        "pandas"
+      ],
+      "repository_url": "https://github.com/pandas-dev/pandas",
+      "documentation_url": "https://pandas.pydata.org/docs/",
+      "license_evidence": "https://github.com/pandas-dev/pandas/blob/main/LICENSE",
+      "overview": "Time series and data tables"
+    },
+    {
+      "id": "h5py",
+      "name": "h5py",
+      "matches": [
+        "h5py"
+      ],
+      "repository_url": "https://github.com/h5py/h5py",
+      "documentation_url": "https://docs.h5py.org/",
+      "license_evidence": "https://github.com/h5py/h5py/blob/master/LICENSE",
+      "overview": "HDF5 scientific data access"
     }
   ],
   "excluded_software": {

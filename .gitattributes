@@ -15,3 +15,7 @@ showcase/archive/** -text -whitespace
 # Keep acquired Afton evidence and copied viewer bytes exact in Git.
 results/afton/** -text -whitespace
 engineering/afton/** -text -whitespace
+
+# Keep exact new mission data/download bytes from the producing lab snapshot.
+results/afton72/** -text -whitespace
+results/afton72-v2/** -text -whitespace
