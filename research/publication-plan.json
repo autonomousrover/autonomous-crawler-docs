@@ -2,10 +2,10 @@
   "schema_version": 1,
   "baseline_commit": "dcff38a6f6bef26a281d4d887beaeb2c155f5112",
   "confirmed_deployment": {
-    "commit": "dcff38a6f6bef26a281d4d887beaeb2c155f5112",
-    "at": "2026-12-03T13:49:33Z",
-    "evidence": "GitHub Pages deployment8257865599 success2026-12-03T13:49:33Z; https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8257865599/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47119075117",
-    "checkpoint_id": "pre-piwake-dcff38a"
+    "commit": "51e761b327347c76cc3c6e758105e4db05eea817",
+    "at": "2026-12-03T15:18:37Z",
+    "evidence": "GitHub Pages deployment8260249620 succeeded2026-12-03T15:18:37Z at51e761b327347c76cc3c6e758105e4db05eea817. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8260249620/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47136140529/job/144361235798 . Live browser verified116case replay,2200low-harvest489/521=93.9%finite-route service and850synthetic8986.5m/58.2%service; no console errors.",
+    "checkpoint_id": "pi-wake-battery-20261203"
   },
   "publication_experiments": [
     {

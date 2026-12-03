@@ -1,5 +1,5 @@
 {
-  "current": "pre-piwake-dcff38a",
+  "current": "pi-wake-battery-20261203",
   "nodes": [
     {
       "id": "first-planning",
@@ -90,6 +90,15 @@
         "path": "index.html",
         "repository": "https://github.com/pwdel/autonomous-crawler-docs"
       }
+    },
+    {
+      "id": "pi-wake-battery-20261203",
+      "published_at": "2026-12-03T15:18:37Z",
+      "source": {
+        "commit": "51e761b327347c76cc3c6e758105e4db05eea817",
+        "path": "index.html",
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+      }
     }
   ],
   "edges": [
@@ -136,6 +145,11 @@
     {
       "from": "afton72-feasibility-20261203",
       "to": "pre-piwake-dcff38a",
+      "relation": "replaced_by"
+    },
+    {
+      "from": "pre-piwake-dcff38a",
+      "to": "pi-wake-battery-20261203",
       "relation": "replaced_by"
     }
   ]

@@ -4785,6 +4785,792 @@
       "afton-imagery-route-030",
       "afton-terrain-gis-031",
       "afton-colmap-032"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/controller/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/controller/results.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/afton/camera.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/afton/mission.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/afton/reconstruction.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/afton/route.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/afton/terrain.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/afton72/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/assets/lab/results/solar-energy/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/assets/lab/results/solar-power/viewer.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/assets/lab/results/solar-revised-energy/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/assets/lab/web/solar/cad.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/assets/lab/web/solar/dynamics.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/assets/lab/web/solar/revision-cad.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/assets/lab/web/solar/revision-dynamics.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/breadboards.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/electronics.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/loaded.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/packaging.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/pi-wake-battery/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/solar-cad.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/solar-dynamics.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/solar-energy.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/solar-power.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/engineering/solar.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/experiments/controller-program.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/experiments/drive-navigation.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/experiments/electrical-pcb.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/experiments/energy-compute.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/experiments/hardware-sources.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/experiments/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/experiments/mechanics.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/experiments/mission.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/experiments/power-architecture.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/graph.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/afton-camera-tunnel-033.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/afton-colmap-032.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/afton-imagery-route-030.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/afton-power-budget-035.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/afton-route-energy-036.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/afton-rover-replay-034.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/afton-solar-mission-037.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/afton-solar-mission-038.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/afton-terrain-gis-031.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/battery-mass-screen-040.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/bench-drive-stop.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/camera-capture-options-004.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/controller-command-replay-001.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/controller-integration-review-008.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/controller-platform-baseline.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/controller-power-layout-007.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/controller-results-visuals-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/controller-study-program.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/edge-cloud-hybrid-005.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/enclosure-complete-opening-013.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/enclosure-fit-010.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/enclosure-service-revision-012.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/evaluate-perception.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/fresh-observation-fusion-006.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/gnss-uart-breadboard-003.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/homepage-showcase-publication-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/integrated-electronics-009.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/integrated-engineering-publication-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/lab-carrier-layout-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/lab-drive-navigation-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/lab-electrical-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/lab-energy-compute-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/lab-foundation.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/lab-mechanics-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/lab-mission-replay-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/lab-native-pcb-glb-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/lab-recorded-replays-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/lab-static-renditions-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/loaded-crawler-011.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/measure-energy-solar.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/measure-platform.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/pi-battery-mission-041.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/pi-lifecycle-002.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/pi-service-priority-042.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/pi-wake-control-039.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/project-provenance.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/research-site-organization-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/software-platforms-catalog.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-assembly-017.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-energy-016.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-feasibility-019.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-feasibility-022.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-hardware-014.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-isolated-load-020.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-loaded-018.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-mast-dynamics-024.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-powerpath-015.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-revised-energy-026.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-revision-decision-025.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-revision-final-027.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-routed-clearance-028.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-routed-dynamics-029.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-routed-feasibility-030.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-service-revision-023.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-showcase-publication-v2.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/solar-trace-adjudication-021.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/supervised-route-trial.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/survey-wireless.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/system-milestone-publication-v1.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/v1-browser-gallery.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/v1-controller-guide.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/v1-hardware-shortlist.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/v1-notebook-publication.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/v1-power-architecture.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/history/stages/v1-scope.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/review/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/software/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/capability-compute-lifecycle.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/capability-controller.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/capability-generation-storage.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/capability-mobility.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/capability-position-perception.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/capability-power-distribution.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/capability-wireless.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/evidence.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/graph.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/product-rover.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/system-communications.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/system-energy.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/system-navigation-compute.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/systems/system-vehicle.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
+    ],
+    "showcase/archive/pi-wake-battery-20261203/visuals/index.html": [
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031"
     ]
   }
 }
