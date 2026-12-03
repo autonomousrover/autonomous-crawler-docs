@@ -1,0 +1,90 @@
+"""Deployment transport preserves source evidence and exact asset bytes."""
+from pathlib import Path
+import hashlib
+import importlib.util
+import json
+import subprocess
+import tempfile
+import unittest
+
+SCRIPT=Path(__file__).resolve().parents[1]/'scripts/package_pages.py'
+RUNTIME=SCRIPT.with_name('pages_transport_runtime.js')
+
+class PagesPackageTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup)
+        self.root=Path(self.tmp.name).resolve()/'repo';self.root.mkdir();self.out=Path(self.tmp.name).resolve()/'bundle'
+        self.git('init','-q');self.git('config','user.email','test@example.invalid');self.git('config','user.name','Test')
+        self.asset=b'\x00\xff exact payload\r\n'*9000
+        self.write('assets/data.json',self.asset);self.write('showcase/archive/edition/assets/copy.json',self.asset)
+        self.write('index.html',b'<html><head><title>Example</title><script type="module" src="main.js"></script></head><body><img src="assets/data.json?v=3"><a href="assets/data.json#raw">raw</a><iframe src="showcase/archive/edition/page.html"></iframe></body></html>')
+        self.write('showcase/archive/edition/page.html',b'<html><head></head><body><img src="assets/copy.json"><script type="module" src="main.js"></script></body></html>')
+        self.write('assets/style.css',b'body{background:url("data.json?v=3")}')
+        self.write('main.js',b'fetch("assets/data.json?v=3")');self.write('showcase/archive/edition/main.js',b'fetch("assets/copy.json")')
+        self.write('small.txt',b'small');self.write('.nojekyll',b'');self.write('scripts/secret.txt',b'not deployable')
+        self.write('scripts/pages_transport_runtime.js',RUNTIME.read_bytes()if RUNTIME.exists()else b'/* runtime not implemented */')
+        self.git('add','.');self.git('commit','-qm','source fixture')
+        self.source=self.git('rev-parse','HEAD').strip()
+    def git(self,*args):return subprocess.check_output(['git','-C',str(self.root),*args],text=True)
+    def write(self,path,data):
+        p=self.root/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(data)
+    def build(self,**kw):
+        self.assertTrue(SCRIPT.exists(),'package_pages implementation is missing')
+        spec=importlib.util.spec_from_file_location('package_pages',SCRIPT);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+        return module.build(self.root,self.out,source=self.source,**kw)
+    def test_pinned_binary_identity_dedupe_and_source_archive_preservation(self):
+        original=(self.root/'showcase/archive/edition/page.html').read_bytes()
+        self.write('assets/data.json',b'working edit');self.write('untracked-original.jpg',b'private original')
+        result=self.build();m=json.loads((self.out/'assets/pages-transport-manifest.json').read_text());aliases=m['aliases']
+        self.assertEqual(m['source_commit'],self.source)
+        self.assertEqual(aliases['assets/data.json'],aliases['showcase/archive/edition/assets/copy.json'])
+        self.assertEqual((self.out/aliases['assets/data.json']).read_bytes(),self.asset)
+        self.assertFalse((self.out/'assets/data.json').exists());self.assertFalse((self.out/'untracked-original.jpg').exists());self.assertFalse((self.out/'scripts/secret.txt').exists())
+        self.assertEqual((self.root/'showcase/archive/edition/page.html').read_bytes(),original)
+        self.assertEqual((self.out/'main.js').read_bytes(),b'fetch("assets/data.json?v=3")')
+        self.assertTrue((self.out/'.nojekyll').exists());self.assertGreater(m['counts']['source_bytes'],m['counts']['bundle_bytes'])
+    def test_html_css_urls_bootstrap_order_and_archive_relative_paths(self):
+        self.build();m=json.loads((self.out/'assets/pages-transport-manifest.json').read_text());pool=m['aliases']['assets/data.json']
+        html=(self.out/'index.html').read_text();archive=(self.out/'showcase/archive/edition/page.html').read_text()
+        self.assertIn(f'src="{pool}?v=3"',html);self.assertIn(f'href="{pool}#raw"',html)
+        self.assertLess(html.index('assets/pages-transport.js'),html.index('type="module"'))
+        self.assertIn('src="../../../'+pool+'"',archive)
+        self.assertIn('url("'+pool.removeprefix('assets/')+'?v=3")',(self.out/'assets/style.css').read_text())
+        self.assertIn('showcase/archive/edition/page.html',html)
+        transformed={r['path']:r for r in m['transformed']};self.assertIn('index.html',transformed);self.assertIn('assets/style.css',transformed)
+        self.assertEqual(transformed['index.html']['public_sha256'],hashlib.sha256((self.out/'index.html').read_bytes()).hexdigest())
+    def test_inline_css_and_inline_script_are_handled_in_their_own_contexts(self):
+        original=b"<html><head><style>.x{background:url(assets/data.json)}</style><script>const template='<img src=\"assets/data.json\">';</script></head><body style=\"background:url('assets/data.json')\"></body></html>"
+        self.write('inline.html',original);self.git('add','.');self.git('commit','-qm','inline fixture');self.source=self.git('rev-parse','HEAD').strip()
+        self.build();m=json.loads((self.out/'assets/pages-transport-manifest.json').read_text());public=(self.out/'inline.html').read_text();pool=m['aliases']['assets/data.json']
+        self.assertIn('background:url('+pool+')',public);self.assertIn("background:url('"+pool+"')",public)
+        self.assertIn("const template='<img src=\"assets/data.json\">';",public)
+
+    def test_downloads_keep_original_basename_without_forcing_json_downloads(self):
+        self.write('data/terrain.tif',self.asset)
+        self.write('download.html',b'<html><head></head><a href="data/terrain.tif?x=1">DEM</a><a href="assets/data.json">inspect</a><a href="assets/data.json" download>download</a></html>')
+        self.git('add','.');self.git('commit','-qm','download fixture');self.source=self.git('rev-parse','HEAD').strip()
+        self.build();text=(self.out/'download.html').read_text()
+        self.assertIn('download="terrain.tif"',text);self.assertIn('download="data.json"',text)
+        self.assertIn('>inspect</a>',text);self.assertEqual(text.count('download='),2)
+
+    def test_output_refuses_unowned_cleanup_symlinks_and_traversal(self):
+        self.out.mkdir();(self.out/'keep').write_text('keep')
+        with self.assertRaises(ValueError):self.build()
+        self.assertEqual((self.out/'keep').read_text(),'keep')
+        self.out=Path(self.tmp.name)/'link';self.out.symlink_to(self.root,target_is_directory=True)
+        with self.assertRaises(ValueError):self.build()
+        self.out=Path(self.tmp.name)/'child'/'..'/'escape'
+        with self.assertRaises(ValueError):self.build()
+    def test_owned_rebuild_is_safe_and_size_budget_enforced(self):
+        self.build();(self.out/'stale.txt').write_text('stale');self.build()
+        self.assertFalse((self.out/'stale.txt').exists())
+        with self.assertRaisesRegex(ValueError,'budget|limit|large'):self.build(max_bytes=100)
+    def test_runtime_aliases_fetch_request_xhr_images_and_only_known_local_gets(self):
+        self.assertTrue(RUNTIME.exists(),'runtime implementation is missing')
+        test=Path(__file__).with_name('pages_transport_runtime.test.js')
+        self.assertTrue(test.exists(),'runtime semantic test is missing')
+        result=subprocess.run(['node',str(test),str(RUNTIME)],text=True,capture_output=True)
+        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+
+if __name__=='__main__':unittest.main()

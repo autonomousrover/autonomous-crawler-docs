@@ -88,6 +88,13 @@
     ],
     "scripts/build_integrated_engineering.py": [
       "integrated-engineering-publication-v1"
+    ],
+    "docs/experiments/afton-virtual-mission.md": [
+      "afton-imagery-route-030",
+      "afton-terrain-gis-031",
+      "afton-colmap-032",
+      "afton-camera-tunnel-033",
+      "afton-rover-replay-034"
     ]
   }
 }

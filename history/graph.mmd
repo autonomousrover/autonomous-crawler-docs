@@ -61,6 +61,11 @@ flowchart TD
   n59["solar-routed-clearance-028"]
   n60["solar-routed-dynamics-029"]
   n61["solar-routed-feasibility-030"]
+  n62["afton-imagery-route-030"]
+  n63["afton-terrain-gis-031"]
+  n64["afton-colmap-032"]
+  n65["afton-camera-tunnel-033"]
+  n66["afton-rover-replay-034"]
   n0 -->|informs| n1
   n1 -->|informs| n2
   n1 -->|informs| n10
@@ -172,3 +177,11 @@ flowchart TD
   n60 -->|informs| n61
   n55 -->|superseded_by| n61
   n58 -->|superseded_by| n61
+  n9 -->|informs| n62
+  n62 -->|informs| n63
+  n63 -->|informs| n64
+  n64 -->|informs| n65
+  n65 -->|informs| n66
+  n59 -->|prerequisite_for| n66
+  n63 -->|prerequisite_for| n66
+  n62 -->|prerequisite_for| n65

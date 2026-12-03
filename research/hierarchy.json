@@ -1104,6 +1104,48 @@
         "system-vehicle"
       ],
       "rationale": "Source-backed revision with all failures retained. Modeled geometry and motion criteria do not establish physical vehicle, energy, charging or branch-impact acceptance."
+    },
+    "afton-imagery-route-030": {
+      "kind": "evidence",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-position-perception"
+      ],
+      "rationale": "Real-route source processing and ideal replay evidence. Sparse reconstruction,uncertain photo positioning and uncalibrated terrain/vehicle limits remain explicit; no field or autonomous acceptance gate is passed."
+    },
+    "afton-terrain-gis-031": {
+      "kind": "evidence",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-position-perception"
+      ],
+      "rationale": "Real-route source processing and ideal replay evidence. Sparse reconstruction,uncertain photo positioning and uncalibrated terrain/vehicle limits remain explicit; no field or autonomous acceptance gate is passed."
+    },
+    "afton-colmap-032": {
+      "kind": "evidence",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-position-perception"
+      ],
+      "rationale": "Real-route source processing and ideal replay evidence. Sparse reconstruction,uncertain photo positioning and uncalibrated terrain/vehicle limits remain explicit; no field or autonomous acceptance gate is passed."
+    },
+    "afton-camera-tunnel-033": {
+      "kind": "evidence",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-position-perception"
+      ],
+      "rationale": "Real-route source processing and ideal replay evidence. Sparse reconstruction,uncertain photo positioning and uncalibrated terrain/vehicle limits remain explicit; no field or autonomous acceptance gate is passed."
+    },
+    "afton-rover-replay-034": {
+      "kind": "evidence",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-position-perception",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Real-route source processing and ideal replay evidence. Sparse reconstruction,uncertain photo positioning and uncalibrated terrain/vehicle limits remain explicit; no field or autonomous acceptance gate is passed."
     }
   }
 }

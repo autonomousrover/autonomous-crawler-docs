@@ -1,201 +1,99 @@
 {
   "schema_version": 1,
-  "baseline_commit": "f2b6349fba53043e4f2062a3247899b3f5454253",
+  "baseline_commit": "57c262297b0b18eefff0b037e491f31439a850ac",
   "confirmed_deployment": {
-    "commit": "738728d245fff8a5a0cc67ee19a028a578dbae55",
-    "at": "2026-12-02T23:01:17Z",
-    "evidence": "Successful Pages deployment8240935949; https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8240935949/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/46990522706/job/143856239287 ; actual hosted browser captures in review/solar-revision-2026-12-02/capture-manifest.json",
-    "checkpoint_id": "solar-integration-20261202"
+    "commit": "57c262297b0b18eefff0b037e491f31439a850ac",
+    "at": "2026-12-03T00:28:15Z",
+    "evidence": "Successful Pages deployment8242566527; https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8242566527/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47003361751/job/143902070207",
+    "checkpoint_id": "pre-afton-57c2622"
   },
   "publication_experiments": [
     {
-      "node_id": "solar-assembly-017",
+      "node_id": "afton-imagery-route-030",
       "major": true,
       "interactive": {
-        "path": "engineering/solar-cad.html",
+        "path": "engineering/afton/route.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
-          "path": "web/solar/cad.html"
+          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
+          "path": "web/afton/route.html"
         }
       }
     },
     {
-      "node_id": "solar-energy-016",
+      "node_id": "afton-terrain-gis-031",
       "major": true,
       "interactive": {
-        "path": "engineering/solar-energy.html",
+        "path": "engineering/afton/terrain.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
-          "path": "results/solar-energy/index.html"
+          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
+          "path": "web/afton/terrain.html"
         }
       }
     },
     {
-      "node_id": "solar-hardware-014",
+      "node_id": "afton-colmap-032",
       "major": true,
       "interactive": {
-        "path": "engineering/solar-cad.html",
+        "path": "engineering/afton/reconstruction.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
-          "path": "web/solar/cad.html"
+          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
+          "path": "web/afton/reconstruction.html"
         }
       }
     },
     {
-      "node_id": "solar-isolated-load-020",
+      "node_id": "afton-camera-tunnel-033",
       "major": true,
       "interactive": {
-        "path": "engineering/solar-dynamics.html",
+        "path": "engineering/afton/camera.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
-          "path": "web/solar/dynamics.html"
+          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
+          "path": "web/afton/camera.html"
         }
       }
     },
     {
-      "node_id": "solar-loaded-018",
+      "node_id": "afton-rover-replay-034",
       "major": true,
       "interactive": {
-        "path": "engineering/solar-dynamics.html",
+        "path": "engineering/afton/mission.html",
         "source": {
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
-          "path": "web/solar/dynamics.html"
-        }
-      }
-    },
-    {
-      "node_id": "solar-powerpath-015",
-      "major": true,
-      "interactive": {
-        "path": "engineering/solar-power.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
-          "path": "results/solar-power/viewer.html"
-        }
-      }
-    },
-    {
-      "node_id": "solar-trace-adjudication-021",
-      "major": true,
-      "interactive": {
-        "path": "engineering/solar-dynamics.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "e6ea75b2571e6ad40be8421d00051d710210ec01",
-          "path": "web/solar/dynamics.html"
-        }
-      }
-    },
-    {
-      "node_id": "solar-service-revision-023",
-      "major": true,
-      "interactive": {
-        "path": "engineering/solar-cad.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "6618553118a2a04b0a71a9648430219d5cd50bea",
-          "path": "web/solar/revision-cad.html"
-        }
-      }
-    },
-    {
-      "node_id": "solar-revised-energy-026",
-      "major": true,
-      "interactive": {
-        "path": "engineering/solar-energy.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "6618553118a2a04b0a71a9648430219d5cd50bea",
-          "path": "results/solar-revised-energy/index.html"
-        }
-      }
-    },
-    {
-      "node_id": "solar-routed-clearance-028",
-      "major": true,
-      "interactive": {
-        "path": "engineering/solar-cad.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "6618553118a2a04b0a71a9648430219d5cd50bea",
-          "path": "web/solar/revision-cad.html"
-        }
-      }
-    },
-    {
-      "node_id": "solar-routed-dynamics-029",
-      "major": true,
-      "interactive": {
-        "path": "engineering/solar-dynamics.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "6618553118a2a04b0a71a9648430219d5cd50bea",
-          "path": "web/solar/revision-dynamics.html"
+          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
+          "path": "web/afton/mission.html"
         }
       }
     }
   ],
   "reviews": [
     {
-      "node_id": "solar-assembly-017",
-      "decision": "retain-current",
-      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
-    },
-    {
-      "node_id": "solar-energy-016",
-      "decision": "retain-current",
-      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
-    },
-    {
-      "node_id": "solar-hardware-014",
-      "decision": "retain-current",
-      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
-    },
-    {
-      "node_id": "solar-isolated-load-020",
-      "decision": "retain-current",
-      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
-    },
-    {
-      "node_id": "solar-loaded-018",
-      "decision": "retain-current",
-      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
-    },
-    {
-      "node_id": "solar-powerpath-015",
+      "node_id": "afton-imagery-route-030",
       "decision": "feature",
-      "rationale": "Keeps computer shutdown and charging limits visible alongside the mechanical and motion studies."
+      "rationale": "Featured in the four main demonstrations."
     },
     {
-      "node_id": "solar-trace-adjudication-021",
+      "node_id": "afton-terrain-gis-031",
+      "decision": "feature",
+      "rationale": "Featured in the four main demonstrations."
+    },
+    {
+      "node_id": "afton-colmap-032",
+      "decision": "feature",
+      "rationale": "Featured in the four main demonstrations."
+    },
+    {
+      "node_id": "afton-camera-tunnel-033",
       "decision": "retain-current",
-      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
+      "rationale": "Camera presets remain prominent in the ordered five-phase homepage series; the four main demonstrations emphasize the full rover, source route, measured terrain and reconstruction boundary."
     },
     {
-      "node_id": "solar-service-revision-023",
-      "decision": "retain-current",
-      "rationale": "Retain this study in the directed history beneath the newer routed layout, motion and energy demonstrations. Its original failures, source and evidence remain accessible."
-    },
-    {
-      "node_id": "solar-revised-energy-026",
+      "node_id": "afton-rover-replay-034",
       "decision": "feature",
-      "rationale": "Connects hardware changes to the power budget and preserves every unmet-demand case."
-    },
-    {
-      "node_id": "solar-routed-clearance-028",
-      "decision": "feature",
-      "rationale": "Shows the latest integrated layout and complete mass accounting, with the failed first routing retained."
-    },
-    {
-      "node_id": "solar-routed-dynamics-029",
-      "decision": "feature",
-      "rationale": "Makes both mobility successes and failures inspectable with complete payload mass and saved poses."
+      "rationale": "Featured in the four main demonstrations."
     }
   ],
   "software_reconciled": true

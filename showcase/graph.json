@@ -1,5 +1,5 @@
 {
-  "current": "solar-integration-20261202",
+  "current": "pre-afton-57c2622",
   "nodes": [
     {
       "id": "first-planning",
@@ -45,6 +45,15 @@
         "path": "index.html",
         "repository": "https://github.com/pwdel/autonomous-crawler-docs"
       }
+    },
+    {
+      "id": "pre-afton-57c2622",
+      "published_at": "2026-12-03T00:28:15Z",
+      "source": {
+        "commit": "57c262297b0b18eefff0b037e491f31439a850ac",
+        "path": "index.html",
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+      }
     }
   ],
   "edges": [
@@ -66,6 +75,11 @@
     {
       "from": "pre-solar-f2b6349",
       "to": "solar-integration-20261202",
+      "relation": "replaced_by"
+    },
+    {
+      "from": "solar-integration-20261202",
+      "to": "pre-afton-57c2622",
       "relation": "replaced_by"
     }
   ]

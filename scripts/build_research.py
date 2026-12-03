@@ -170,6 +170,8 @@ def main(check=False):
             if path in {'index.html','history/graph.html','showcase/demos/cad.html'} or path.startswith('systems/'):
                 text=re.sub(r'\s*</main>',lambda _:'\n'+facts+'\n</main>',BLOCK.sub('',text),count=1)
             else:text=attach(text,facts)
+        if path.startswith('engineering/afton/') and 'assets/afton-integration.css' not in text:
+            text=text.replace('</head>','<link rel="stylesheet" href="../../assets/afton-integration.css"></head>',1)
         if path!='showcase/demos/cad.html':text=context(text,path,owners,hierarchy)
         return primary_navigation(text,path)
     tracked=subprocess.check_output(['git','ls-files','*.html'],cwd=ROOT,text=True).splitlines()
@@ -209,6 +211,10 @@ def main(check=False):
     tracked_systems={Path(p).relative_to('systems') for p in subprocess.check_output(['git','ls-files','systems'],cwd=ROOT,text=True).splitlines()}
     publish_history(ROOT/'systems',{Path(p):v for p,v in system_expected.items()},tracked_systems,check,marker='.engineering-story-generated')
     files=sorted({ROOT/p for p in pages}|{ROOT/'history'/p for p in generated_paths if p.suffix=='.html'})
+    # Preserve original lab hashes while declaring the site's added stage facts.
+    if (ROOT/'engineering/afton/publication-manifest.json').is_file():
+        from build_afton_mission import record_site_derivatives
+        record_site_derivatives(ROOT,check=check)
     broken=check_links(files)
     if broken: raise ValueError('Broken local research/site links:\n'+'\n'.join(broken))
     return dict(nodes=len(nodes),edges=len(registry['edges']),registered_pages=len(pages),

@@ -19,6 +19,10 @@
     {
       "path": "research/showcases/solar-integration-20261202.json",
       "sha256": "fd5011c63863920a8862b54bb303a1f4bbe61192235d95483d68914ba5035861"
+    },
+    {
+      "path": "research/showcases/pre-afton-57c2622.json",
+      "sha256": "957acd6755297f36b004ba6cc67bad8903edfcc70b8317e2c2600f0a1b7b1af8"
     }
   ],
   "output": ".showcase-build",

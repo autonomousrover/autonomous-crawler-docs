@@ -10,3 +10,7 @@ node_modules/
 _sources/
 
 .showcase-build/
+
+# Local dependency symlink used for verification.
+/node_modules
+_site/

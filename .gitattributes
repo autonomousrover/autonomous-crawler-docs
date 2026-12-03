@@ -12,3 +12,6 @@ engineering/assets/lab/** -text -whitespace
 engineering/assets/vendor/*.js -whitespace
 # Frozen homepage/viewer editions preserve exact source bytes, including CSV CRLF.
 showcase/archive/** -text -whitespace
+# Keep acquired Afton evidence and copied viewer bytes exact in Git.
+results/afton/** -text -whitespace
+engineering/afton/** -text -whitespace

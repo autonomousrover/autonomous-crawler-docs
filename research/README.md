@@ -83,3 +83,17 @@ exempt from regenerated menus/stage panels so its appearance and hashes survive.
 The surrounding History page links source context, notebooks and edition lineage.
 After confirmed deployment, append the new edition using the vendored showcase
 CLI and rebuild History. Never reuse an edition ID or mutate its asset paths.
+
+## Bounded Pages deployment
+
+The workflow validates source notebooks and frozen archive hashes, then packages
+one committed tree with `scripts/package_pages.py`. Large repeated data and image
+assets share a content-addressed pool in the deployment bundle. Original source
+and archive bytes remain unchanged in Git; deployed HTML/CSS declare transport
+URL variants in `assets/pages-transport-manifest.json`. The bootstrap routes known
+same-origin asset requests to byte-identical pool files before viewer code runs.
+All experiment HTML URLs remain stable. The package refuses a bundle over900MB;
+no original Mapillary photo archive or local COLMAP database is included.
+
+Local publication checks can select the clean pinned lab explicitly with
+`CRAWLER_LAB_REPO=/path/to/autonomous-crawler-lab python3 -m unittest discover -s tests -v`.

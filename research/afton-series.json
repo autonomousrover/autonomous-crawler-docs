@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "phases": [
+    {
+      "node_id": "afton-imagery-route-030",
+      "title": "The photographed trail",
+      "caption": "122 actual images, captured every 2 seconds, preserve the source GPS route and attribution.",
+      "page": "engineering/afton/route.html",
+      "preview": {
+        "path": "results/afton/route-overview.png",
+        "sha256": "1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024"
+      }
+    },
+    {
+      "node_id": "afton-terrain-gis-031",
+      "title": "Measure the climb",
+      "caption": "The 187.5 m mapped trail rises33.9 m in the 0.5 m lidar-derived terrain.",
+      "page": "engineering/afton/terrain.html",
+      "preview": {
+        "path": "results/afton/terrain/qgis_layout.png",
+        "sha256": "7bd896c08dc3cade6050d1ab22bd197239dea8c15de474b2ab7820f0b2659326"
+      }
+    },
+    {
+      "node_id": "afton-colmap-032",
+      "title": "Two fragments, with gaps",
+      "caption": "COLMAP registered 9 of 122 photos into two sparse components; no full-route surface is claimed.",
+      "page": "engineering/afton/reconstruction.html",
+      "preview": {
+        "path": "results/afton/colmap/sparse-fragments.png",
+        "sha256": "45ae2fc1b091723ba04eed3d218216f62bd8fc2ad9edf911419637a2da2a5f6a"
+      }
+    },
+    {
+      "node_id": "afton-camera-tunnel-033",
+      "title": "What smaller images retain",
+      "caption": "Compare RGB and grayscale presets without pretending a resize lowers the camera viewpoint.",
+      "page": "engineering/afton/camera.html",
+      "preview": {
+        "path": "results/afton/camera-comparison.png",
+        "sha256": "9bd1fd0de990225d7b3fe2194fc239fd6ce3894fbd562d709cc0e702141c62f0"
+      }
+    },
+    {
+      "node_id": "afton-rover-replay-034",
+      "title": "A rover on the Afton climb",
+      "caption": "Watch the current full CAD payload follow the terrain with synchronized third-person, camera and source-photo views.",
+      "page": "engineering/afton/mission.html",
+      "preview": {
+        "path": "results/afton/captures/mission-preview.jpg",
+        "sha256": "7bbbb8fbfe659ccea6a9c8702095851c380d7d64b5f9be6e42176dbf3728f413"
+      }
+    }
+  ]
+}

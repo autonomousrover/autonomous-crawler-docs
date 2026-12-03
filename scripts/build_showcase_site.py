@@ -64,6 +64,18 @@ def software_table(data):
     return '<section class="section wrap software-index" id="simulation-software" aria-labelledby="software-title"><h2 id="software-title">The open source toolbox.</h2><p>Follow each tool into its recorded experiments, CAD or visualization stages. Candidates with no recorded use show N/A.</p><div class="toolbox-table" tabindex="0" role="region" aria-label="Software catalog; scroll to explore all tools"><table><thead><tr><th scope="col">Software</th><th scope="col">Overview</th><th scope="col">Repository / documentation</th><th scope="col">Used in experiments / stages</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div><p class="section-link"><a href="software/">Platform roles and reference notes</a> · <a href="research/software.json">Catalog and source links</a></p></section>'
 
 
+def afton_series(root,data):
+    path=root/'research/afton-series.json'
+    if not path.exists():return ''
+    series=json.loads(path.read_text());nodes={n['id']:n for n in data['registry']['nodes']};items=[]
+    for index,phase in enumerate(series['phases'],1):
+        node=nodes[phase['node_id']];artifact(root,phase['preview']);local(root,phase['page'])
+        if node['status'] not in {'completed','failed','superseded'}:raise ValueError('Unfinished Afton phase cannot be presented as completed')
+        if not any(a['path']==phase['preview']['path'] and a['sha256']==phase['preview']['sha256'] for a in node['artifacts']):raise ValueError('Phase preview must match registered evidence')
+        items.append(f'<li data-afton-phase="{e(node["id"])}"><a href="{e(phase["page"],quote=True)}"><img src="{e(phase["preview"]["path"],quote=True)}" alt="{e(phase["caption"],quote=True)}" loading="lazy"><span>Phase {index}</span><h3>{e(phase["title"])}</h3></a><p>{e(phase["caption"])}</p><a href="history/stages/{e(node["id"])}.html">Experiment notebook</a></li>')
+    return '<section class="section wrap afton-series" id="afton-mission"><h2>A real trail, in five experiments.</h2><p>Follow the photographed Afton route from source images through measured terrain, a partial reconstruction, camera presets and an ideal rover replay. Each phase keeps its evidence and limits.</p><ol>'+''.join(items)+'</ol><p>Images: allen / Mapillary / CC BY-SA 4.0. <a href="https://www.mapillary.com/developer/api-documentation/">Mapillary API</a> is an imagery service; QGIS, GDAL and COLMAP are processing tools. Terrain and trail references: Minnesota DNR and MnGeo. <a href="engineering/afton/route.html">Start with the source route</a>.</p></section>'
+
+
 def homepage(text,root,registry):
     data=presentation(root)
     text=BLOCK.sub('',text)
@@ -73,11 +85,11 @@ def homepage(text,root,registry):
         parts.append(f'<article class="demo-card'+(' demo-feature' if main else '')+f'" data-featured-experiment="{card["node_id"]}">')
         parts.append(f'<a class="demo-preview" href="{e(card["results_page"],quote=True)}" aria-label="Open experiment: {e(card["title"],quote=True)}"><img src="{card["preview"]["path"]}" alt="{e(card["caption"],quote=True)}" width="1280" height="720"'+(' fetchpriority="high"' if main else ' loading="lazy"')+'></a>')
         parts.append('<div class="demo-copy"><p class="demo-scope">'+e(card['scope_label'])+'</p><h3><a href="'+card['results_page']+'">'+e(card['title'])+'</a></h3><p>'+e(card['caption'])+'</p>')
-        if main:
+        if main and card['interactive']['path']=='engineering/solar-cad.html':
             parts.append('<button class="button demo-launch" type="button" data-open-cad aria-expanded="false" aria-controls="homepage-cad">Load interactive CAD</button><div id="homepage-cad" class="homepage-cad" hidden data-demo-src="showcase/demos/cad.html"></div>')
         else:parts.append('<a class="demo-action" href="'+card['interactive']['path']+'">Open demonstration <span aria-hidden="true">↗</span></a>')
         parts.append('<p class="demo-evidence"><a href="'+card['experiment_page']+'">Experiment notebook</a> · <a href="history/graph.html">Research history</a></p></div></article>')
-    block=START+'<section class="section wrap demonstrations" id="demonstrations" aria-labelledby="demo-title"><div class="showcase-heading"><h2 id="demo-title">See the rover take shape.</h2><p>Explore the designs, replay the models, and follow each finding back to its experiment.</p></div><div class="demo-grid">'+''.join(parts)+'</div><p class="showcase-boundary">These are engineering models and recorded experiments. Physical system acceptance remains open.</p></section>'+software_table(data)+'<section class="section wrap" id="earlier-workbench"><h2>Earlier on the workbench.</h2><p>Trace the controller breadboard guide, planned GNSS wiring and integrated logical breadboard into the current design. Diagrams and simulations retain their original evidence scope.</p><p><a class="button" href="engineering/breadboards.html">Explore breadboard research</a></p></section>'+END
+    block=START+'<section class="section wrap demonstrations" id="demonstrations" aria-labelledby="demo-title"><div class="showcase-heading"><h2 id="demo-title">See the rover take shape.</h2><p>Explore the designs, replay the models, and follow each finding back to its experiment.</p></div><div class="demo-grid">'+''.join(parts)+'</div><p class="showcase-boundary">These are engineering models and recorded experiments. Physical system acceptance remains open.</p></section>'+afton_series(root,data)+software_table(data)+'<section class="section wrap" id="earlier-workbench"><h2>Earlier on the workbench.</h2><p>Trace the controller breadboard guide, planned GNSS wiring and integrated logical breadboard into the current design. Diagrams and simulations retain their original evidence scope.</p><p><a class="button" href="engineering/breadboards.html">Explore breadboard research</a></p></section>'+END
     anchor='<!-- milestone-overview:start -->'
     if anchor not in text:raise ValueError('Missing system hierarchy insertion point')
     text=text.replace(anchor,block+'\n'+anchor,1)
@@ -120,6 +132,8 @@ def history(text,root):
 
 def cad_demo(root):
     selection=json.loads((root/'research/showcase-selection.json').read_text())
+    if selection['cards'][0]['node_id'] not in {'solar-routed-clearance-028','solar-assembly-017','enclosure-complete-opening-013'}:
+        return {}  # Keep the existing CAD URL when the homepage feature is another system.
     if selection['cards'][0]['node_id']=='solar-routed-clearance-028':
         page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Explore the routed solar assembly</title><style>body{margin:0;background:#eef2eb}iframe{width:100%;height:470px;border:0}p{font:13px system-ui;margin:.6rem}a{color:#245d4b}</style></head><body><main><iframe src="../../engineering/assets/lab/web/solar/revision-cad.html?revision=028&amp;compact=1" title="Executed routed solar CAD; six camera and panel variants"></iframe><p><a href="../../engineering/solar-cad.html" target="_top">Full experiment, component masses and limitations</a></p></main></body></html>'''
         return {'showcase/demos/cad.html':page,'showcase/demos/cad.js':'// Exact native routed CAD is served from pinned lab assets.\n'}
@@ -145,6 +159,17 @@ def review_page(text,root):
     start='<!-- showcase-captures:start -->';end='<!-- showcase-captures:end -->'
     text=re.sub(re.escape(start)+'.*?'+re.escape(end), '',text,flags=re.S)
     sections=[]
+    afton=root/'results/afton/captures/capture-manifest.json'
+    if afton.is_file():
+        captures=json.loads(afton.read_text())['captures']
+        owners={'route':'afton-imagery-route-030','terrain':'afton-terrain-gis-031','reconstruction':'afton-colmap-032','camera':'afton-camera-tunnel-033','mission':'afton-rover-replay-034'}
+        shots=[]
+        for capture in captures:
+            name=Path(capture['path']).name
+            if not name.endswith('-desktop.png'):continue
+            owner=owners[name.split('-')[0]]
+            shots.append('<figure><a href="../'+capture['path']+'"><img src="../'+capture['path']+'" alt="'+e(capture['context'],quote=True)+'" loading="lazy"></a><figcaption>'+e(capture['context'])+' <a href="../history/stages/'+owner+'.html">Experiment notebook</a>.</figcaption></figure>')
+        sections.append('<section id="afton-captures"><h2>First virtual mission: Afton trail</h2><p>Actual source-viewer browser captures for all five phases. These show image processing, GIS evidence and recorded ideal replay; they are not physical rover tests.</p><div class="review-shots">'+''.join(shots)+'</div><p><a href="../results/afton/captures/capture-manifest.json">All14 captures, browser versions and control checks</a> · <a href="../engineering/afton/mission.html">Open the rover mission</a></p></section>')
     for folder,title,notebook in [
         ('solar-revision-2026-12-02','Solar revision: live assembly, wiring and motion','solar-showcase-publication-v2'),
         ('showcase-2026-12-02','Homepage demonstrations and presentation history','homepage-showcase-publication-v1')]:

@@ -1,92 +1,88 @@
 {
   "schema_version": 1,
-  "id": "solar-integration-2026-12",
+  "id": "afton-virtual-mission-2026-12",
   "cards": [
     {
-      "node_id": "solar-routed-clearance-028",
-      "title": "A clearer view of the rover",
-      "caption": "Inspect the upward-facing panel, connected cable loop, compact GPS stalk and centered camera. Compare 100mm, 50mm and folded poses; real installation remains unvalidated.",
-      "scope_label": "Native CAD study",
-      "why_featured": "Shows the latest integrated layout and complete mass accounting, with the failed first routing retained.",
+      "node_id": "afton-rover-replay-034",
+      "title": "A rover on the Afton climb",
+      "caption": "Watch the current full CAD payload follow the terrain with synchronized third-person, camera and source-photo views.",
+      "scope_label": "Ideal kinematic terrain replay",
+      "why_featured": "Makes the first real-route mission inspectable while preserving source evidence and reconstruction limitations.",
       "preview": {
-        "path": "results/visual-captures-solar-revision-20261202/homepage-cad-preview.jpg",
-        "sha256": "bdc37b24069e1939ad03ecf2be75270abf03cfbc37efa4f85b9d5aaaa9832dbd"
+        "path": "results/afton/captures/mission-preview.jpg",
+        "sha256": "7bbbb8fbfe659ccea6a9c8702095851c380d7d64b5f9be6e42176dbf3728f413"
       },
-      "experiment_page": "history/stages/solar-routed-clearance-028.html",
-      "results_page": "engineering/solar-cad.html",
+      "experiment_page": "history/stages/afton-rover-replay-034.html",
+      "results_page": "engineering/afton/mission.html",
       "interactive": {
-        "path": "engineering/solar-cad.html",
-        "sha256": "d726ca1fdd33f6aa1067e13d78889f8aeced3ab0c10a3a5fcc10743d2af62d74",
+        "path": "engineering/afton/mission.html",
         "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
-          "commit": "00ca537bf8410ae9bfaaf97679265eabf838078a",
-          "path": "engineering/solar-cad.html"
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
+          "path": "web/afton/mission.html"
         }
       }
     },
     {
-      "node_id": "solar-routed-dynamics-029",
-      "title": "Can the complete rover climb?",
-      "caption": "Replay the full loaded geometry across 420 recorded cases. 111 meet the stated criteria; representative hills roll back after drive power ends.",
-      "scope_label": "Recorded full-contact simulation",
-      "why_featured": "Makes both mobility successes and failures inspectable with complete payload mass and saved poses.",
+      "node_id": "afton-imagery-route-030",
+      "title": "The photographed trail",
+      "caption": "122 actual images, captured every 2 seconds, preserve the source GPS route and attribution.",
+      "scope_label": "Real photographed route",
+      "why_featured": "Makes the first real-route mission inspectable while preserving source evidence and reconstruction limitations.",
       "preview": {
-        "path": "results/visual-captures-solar-revision-20261202/routed-obstacle-10.jpg",
-        "sha256": "814e195cb9d4472a4baf5ee5460b6781d306e99fae3d52aef658057678cc88d6"
+        "path": "results/afton/route-overview.png",
+        "sha256": "1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024"
       },
-      "experiment_page": "history/stages/solar-routed-dynamics-029.html",
-      "results_page": "engineering/solar-dynamics.html",
+      "experiment_page": "history/stages/afton-imagery-route-030.html",
+      "results_page": "engineering/afton/route.html",
       "interactive": {
-        "path": "engineering/solar-dynamics.html",
-        "sha256": "577adc9898be626680f63cf109eb9680b075b0863933ba061be11291094db855",
+        "path": "engineering/afton/route.html",
         "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
-          "commit": "00ca537bf8410ae9bfaaf97679265eabf838078a",
-          "path": "engineering/solar-dynamics.html"
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
+          "path": "web/afton/route.html"
         }
       }
     },
     {
-      "node_id": "solar-revised-energy-026",
-      "title": "Balance a day of solar power",
-      "caption": "Compare 139 daily schedules with the revised antenna load. 25 complete one modeled day; sunlight, duty cycles and charging remain assumptions.",
-      "scope_label": "Daily energy model",
-      "why_featured": "Connects hardware changes to the power budget and preserves every unmet-demand case.",
+      "node_id": "afton-terrain-gis-031",
+      "title": "Measure the climb",
+      "caption": "The 187.5 m mapped trail rises33.9 m in the 0.5 m lidar-derived terrain.",
+      "scope_label": "Official GIS terrain study",
+      "why_featured": "Makes the first real-route mission inspectable while preserving source evidence and reconstruction limitations.",
       "preview": {
-        "path": "results/solar-revised-energy/energy-comparison.png",
-        "sha256": "5fc0a120a81b4dab59ba0343f4e38ff3e21c353c7d12b11b47e6a90de857eb1d"
+        "path": "results/afton/terrain/qgis_layout.png",
+        "sha256": "7bd896c08dc3cade6050d1ab22bd197239dea8c15de474b2ab7820f0b2659326"
       },
-      "experiment_page": "history/stages/solar-revised-energy-026.html",
-      "results_page": "engineering/solar-energy.html",
+      "experiment_page": "history/stages/afton-terrain-gis-031.html",
+      "results_page": "engineering/afton/terrain.html",
       "interactive": {
-        "path": "engineering/solar-energy.html",
-        "sha256": "06c67452574fe68357cd57706a4861c41e02e778d02ddd7c78714e98943afb4c",
+        "path": "engineering/afton/terrain.html",
         "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
-          "commit": "00ca537bf8410ae9bfaaf97679265eabf838078a",
-          "path": "engineering/solar-energy.html"
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
+          "path": "web/afton/terrain.html"
         }
       }
     },
     {
-      "node_id": "solar-powerpath-015",
-      "title": "Keep control powered through shutdown",
-      "caption": "Explore charging interlocks and reserve failures. The nominal shutdown case passes; the conservative reserve falls below its voltage limit.",
-      "scope_label": "Functional power model",
-      "why_featured": "Keeps computer shutdown and charging limits visible alongside the mechanical and motion studies.",
+      "node_id": "afton-colmap-032",
+      "title": "Two fragments, with gaps",
+      "caption": "COLMAP registered 9 of 122 photos into two sparse components; no full-route surface is claimed.",
+      "scope_label": "Partial CPU reconstruction",
+      "why_featured": "Makes the first real-route mission inspectable while preserving source evidence and reconstruction limitations.",
       "preview": {
-        "path": "results/solar-power/reserve.svg",
-        "sha256": "b79f881af54eb00ebba6167ebc0c3da6cf3aeab32d3af17df78352f46c3be424"
+        "path": "results/afton/colmap/sparse-fragments.png",
+        "sha256": "45ae2fc1b091723ba04eed3d218216f62bd8fc2ad9edf911419637a2da2a5f6a"
       },
-      "experiment_page": "history/stages/solar-powerpath-015.html",
-      "results_page": "engineering/solar-power.html",
+      "experiment_page": "history/stages/afton-colmap-032.html",
+      "results_page": "engineering/afton/reconstruction.html",
       "interactive": {
-        "path": "engineering/solar-power.html",
-        "sha256": "83533b2f9c8628578f45cebef72ecbf3f19b820cf243d7b8d6adbac284191963",
+        "path": "engineering/afton/reconstruction.html",
         "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
-          "commit": "00ca537bf8410ae9bfaaf97679265eabf838078a",
-          "path": "engineering/solar-power.html"
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
+          "path": "web/afton/reconstruction.html"
         }
       }
     }

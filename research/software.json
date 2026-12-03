@@ -402,10 +402,44 @@
       "documentation_url": "https://github.com/raspberrypi/rpicam-apps#readme",
       "license_evidence": "https://github.com/raspberrypi/rpicam-apps/blob/main/license.txt",
       "overview": "Raspberry Pi camera applications"
+    },
+    {
+      "id": "gdal",
+      "name": "GDAL",
+      "overview": "Geospatial data transformation",
+      "matches": [
+        "GDAL"
+      ],
+      "repository_url": "https://github.com/OSGeo/gdal",
+      "documentation_url": "https://gdal.org/",
+      "license_evidence": "https://github.com/OSGeo/gdal/blob/master/LICENSE.TXT"
+    },
+    {
+      "id": "pillow",
+      "name": "Pillow",
+      "overview": "Image resizing and conversion",
+      "matches": [
+        "Pillow"
+      ],
+      "repository_url": "https://github.com/python-pillow/Pillow",
+      "documentation_url": "https://pillow.readthedocs.io/",
+      "license_evidence": "https://github.com/python-pillow/Pillow/blob/main/LICENSE"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "overview": "Browser testing and screenshots",
+      "matches": [
+        "Playwright"
+      ],
+      "repository_url": "https://github.com/microsoft/playwright",
+      "documentation_url": "https://playwright.dev/",
+      "license_evidence": "https://github.com/microsoft/playwright/blob/main/LICENSE"
     }
   ],
   "excluded_software": {
     "Engineering Story": "Internal project workflow plugin; not a publicly accessible simulation platform.",
-    "Research Workflow": "Internal project workflow plugin; not a publicly accessible simulation platform."
+    "Research Workflow": "Internal project workflow plugin; not a publicly accessible simulation platform.",
+    "Mapillary Graph API": "Proprietary imagery service, not an open-source simulation platform. Imagery is separately CC BY-SA4.0; API and per-image provenance are linked in the Afton source experiment."
   }
 }

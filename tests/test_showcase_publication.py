@@ -43,10 +43,33 @@ class ShowcasePublicationTests(unittest.TestCase):
         self.assertEqual(text.count('data-featured-experiment='),4)
         self.assertLess(text.index('id="demonstrations"'),text.index('data-milestone-overview'))
         self.assertLess(text.index('id="simulation-software"'),text.index('data-milestone-overview'))
-        self.assertIn('showcase/demos/cad.html',text)
-        self.assertIn('Load interactive CAD',text)
+        self.assertIn('engineering/afton/mission.html',text)
+        self.assertNotIn('Load interactive CAD',text)
+        self.assertEqual(text.count('data-afton-phase='),5)
+        phases=['afton-imagery-route-030','afton-terrain-gis-031','afton-colmap-032','afton-camera-tunnel-033','afton-rover-replay-034']
+        positions=[text.index('data-afton-phase=\"'+ident+'\"') for ident in phases]
+        self.assertEqual(positions,sorted(positions))
         self.assertIn('N/A',text)
         self.assertIn('history/stages/enclosure-complete-opening-013.html',text)
+
+    def test_non_cad_feature_opens_its_actual_experiment(self):
+        from unittest.mock import patch
+        import copy
+        import build_showcase_site as site
+        data=copy.deepcopy(site.presentation(ROOT))
+        data['selection']['cards'][0]['interactive']['path']='engineering/afton/mission.html'
+        data['selection']['cards'][0]['results_page']='engineering/afton/mission.html'
+        with patch.object(site,'presentation',return_value=data):
+            text=site.homepage((ROOT/'index.html').read_text(),ROOT,data['registry'])
+        self.assertNotIn('Load interactive CAD',text)
+        self.assertIn('href="engineering/afton/mission.html"',text)
+
+    def test_non_cad_feature_keeps_the_existing_cad_demo(self):
+        from unittest.mock import patch
+        import build_showcase_site as site
+        data=json.loads((ROOT/'research/showcase-selection.json').read_text())
+        self.assertEqual(data['cards'][0]['node_id'],'afton-rover-replay-034')
+        self.assertEqual(site.cad_demo(ROOT),{})
 
     def test_usage_is_evidence_derived_and_all_tools_are_accounted_for(self):
         from build_showcase_site import presentation

@@ -1,5 +1,6 @@
 """Research registration and preserved-URL integration tests."""
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -114,7 +115,7 @@ class ResearchSiteTests(unittest.TestCase):
 
     def test_lab_owned_version_metadata_cannot_diverge_silently(self):
         import sync_research
-        lab=ROOT/'_sources/autonomous-crawler-lab'
+        lab=Path(os.environ['CRAWLER_LAB_REPO']) if os.environ.get('CRAWLER_LAB_REPO') else ROOT/'_sources/autonomous-crawler-lab'
         if not lab.is_dir(): lab=ROOT.parent/'autonomous-crawler-lab'
         with tempfile.TemporaryDirectory() as directory:
             target=Path(directory)

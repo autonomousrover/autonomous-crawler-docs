@@ -14,7 +14,16 @@ def frame(title,body):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} — Autonomous Crawler</title><link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/site.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header wrap"><a class="brand" href="../index.html"><img src="../assets/logo.png" width="42" height="42" alt="">Autonomous Crawler</a><nav aria-label="Research sections"><a href="../controller/">Controller experiment</a><a href="../experiments/controller-program.html">Experiment program</a><a href="../software/">Software platforms</a><a href="../history/graph.html">Full history</a></nav></header><main class="wrap report" id="main">{body}</main><footer class="wrap"><a href="../index.html">Project home</a><a href="../history/">Registered notebooks</a></footer></body></html>\n'''
 
 
-def catalog_body(catalog,sources):
+def catalog_body(catalog,sources,registry=None):
+    # Keep the historical catalog artifact unchanged; show actual newer executions.
+    import copy
+    catalog=copy.deepcopy(catalog)
+    for platform in catalog['platforms']:
+        if platform['name'] not in {'QGIS','COLMAP'}:continue
+        candidates=[(node,tool) for node in (registry or {}).get('nodes',[]) if node['status'] in {'completed','failed','superseded'} for tool in node.get('software',[]) if tool['name']==platform['name'] and tool.get('version')]
+        if candidates:
+            node,tool=max(candidates,key=lambda row:row[0]['created_at'])
+            platform.update(status='used',version=tool['version'],evidence=node['id'])
     refs={p['repository']:p for p in sources['projects']}
     body='<h1>Open-source software platforms</h1><p>Choose a tool for an experimental question, then pin its version and inputs on that experiment. This shortlist recovers the earlier <a href="../docs/architecture.md">architecture research</a> and <a href="../docs/research/001-initial-codex-research.md">preserved discussion</a>; it is not an exhaustive directory.</p>'
     body+='<p><strong>Used versions</strong> below identify existing project runs, not current upstream releases. <strong>Candidates</strong> have not been selected or exercised by this project. CAD, data tools, firmware frameworks and viewers serve different roles from physics/circuit simulators.</p>'
@@ -35,6 +44,7 @@ def catalog_body(catalog,sources):
             source_note='' if source['verified'] else '<br><small>Repository API lookup unavailable; official documentation linked.</small>'
             body+=f'<tr data-platform="{e(platform["name"],quote=True)}"><th scope="row"><a href="{e(url,quote=True)}">{e(platform["name"])}</a>{source_note}</th><td>{e(platform["role"])}</td><td>{status}</td><td><a href="{e(license_url,quote=True)}">{e(license_name)}</a></td></tr>'
         body+='</tbody></table></div></section>'
+    body+='<h2>Real-route data sources</h2><p>The Afton mission uses the <a href="https://www.mapillary.com/developer/api-documentation/">Mapillary Graph API</a> for publicly attributed source imagery, <a href="https://mntopo.gis.data.mn.gov/">Minnesota MnTopo</a> for lidar-derived terrain and the <a href="https://files.dnr.state.mn.us/maps/state_parks/spk00100_summer.pdf">official DNR park map</a>. These are data services and sources; their licenses are separate from the open-source processing tools. <a href="../engineering/afton/route.html">Inspect the five Afton experiments</a>.</p>'
     body+='<h2>Selection and reproducibility</h2><p>ROS 2/Gazebo distribution pairing and supported host platforms need to be selected together using <a href="https://gazebosim.org/docs/latest/ros_installation/">the official compatibility guide</a>. The checked upstream revision in the source ledger is discovery evidence, not the producing revision of an older experiment.</p>'
     body+='<p>Repository license metadata is only a pointer: component licenses, datasets, assets, model weights and hosted-service terms are checked for the selected experiment. An unresolved SPDX entry is shown explicitly. See <a href="../research/evidence/software-platform-sources-2026-12-01.json">the dated source/commit ledger</a> for actual lookup results.</p>'
     return body
@@ -110,6 +120,6 @@ def generated_pages(root,registry):
     else:
         end=current.index('</h1>')+len('</h1>');current=current[:end]+'\n'+block+current[end:]
     return {'controller/results.html':frame('EXP-001 visual results',results_body(rows,summary,origin)),
-            'software/index.html':frame('Open-source software platforms',catalog_body(catalog,sources)),
+            'software/index.html':frame('Open-source software platforms',catalog_body(catalog,sources,registry)),
             'experiments/controller-program.html':frame('Controller-centered experiment program',program_body(registry)),
             'controller/index.html':current}
