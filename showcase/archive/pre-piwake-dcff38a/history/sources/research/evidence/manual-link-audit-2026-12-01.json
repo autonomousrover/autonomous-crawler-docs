@@ -1,0 +1,98 @@
+{
+  "checked_at": "2026-12-01T22:58:28.437491+00:00",
+  "method": "HTTP HEAD with normal certificate verification; availability check, not document-content verification",
+  "results": [
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0279/0034/6416/files/MB100-G2_Instruction_Manual.pdf?v=1777273600",
+      "status": 200,
+      "resolved_url": "https://cdn.shopify.com/s/files/1/0279/0034/6416/files/MB100-G2_Instruction_Manual.pdf?v=1777273600",
+      "scope": "availability only; no compatibility or live-price assertion"
+    },
+    {
+      "url": "https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf",
+      "status": 200,
+      "resolved_url": "https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf",
+      "scope": "availability only; no compatibility or live-price assertion"
+    },
+    {
+      "url": "https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+      "status": 200,
+      "resolved_url": "https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+      "scope": "availability only; no compatibility or live-price assertion"
+    },
+    {
+      "url": "https://images.amainhobbies.com/images/resources/RER43481/Manuals/1-RER4348_Ascent-18_4WD_RTR_Brushed_Rock_Crawler%20-%20Manual.pdf",
+      "status": 200,
+      "resolved_url": "https://images.amainhobbies.com/images/resources/RER43481/Manuals/1-RER4348_Ascent-18_4WD_RTR_Brushed_Rock_Crawler%20-%20Manual.pdf",
+      "scope": "availability only; no compatibility or live-price assertion"
+    },
+    {
+      "url": "https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-DEVKITC-1-N8R8/15295894",
+      "status": 403,
+      "note": "Access restriction or server response; historical source retained, no successful retrieval claimed."
+    },
+    {
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS259470ARPWR/14123984",
+      "status": 403,
+      "note": "Access restriction or server response; historical source retained, no successful retrieval claimed."
+    },
+    {
+      "url": "https://www.injora.com/products/injora-mb100-g2-waterproof-brushed-esc-40a-for-1-24-1-18-rc-crawler-scx24-ax24-trx4m",
+      "status": 200,
+      "resolved_url": "https://www.injora.com/products/injora-mb100-g2-waterproof-brushed-esc-40a-for-1-24-1-18-rc-crawler-scx24-ax24-trx4m",
+      "scope": "availability only; no compatibility or live-price assertion"
+    },
+    {
+      "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html#power-supply",
+      "status": 403,
+      "note": "Access restriction or server response; historical source retained, no successful retrieval claimed."
+    },
+    {
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "status": 403,
+      "note": "Access restriction or server response; historical source retained, no successful retrieval claimed."
+    },
+    {
+      "url": "https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler",
+      "status": 200,
+      "resolved_url": "https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler",
+      "scope": "availability only; no compatibility or live-price assertion"
+    },
+    {
+      "url": "https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html",
+      "status": 200,
+      "resolved_url": "https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html",
+      "scope": "availability only; no compatibility or live-price assertion"
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf",
+      "status": 200,
+      "resolved_url": "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf",
+      "scope": "availability only; no compatibility or live-price assertion"
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+      "status": 200,
+      "resolved_url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+      "scope": "availability only; no compatibility or live-price assertion"
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/tps3431.pdf",
+      "status": 200,
+      "resolved_url": "https://www.ti.com/lit/ds/symlink/tps3431.pdf",
+      "scope": "availability only; no compatibility or live-price assertion"
+    },
+    {
+      "url": "https://www.ti.com/product/SN74AHCT125",
+      "status": 200,
+      "resolved_url": "https://www.ti.com/product/SN74AHCT125",
+      "scope": "availability only; no compatibility or live-price assertion"
+    },
+    {
+      "url": "https://www.ti.com/product/TPS3431",
+      "status": 200,
+      "resolved_url": "https://www.ti.com/product/TPS3431",
+      "scope": "availability only; no compatibility or live-price assertion"
+    }
+  ]
+}

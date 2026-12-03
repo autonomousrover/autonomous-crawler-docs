@@ -218,6 +218,9 @@ def main(check=False):
     if (ROOT/'engineering/afton72/publication-manifest.json').is_file():
         from build_afton72 import record_site_derivatives as record_mission_derivatives
         record_mission_derivatives(ROOT,check=check)
+    if (ROOT/'engineering/pi-wake-battery/publication-manifest.json').is_file():
+        from build_pi_wake_battery import record_site_derivatives as record_pi_derivatives
+        record_pi_derivatives(ROOT,check=check)
     broken=check_links(files)
     if broken: raise ValueError('Broken local research/site links:\n'+'\n'.join(broken))
     return dict(nodes=len(nodes),edges=len(registry['edges']),registered_pages=len(pages),

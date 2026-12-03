@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+  "commit": "ea2df8973e9ece6291877d6fb122f14630e0b34c",
+  "files": {
+    "events.csv": {
+      "source_path": "results/controller_protocol/events.csv",
+      "sha256": "f914bd1171aa0b36f2a89715d36893c059d01a4ca861b5b69a778a41cdf2b54b"
+    },
+    "summary.json": {
+      "source_path": "results/controller_protocol/summary.json",
+      "sha256": "a4d41828f3ac0b2046559cc21e31a8f475cd6ac678617b87d934d68467241dd9"
+    },
+    "run-manifest.json": {
+      "source_path": "results/controller_protocol/run-manifest.json",
+      "sha256": "2e4ee9ada5296e30d99d5cf82af76daa4e11a756e146688eb2364ec149f17297"
+    }
+  }
+}

@@ -1,7 +1,28 @@
 {
   "schema_version": 1,
-  "id": "afton72-feasibility-20261203",
+  "id": "pi-wake-battery-20261203",
   "cards": [
+    {
+      "node_id": "pi-service-priority-042",
+      "title": "Budget useful work before driving",
+      "caption": "Bounded Pi sessions improve finite-route service.2200mAh passes the declared low-harvest Afton target; every synthetic90%service target still fails.",
+      "scope_label": "Conditional21-day policy and shared-battery simulation",
+      "why_featured": "Connects local Pi authority, complete-pack mass, useful-task deadlines and fixed-panel solar recovery while preserving failed policies and hardware qualification limits.",
+      "preview": {
+        "path": "results/piwake-captures/service-priority-replay.jpg",
+        "sha256": "b6c7ec035b37660995034ff84d8a217b1f7f3b90bde8df50007af0a4240cba0d"
+      },
+      "experiment_page": "history/stages/pi-service-priority-042.html",
+      "results_page": "engineering/pi-wake-battery/index.html",
+      "interactive": {
+        "path": "engineering/pi-wake-battery/index.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "68d50596b0b118aa49c017f410b361ca4baf3750",
+          "path": "engineering/pi-wake-battery/index.html"
+        }
+      }
+    },
     {
       "node_id": "afton-solar-mission-038",
       "title": "Can solar power the Afton climb?",
@@ -62,27 +83,6 @@
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
           "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
           "path": "web/afton/terrain.html"
-        }
-      }
-    },
-    {
-      "node_id": "afton-colmap-032",
-      "title": "Two fragments, with gaps",
-      "caption": "COLMAP registered 9 of 122 photos into two sparse components; no full-route surface is claimed.",
-      "scope_label": "Partial CPU reconstruction",
-      "why_featured": "Makes the first real-route mission inspectable while preserving source evidence and reconstruction limitations.",
-      "preview": {
-        "path": "results/afton/colmap/sparse-fragments.png",
-        "sha256": "45ae2fc1b091723ba04eed3d218216f62bd8fc2ad9edf911419637a2da2a5f6a"
-      },
-      "experiment_page": "history/stages/afton-colmap-032.html",
-      "results_page": "engineering/afton/reconstruction.html",
-      "interactive": {
-        "path": "engineering/afton/reconstruction.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
-          "path": "web/afton/reconstruction.html"
         }
       }
     }

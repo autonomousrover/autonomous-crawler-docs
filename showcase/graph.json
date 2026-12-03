@@ -1,5 +1,5 @@
 {
-  "current": "afton72-feasibility-20261203",
+  "current": "pre-piwake-dcff38a",
   "nodes": [
     {
       "id": "first-planning",
@@ -81,6 +81,15 @@
         "path": "index.html",
         "repository": "https://github.com/pwdel/autonomous-crawler-docs"
       }
+    },
+    {
+      "id": "pre-piwake-dcff38a",
+      "published_at": "2026-12-03T13:49:33Z",
+      "source": {
+        "commit": "dcff38a6f6bef26a281d4d887beaeb2c155f5112",
+        "path": "index.html",
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+      }
     }
   ],
   "edges": [
@@ -122,6 +131,11 @@
     {
       "from": "pre-afton72-bba03e6",
       "to": "afton72-feasibility-20261203",
+      "relation": "replaced_by"
+    },
+    {
+      "from": "afton72-feasibility-20261203",
+      "to": "pre-piwake-dcff38a",
       "relation": "replaced_by"
     }
   ]

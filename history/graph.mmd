@@ -70,6 +70,10 @@ flowchart TD
   n68["afton-route-energy-036"]
   n69["afton-solar-mission-037"]
   n70["afton-solar-mission-038"]
+  n71["pi-wake-control-039"]
+  n72["battery-mass-screen-040"]
+  n73["pi-battery-mission-041"]
+  n74["pi-service-priority-042"]
   n0 -->|informs| n1
   n1 -->|informs| n2
   n1 -->|informs| n10
@@ -198,3 +202,12 @@ flowchart TD
   n67 -->|prerequisite_for| n70
   n68 -->|prerequisite_for| n70
   n60 -->|informs| n68
+  n26 -->|informs| n71
+  n68 -->|informs| n72
+  n70 -->|informs| n73
+  n71 -->|informs| n73
+  n72 -->|informs| n73
+  n73 -->|informs| n74
+  n29 -->|informs| n71
+  n30 -->|informs| n71
+  n45 -->|informs| n71
