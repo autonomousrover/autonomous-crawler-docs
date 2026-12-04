@@ -7,21 +7,21 @@ Can upward-facing panels, coiled connected PV leads, a compact sky-view antenna 
 The preregistered source and criteria are frozen at 267ba028da29f0b46a4f6fbdc74f2adc47352d5a in configs/solar/revision-cad-protocol.json. Execution is evidence about the stated model, not a physical validation.
 
 ## Inputs and assumptions
-The [151-row inventory](https://github.com/pwdel/autonomous-crawler-lab/blob/b74b0efe275b38183995827bf0ba70f0501add9c/configs/solar/revision-inventory.csv) distinguishes row-total allocations from manufacturer specifications. Battery/payload are counted once; the provisional 600 g glider is separate and is not an OEM measured mass. Native panel solids are retained; most electronics, connectors and antenna geometry are dimensional proxies. The [primary source bundle](https://github.com/pwdel/autonomous-crawler-lab/blob/b74b0efe275b38183995827bf0ba70f0501add9c/research/sources/solar-revision-2026-12-02/findings.md) records exact documents, hashes and the antenna-feed caveat.
+The [151-row inventory](https://github.com/pwdel/autonomous-crawler-lab/blob/c046fa9f576c4b91327e1fbe051918c40cf14f89/configs/solar/revision-inventory.csv) distinguishes row-total allocations from manufacturer specifications. Battery/payload are counted once; the provisional 600 g glider is separate and is not an OEM measured mass. Native panel solids are retained; most electronics, connectors and antenna geometry are dimensional proxies. The [primary source bundle](https://github.com/pwdel/autonomous-crawler-lab/blob/c046fa9f576c4b91327e1fbe051918c40cf14f89/research/sources/solar-revision-2026-12-02/findings.md) records exact documents, hashes and the antenna-feed caveat.
 
 ## Procedure
-Producing source: 267ba028da29f0b46a4f6fbdc74f2adc47352d5a. The [unchanged execution manifest](https://github.com/pwdel/autonomous-crawler-lab/blob/b74b0efe275b38183995827bf0ba70f0501add9c/results/solar-service-revision/run-manifest.json) records exact versions, input/output hashes and invocation. Working directory: the FAST lab checkout on macOS 26.6.2 arm64. Reproduce only into a new result directory after preregistration:
+Producing source: 267ba028da29f0b46a4f6fbdc74f2adc47352d5a. The [unchanged execution manifest](https://github.com/pwdel/autonomous-crawler-lab/blob/c046fa9f576c4b91327e1fbe051918c40cf14f89/results/solar-service-revision/run-manifest.json) records exact versions, input/output hashes and invocation. Working directory: the FAST lab checkout on macOS 26.6.2 arm64. Reproduce only into a new result directory after preregistration:
 
     /private/tmp/solar-cad-venv/bin/python -m experiments.solar_revision results/solar-service-revision
 
-Later actual browser captures have their own source/time/tool metadata in [capture provenance](https://github.com/pwdel/autonomous-crawler-lab/blob/b74b0efe275b38183995827bf0ba70f0501add9c/results/visual-captures-solar-revision-20261202/retained-capture.json); they do not replace producing versions.
+Later actual browser captures have their own source/time/tool metadata in [capture provenance](https://github.com/pwdel/autonomous-crawler-lab/blob/c046fa9f576c4b91327e1fbe051918c40cf14f89/results/visual-captures-solar-revision-20261202/retained-capture.json); they do not replace producing versions.
 
 ## Observations and raw results
 All six cases failed the represented hard-envelope gate: 12 retained component-pair failures per P126 pose and 11 per P105 pose. Native FPC/base/mast, PV/tray/support and coax/bracket intersections were independently confirmed. All represented keepout checks passed. P126 100 mm/folded payload was 801.953166 g nominal; P105 was 915.211919 g. This negative revision remains evidence for the later passage repair.
 
-![Actual result figure](https://raw.githubusercontent.com/pwdel/autonomous-crawler-lab/b74b0efe275b38183995827bf0ba70f0501add9c/results/solar-service-revision/revision-P126-camera100-upright/dimensions-top.svg)
+![Actual result figure](https://raw.githubusercontent.com/pwdel/autonomous-crawler-lab/c046fa9f576c4b91327e1fbe051918c40cf14f89/results/solar-service-revision/revision-P126-camera100-upright/dimensions-top.svg)
 
-![Actual later browser screenshot](https://raw.githubusercontent.com/pwdel/autonomous-crawler-lab/b74b0efe275b38183995827bf0ba70f0501add9c/results/visual-captures-solar-revision-20261202/retained-cad-023.jpg)
+![Actual later browser screenshot](https://raw.githubusercontent.com/pwdel/autonomous-crawler-lab/c046fa9f576c4b91327e1fbe051918c40cf14f89/results/visual-captures-solar-revision-20261202/retained-cad-023.jpg)
 
 ## Failures and exclusions
 All six fit failures and original native reports remain immutable. The historical viewer and its dependencies are pinned to cd66ba550a02d31703a8947cefb9b8f8503d8df4; current defaults display the separate repaired revision.
