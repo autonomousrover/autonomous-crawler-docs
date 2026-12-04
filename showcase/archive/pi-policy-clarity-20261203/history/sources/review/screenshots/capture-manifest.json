@@ -1,0 +1,177 @@
+{
+  "captured_at": "2026-12-02T00:07:55.721Z",
+  "source_commit": "039ff33f4b1b863f8f23230fd1efb445a5044960",
+  "capture_tool": "Codex CUA in-app browser screenshot API",
+  "browser_engine_version": "Not exposed by capture tool",
+  "scope": "Unaltered screenshots of committed local publication preview; no experimental measurements",
+  "screenshots": [
+    {
+      "file": "case-startup.jpg",
+      "label": "startup",
+      "category": "Recorded EXP-001 trace",
+      "source_path": "controller/assets/results/startup.svg",
+      "preview_url": "http://127.0.0.1:8765/controller/assets/results/startup.svg",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/assets/results/startup.svg",
+      "source_sha256": "a60397a0285cd23d6ce2e1f3f465f2afb4c1bba1b5ee6623a306294fa54ede9c",
+      "screenshot_sha256": "fc5c3bfce415fba0a1dc8e2bf61ee206b870b97410902527f49ada953c653f54"
+    },
+    {
+      "file": "case-neutral-synchronization.jpg",
+      "label": "neutral-synchronization",
+      "category": "Recorded EXP-001 trace",
+      "source_path": "controller/assets/results/neutral-synchronization.svg",
+      "preview_url": "http://127.0.0.1:8765/controller/assets/results/neutral-synchronization.svg",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/assets/results/neutral-synchronization.svg",
+      "source_sha256": "ef7c6f9de7bf64b00d080f13c3f1256ba79a5d18c617b7b497fe2d72dfbec9fd",
+      "screenshot_sha256": "8fac8d63232e96ce8a83ad11549e8ebb020cce41891490ccbe8ddd5cacae427a"
+    },
+    {
+      "file": "case-throttle-and-release.jpg",
+      "label": "throttle-and-release",
+      "category": "Recorded EXP-001 trace",
+      "source_path": "controller/assets/results/throttle-and-release.svg",
+      "preview_url": "http://127.0.0.1:8765/controller/assets/results/throttle-and-release.svg",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/assets/results/throttle-and-release.svg",
+      "source_sha256": "2c92d1af7b481c766ba94d2dd8badd55cbb61df81a90e8b1dd3200e549b9a4e4",
+      "screenshot_sha256": "f60e3472d332d3d99bb322dd71b4caa57f4e2585a9fc4d20c92d87f679578311"
+    },
+    {
+      "file": "case-link-loss.jpg",
+      "label": "link-loss",
+      "category": "Recorded EXP-001 trace",
+      "source_path": "controller/assets/results/link-loss.svg",
+      "preview_url": "http://127.0.0.1:8765/controller/assets/results/link-loss.svg",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/assets/results/link-loss.svg",
+      "source_sha256": "c751d28d7786690cda9f1ef119bdbe243d61e9aae51af45cff5eb7d01cef8dcc",
+      "screenshot_sha256": "c81d4f877d009b56f1b6b71e0f8b8e8b2451310c833e832430396fb31679a9e5"
+    },
+    {
+      "file": "case-late-receive.jpg",
+      "label": "late-receive",
+      "category": "Recorded EXP-001 trace",
+      "source_path": "controller/assets/results/late-receive.svg",
+      "preview_url": "http://127.0.0.1:8765/controller/assets/results/late-receive.svg",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/assets/results/late-receive.svg",
+      "source_sha256": "ed6558067ba3606c6171e5d7a37aa51253a11fa9220e9f81fa1057f172aae5df",
+      "screenshot_sha256": "0709193722a0747c357124138cc18e64222e6c5aed324c723cbb42fc8b25be1c"
+    },
+    {
+      "file": "case-physical-stop.jpg",
+      "label": "physical-stop",
+      "category": "Recorded EXP-001 trace",
+      "source_path": "controller/assets/results/physical-stop.svg",
+      "preview_url": "http://127.0.0.1:8765/controller/assets/results/physical-stop.svg",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/assets/results/physical-stop.svg",
+      "source_sha256": "170f6329d3e4084b37591f7fe9f4204f0f7a799d2758051ccdc82067ae82f13a",
+      "screenshot_sha256": "91746ffecd9056ff2c421c91fd58f07e1e7e8d7dda157b969855447d6c8a2a34"
+    },
+    {
+      "file": "case-soft-stop.jpg",
+      "label": "soft-stop",
+      "category": "Recorded EXP-001 trace",
+      "source_path": "controller/assets/results/soft-stop.svg",
+      "preview_url": "http://127.0.0.1:8765/controller/assets/results/soft-stop.svg",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/assets/results/soft-stop.svg",
+      "source_sha256": "12eddf8dc02e1ecd13b6a61c4010cc856e37caf9e3a901baa4c0f333eca892f8",
+      "screenshot_sha256": "a7ed856d59c1f79f85c03e7a3550fce4ede4eab613f936df8c8a897ceb10a055"
+    },
+    {
+      "file": "case-invalid-traffic.jpg",
+      "label": "invalid-traffic",
+      "category": "Recorded EXP-001 trace",
+      "source_path": "controller/assets/results/invalid-traffic.svg",
+      "preview_url": "http://127.0.0.1:8765/controller/assets/results/invalid-traffic.svg",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/assets/results/invalid-traffic.svg",
+      "source_sha256": "50841159ac402077f23217f851f20315fb1e96bc96fef594678554a26cef0497",
+      "screenshot_sha256": "f58e193d0a0cf707c6dfafef0376fc779e19cac25525c00c3fc746ef1fa6f60e"
+    },
+    {
+      "file": "controller-overview.jpg",
+      "label": "Controller signal and power overview",
+      "category": "Proposed design",
+      "source_path": "controller/assets/controller-overview.svg",
+      "preview_url": "http://127.0.0.1:8765/controller/assets/controller-overview.svg",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/assets/controller-overview.svg",
+      "source_sha256": "261a80816664920e9273c1d3d2412b36ed151764976bb63f79ed014db22376a7",
+      "screenshot_sha256": "95fe01e58204e135a6d1399ffaea63d55ea4843b25981a47d588c109c01175c0",
+      "full_page": true
+    },
+    {
+      "file": "breadboard.jpg",
+      "label": "Numbered breadboard and wiring plan",
+      "category": "Proposed design",
+      "source_path": "controller/assets/breadboard.svg",
+      "preview_url": "http://127.0.0.1:8765/controller/assets/breadboard.svg",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/assets/breadboard.svg",
+      "source_sha256": "1933786a886ab0a5a75984339c207b7e5945aae72cc9d64ebf1004d016867842",
+      "screenshot_sha256": "413dfa5bdb298f906c31814a8f01ae83c584d6f667a2abc8f0229d5a9115c91c",
+      "full_page": true
+    },
+    {
+      "file": "controller-page.jpg",
+      "label": "Controller experiment and workbench",
+      "category": "Published page",
+      "source_path": "controller/index.html",
+      "preview_url": "http://127.0.0.1:8765/controller/index.html",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/index.html",
+      "source_sha256": "f8248367aa0f9ff91efec8b748f7aa4e08e2ef2b4d569c45e3a52727a51e4556",
+      "screenshot_sha256": "5d6371802be3053785e90809ff91ac5725d0b8c132edd33b9bcc03fe3a37a92b",
+      "full_page": false
+    },
+    {
+      "file": "results-page.jpg",
+      "label": "Visual results landing page",
+      "category": "Published page",
+      "source_path": "controller/results.html",
+      "preview_url": "http://127.0.0.1:8765/controller/results.html",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/controller/results.html",
+      "source_sha256": "3a5428462b71890de23937033cec41713f48da37c0cec227e7f486a9cc3831d5",
+      "screenshot_sha256": "49c004f6bfb139150f8f1ee78a301c6d5ddedf75c53410d37f385ed4ab4a10ea",
+      "full_page": false
+    },
+    {
+      "file": "notebook.jpg",
+      "label": "EXP-001 experimental notebook",
+      "category": "Experimental record",
+      "source_path": "history/stages/controller-command-replay-001.html",
+      "preview_url": "http://127.0.0.1:8765/history/stages/controller-command-replay-001.html",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/history/stages/controller-command-replay-001.html",
+      "source_sha256": "88509cdbbd5a80b7c96f168edeff57836cf4542de5904b27c77e4084fdc841dd",
+      "screenshot_sha256": "8758ca9bb515954353cb439f211dfd679a497b7646403bf49e97e56f6c786362",
+      "full_page": true
+    },
+    {
+      "file": "program.jpg",
+      "label": "Controller-centered program and focused graph",
+      "category": "Planned experimental program",
+      "source_path": "experiments/controller-program.html",
+      "preview_url": "http://127.0.0.1:8765/experiments/controller-program.html",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/experiments/controller-program.html",
+      "source_sha256": "d948970e03a4feec7d523b1d6761772798f39849fe37cd4e5a7ae94996fe30a0",
+      "screenshot_sha256": "a7adc393b941653c3b88cfb8608a729aa9ff4cac81282a7023fc5a4a26680cb2",
+      "full_page": true
+    },
+    {
+      "file": "software.jpg",
+      "label": "Open-source software catalog",
+      "category": "Reference catalog",
+      "source_path": "software/index.html",
+      "preview_url": "http://127.0.0.1:8765/software/index.html",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/software/index.html",
+      "source_sha256": "7410855c72af988345ea51f292aee51ac0f7ad6ea8b0da9e0bba6969e33f3b0c",
+      "screenshot_sha256": "5a7fcbb6a4753143eea6272bbeea5e9e51eb831b8f8e0edc584a5be6e13519ca",
+      "full_page": true
+    },
+    {
+      "file": "history-graph.jpg",
+      "label": "Complete directed research graph",
+      "category": "Historical navigation",
+      "source_path": "history/graph.html",
+      "preview_url": "http://127.0.0.1:8765/history/graph.html",
+      "public_url": "https://pwdel.github.io/autonomous-crawler-docs/history/graph.html",
+      "source_sha256": "9be8b1619f571e7825efcecbf02108c9eb20893c7c3bc2d762d51bc8bdf93e2d",
+      "screenshot_sha256": "89d8674fc16d64bf57e2ba3357440e643f7b84562f9a92e1c1df5b7d36bea14e",
+      "full_page": true
+    }
+  ]
+}

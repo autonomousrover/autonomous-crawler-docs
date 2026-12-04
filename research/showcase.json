@@ -47,6 +47,10 @@
     {
       "path": "research/showcases/pre-pi-policy-9571313.json",
       "sha256": "49b1986b4de83306210fbd55b8e581d623d1e2cca53fad9f0b1109ed9f0e3d38"
+    },
+    {
+      "path": "research/showcases/pi-policy-clarity-20261203.json",
+      "sha256": "b5b1c55fd584225295ddfea0a0647e5bc732ec7bfbea0d1ebd3d2b0160b7f424"
     }
   ],
   "output": ".showcase-build",

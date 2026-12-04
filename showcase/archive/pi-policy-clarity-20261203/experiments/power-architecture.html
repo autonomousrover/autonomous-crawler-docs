@@ -1,0 +1,297 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Power architecture and pin map — Autonomous Crawler</title><link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/site.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header wrap"><a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="42" height="42">Autonomous Crawler</a><nav aria-label="Main navigation"><a href="../index.html">Project</a><a href="../systems/index.html">Systems</a><a href="../systems/evidence.html">Evidence</a><a href="../history/graph.html">History</a></nav></header><main class="wrap report" id="main"><!-- system-context:start --><p class="system-context">Contributes to: <a href="../systems/system-energy.html">Energy system</a> · <a href="../systems/capability-power-distribution.html">Power distribution and interfaces</a> · <a href="../systems/capability-compute-lifecycle.html">On-demand compute lifecycle</a>. <a href="../systems/graph.html">Milestone graph</a></p><!-- system-context:end -->
+<!-- research-stage-facts:start -->
+<section class="research-stage-facts" aria-label="Registered research stage facts">
+<p><a href="../history/graph.html">Directed research history</a> · <a href="../history/index.html">Stage notebooks and next experiments</a></p>
+<details><summary>Research stage facts, tool versions and evidence</summary>
+<h2><a href="../history/stages/v1-power-architecture.html">Sourced power, watchdog and signal-allocation proposal</a></h2>
+<p><strong>design · completed</strong> · Evidence: documentation · ID <code>v1-power-architecture</code></p>
+<p>First recorded: <time>2026-11-30T23:16:11-06:00</time>. Record updated: <time>2026-11-30T23:16:11-06:00</time>.</p>
+<h3>Software and versions at this stage</h3><ul>
+<li>No executed toolchain version recorded; historical authoring gaps and draft applicability are stated in the stage note.</li>
+</ul><h3>Parts and manuals</h3><ul>
+<li>ESP32-S3-DEVKITC-1-N8R8 — v1.1 header allocation; actual board unconfirmed. <a href="https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-DEVKITC-1-N8R8/15295894">Product reference</a> · <a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html">Manual or datasheet</a></li>
+<li>Raspberry Pi secondary compute candidate — Zero/4B alternatives; no board selected. <a href="https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/">Product reference</a> · <a href="https://www.raspberrypi.com/documentation/computers/getting-started.html#power-supply">Manual or datasheet</a></li>
+<li>TI TPS259470ARPWR candidate — TPS25947 family; actual suffix/behavior requires review. <a href="https://www.digikey.com/en/products/detail/texas-instruments/TPS259470ARPWR/14123984">Product reference</a> · <a href="https://www.ti.com/lit/ds/symlink/tps25947.pdf">Manual or datasheet</a></li>
+<li>TI TPS3431SDRBR candidate — TPS3431; external implementation not validated. <a href="https://www.ti.com/product/TPS3431">Product reference</a> · <a href="https://www.ti.com/lit/ds/symlink/tps3431.pdf">Manual or datasheet</a></li>
+</ul><p>Retrospective source-backed import. Dates identify committed evidence. Authoring/generator runtime versions were not recorded for this historical stage; no numerical or physical execution is inferred.</p>
+<p>Recorded candidate external regulator/switch/watchdog/measurement functions and the proposed logical interface contracts.</p>
+<p>Sources:
+<a href="https://github.com/pwdel/autonomous-crawler-docs/blob/05b74a3f7e2f618f620d5f6e24f47adcf9062cef/docs/research/004-power-controls-sources.md">docs/research/004-power-controls-sources.md at 05b74a3f7e2f</a>
+. <a href="../history/stages/v1-power-architecture.html">Notebook and 1 registered artifacts</a>.</p>
+<p><a href="../history/stages/v1-scope.html">Earlier: V1 scope and two-repository research structure</a> · <a href="../history/stages/v1-hardware-shortlist.html">Later: Manufacturer-sourced crawler and electronics shortlist</a> · <a href="../history/stages/lab-electrical-v1.html">Later: V1 electrical rail, inrush and interlock simulations</a> · <a href="../history/stages/lab-carrier-layout-v1.html">Later: V1 preliminary connector carrier layout</a> · <a href="../history/stages/v1-controller-guide.html">Later: ESP32 steering/throttle bench proposal and interactive command model</a></p>
+</details></section>
+<!-- research-stage-facts:end -->
+<h1 id="v1-power-protection-and-carrier-interfaces">V1 power, protection, and carrier interfaces</h1>
+<p>Research date: 2026-11-30. Origin: delegated engineering research for the current ESP32-primary V1 discussion, checked against manufacturer documentation. Read with <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/05b74a3f7e2f618f620d5f6e24f47adcf9062cef/docs/engineering-handoff.md">engineering handoff</a>, <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/05b74a3f7e2f618f620d5f6e24f47adcf9062cef/docs/architecture.md">architecture</a>, and <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/05b74a3f7e2f618f620d5f6e24f47adcf9062cef/docs/hardware.md">hardware inventory</a>. This is preliminary engineering research, not a certified design or purchase-ready schematic. The owner has authorized the V1 ESP32-primary/Wi-Fi/switched-Pi direction. Specific components and pin mappings remain proposals; earlier suggestions are historical research.</p>
+<h2 id="recommended-partition">Recommended partition</h2>
+<p><strong>Proposal/inference:</strong> make the ESP32-S3 the always-powered supervisor and sole source of steering/ESC commands. It owns GNSS acquisition, local control deadlines, battery policy, telemetry/Wi-Fi, and Pi lifecycle. The Pi Zero 2 W or Pi 4 is an optional, switched perception/logging computer that supplies timestamped observations or bounded requests, never raw actuator authority. Neither internet access nor a running Pi should be necessary to stop the crawler.</p>
+<p>An ESP32-S3 module provides 2.4 GHz Wi-Fi, UARTs, LED PWM, and motor-control PWM peripherals. A WROOM module avoids designing the chip's RF matching network from scratch; module selection still determines available pins, antenna provisions, and flash/PSRAM constraints. <a href="https://documentation.espressif.com/esp32-s3_datasheet_en.pdf">Espressif chip datasheet, peripheral list</a>, <a href="https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf">WROOM-1/1U datasheet</a>.</p>
+<p><strong>Proposed power tree:</strong></p>
+<pre><code class="language-text">assumed 2S pack (6.0–8.4 V operating envelope; not selected)
+  -&gt; pack-adjacent main fuse + service disconnect + polarity protection
+  -&gt; protected battery distribution / battery current shunt
+       |-&gt; logic branch fuse -&gt; 3V3_AON buck -&gt; ESP32 + watchdog + GNSS
+       |-&gt; compute branch fuse -&gt; 5V1 buck -&gt; controlled eFuse -&gt; 5V_PI
+       |-&gt; drive branch fuse -&gt; physical latching stop / rated cutoff -&gt; ESC
+       `-&gt; separately sized servo supply -&gt; steering servo
+</code></pre>
+<p><strong>Proposal:</strong> keep drive, servo, always-on logic, and compute supplies separately routed and decoupled. Here “separate” means independent rails and load-current return paths with a planned common reference; galvanic isolation is not established. Motor/servo currents must return directly to power distribution, not through controller ground traces or a logic ribbon. Do not parallel an ESC's BEC output with another regulator. Servo voltage and current, ESC battery tolerance, connector ratings, fuse values, transient suppression, and battery chemistry/protection remain unknown until exact parts and stall measurements exist.</p>
+<p>The 6.0 V lower bound is a converter-design assumption, <strong>not</strong> an approved pack-discharge threshold. Battery/BMS limits, cell imbalance, cold operation, wiring sag, charging, and solar input require separate selection. Preserve enough energy to stop and request Pi shutdown before the pack's protection trips; sudden pack loss cannot guarantee clean shutdown without a sized hold-up supply.</p>
+<h2 id="evidence-and-component-candidates">Evidence and component candidates</h2>
+<p>These are IC candidates for a later PCB, not complete regulator modules. Inductors, capacitors, compensation/layout requirements, thermal copper, protection tolerances, and enclosure testing remain necessary. DigiKey links identify parts only; availability and prices are not being asserted.</p>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Primary-source facts</th>
+<th>Proposed use and limits</th>
+<th>Distributor reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Logic buck</td>
+<td><a href="https://www.ti.com/product/TPS54302">TI TPS54302</a>: 4.5–28 V input, 3 A synchronous buck</td>
+<td>Separate 3.3 V logic regulator; capacity is not expected logic consumption. Budget ESP32 radio bursts plus peripherals.</td>
+<td><a href="https://www.digikey.com/en/products/detail/texas-instruments/TPS54302DDCR/6572466">TPS54302DDCR</a></td>
+</tr>
+<tr>
+<td>Compute buck</td>
+<td><a href="https://www.ti.com/lit/ds/symlink/tps56637.pdf">TI TPS56637 datasheet</a>: 4.5–28 V input, 6 A output capability, power-good output</td>
+<td>Candidate 5.1 V supply for either Pi; inspect dropout, efficiency, transient response, and thermal limits at 6.0 V input. Chip current rating is not a completed-board guarantee.</td>
+<td><a href="https://www.digikey.com/en/products/detail/texas-instruments/TPS56637RPAR/10715537">TPS56637RPAR</a></td>
+</tr>
+<tr>
+<td>Basic Pi load switch alternative</td>
+<td><a href="https://www.ti.com/product/TPS22990">TI TPS22990</a>: 0.6–5.5 V input, 10 A rating, controlled rise time, PG, optional output discharge; no overcurrent response</td>
+<td>Use only after the 5 V regulator, never directly on 8.4 V. Add separate current limiting and reverse-path protection. Its 10 A rating does not protect Pi wiring.</td>
+<td><a href="https://www.digikey.com/en/products/detail/texas-instruments/TPS22990DMLR/6148959">TPS22990DMLR</a></td>
+</tr>
+<tr>
+<td>Preferred protected Pi switch family</td>
+<td><a href="https://www.ti.com/lit/ds/symlink/tps25947.pdf">TI TPS25947 datasheet</a>: 2.7–23 V, back-to-back FET reverse blocking, adjustable inrush/current threshold, variants with fault/PG and differing fault behavior</td>
+<td>Place on regulated compute rail; choose exact suffix deliberately, including latch/retry behavior. The linked 470A is a candidate, not a substitute for reviewing the comparison table. Its FLT signal must not be labeled PG. Provide a separate voltage monitor if PG is unavailable.</td>
+<td><a href="https://www.digikey.com/en/products/detail/texas-instruments/TPS259470ARPWR/14123984">TPS259470ARPWR</a></td>
+</tr>
+<tr>
+<td>Independent watchdog</td>
+<td><a href="https://www.ti.com/product/TPS3431">TI TPS3431</a>: 1.8–6.5 V supply, programmable timeout, active-low open-drain output</td>
+<td>Run from 3V3_AON. Timeout must independently clear a latched actuator permit; optionally also assert ESP32 reset. A software watchdog alone does not provide this path.</td>
+<td><a href="https://www.digikey.com/en/products/detail/texas-instruments/TPS3431SDRBR/9597847">TPS3431SDRBR</a></td>
+</tr>
+<tr>
+<td>Power measurement</td>
+<td><a href="https://www.ti.com/product/INA226">TI INA226</a>: 36 V, 16-bit I2C current/voltage/power monitor with alert</td>
+<td>Measure total pack and/or compute current using separate, sized Kelvin shunts. Sense leads can reach the logic PCB; drive current cannot. Telemetry is not a replacement for fuse/cutoff protection.</td>
+<td><a href="https://www.digikey.com/en/products/detail/texas-instruments/INA226AIDGSR/2687236">INA226AIDGSR</a></td>
+</tr>
+<tr>
+<td>Off-domain signal buffer</td>
+<td><a href="https://www.ti.com/product/SN74LVC2G125">TI SN74LVC2G125</a>: three-state buffers, Ioff partial-power-down/back-drive protection</td>
+<td>Candidate for UART isolation, powered from the receiving domain with OE held disabled during sequencing. Check every signal direction and unpowered condition; this is electrical buffering, not galvanic isolation.</td>
+<td>Manufacturer source is sufficient at this stage.</td>
+</tr>
+</tbody>
+</table>
+<p>Raspberry Pi recommends <strong>5 V / 2.5 A for Zero models</strong> and <strong>5 V / 3 A for Pi 4B</strong>. Those are supply-capacity recommendations, not measured idle or mission power. <a href="https://www.raspberrypi.com/documentation/computers/getting-started.html#power-supply">Official power-supply table</a>. For illustration only, 5.1 V × 3 A = 15.3 W, which would require about 2.83 A at 6 V with an assumed 90% conversion efficiency. Neither that load nor that efficiency has been measured here. Camera, USB devices, boot peaks, cable drop, radio activity, and temperature must be included in measurements before battery/solar sizing.</p>
+<h2 id="esp32-power-and-boot-constraints">ESP32 power and boot constraints</h2>
+<p>Espressif recommends a 3.3 V supply with at least 500 mA capability; relevant supply domains operate at 3.0–3.6 V. CHIP_PU enables the chip high and resets it low, and must rise after power stabilizes. Follow the reference decoupling/reset network and provide a supervisor if the rail ramp/brownout behavior warrants it. <a href="https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html">Espressif schematic checklist</a>.</p>
+<p>GPIO0, GPIO3, GPIO45, and GPIO46 are strapping pins. Reserve them from vehicle control connections; external loads must not change boot straps. Reserve GPIO19/20 for USB, GPIO43/44 for UART0 service, and memory-occupied pins according to the exact module SKU. Some octal-memory configurations occupy GPIO33–37. GPIO is not a battery-voltage or 5 V input: respect the datasheet's supply-relative input limits. <a href="https://documentation.espressif.com/esp32-s3_datasheet_en.pdf">Chip datasheet, boot and electrical chapters</a>, <a href="https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf">module pin restrictions</a>, <a href="https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html">hardware checklist</a>.</p>
+<p><strong>Proposal:</strong> provide physical pull-downs on actuator-permit/gate-control nets and a disabled-by-default PWM buffer. Reset, bootloader entry, unplugging the ESP32, and watchdog failure must remove the permit independently of firmware pin initialization. Require manual rearm after kill/watchdog faults; restoring power or Wi-Fi must not resume motion automatically. Do not assume a low PWM signal means neutral for an unselected ESC. Verify the ESC's missing-pulse behavior, arming sequence, braking, reverse transition, and safe steering behavior with wheels lifted first. Motor cutoff can remove electrical braking; slope rollback requires mechanical/braking evaluation.</p>
+<h2 id="pi-lifecycle-and-off-state-isolation">Pi lifecycle and off-state isolation</h2>
+<p>Three actions have different meanings:</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Proposed implementation</th>
+<th>What it establishes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Firmware/application restart</td>
+<td>Restart a Pi service or request an OS reboot over the supervisory protocol</td>
+<td>Software recovery; it does not prove that the 5 V rail or attached devices reset.</td>
+</tr>
+<tr>
+<td>Pi hard power cycle</td>
+<td>ESP32 disables Pi interface drivers, removes switched 5 V, verifies the rail has discharged, then reapplies power</td>
+<td>Electrical restart; forced removal while the OS is live is an unclean recovery action.</td>
+</tr>
+<tr>
+<td>Emergency motor kill</td>
+<td>Physical latching device interrupts a properly rated drive-energy path and clears actuator permission independently of both CPUs</td>
+<td>Motor-energy removal; it is not Pi shutdown, Wi-Fi stop, or a software reset.</td>
+</tr>
+</tbody>
+</table>
+<p>Official <code>gpio-shutdown</code> can turn an input event into an OS shutdown request. Official <code>gpio-poweroff</code> indicates when external power can be removed, starts inactive, and produces an active/inactive/active sequence. It <strong>changes normal halt/reboot behavior</strong>, disables GPIO3 wake, and explicitly requires external power switching. <a href="https://raw.githubusercontent.com/raspberrypi/firmware/master/boot/overlays/README">Raspberry Pi overlay reference, gpio-shutdown and gpio-poweroff</a>. Consequently, a proposed configuration is <code>gpio-shutdown</code> on BCM17 plus active-high <code>gpio-poweroff</code> on BCM26, with ESP32 latching the first valid completion event and removing power. Treat restart with this configuration as a coordinated off/on cycle; validate actual OS/kernel behavior rather than promising ordinary reboot semantics.</p>
+<p><strong>Proposed state machine:</strong> OFF → enable regulator/switch → verify 5V_PI → BOOTING → require application-ready message plus live heartbeat → RUNNING → shutdown request → wait for poweroff-complete → isolate signals → switch off → verify discharge → OFF. Separate application heartbeat from shutdown completion: an absent heartbeat is not permission to assume storage is safe. A poweroff event is accepted only in an armed lifecycle state; ignore startup noise. Bound boot/shutdown time and retry count, log forced cuts, and latch persistent failures with the drive inhibited. Exact timeouts require bench measurements.</p>
+<p><strong>Proposal:</strong> keep Pi power control separate from the actuator reset path. Use an always-on, power-on-cleared latch so an ESP32 reset can inhibit drive immediately while retaining Pi power long enough to recover and request shutdown. Clear the Pi latch only by an explicit off command or defined battery/protection action. Latch inputs require pull-downs. A simpler direct GPIO-to-switch enable will cut Pi power whenever ESP32 resets; document that unclean-shutdown tradeoff if chosen instead. No latch design has been implemented or validated.</p>
+<p>Pi UARTs are 3.3 V; the default primary UART assignment differs between models and wireless configurations. Configure the selected port explicitly and remove the serial login console from the supervisor link. <a href="https://www.raspberrypi.com/documentation/computers/configuration.html#configure-uarts">Official UART documentation</a>. Pi GPIOs are not 5 V tolerant. <a href="https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio">Official GPIO documentation</a>.</p>
+<p><strong>Electrical inference:</strong> a switched 5 V wire alone does not establish that the Pi is electrically off. UART, GPIO pulls, USB VBUS, powered peripherals, or development cables may provide unwanted current paths. Isolate all ESP32→Pi signals while the Pi is unpowered, use only Pi-domain pulls on Pi-side inputs, and protect the reverse direction when ESP32 is unpowered. An open-drain shutdown driver with a Pi-domain pull-up is one candidate; UART/heartbeat/off-complete paths need separately reviewed buffering. Verify Pi 5 V and 3.3 V collapse with all external cables attached. A reverse-blocking eFuse prevents its own output-to-input path; it cannot block unrelated GPIO or USB paths. <a href="https://www.ti.com/product/SN74LVC2G125">Buffer Ioff specification</a>, <a href="https://www.ti.com/lit/ds/symlink/tps25947.pdf">eFuse topology</a>.</p>
+<h2 id="proposed-carrier-pin-contract">Proposed carrier pin contract</h2>
+<p>This is a concrete <strong>draft logical allocation</strong>, not a fabricated connector pinout. ESP numbers are GPIO numbers, not WROOM pad numbers. Confirm the exact module/development-board schematic before routing. Direction is relative to ESP32. All logic is 3.3 V unless explicitly stated. <code>J_CTRL</code> is a proposed keyed 24-position low-current controller-to-power/interface connector. The carrier performs buffering and rail switching. Its spare positions are intentional; do not put motor current through this connector.</p>
+<table>
+<thead>
+<tr>
+<th>J_CTRL</th>
+<th>Net</th>
+<th>ESP32 GPIO</th>
+<th>Direction / proposed behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>3V3_AON</td>
+<td>supply</td>
+<td>Logic supply only; budget connector/trace rating separately</td>
+</tr>
+<tr>
+<td>2</td>
+<td>GND_LOGIC</td>
+<td>ground</td>
+<td>Logic reference</td>
+</tr>
+<tr>
+<td>3</td>
+<td>GNSS_TX_TO_ESP</td>
+<td>4</td>
+<td>Input, UART1 RX</td>
+</tr>
+<tr>
+<td>4</td>
+<td>ESP_TX_TO_GNSS</td>
+<td>5</td>
+<td>Output, UART1 TX</td>
+</tr>
+<tr>
+<td>5</td>
+<td>GNSS_PPS</td>
+<td>6</td>
+<td>Optional input; not a heading measurement</td>
+</tr>
+<tr>
+<td>6</td>
+<td>ESC_PWM_RAW</td>
+<td>7</td>
+<td>Output through disabled-by-default carrier buffer</td>
+</tr>
+<tr>
+<td>7</td>
+<td>STEER_PWM_RAW</td>
+<td>8</td>
+<td>Output through carrier buffer; servo power elsewhere</td>
+</tr>
+<tr>
+<td>8</td>
+<td>ACTUATOR_PERMIT_REQ</td>
+<td>9</td>
+<td>Output, external pull-down; cannot override kill/watchdog latch</td>
+</tr>
+<tr>
+<td>9</td>
+<td>PI_PWR_ON_REQ</td>
+<td>10</td>
+<td>Output pulse to AON power latch; pull-down</td>
+</tr>
+<tr>
+<td>10</td>
+<td>PI_SHUTDOWN_REQ_N</td>
+<td>11</td>
+<td>Output through open-drain/interface driver to Pi BCM17, physical 11</td>
+</tr>
+<tr>
+<td>11</td>
+<td>PI_OFF_COMPLETE</td>
+<td>12</td>
+<td>Input from Pi BCM26, physical 37, through off-safe interface</td>
+</tr>
+<tr>
+<td>12</td>
+<td>PI_APP_HEARTBEAT</td>
+<td>13</td>
+<td>Input from proposed Pi BCM27, physical 13, through buffer</td>
+</tr>
+<tr>
+<td>13</td>
+<td>PI_5V_GOOD</td>
+<td>14</td>
+<td>Input from independent rail monitor or selected switch PG, 3.3 V pull-up</td>
+</tr>
+<tr>
+<td>14</td>
+<td>ESP_TX_TO_PI</td>
+<td>15</td>
+<td>UART2 TX to Pi BCM15/RXD, physical 10, through off-safe buffer</td>
+</tr>
+<tr>
+<td>15</td>
+<td>PI_TX_TO_ESP</td>
+<td>16</td>
+<td>UART2 RX from Pi BCM14/TXD, physical 8, through off-safe buffer</td>
+</tr>
+<tr>
+<td>16</td>
+<td>ESP_WATCHDOG_TICK</td>
+<td>17</td>
+<td>Output to independent watchdog; emit only after control-health checks</td>
+</tr>
+<tr>
+<td>17</td>
+<td>MOTOR_KILL_LATCHED_N</td>
+<td>18</td>
+<td>Input status only; hardware kill works without this input</td>
+</tr>
+<tr>
+<td>18</td>
+<td>POWER_I2C_SDA</td>
+<td>21</td>
+<td>Bidirectional; pulls to AON 3.3 V</td>
+</tr>
+<tr>
+<td>19</td>
+<td>POWER_I2C_SCL</td>
+<td>41</td>
+<td>Output/open-drain; pulls to AON 3.3 V</td>
+</tr>
+<tr>
+<td>20</td>
+<td>POWER_FAULT_N</td>
+<td>39</td>
+<td>Input from protected rail fault circuit; pull-up to AON domain</td>
+</tr>
+<tr>
+<td>21</td>
+<td>PI_PWR_OFF_REQ</td>
+<td>40</td>
+<td>Output pulse to clear AON Pi latch; pull-down</td>
+</tr>
+<tr>
+<td>22</td>
+<td>GND_LOGIC</td>
+<td>ground</td>
+<td>Adjacent return for interface signals</td>
+</tr>
+<tr>
+<td>23</td>
+<td>SPARE</td>
+<td>unassigned</td>
+<td>No connection in V1</td>
+</tr>
+<tr>
+<td>24</td>
+<td>GND_LOGIC</td>
+<td>ground</td>
+<td>Logic reference</td>
+</tr>
+</tbody>
+</table>
+<p>Pi UART and named GPIO physical positions are documented in the <a href="https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio">official 40-pin table</a>. The proposed signal roles and ESP32 mapping are engineering choices, not Raspberry Pi or Espressif reference pinouts. GPIO39/40/41 are repurposed from pad JTAG; GPIO38 is kept free because the DevKitC-1 v1.1 RGB LED uses it. this allocation assumes service/debug over reserved USB/UART. Preserve GPIO1/2 for optional divided battery/analog diagnostics; never connect pack voltage directly. The mapping avoids GPIO47/48, which can use 1.8 V on ESP32-S3R16V module variants. <a href="https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf">Espressif pin constraints</a>.</p>
+<p>Use separate keyed connectors for <strong>battery distribution</strong>, <strong>ESC power</strong>, <strong>servo supply</strong>, and <strong>Pi 5 V/GND</strong>. Establish their contact count/gauge/current ratings from measured continuous and surge current; the table above assigns none of those currents to logic contacts. Supply the Pi through its supported power input during the prototype. If later using header 5 V injection, review the exact board protection/power-path schematic and avoid simultaneous power sources. Header 5 V power input exists, but is not an endorsement of an arbitrary protection bypass. <a href="https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio">Pi header documentation</a>.</p>
+<h2 id="gnss-integration-and-validation-boundary">GNSS integration and validation boundary</h2>
+<p>A MAX-M10S breakout is one compatible research lead: SparkFun specifies 3.3 V board power and UART/I2C interfaces. Validate its actual UART electrical levels and selected receiver configuration before wiring; other “GPS” boards can expose different voltage domains or RS-232. <a href="https://raw.githubusercontent.com/sparkfun/SparkFun_u-blox_MAX-M10S/main/docs/hardware_overview.md">SparkFun's own hardware documentation</a>. Use crossed TX/RX and common reference; UART logic compatibility does not establish position accuracy or route suitability.</p>
+<p>u-blox emphasizes receiver sensitivity to nearby RF interference and recommends a short antenna connection with separation from other electronics. <a href="https://content.u-blox.com/sites/default/files/MAX-M10S_IntegrationManual_UBX-20053088.pdf">MAX-M10S integration manual, hardware/RF sections</a>. The search service indexed relevant manual sections, but full-document extraction exceeded its size limit; no unsupported numeric keepout is being taken from it. <strong>Proposal:</strong> reserve an antenna region away from motor/servo leads, buck inductors, Pi clocks, and Wi-Fi antennas; follow the chosen antenna's actual ground-plane/keepout specification. A GNSS patch may require ground underneath, so “keepout” does not automatically mean remove all copper. Keep an external-antenna option and compare fixes with Wi-Fi/drive/servo loads on and off. Preserve the ESP32 module's separate antenna placement instructions from its own datasheet.</p>
+<p>Before approving a schematic/BOM: measure drive/servo stall demand and compute boot/transient demand; scope all rails at simultaneous radio/servo/compute peaks; test default-off behavior during reset, disconnected PWM, watchdog timeout, and stuck application; test kill/rearm without either CPU; verify Pi shutdown/reboot/cold-start handshakes and no backfeed; test low battery, fuse coordination, discharge time, repeated failed boots, and thermal performance. These are proposed validation tasks, not tests already performed.</p><aside class="source-note">Source: <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/05b74a3f7e2f618f620d5f6e24f47adcf9062cef/docs/research/004-power-controls-sources.md">docs/research/004-power-controls-sources.md</a>.</aside></main><footer class="wrap"><a href="../index.html">Project home</a><a href="https://github.com/pwdel/autonomous-crawler-docs">Documentation repository</a></footer></body></html>

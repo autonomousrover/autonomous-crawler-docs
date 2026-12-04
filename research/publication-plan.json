@@ -2,10 +2,10 @@
   "schema_version": 1,
   "baseline_commit": "9571313c52614a72cc71027ade7973889f8c8f3f",
   "confirmed_deployment": {
-    "commit": "9571313c52614a72cc71027ade7973889f8c8f3f",
-    "at": "2026-12-03T15:43:08Z",
-    "evidence": "GitHub Pages deployment8260935287 succeeded2026-12-03T15:43:08Z at9571313c52614a72cc71027ade7973889f8c8f3f. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8260935287/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47140918048/job/144378872352",
-    "checkpoint_id": "pre-pi-policy-9571313"
+    "commit": "d051834f8e3026a808d09162e13ddb2f35ed8ea9",
+    "at": "2026-12-04T00:48:12Z",
+    "evidence": "GitHub Pages deployment8273285966 succeeded2026-12-04T00:48:12Z atd051834f8e3026a808d09162e13ddb2f35ed8ea9. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8273285966/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47237839287/job/144724167898 . Actual public browser verified116case replay, selected-policy rule updates, fixed70/20thresholds, and the850high-sleep7.836Whthresholdabove5.032Whcapacity, with no console warnings/errors. Numerical summaries and raw traces unchanged.",
+    "checkpoint_id": "pi-policy-clarity-20261203"
   },
   "publication_experiments": [],
   "reviews": [],
