@@ -1,0 +1,20 @@
+{
+  "recorded_at_utc": "2026-12-02T03:20:00.876661+00:00",
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "workflow_version": "0.4.0",
+  "story_version": "0.1.0",
+  "native_plugin_installation": "ResearchWorkflow0.4.0 and EngineeringStory0.1.0 enabled; workflow cache22files byte-verified against released source0061cfd",
+  "three_version": "0.187.0",
+  "producing_lab_snapshot": "0baa98518161f6707ed986f97c7d5c18bcfbc362",
+  "capture_sources": [
+    "9ee08ec84aee272f6da3ef1a01d634af2f3975d4",
+    "dce1c4fdfb84e03aeab84835af63f141ac6756f1"
+  ],
+  "capture_count": 15,
+  "capture_tool": {
+    "name": "CUA in-app browser screenshot API",
+    "version": null,
+    "unknown_reason": "Capture API exposes neither browser-engine version nor screenshot API version"
+  }
+}

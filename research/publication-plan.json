@@ -1,83 +1,13 @@
 {
   "schema_version": 1,
-  "baseline_commit": "dcff38a6f6bef26a281d4d887beaeb2c155f5112",
+  "baseline_commit": "9571313c52614a72cc71027ade7973889f8c8f3f",
   "confirmed_deployment": {
-    "commit": "51e761b327347c76cc3c6e758105e4db05eea817",
-    "at": "2026-12-03T15:18:37Z",
-    "evidence": "GitHub Pages deployment8260249620 succeeded2026-12-03T15:18:37Z at51e761b327347c76cc3c6e758105e4db05eea817. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8260249620/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47136140529/job/144361235798 . Live browser verified116case replay,2200low-harvest489/521=93.9%finite-route service and850synthetic8986.5m/58.2%service; no console errors.",
-    "checkpoint_id": "pi-wake-battery-20261203"
+    "commit": "9571313c52614a72cc71027ade7973889f8c8f3f",
+    "at": "2026-12-03T15:43:08Z",
+    "evidence": "GitHub Pages deployment8260935287 succeeded2026-12-03T15:43:08Z at9571313c52614a72cc71027ade7973889f8c8f3f. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8260935287/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47140918048/job/144378872352",
+    "checkpoint_id": "pre-pi-policy-9571313"
   },
-  "publication_experiments": [
-    {
-      "node_id": "pi-wake-control-039",
-      "major": true,
-      "interactive": {
-        "path": "engineering/pi-wake-battery/index.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "68d50596b0b118aa49c017f410b361ca4baf3750",
-          "path": "engineering/pi-wake-battery/index.html"
-        }
-      }
-    },
-    {
-      "node_id": "battery-mass-screen-040",
-      "major": true,
-      "interactive": {
-        "path": "engineering/pi-wake-battery/index.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "68d50596b0b118aa49c017f410b361ca4baf3750",
-          "path": "engineering/pi-wake-battery/index.html"
-        }
-      }
-    },
-    {
-      "node_id": "pi-battery-mission-041",
-      "major": true,
-      "interactive": {
-        "path": "engineering/pi-wake-battery/index.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "68d50596b0b118aa49c017f410b361ca4baf3750",
-          "path": "engineering/pi-wake-battery/index.html"
-        }
-      }
-    },
-    {
-      "node_id": "pi-service-priority-042",
-      "major": true,
-      "interactive": {
-        "path": "engineering/pi-wake-battery/index.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "68d50596b0b118aa49c017f410b361ca4baf3750",
-          "path": "engineering/pi-wake-battery/index.html"
-        }
-      }
-    }
-  ],
-  "reviews": [
-    {
-      "node_id": "pi-wake-control-039",
-      "decision": "retain-current",
-      "rationale": "Feature integrated042service/battery decision alongside the prior038conditional72hfinding and original photographed/GIS evidence.039/040/041remain linked within the new replay and notebooks; source reconstruction032stays preserved in History rather than taking a current card."
-    },
-    {
-      "node_id": "battery-mass-screen-040",
-      "decision": "retain-current",
-      "rationale": "Feature integrated042service/battery decision alongside the prior038conditional72hfinding and original photographed/GIS evidence.039/040/041remain linked within the new replay and notebooks; source reconstruction032stays preserved in History rather than taking a current card."
-    },
-    {
-      "node_id": "pi-battery-mission-041",
-      "decision": "retain-current",
-      "rationale": "Feature integrated042service/battery decision alongside the prior038conditional72hfinding and original photographed/GIS evidence.039/040/041remain linked within the new replay and notebooks; source reconstruction032stays preserved in History rather than taking a current card."
-    },
-    {
-      "node_id": "pi-service-priority-042",
-      "decision": "feature",
-      "rationale": "Feature integrated042service/battery decision alongside the prior038conditional72hfinding and original photographed/GIS evidence.039/040/041remain linked within the new replay and notebooks; source reconstruction032stays preserved in History rather than taking a current card."
-    }
-  ],
+  "publication_experiments": [],
+  "reviews": [],
   "software_reconciled": true
 }

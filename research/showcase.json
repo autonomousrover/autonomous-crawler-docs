@@ -43,6 +43,10 @@
     {
       "path": "research/showcases/pi-wake-battery-20261203.json",
       "sha256": "aa1580103fffa49a6905abe12bfcbf76153472a0f51a6607de0e59d6c90fff3a"
+    },
+    {
+      "path": "research/showcases/pre-pi-policy-9571313.json",
+      "sha256": "49b1986b4de83306210fbd55b8e581d623d1e2cca53fad9f0b1109ed9f0e3d38"
     }
   ],
   "output": ".showcase-build",
