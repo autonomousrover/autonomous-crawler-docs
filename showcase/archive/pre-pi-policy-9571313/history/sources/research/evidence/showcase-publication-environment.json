@@ -1,0 +1,10 @@
+{
+  "python": "3.11.15",
+  "node": "v26.13.1",
+  "plugins": {
+    "engineering-story": "0.2.0",
+    "research-workflow": "0.5.0"
+  },
+  "evidence_scope": "Website curation and publication; existing experiment results remain unchanged.",
+  "metadata_preparation_python": "3.15.2"
+}
