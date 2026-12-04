@@ -1,5 +1,5 @@
 {
-  "current": "pre-pi-policy-9571313",
+  "current": "pi-policy-clarity-20261203",
   "nodes": [
     {
       "id": "first-planning",
@@ -108,6 +108,15 @@
         "path": "index.html",
         "repository": "https://github.com/pwdel/autonomous-crawler-docs"
       }
+    },
+    {
+      "id": "pi-policy-clarity-20261203",
+      "published_at": "2026-12-04T00:48:12Z",
+      "source": {
+        "commit": "d051834f8e3026a808d09162e13ddb2f35ed8ea9",
+        "path": "index.html",
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+      }
     }
   ],
   "edges": [
@@ -164,6 +173,11 @@
     {
       "from": "pi-wake-battery-20261203",
       "to": "pre-pi-policy-9571313",
+      "relation": "replaced_by"
+    },
+    {
+      "from": "pre-pi-policy-9571313",
+      "to": "pi-policy-clarity-20261203",
       "relation": "replaced_by"
     }
   ]
