@@ -7,7 +7,7 @@ import sys
 
 PLUGIN=Path(__file__).resolve().parents[1]/'tools/engineering-story/scripts'
 sys.path.insert(0,str(PLUGIN))
-from showcase import context,local,source,artifact
+from showcase import context,local,source,artifact,executed
 
 START='<!-- project-showcase:start -->'
 END='<!-- project-showcase:end -->'
@@ -35,7 +35,8 @@ def presentation(root):
     if len(cards)!=4 or len({c['node_id'] for c in cards})!=4:raise ValueError('Homepage requires four distinct selected experiments')
     for card in cards:
         node=nodes[card['node_id']]
-        if node['status'] not in {'completed','failed','superseded'} or node['evidence_kind'] not in {'simulation','bench','field'}:raise ValueError('Selected experiment lacks executed evidence')
+        if not executed(node):
+            raise ValueError('Selected experiment lacks executed evidence')
         artifact(root,card['preview'])
         if not any(a['path']==card['preview']['path'] and a['sha256']==card['preview']['sha256'] for a in node['artifacts']):raise ValueError('Preview must match registered evidence')
         for key in ['experiment_page','results_page']:local(root,card[key])

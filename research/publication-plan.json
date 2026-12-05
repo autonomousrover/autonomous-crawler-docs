@@ -1,13 +1,83 @@
 {
   "schema_version": 1,
-  "baseline_commit": "9571313c52614a72cc71027ade7973889f8c8f3f",
+  "baseline_commit": "f72fa65b0184adc0efe936dcbf7d9a820cab00cc",
   "confirmed_deployment": {
     "commit": "d051834f8e3026a808d09162e13ddb2f35ed8ea9",
     "at": "2026-12-04T00:48:12Z",
     "evidence": "GitHub Pages deployment8273285966 succeeded2026-12-04T00:48:12Z atd051834f8e3026a808d09162e13ddb2f35ed8ea9. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8273285966/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47237839287/job/144724167898 . Actual public browser verified116case replay, selected-policy rule updates, fixed70/20thresholds, and the850high-sleep7.836Whthresholdabove5.032Whcapacity, with no console warnings/errors. Numerical summaries and raw traces unchanged.",
     "checkpoint_id": "pi-policy-clarity-20261203"
   },
-  "publication_experiments": [],
-  "reviews": [],
+  "publication_experiments": [
+    {
+      "node_id": "interconnect-sourcing-043",
+      "major": true,
+      "interactive": {
+        "path": "engineering/interconnect/index.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "6f250d6779cd08f92782101198e1636ef44b98a1",
+          "path": "web/interconnect/index.html"
+        }
+      }
+    },
+    {
+      "node_id": "electrical-interface-closure-044",
+      "major": true,
+      "interactive": {
+        "path": "engineering/interconnect/index.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "6f250d6779cd08f92782101198e1636ef44b98a1",
+          "path": "web/interconnect/index.html"
+        }
+      }
+    },
+    {
+      "node_id": "rover-breadboard-045",
+      "major": true,
+      "interactive": {
+        "path": "engineering/interconnect/index.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "6f250d6779cd08f92782101198e1636ef44b98a1",
+          "path": "web/interconnect/index.html"
+        }
+      }
+    },
+    {
+      "node_id": "junction-carrier-046",
+      "major": true,
+      "interactive": {
+        "path": "engineering/interconnect/index.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "6f250d6779cd08f92782101198e1636ef44b98a1",
+          "path": "web/interconnect/index.html"
+        }
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "node_id": "interconnect-sourcing-043",
+      "decision": "retain-current",
+      "rationale": "Sourcing and vendor terms are supporting detail within the integrated interconnect demonstration; keep the combined carrier finding as the card."
+    },
+    {
+      "node_id": "electrical-interface-closure-044",
+      "decision": "retain-current",
+      "rationale": "Complete circuit source is an essential drill-down from the combined demonstration, rather than a second card for the same system."
+    },
+    {
+      "node_id": "rover-breadboard-045",
+      "decision": "retain-current",
+      "rationale": "Editable fixture and retained electrical failures belong beside the carrier comparison; native wiring does not establish a physical bench test."
+    },
+    {
+      "node_id": "junction-carrier-046",
+      "decision": "feature",
+      "rationale": "Replace the older terrain-processing card with the complete cross-system wiring and procurement decision. Terrain evidence remains in History and route/system views."
+    }
+  ],
   "software_reconciled": true
 }

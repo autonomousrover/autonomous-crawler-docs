@@ -4,35 +4,35 @@
     "title": "Mechanics and traction",
     "source": "notes/mechanics.md",
     "source_sha256": "2c3ba8c5e90244ff7d4f537def61e8c0b5412f3121540b3af71771ea90ba45e2",
-    "lab_commit": "ea2df8973e9ece6291877d6fb122f14630e0b34c"
+    "lab_commit": "69301e045d50d9a1932e2e178c49dc2361224709"
   },
   {
     "slug": "drive-navigation",
     "title": "Drive, steering and navigation",
     "source": "notes/drive-navigation.md",
     "source_sha256": "0d3abb2ccb0e7298b20e7bfcc584bf99fa535d00cbb7732577414b8afb15e0b5",
-    "lab_commit": "ea2df8973e9ece6291877d6fb122f14630e0b34c"
+    "lab_commit": "69301e045d50d9a1932e2e178c49dc2361224709"
   },
   {
     "slug": "mission",
     "title": "Connected motor-energy replay",
     "source": "notes/mission.md",
     "source_sha256": "8dd1945d069c82b3d1f0e4b4dfe078a5b8ec7fb62c6e995be540e13a0132029f",
-    "lab_commit": "ea2df8973e9ece6291877d6fb122f14630e0b34c"
+    "lab_commit": "69301e045d50d9a1932e2e178c49dc2361224709"
   },
   {
     "slug": "energy-compute",
     "title": "Energy and compute supervision",
     "source": "notes/energy-compute.md",
     "source_sha256": "2c344ed81c2099cdba785d2b775e89935501e8079b343ccffe72abc9f983a0f0",
-    "lab_commit": "ea2df8973e9ece6291877d6fb122f14630e0b34c"
+    "lab_commit": "69301e045d50d9a1932e2e178c49dc2361224709"
   },
   {
     "slug": "electrical-pcb",
     "title": "Electrical transients and PCB",
     "source": "notes/electrical-pcb.md",
     "source_sha256": "ab8dbd71c870d82d1143fe503609f8d08a6148284c59cfb07fa3206deabd61f2",
-    "lab_commit": "ea2df8973e9ece6291877d6fb122f14630e0b34c"
+    "lab_commit": "69301e045d50d9a1932e2e178c49dc2361224709"
   },
   {
     "slug": "hardware-sources",

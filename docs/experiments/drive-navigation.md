@@ -1,4 +1,4 @@
-Archived from [lab ea2df8973e9e](https://github.com/pwdel/autonomous-crawler-lab/blob/ea2df8973e9ece6291877d6fb122f14630e0b34c/notes/drive-navigation.md).
+Archived from [lab 69301e045d50](https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/notes/drive-navigation.md).
 
 # 002 — Drive, steering, navigation and lost-link response
 

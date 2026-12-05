@@ -43,6 +43,66 @@ class PagesPackageTests(unittest.TestCase):
         self.assertEqual(aliases['results/native.csv.gz'],aliases['showcase/archive/edition/native.csv.gz'])
         self.assertEqual((self.out/aliases['results/native.csv.gz']).read_bytes(),payload)
 
+    def test_duplicate_static_svg_preserves_internal_references_and_transport(self):
+        path = 'assets/plot.svg'
+        archive = 'showcase/archive/edition/plot.svg'
+        second = 'showcase/archive/other/plot.svg'
+        payload = (b'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">'
+                   b'<defs><path id="point" d="M0 0"/><clipPath id="clip"><rect width="20" height="20"/></clipPath></defs>'
+                   b'<style>.sample{clip-path:url("#clip")}</style><use class="sample" xlink:href="#point"/>'
+                   + b' '*17000 + b'</svg>')
+        for name in (path,archive,second):
+            self.write(name,payload)
+        unique='showcase/archive/edition/unique.svg'
+        self.write(unique,payload+b'\n')
+        page = 'showcase/archive/edition/plot.html'
+        self.write(page,b'<head></head><img src="plot.svg?v=2#point"><a href="plot.svg" download>Plot</a>')
+        self.write('assets/plot.css',b'body{background:url(plot.svg#point)}')
+        archive_style = 'showcase/archive/edition/plot.css'
+        self.write(archive_style,b'body{background:url(plot.svg#point)}')
+        self.write('reference.json',json.dumps({'drawing':path}).encode())
+        self.git('add','.');self.git('commit','-qm','portable plot')
+        self.source=self.git('rev-parse','HEAD').strip()
+        result=self.build()
+        self.assertFalse(path in result['aliases'], 'canonical SVG must remain directly addressable')
+        direct=json.loads((self.out/'reference.json').read_bytes())['drawing']
+        self.assertEqual((self.out/direct).read_bytes(),payload)
+        pool=result['aliases'][archive]
+        self.assertEqual(pool,result['aliases'][second])
+        self.assertTrue(pool.endswith('.svg'))
+        self.assertEqual((self.out/pool).read_bytes(),payload)
+        for name in (archive,second):
+            self.assertEqual((self.root/name).read_bytes(),payload)
+            row=next(r for r in result['assets'] if r['path']==name)
+            self.assertEqual(row['original_sha256'],hashlib.sha256(payload).hexdigest())
+            self.assertEqual(row['original_sha256'],row['pool_sha256'])
+        self.assertIn('../../../'+pool+'?v=2#point',(self.out/page).read_text())
+        self.assertIn('download="plot.svg"',(self.out/page).read_text())
+        self.assertIn('../../../'+pool+'#point',(self.out/archive_style).read_text())
+        self.assertIn('url(plot.svg#point)',(self.out/'assets/plot.css').read_text())
+        self.assertNotIn(unique,result['aliases'])
+
+    def test_location_dependent_or_active_duplicate_svgs_stay_in_place(self):
+        prefix=b'<svg xmlns="http://www.w3.org/2000/svg">'
+        suffix=b' '*17000+b'</svg>'
+        drawings=[prefix+data+suffix for data in (
+            b'<image href="../media.png"/>',b'<use href="glyphs.svg#x"/>',
+            b'<style>.a{fill:url(colors.svg#g)}</style>',b'<style>@import "colors.css";</style>',
+            b'<g xml:base="other/"/>',b'<g onload="draw()"/>',b'<script/>',
+            b'<foreignObject/>',b'<animate/>',b'<broken>',b'<style>.s{background:image-set("icon.svg")}</style>')]
+        drawings.append(b'<?xml-stylesheet href="plot.css"?>'+prefix+suffix)
+        drawings.append(b'<!DOCTYPE svg SYSTEM "plot.dtd">'+prefix+suffix)
+        paths={}
+        for i,raw in enumerate(drawings):
+            for folder in ('assets','showcase/archive/edition','showcase/archive/other'):
+                name=f'{folder}/plot{i}.svg';self.write(name,raw);paths[name]=raw
+        self.git('add','.');self.git('commit','-qm','location-dependent drawings')
+        self.source=self.git('rev-parse','HEAD').strip()
+        result=self.build()
+        for name,raw in paths.items():
+            self.assertNotIn(name,result['aliases'])
+            self.assertEqual((self.out/name).read_bytes(),raw)
+
     def test_pinned_binary_identity_dedupe_and_source_archive_preservation(self):
         original=(self.root/'showcase/archive/edition/page.html').read_bytes()
         self.write('assets/data.json',b'working edit');self.write('untracked-original.jpg',b'private original')

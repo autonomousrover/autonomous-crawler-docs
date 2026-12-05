@@ -1,7 +1,28 @@
 {
   "schema_version": 1,
-  "id": "pi-wake-battery-20261203",
+  "id": "rover-interconnect-20261205",
   "cards": [
+    {
+      "node_id": "junction-carrier-046",
+      "title": "Wire the complete solar rover",
+      "caption": "The reference harness is cheaper and lighter. Inspect the complete circuit, editable fixture, retained reserve failures and conditional PCB alternatives.",
+      "scope_label": "Reviewed desktop design and bounded electrical models",
+      "why_featured": "Connects all solar, battery, protection, reserve, compute and motion interfaces to native files and complete one/five procurement, while preserving hardware qualification limits.",
+      "preview": {
+        "path": "results/junction-carrier/run-05/cost-comparison.png",
+        "sha256": "22981e1052c6373300588e9e346e1b0b6def1684dcb3e744811dda05ffaa2deb"
+      },
+      "experiment_page": "history/stages/junction-carrier-046.html",
+      "results_page": "engineering/interconnect/index.html",
+      "interactive": {
+        "path": "engineering/interconnect/index.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "6f250d6779cd08f92782101198e1636ef44b98a1",
+          "path": "web/interconnect/index.html"
+        }
+      }
+    },
     {
       "node_id": "pi-service-priority-042",
       "title": "Budget useful work before driving",
@@ -62,27 +83,6 @@
           "repository": "https://github.com/pwdel/autonomous-crawler-lab",
           "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
           "path": "web/afton/route.html"
-        }
-      }
-    },
-    {
-      "node_id": "afton-terrain-gis-031",
-      "title": "Measure the climb",
-      "caption": "The 187.5 m mapped trail rises33.9 m in the 0.5 m lidar-derived terrain.",
-      "scope_label": "Official GIS terrain study",
-      "why_featured": "Makes the first real-route mission inspectable while preserving source evidence and reconstruction limitations.",
-      "preview": {
-        "path": "results/afton/terrain/qgis_layout.png",
-        "sha256": "7bd896c08dc3cade6050d1ab22bd197239dea8c15de474b2ab7820f0b2659326"
-      },
-      "experiment_page": "history/stages/afton-terrain-gis-031.html",
-      "results_page": "engineering/afton/terrain.html",
-      "interactive": {
-        "path": "engineering/afton/terrain.html",
-        "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "031b1ceec12bfe233d0cd3fa88ba444e31540cd3",
-          "path": "web/afton/terrain.html"
         }
       }
     }
