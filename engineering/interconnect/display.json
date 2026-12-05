@@ -2006,67 +2006,67 @@
     },
     "captures/stage-043/capture-final.json": {
       "source": "results/interconnect-captures/stage-043/capture-final.json",
-      "commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "sha256": "24c59294be36347df7e2647919c4c412786ab4b0e0e0d799f62a88d343fbdb30",
       "url": "assets/captures/stage-043/capture-final.json"
     },
     "captures/stage-043/sourcing-five-final.jpg": {
       "source": "results/interconnect-captures/stage-043/sourcing-five-final.jpg",
-      "commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "sha256": "42d5f805f6461aa047de67818cd7efd20600b4bc32aab059d7431ebc3acebcd8",
       "url": "assets/captures/stage-043/sourcing-five-final.jpg"
     },
     "captures/stage-044/capture-final.json": {
       "source": "results/interconnect-captures/stage-044/capture-final.json",
-      "commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "sha256": "8212ed1b5bf5c05d3f70c89a10759799db9e80664835f1960b198c7737a4ac1d",
       "url": "assets/captures/stage-044/capture-final.json"
     },
     "captures/stage-044/solar-schematic-final.jpg": {
       "source": "results/interconnect-captures/stage-044/solar-schematic-final.jpg",
-      "commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "sha256": "541e00402202cc6676c5cf53a3b6ca659ebfecad43e9f60edf77271bd66a4afd",
       "url": "assets/captures/stage-044/solar-schematic-final.jpg"
     },
     "captures/stage-045/capture-run03.json": {
       "source": "results/interconnect-captures/stage-045/capture-run03.json",
-      "commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "sha256": "25a1d5f56ebc3b8ffbe347d047f4072d37b5f18d938fee55c53b3ef202356876",
       "url": "assets/captures/stage-045/capture-run03.json"
     },
     "captures/stage-045/coax-conductor-run03.jpg": {
       "source": "results/interconnect-captures/stage-045/coax-conductor-run03.jpg",
-      "commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "sha256": "9673242f34c0d50073d210f74e654d9407713878a770c4f9c8532da19b438d6e",
       "url": "assets/captures/stage-045/coax-conductor-run03.jpg"
     },
     "captures/stage-045/stop-held-rearm-run03.jpg": {
       "source": "results/interconnect-captures/stage-045/stop-held-rearm-run03.jpg",
-      "commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "sha256": "05486f60e64a3de0ba2f880f61c579e4e29f1723652ce267f6a975524ea47afb",
       "url": "assets/captures/stage-045/stop-held-rearm-run03.jpg"
     },
     "captures/stage-045/bb1-current-run03.jpg": {
       "source": "results/interconnect-captures/stage-045/bb1-current-run03.jpg",
-      "commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "sha256": "76c5e6f9d48d420fd4070adc9bd5352e1e17f13fdc1dd30155cd7e14f1816ae4",
       "url": "assets/captures/stage-045/bb1-current-run03.jpg"
     },
     "captures/stage-046/capture-final.json": {
       "source": "results/interconnect-captures/stage-046/capture-final.json",
-      "commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "sha256": "0b9ca1d995992d077caaa8efa0e203c74c089233ee7ade701ce74d5e428ed374",
       "url": "assets/captures/stage-046/capture-final.json"
     },
     "captures/stage-046/eaton-basis.jpg": {
       "source": "results/interconnect-captures/stage-046/eaton-basis.jpg",
-      "commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "sha256": "b99408355ca1dfdbf9596c653a4ecf156e6682e1faaebd834da0677e724912e5",
       "url": "assets/captures/stage-046/eaton-basis.jpg"
     },
     "captures/stage-046/unverified-minimum.jpg": {
       "source": "results/interconnect-captures/stage-046/unverified-minimum.jpg",
-      "commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "sha256": "0d7e9872bff2e5feff84e23d23f8affe83818fa0a736508bebe601dfa2eeb8d5",
       "url": "assets/captures/stage-046/unverified-minimum.jpg"
     }
