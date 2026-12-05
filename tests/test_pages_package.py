@@ -38,13 +38,16 @@ class PagesPackageTests(unittest.TestCase):
         for name in names:
             self.write('downloads/'+name,payload)
             self.write('showcase/archive/edition/'+name,payload)
-        self.write('downloads.html',('<head></head>'+''.join('<a href="downloads/'+n+'">Open</a>'for n in names)).encode())
+            self.write('showcase/archive/other/'+name,payload)
+        self.write('downloads.html',('<head></head>'+''.join('<a href="showcase/archive/edition/'+n+'">Open</a>'for n in names)).encode())
         self.git('add','.');self.git('commit','-qm','Small native downloads')
         self.source=self.git('rev-parse','HEAD').strip()
         result=self.build()
         for name in names:
-            a=result['aliases']['downloads/'+name]
-            self.assertEqual(a,result['aliases']['showcase/archive/edition/'+name])
+            self.assertNotIn('downloads/'+name,result['aliases'])
+            self.assertEqual((self.out/'downloads'/name).read_bytes(),payload)
+            a=result['aliases']['showcase/archive/edition/'+name]
+            self.assertEqual(a,result['aliases']['showcase/archive/other/'+name])
             self.assertEqual((self.out/a).read_bytes(),payload)
             self.assertEqual((self.root/'downloads'/name).read_bytes(),payload)
             if not name.endswith('.json'):

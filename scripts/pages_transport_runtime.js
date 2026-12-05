@@ -39,7 +39,7 @@
     const path = new URL(String(original), document.baseURI).pathname;
     const name = decodeURIComponent(path.split('/').pop());
     const suffix = name.split('.').pop().toLowerCase();
-    const binary = ['tif','gpkg','npz','step','stl','glb','gz','bin','pdf','csv'].includes(suffix);
+    const binary = ['tif','gpkg','npz','step','stl','glb','gz','bin','pdf','csv','stp','zip','fzz'].includes(suffix);
     const current = element.getAttribute('download');
     if ((binary || current !== null) && (!current || current === generatedDownloads.get(element))) {
       originalSetAttribute.call(element, 'download', name);
