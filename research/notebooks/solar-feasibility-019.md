@@ -7,7 +7,7 @@ Which modeled energy, packaging and motion gates are met and which require redes
 Plannedintegratedreviewafter014–018.
 
 ## Inputs and assumptions
-[Originalpreregisteredplan](https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/notes/solar-plan.md).
+[Originalpreregisteredplan](https://github.com/pwdel/autonomous-crawler-lab/blob/df07e5b304a9616502be2444951a8372ab4fdc0e/notes/solar-plan.md).
 
 ## Procedure
 No separate numericalrunperformedhere.
