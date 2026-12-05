@@ -192,6 +192,31 @@ class ExperimentPublicationTests(unittest.TestCase):
         self.assertIn('showcase/archive/inline/shared/background.png',paths)
         self.assertIn('showcase/archive/inline/shared/inline.png',paths)
 
+    def test_inline_script_separator_does_not_become_a_runtime_url(self):
+        from archive_showcase import archive
+        put(self.root,'future/run-0/view.html',"<script>const parts=location.hash.split('/')</script><script src='view.js'></script>")
+        git(self.root,'add','.');git(self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Inline slash separator')
+        archive(self.root,git(self.root,'rev-parse','HEAD'),'inline-separator',interactive=True)
+        self.assertTrue((self.root/'showcase/archive/inline-separator/future/run-0/view.html').is_file())
+
+    def test_inline_split_does_not_hide_real_root_fetch(self):
+        from archive_showcase import dependencies
+        with self.assertRaisesRegex(ValueError,'Root-relative'):
+            dependencies('view.html',b"<script>x.split('/');fetch('/')</script>")
+
+    def test_vendor_path_separator_is_not_a_runtime_url(self):
+        from archive_showcase import dependencies
+        self.assertEqual(dependencies('vendor.js',b"const i=url.lastIndexOf( '/' );"),[])
+        with self.assertRaisesRegex(ValueError,'Root-relative'):
+            dependencies('vendor.js',b"url.lastIndexOf('/');fetch('/');")
+
+    def test_root_homepage_href_still_fails_closed(self):
+        from archive_showcase import archive
+        put(self.root,'future/run-0/view.html','<a href="/">Home</a>')
+        git(self.root,'add','.');git(self.root,'-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Actual root href')
+        with self.assertRaisesRegex(ValueError,'Root-relative'):
+            archive(self.root,git(self.root,'rev-parse','HEAD'),'root-homepage',interactive=True)
+
     def test_root_relative_runtime_urls_fail_closed_before_archiving(self):
         from archive_showcase import archive
         put(self.root,'future/run-0/view.html','<script src=" /shared/render.js"></script>')

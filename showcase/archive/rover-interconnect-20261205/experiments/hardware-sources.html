@@ -1,0 +1,153 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Crawler and DigiKey shortlist — Autonomous Crawler</title><link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/site.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header wrap"><a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="42" height="42">Autonomous Crawler</a><nav aria-label="Main navigation"><a href="../index.html">Project</a><a href="../systems/index.html">Systems</a><a href="../systems/evidence.html">Evidence</a><a href="../history/graph.html">History</a></nav></header><main class="wrap report" id="main"><!-- system-context:start --><p class="system-context">Contributes to: <a href="../systems/system-navigation-compute.html">Navigation and compute</a> · <a href="../systems/system-energy.html">Energy system</a> · <a href="../systems/system-vehicle.html">Vehicle and motion</a> · <a href="../systems/system-communications.html">Communications</a>. <a href="../systems/graph.html">Milestone graph</a></p><!-- system-context:end -->
+<!-- research-stage-facts:start -->
+<section class="research-stage-facts" aria-label="Registered research stage facts">
+<p><a href="../history/graph.html">Directed research history</a> · <a href="../history/index.html">Stage notebooks and next experiments</a></p>
+<details><summary>Research stage facts, tool versions and evidence</summary>
+<h2><a href="../history/stages/v1-hardware-shortlist.html">Manufacturer-sourced crawler and electronics shortlist</a></h2>
+<p><strong>research · completed</strong> · Evidence: documentation · ID <code>v1-hardware-shortlist</code></p>
+<p>First recorded: <time>2026-11-30T23:31:12-06:00</time>. Record updated: <time>2026-11-30T23:31:12-06:00</time>.</p>
+<h3>Software and versions at this stage</h3><ul>
+<li>No executed toolchain version recorded; historical authoring gaps and draft applicability are stated in the stage note.</li>
+</ul><h3>Parts and manuals</h3><ul>
+<li>Redcat Ascent-18 HS brushed candidate — Received model/revision unconfirmed. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Product reference</a> · <a href="https://images.amainhobbies.com/images/resources/RER43481/Manuals/1-RER4348_Ascent-18_4WD_RTR_Brushed_Rock_Crawler%20-%20Manual.pdf">Manual or datasheet</a></li>
+<li>SparkFun GPS-18037 / u-blox MAX-M10S — MAX-M10S datasheet UBX-20035208 R08; breakout revision unconfirmed. <a href="https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html">Product reference</a> · <a href="https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf">Manual or datasheet</a></li>
+<li>ESP32-S3-DEVKITC-1-N8R8 — v1.1 header allocation; actual board unconfirmed. <a href="https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-DEVKITC-1-N8R8/15295894">Product reference</a> · <a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html">Manual or datasheet</a></li>
+</ul><p>Retrospective source-backed import. Dates identify committed evidence. Authoring/generator runtime versions were not recorded for this historical stage; no numerical or physical execution is inferred.</p>
+<p>Recorded manufacturer geometry, catalog identities, board-revision differences, GNSS limitations and procurement gaps.</p>
+<p>Sources:
+<a href="https://github.com/pwdel/autonomous-crawler-docs/blob/de6ef43097e022a7ab7beaeae9f8f3662de1c840/docs/research/003-v1-hardware-sources.md">docs/research/003-v1-hardware-sources.md at de6ef43097e0</a>
+. <a href="../history/stages/v1-hardware-shortlist.html">Notebook and 1 registered artifacts</a>.</p>
+<p><a href="../history/stages/v1-scope.html">Earlier: V1 scope and two-repository research structure</a> · <a href="../history/stages/v1-power-architecture.html">Earlier: Sourced power, watchdog and signal-allocation proposal</a> · <a href="../history/stages/v1-controller-guide.html">Later: ESP32 steering/throttle bench proposal and interactive command model</a></p>
+</details></section>
+<!-- research-stage-facts:end -->
+<h1 id="v1-hardware-sources-and-integration-shortlist">V1 hardware sources and integration shortlist</h1>
+<p>Research date: 2026-11-30, America/Chicago. Status: sourced candidates for evaluation; <strong>no hardware selection or purchase is approved by this note</strong>. This supplements the <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/bba03e68156d460ff2590fc98a7dd484c7dc9643/docs/engineering-handoff.md">engineering handoff</a>, <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/bba03e68156d460ff2590fc98a7dd484c7dc9643/docs/architecture.md">architecture</a>, and <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/bba03e68156d460ff2590fc98a7dd484c7dc9643/docs/hardware.md">hardware inventory</a>. Earlier assistant estimates remain historical hypotheses.</p>
+<h2 id="practical-baseline-to-evaluate">Practical baseline to evaluate</h2>
+<p>Use a small ready-to-run crawler, an <strong>ESP32-S3-DevKitC-1-N8R8 development board</strong>, and a complete GNSS breakout as the provisional baseline for a supervised first experiment. This aligns with the <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/bba03e68156d460ff2590fc98a7dd484c7dc9643/docs/research/004-power-controls-sources.md">draft power/carrier signal allocation</a>, subject to exact board-revision and interface checks below. Wi-Fi is the v1 communications scope; cellular is a later option. Keep Raspberry Pi as a secondary candidate if camera processing later requires it. These are project proposals, not demonstrated capabilities of an assembled vehicle.</p>
+<p>The least expensive current manufacturer listings found were the brushed Redcat Ascent-18 HS and brushed FMS FCX24S Power Wagon S. Both are miniature platforms; packaging, added payload, usable traction, endurance, and safe stopping must be measured. Their stock motor-control interface is an unresolved integration dependency. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Redcat product</a>, <a href="https://www.fmshobby.com/products/1-24-power-wagon-fcx24">FMS product</a>.</p>
+<h2 id="two-inexpensive-chassis-candidates">Two inexpensive chassis candidates</h2>
+<p>Manufacturer prices below were displayed when checked, in USD, before shipping/tax. Sales and the selected color/region can change. They are not total autonomy-system costs.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Redcat Ascent-18 HS, brushed</th>
+<th>FMS FCX24S Power Wagon S RTR, brushed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exact current listing</td>
+<td>Ascent-18 1/18 brushed; current page describes High Steer geometry. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Redcat</a></td>
+<td>Yellow selected: SKU <code>FMS12401RTRYLV2S</code>; do not substitute brushless or another FCX24 revision. <a href="https://www.fmshobby.com/products/1-24-power-wagon-fcx24">FMS</a></td>
+</tr>
+<tr>
+<td>Displayed price</td>
+<td>$103.99 sale; $129.99 regular. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Redcat</a></td>
+<td>$99.99 sale; $159.99 regular. <a href="https://www.fmshobby.com/products/1-24-power-wagon-fcx24">FMS</a></td>
+</tr>
+<tr>
+<td>Length × width × height</td>
+<td>218 × 130 × 114 mm. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Redcat</a></td>
+<td>210 × 124 × 132 mm, from the manual linked by the current listing. <a href="https://cdn-files.myshopline.com/file/store/1772248208561/475438ebf2014fcb807b50de30ba6989.pdf#page=8">FMS manual, printed p. 7</a></td>
+</tr>
+<tr>
+<td>Wheelbase</td>
+<td>155 mm. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Redcat</a></td>
+<td>138 mm. <a href="https://cdn-files.myshopline.com/file/store/1772248208561/475438ebf2014fcb807b50de30ba6989.pdf#page=8">FMS manual, p. 7</a></td>
+</tr>
+<tr>
+<td>Tire outside diameter</td>
+<td>60 mm; page separately lists wheel diameter 25.5 mm. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Redcat</a></td>
+<td>60 mm diameter × 20 mm width. <a href="https://cdn-files.myshopline.com/file/store/1772248208561/475438ebf2014fcb807b50de30ba6989.pdf#page=8">FMS manual, p. 7</a></td>
+</tr>
+<tr>
+<td>Published ground clearance</td>
+<td>42 mm. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Redcat</a></td>
+<td>26 mm. <a href="https://cdn-files.myshopline.com/file/store/1772248208561/475438ebf2014fcb807b50de30ba6989.pdf#page=8">FMS manual, p. 7</a></td>
+</tr>
+<tr>
+<td>Mass / payload rating</td>
+<td>Not found in the checked manufacturer page; measure.</td>
+<td>Whole-vehicle mass and payload rating not found in the checked page/manual; measure.</td>
+</tr>
+<tr>
+<td>Motor</td>
+<td>RC180 brushed. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Redcat</a></td>
+<td>130 brushed, two-speed gearbox. <a href="https://www.fmshobby.com/products/1-24-power-wagon-fcx24">FMS</a></td>
+</tr>
+<tr>
+<td>Included drive battery</td>
+<td>2S LiPo, nominal 7.4 V, 750 mAh; USB charger included. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Redcat</a></td>
+<td>2S LiPo, nominal 7.4 V, 380 mAh; USB charger included. <a href="https://cdn-files.myshopline.com/file/store/1772248208561/475438ebf2014fcb807b50de30ba6989.pdf#page=8">FMS manual, p. 7</a></td>
+</tr>
+<tr>
+<td>Stock electronics</td>
+<td>Combined brushed ESC/receiver. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Redcat</a></td>
+<td>G3 transmitter/R3A receiver with ESC; R3A manual specifies PWM <strong>outputs</strong>, 2S input and 5 V/1 A BEC. <a href="https://cdn-files.myshopline.com/file/store/1772248208561/475438ebf2014fcb807b50de30ba6989.pdf#page=18">FMS manual, pp. 7, 17</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Control-interface gap:</strong> neither checked source establishes an external ESP32-compatible throttle command input on its stock combined receiver/ESC. PWM servo outputs do not establish a PWM throttle input. Proposed next step: inspect the actual connectors and schematic, or evaluate a separate brushed ESC with a documented external command interface. Verify servo voltage, signal levels, pulse timing, neutral/brake/reverse behavior, watchdog behavior, and manual override before powered driving. No replacement ESC or direct wiring is approved here.</p>
+<p><strong>Model-revision caution:</strong> FMS sells both brushed and brushless products with similar names. The currently linked brushed manual calls the vehicle FCX24 and shows the dimensions above. Treat those as manufacturer-published starting values for that listing and confirm the received revision. The separate brushless listing specifies 237 × 126 × 126 mm, 139 mm wheelbase and a 1212 3200KV motor at $229.99; those values do not belong to the brushed candidate. <a href="https://www.fmshobby.com/products/fms-1-24-fcx24-power-wagon-brushless-rtr">FMS brushless product</a>.</p>
+<h2 id="digikey-electronics-ordering-references">DigiKey electronics ordering references</h2>
+<p>These are catalog purchasing references, not an inventory reservation. Exact part identities were found in DigiKey-indexed listings, but live DigiKey product retrieval returned HTTP 403. <strong>Current DigiKey price, stock and delivery dates were not independently verified; recheck before ordering.</strong> Cached search quantities and prices are deliberately omitted.</p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Exact manufacturer part / DigiKey ordering reference</th>
+<th>Integration distinction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Provisional ESP32-S3 baseline</td>
+<td>Espressif <code>ESP32-S3-DEVKITC-1-N8R8</code>; DigiKey <code>1965-ESP32-S3-DEVKITC-1-N8R8-ND</code>. <a href="https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-DEVKITC-1-N8R8/15295894">DigiKey product</a></td>
+<td>Manufacturer identifies WROOM-1-N8R8, 8 MB quad-SPI flash and 8 MB octal-SPI PSRAM; development board includes headers and USB interfaces. <a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.0.html">Espressif v1.0 guide</a></td>
+</tr>
+<tr>
+<td>Smaller alternative, requires redesign</td>
+<td>Seeed Studio <code>113991054</code>, XIAO ESP32C3; DigiKey <code>1597-113991054-ND</code>. <a href="https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/113991054/16652880">DigiKey product</a></td>
+<td>A complete development board; listing identifies included external antenna and unsoldered headers. <a href="https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/113991054/16652880">DigiKey listing</a></td>
+</tr>
+<tr>
+<td>C3 bench alternative, not S3 pin-compatible</td>
+<td>Espressif <code>ESP32-C3-DEVKITM-1-N4X</code>; DigiKey <code>1965-ESP32-C3-DEVKITM-1-N4X-ND</code>. <a href="https://www.digikey.com/en/products/detail/espressif-systems/ESP32-C3-DEVKITM-1-N4X/25587617">DigiKey product</a></td>
+<td>Current manufacturer variant has 4 MB flash and PCB antenna; pin headers, USB programming and onboard regulation simplify bench work. <a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/index.html">Espressif guide</a></td>
+</tr>
+<tr>
+<td>Complete GNSS breakout candidate</td>
+<td>SparkFun manufacturer part <code>18037</code>, branded SKU <code>GPS-18037</code>, MAX-M10S Qwiic breakout; DigiKey <code>1568-18037-ND</code>. <a href="https://www.digikey.com/en/products/detail/sparkfun-electronics/18037/16719314">DigiKey product</a>, <a href="https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html">SparkFun identity</a></td>
+<td>Populated breakout with SMA antenna connector; external GNSS antenna must be added. <a href="https://docs.sparkfun.com/SparkFun_u-blox_MAX-M10S/hardware_assembly/">SparkFun assembly</a></td>
+</tr>
+<tr>
+<td>Raw GNSS module reference, not the v1 breakout</td>
+<td>u-blox <code>MAX-M10S-00B</code>; cut-tape DigiKey <code>672-MAX-M10S-00BCT-ND</code>. <a href="https://www.digikey.com/en/products/detail/u-blox/MAX-M10S-00B/15712909">DigiKey product</a></td>
+<td>Surface-mount module, not a plug-in development board; antenna connector absent. A lower module price would not cover carrier PCB/RF/power integration. <a href="https://www.digikey.com/en/products/detail/u-blox/MAX-M10S-00B/15712909">DigiKey package description</a></td>
+</tr>
+</tbody>
+</table>
+<h3 id="esp32-s3-board-constraints-and-carrier-compatibility">ESP32-S3 board constraints and carrier compatibility</h3>
+<p>Espressif exposes the proposed carrier signals on the DevKitC-1 headers. Reserve GPIO19/20 for native USB and GPIO43/44 for UART0 service. With octal-memory modules, GPIO35–37 are unavailable externally. The onboard RGB LED uses GPIO48 on v1.0 but <strong>GPIO38 on v1.1</strong>; the SKU alone must not be treated as proof of PCB revision. Use the carrier's revised I²C SCL allocation <strong>GPIO41</strong>, not GPIO38, to avoid that LED circuit. GPIO39/40/41 repurpose pad-JTAG signals, so use the reserved USB/UART service path instead. These are GPIO numbers, not connector positions. <a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html">Espressif v1.1 header/revision guide</a>.</p>
+<p>Keep boot-strapping GPIO0/3/45/46 off vehicle control loads, and verify the exact memory variant before routing. <a href="https://documentation.espressif.com/esp32-s3_datasheet_en.pdf">Espressif chip datasheet</a>. Power the development board by one supported scheme: USB, regulated 5 V header input, or regulated 3.3 V header input. Review simultaneous USB/debug power with the carrier to prevent competing supplies; raw 2S power is not a supported board input. <a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html">Espressif board power options</a>. The draft 24-position carrier connector is a logical interface, not the DevKit's header footprint; it needs a verified adapter/netlist.</p>
+<p>The smaller XIAO manufacturer specifies 21 × 17.8 mm and 11 GPIO, with UART/I²C/SPI and PWM. <strong>It cannot implement the draft S3 carrier's 19 separate signal lines directly:</strong> reducing functions, adding a suitable I/O expander, and redesigning the pin map would be necessary. It is not a drop-in baseline replacement. Its inputs are 5 V VIN or nominal 3.7 V BAT; do not connect the crawler's 2S pack directly. Its listed 75 mA Wi-Fi active current is typical, not a rover or peak-current budget. <a href="https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/">Seeed specifications</a>.</p>
+<p>For an initial bench hookup, propose regulated power, common ground, and a 3.3 V GNSS UART or I²C connection. The SparkFun board requires 3.3 V, provides UART/I²C rather than SPI, and defaults UART to 38400 baud; its I²C pull-up jumpers are open by default. Confirm pull-ups and pin mapping. It is approximately 1.74 × 1.20 inches including SMA, so include connector and cable space in CAD. <a href="https://docs.sparkfun.com/SparkFun_u-blox_MAX-M10S/hardware_overview/">SparkFun hardware overview</a>.</p>
+<p>The required GNSS antenna is additional hardware. SparkFun's assembly example uses a separate SMA patch antenna; choose its cable length, mounting, antenna bias compatibility and supply draw deliberately. The ESP32 Wi-Fi antenna is not a substitute for the GNSS antenna. <a href="https://docs.sparkfun.com/SparkFun_u-blox_MAX-M10S/hardware_assembly/">SparkFun assembly instructions</a>.</p>
+<h2 id="gnss-capability-and-limits">GNSS capability and limits</h2>
+<p>The current MAX-M10S datasheet is UBX-20035208 R08, dated 2026-01-30. It specifies multi-GNSS position accuracy of <strong>1.5 m CEP</strong>, under a 50% circular-error, 24-hour static test with specified signal levels and satellite counts. This is not a maximum error bound, centimeter precision, or measured performance on this trail. Dynamic-heading accuracy is specified at 30 m/s, so do not apply that heading figure to a stationary or slowly crawling rover. <a href="https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf#page=4">u-blox datasheet, pp. 4–5</a>.</p>
+<p>Power depends on configuration. At 3.0 V, default GPS/Galileo/BeiDou continuous tracking lists 9.5 mA on VCC plus 2.3 mA on V_IO; startup inrush can reach 100 mA. These are module values, not the breakout, external antenna and regulator total. The default three-constellation navigation rate is 3 Hz in this revision; higher rates require configuration and can change the power budget. <a href="https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf#page=13">u-blox datasheet, pp. 4, 12–13</a>.</p>
+<p>Project inference: use this receiver for coarse global progress and logged experiments. No precise route-tracking guarantee follows from the specification. Measure repeatability, dropout duration and error at surveyed checkpoints in open sky and under the actual canopy, with the installed antenna and motor running. Route clearance, map error, localization uncertainty and control error must be evaluated together. Local sensing, motion estimation or a higher-precision positioning system remains a separate design decision.</p>
+<h2 id="measurements-and-procurement-gaps">Measurements and procurement gaps</h2>
+<p>Before a bill of materials becomes purchase-ready, resolve:</p>
+<ol>
+<li>Exact chassis revision, whole-vehicle mass with battery, added-payload allowance, mounting envelope, center of mass, steering limits and suspension sweep.</li>
+<li>Drive/servo connectors and polarity; stall/startup current, BEC capacity, regulated-rail demand and low-voltage behavior. The included battery capacity does not establish autonomy endurance.</li>
+<li>Documented ESC command interface and a tested stop/manual-override path; motor and servo power must not be supplied by MCU GPIO.</li>
+<li>GNSS antenna part, mount, cable mass and connector clearance; current DigiKey availability; required headers, Qwiic-to-wire adapter or UART leads.</li>
+<li>Measured Wi-Fi coverage and link-loss behavior. Cellular, solar charging hardware, camera and Raspberry Pi remain subsequent sizing decisions.</li>
+</ol>
+<h2 id="source-preservation-record">Source preservation record</h2>
+<p>This file is a selective factual summary of manufacturer pages/manuals and distributor catalog identities, researched with the repository's research skill. No original transcript, purchased hardware, test data or complete manufacturer document is represented as newly available project evidence.</p>
+<p>The FMS PDF was retrieved from the <strong>Manual</strong> link on its current brushed product page and visually checked at printed page 7 (PDF page 8), because text extraction had font-encoding errors. Its publication/revision date was not identifiable in the checked material. Retrieval fingerprint: SHA-256 <code>d1c4dfe515d8936e716d7b69e03cae6c840683c0f45726a79d0f8291e3a739da</code>. <a href="https://cdn-files.myshopline.com/file/store/1772248208561/475438ebf2014fcb807b50de30ba6989.pdf">Manufacturer-linked original PDF</a>. The original remains externally hosted; this note preserves its provenance and relevant parameter summary, not a full copied manual.</p>
+<p>Manufacturer web pages without explicit revision dates were checked on the research date above. DigiKey search-index content established catalog identity only; HTTP 403 prevented live commercial verification. Source availability, specifications and sale prices should be rechecked at procurement.</p><aside class="source-note">Source: <a href="https://github.com/pwdel/autonomous-crawler-docs/blob/bba03e68156d460ff2590fc98a7dd484c7dc9643/docs/research/003-v1-hardware-sources.md">docs/research/003-v1-hardware-sources.md</a>.</aside></main><footer class="wrap"><a href="../index.html">Project home</a><a href="https://github.com/pwdel/autonomous-crawler-docs">Documentation repository</a></footer></body></html>

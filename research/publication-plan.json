@@ -2,10 +2,10 @@
   "schema_version": 1,
   "baseline_commit": "f72fa65b0184adc0efe936dcbf7d9a820cab00cc",
   "confirmed_deployment": {
-    "commit": "d051834f8e3026a808d09162e13ddb2f35ed8ea9",
-    "at": "2026-12-04T00:48:12Z",
-    "evidence": "GitHub Pages deployment8273285966 succeeded2026-12-04T00:48:12Z atd051834f8e3026a808d09162e13ddb2f35ed8ea9. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8273285966/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47237839287/job/144724167898 . Actual public browser verified116case replay, selected-policy rule updates, fixed70/20thresholds, and the850high-sleep7.836Whthresholdabove5.032Whcapacity, with no console warnings/errors. Numerical summaries and raw traces unchanged.",
-    "checkpoint_id": "pi-policy-clarity-20261203"
+    "commit": "ea65cd269929bf128c8eff7288ae956bd42ce984",
+    "at": "2026-12-05T05:56:58Z",
+    "evidence": "GitHub Pages deployment 8304857304 succeeded 2026-12-05T05:56:58Z at ea65cd269929bf128c8eff7288ae956bd42ce984. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8304857304/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47486020970 . All 164 live study files matched canonical source or declared transport hashes. Desktop/mobile interactions and actual screenshots were verified on the packaged site before deployment. Live manual browser inspection was unavailable because the browser transport disconnected and native Chrome access was declined; no live visual verification is claimed.",
+    "checkpoint_id": "rover-interconnect-20261205"
   },
   "publication_experiments": [
     {

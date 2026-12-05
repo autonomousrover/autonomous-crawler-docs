@@ -1,5 +1,5 @@
 {
-  "current": "pi-policy-clarity-20261203",
+  "current": "rover-interconnect-20261205",
   "nodes": [
     {
       "id": "first-planning",
@@ -117,6 +117,15 @@
         "path": "index.html",
         "repository": "https://github.com/pwdel/autonomous-crawler-docs"
       }
+    },
+    {
+      "id": "rover-interconnect-20261205",
+      "published_at": "2026-12-05T05:56:58Z",
+      "source": {
+        "commit": "ea65cd269929bf128c8eff7288ae956bd42ce984",
+        "path": "index.html",
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+      }
     }
   ],
   "edges": [
@@ -178,6 +187,11 @@
     {
       "from": "pre-pi-policy-9571313",
       "to": "pi-policy-clarity-20261203",
+      "relation": "replaced_by"
+    },
+    {
+      "from": "pi-policy-clarity-20261203",
+      "to": "rover-interconnect-20261205",
       "relation": "replaced_by"
     }
   ]

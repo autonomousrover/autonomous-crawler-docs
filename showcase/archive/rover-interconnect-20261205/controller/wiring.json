@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "board": "830-point solderless breadboard; upper 40 rows shown; verify rail continuity",
+  "orientation": "U1 notch up: pins 1\u20137 at E10\u2013E16, pins 14\u20138 at F10\u2013F16. A\u2013E connect per numbered row; F\u2013J connect separately. Center gap isolates halves.",
+  "power": "Only regulated 5V and GND rails on board. No battery, motor current or 6V servo rail. ESP32 is off-board.",
+  "interlock": "S1 mechanically linked two-pole maintained switch. Pole a opens fused battery positive to ESC; pole b opens ESP 3V3 to STOP_OK. DC rating/gauge/fuse determined by measurement.",
+  "components": [
+    {
+      "id": "U1",
+      "value": "SN74AHCT125N (PDIP-14)",
+      "pins": {
+        "1": "E10",
+        "2": "E11",
+        "3": "E12",
+        "4": "E13",
+        "5": "E14",
+        "6": "E15",
+        "7": "E16",
+        "14": "F10",
+        "13": "F11",
+        "12": "F12",
+        "11": "F13",
+        "10": "F14",
+        "9": "F15",
+        "8": "F16"
+      }
+    },
+    {
+      "id": "Q1",
+      "value": "onsemi 2N3904G; permit",
+      "pins": {
+        "C": "E22",
+        "B": "E23",
+        "E": "E24"
+      }
+    },
+    {
+      "id": "Q2",
+      "value": "onsemi 2N3904G; physical interlock",
+      "pins": {
+        "C": "E28",
+        "B": "E29",
+        "E": "E30"
+      }
+    },
+    {
+      "id": "R_ESC",
+      "value": "220 ohm",
+      "pins": {
+        "a": "D12",
+        "b": "A18"
+      }
+    },
+    {
+      "id": "R_SERVO",
+      "value": "220 ohm",
+      "pins": {
+        "a": "D15",
+        "b": "A19"
+      }
+    },
+    {
+      "id": "R_ESC_PD",
+      "value": "10k ohm",
+      "pins": {
+        "a": "C36",
+        "b": "GND"
+      }
+    },
+    {
+      "id": "R_SERVO_PD",
+      "value": "10k ohm",
+      "pins": {
+        "a": "C38",
+        "b": "GND"
+      }
+    },
+    {
+      "id": "R_OE",
+      "value": "10k ohm",
+      "pins": {
+        "a": "B10",
+        "b": "5V"
+      }
+    },
+    {
+      "id": "R_7PD",
+      "value": "10k ohm",
+      "pins": {
+        "a": "C11",
+        "b": "GND"
+      }
+    },
+    {
+      "id": "R_8PD",
+      "value": "10k ohm",
+      "pins": {
+        "a": "C14",
+        "b": "GND"
+      }
+    },
+    {
+      "id": "R_PERMIT",
+      "value": "4.7k ohm",
+      "pins": {
+        "a": "D20",
+        "b": "A23"
+      }
+    },
+    {
+      "id": "R_Q1_PD",
+      "value": "100k ohm",
+      "pins": {
+        "a": "C23",
+        "b": "GND"
+      }
+    },
+    {
+      "id": "R_INTERLOCK",
+      "value": "4.7k ohm",
+      "pins": {
+        "a": "D34",
+        "b": "A29"
+      }
+    },
+    {
+      "id": "R_Q2_PD",
+      "value": "100k ohm",
+      "pins": {
+        "a": "C29",
+        "b": "GND"
+      }
+    },
+    {
+      "id": "R_STOP_PD",
+      "value": "10k ohm",
+      "pins": {
+        "a": "C34",
+        "b": "GND"
+      }
+    },
+    {
+      "id": "C1",
+      "value": "100 nF ceramic",
+      "pins": {
+        "a": "J10",
+        "b": "J9"
+      }
+    }
+  ],
+  "jumpers": [
+    {
+      "id": "P1",
+      "from": "5V",
+      "to": "G10",
+      "purpose": "5 V buffer supply"
+    },
+    {
+      "id": "P2",
+      "from": "GND",
+      "to": "A16",
+      "purpose": "buffer ground"
+    },
+    {
+      "id": "P3",
+      "from": "GND",
+      "to": "H9",
+      "purpose": "local capacitor return"
+    },
+    {
+      "id": "P4",
+      "from": "5V",
+      "to": "ESP5V",
+      "purpose": "only ESP board power input; USB ports empty"
+    },
+    {
+      "id": "P5",
+      "from": "GND",
+      "to": "ESP_GND",
+      "purpose": "logic reference"
+    },
+    {
+      "id": "I1",
+      "from": "ESP7",
+      "to": "A11",
+      "purpose": "throttle PWM input"
+    },
+    {
+      "id": "I2",
+      "from": "ESP8",
+      "to": "A14",
+      "purpose": "steering PWM input"
+    },
+    {
+      "id": "I3",
+      "from": "ESP9",
+      "to": "A20",
+      "purpose": "firmware permit"
+    },
+    {
+      "id": "I4",
+      "from": "STOP_OK",
+      "to": "A34",
+      "purpose": "3V3 through S1b, open when stopped"
+    },
+    {
+      "id": "I5",
+      "from": "ESP18",
+      "to": "B34",
+      "purpose": "physical interlock status"
+    },
+    {
+      "id": "G1",
+      "from": "A10",
+      "to": "A13",
+      "purpose": "join active-low enables"
+    },
+    {
+      "id": "G2",
+      "from": "C10",
+      "to": "A22",
+      "purpose": "OE to Q1 collector"
+    },
+    {
+      "id": "G3",
+      "from": "A24",
+      "to": "A28",
+      "purpose": "Q1 emitter to Q2 collector"
+    },
+    {
+      "id": "G4",
+      "from": "GND",
+      "to": "A30",
+      "purpose": "Q2 emitter to ground"
+    },
+    {
+      "id": "U1",
+      "from": "5V",
+      "to": "G11",
+      "purpose": "unused 4OE disabled"
+    },
+    {
+      "id": "U2",
+      "from": "5V",
+      "to": "G14",
+      "purpose": "unused 3OE disabled"
+    },
+    {
+      "id": "U3",
+      "from": "GND",
+      "to": "G12",
+      "purpose": "unused 4A input low"
+    },
+    {
+      "id": "U4",
+      "from": "GND",
+      "to": "G15",
+      "purpose": "unused 3A input low"
+    },
+    {
+      "id": "O1",
+      "from": "ESC_SIGNAL",
+      "to": "B36",
+      "purpose": "ESC command lead signal only"
+    },
+    {
+      "id": "O2",
+      "from": "SERVO_SIGNAL",
+      "to": "B38",
+      "purpose": "stock HX-M4K signal"
+    },
+    {
+      "id": "O3",
+      "from": "B18",
+      "to": "D36",
+      "purpose": "buffered ESC signal to connector row"
+    },
+    {
+      "id": "O4",
+      "from": "B19",
+      "to": "D38",
+      "purpose": "buffered servo signal to connector row"
+    }
+  ],
+  "external_harness": [
+    {
+      "from": "USB breakout +5V",
+      "to": "breadboard 5V rail",
+      "purpose": "single regulated logic source; DevKit fed by P4"
+    },
+    {
+      "from": "USB breakout GND",
+      "to": "logic GND rail",
+      "purpose": "logic return"
+    },
+    {
+      "from": "logic GND rail",
+      "to": "external ground hub",
+      "purpose": "low-current signal reference only"
+    },
+    {
+      "from": "pack main +",
+      "to": "F1 input",
+      "purpose": "pack-adjacent fuse; value from load and wire rating"
+    },
+    {
+      "from": "F1 output",
+      "to": "S1a input",
+      "purpose": "properly DC-rated switch, not breadboard"
+    },
+    {
+      "from": "S1a output",
+      "to": "ESC battery +",
+      "purpose": "switched drive branch"
+    },
+    {
+      "from": "pack main -",
+      "to": "external ground hub",
+      "purpose": "rated power harness"
+    },
+    {
+      "from": "ESC battery -",
+      "to": "external ground hub",
+      "purpose": "direct rated motor-current return"
+    },
+    {
+      "from": "ESC motor A",
+      "to": "stock motor terminal A",
+      "purpose": "matched power harness, verify direction"
+    },
+    {
+      "from": "ESC motor B",
+      "to": "stock motor terminal B",
+      "purpose": "matched power harness, verify direction"
+    },
+    {
+      "from": "ESC BEC +",
+      "to": "servo +",
+      "purpose": "measured 6.0V, no connection to logic 5V"
+    },
+    {
+      "from": "servo -",
+      "to": "ESC BEC ground at hub",
+      "purpose": "direct servo-current return, not breadboard"
+    },
+    {
+      "from": "ESC receiver-lead ground",
+      "to": "external ground hub",
+      "purpose": "signal/BEC reference; ESC grounds internally common, verify"
+    },
+    {
+      "from": "ESC_SIGNAL",
+      "to": "ESC receiver-lead S",
+      "purpose": "buffered output O1, identify lead by manual"
+    },
+    {
+      "from": "SERVO_SIGNAL",
+      "to": "HX-M4K S",
+      "purpose": "buffered output O2"
+    },
+    {
+      "from": "ESP 3V3 (J1.1)",
+      "to": "S1b input",
+      "purpose": "second mechanically linked pole, low current"
+    },
+    {
+      "from": "S1b output",
+      "to": "STOP_OK",
+      "purpose": "feeds I4; never drive this from 5V or pack"
+    }
+  ]
+}

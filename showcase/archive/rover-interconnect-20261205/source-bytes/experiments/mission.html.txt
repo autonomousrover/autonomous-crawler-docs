@@ -1,0 +1,147 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Connected motor-energy replay — Autonomous Crawler</title><link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/site.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header wrap"><a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="42" height="42">Autonomous Crawler</a><nav aria-label="Main navigation"><a href="../index.html">Project</a><a href="../systems/index.html">Systems</a><a href="../systems/evidence.html">Evidence</a><a href="../history/graph.html">History</a></nav></header><main class="wrap report" id="main"><!-- system-context:start --><p class="system-context">Contributes to: <a href="../systems/system-energy.html">Energy system</a> · <a href="../systems/system-navigation-compute.html">Navigation and compute</a> · <a href="../systems/system-vehicle.html">Vehicle and motion</a>. <a href="../systems/graph.html">Milestone graph</a></p><!-- system-context:end -->
+<!-- research-stage-facts:start -->
+<section class="research-stage-facts" aria-label="Registered research stage facts">
+<p><a href="../history/graph.html">Directed research history</a> · <a href="../history/index.html">Stage notebooks and next experiments</a></p>
+<details><summary>Research stage facts, tool versions and evidence</summary>
+<h2><a href="../history/stages/lab-mission-replay-v1.html">V1 connected motor-energy replay</a></h2>
+<p><strong>analysis · completed</strong> · Evidence: simulation · ID <code>lab-mission-replay-v1</code></p>
+<p>First recorded: <time>2026-11-30T23:28:43-06:00</time>. Record updated: <time>2026-12-02T02:48:24.439780Z</time>.</p>
+<h3>Software and versions at this stage</h3><ul>
+<li>Python <strong>3.11.15</strong> — numerical runtime. Evidence: results/run-manifest.json at 2246336bd93e7b0ac60c47d7d0b83aba60bcb342</li>
+<li>numpy <strong>2.4.6</strong> — numerical/test toolchain. Evidence: results/run-manifest.json at 2246336bd93e7b0ac60c47d7d0b83aba60bcb342</li>
+<li>matplotlib <strong>3.11.2</strong> — numerical/test toolchain. Evidence: results/run-manifest.json at 2246336bd93e7b0ac60c47d7d0b83aba60bcb342</li>
+<li>pytest <strong>9.2.0</strong> — numerical/test toolchain. Evidence: results/run-manifest.json at 2246336bd93e7b0ac60c47d7d0b83aba60bcb342</li>
+</ul><h3>Parts and manuals</h3><ul>
+<li>Redcat Ascent-18 HS brushed candidate — Received model/revision unconfirmed. <a href="https://www.redcatracing.com/products/redcat-ascent-18-crawler-1-18-rock-crawler">Product reference</a> · <a href="https://images.amainhobbies.com/images/resources/RER43481/Manuals/1-RER4348_Ascent-18_4WD_RTR_Brushed_Rock_Crawler%20-%20Manual.pdf">Manual or datasheet</a></li>
+<li>ESP32-S3-DEVKITC-1-N8R8 — v1.1 header allocation; actual board unconfirmed. <a href="https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-DEVKITC-1-N8R8/15295894">Product reference</a> · <a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html">Manual or datasheet</a></li>
+<li>Raspberry Pi secondary compute candidate — Zero/4B alternatives; no board selected. <a href="https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/">Product reference</a> · <a href="https://www.raspberrypi.com/documentation/computers/getting-started.html#power-supply">Manual or datasheet</a></li>
+</ul><p>Retrospective import. Dates identify first/current committed evidence, not inferred run times; within-commit ordering is unresolved. Parts are unvalidated candidates, not an assembled inventory. Visual backfill: later browser capture and figure presentation retain original historical tool versions and artifact hashes. Inspected: method, numerical table and limitations are visible; the mission plot is absent from this actual capture despite the source reference. Separate pinned original plot is supplied.</p>
+<p>Preserved 12 motor-trace/Pi-duty/panel combinations with input trace hashes and conserved battery ledgers.</p>
+<p>Sources:
+<a href="https://github.com/pwdel/autonomous-crawler-lab/blob/2246336bd93e7b0ac60c47d7d0b83aba60bcb342/notes/mission.md">notes/mission.md at 2246336bd93e</a>
+. <a href="../history/stages/lab-mission-replay-v1.html">Notebook and 22 registered artifacts</a>.</p>
+<p><a href="../history/stages/v1-notebook-publication.html">Later: First published executed engineering notebook</a> · <a href="../history/stages/lab-drive-navigation-v1.html">Earlier: V1 drive control, navigation and command freshness</a> · <a href="../history/stages/lab-energy-compute-v1.html">Earlier: V1 solar, battery, switched compute and deadlines</a> · <a href="../history/stages/measure-energy-solar.html">Later: Measure pack, compute and solar energy</a> · <a href="../history/stages/afton-imagery-route-030.html">Later: Afton photographed route and licensed image collection</a></p>
+</details></section>
+<!-- research-stage-facts:end -->
+<h1 id="005-motor-trace-and-compute-energy-replay">005 — Motor-trace and compute-energy replay</h1>
+<p>This experiment connects the DC motor model’s cumulative input energy to the battery ledger. It does not synchronize rigid-body contacts, controller state, GNSS or CPU jobs into a full digital twin. It is an explicit first coupling boundary.</p>
+<h2 id="method">Method</h2>
+<p>Resample each executed 8 s motor trace by differencing interpolated cumulative Joules at 1 s edges. This conserves its energy. Repeat an assumed 160 s route duty: mild =80  s flat +40  s at 15° drive +40  s idle; hills =40  s flat +80  s at 30° drive +40  s idle. Compare Pi0/10/100% useful duty and panel0/5W, fully crossed (12 scenarios). Propagate 4 h at 10 s energy intervals, capacity 5.55 Wh initial90% reserve20%, 0.85W primary group plus 0.4 W other, the existing assumed Pi transitions, 90% charging/92% discharge efficiencies and1.5W charge limit. A synthetic constant600W/m² at45°C drives real pvlib PVWatts; this is not predicted trail sunshine.</p>
+<h2 id="results">Results</h2>
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th style="text-align: right;">Pi useful duty</th>
+<th style="text-align: right;">Panel (W)</th>
+<th style="text-align: right;">Mean motor (W)</th>
+<th style="text-align: right;">Mean total (W)</th>
+<th style="text-align: right;">First unserved (min)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>mild</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.046</td>
+<td style="text-align: right;">2.306</td>
+<td style="text-align: right;">92.83333333333333</td>
+</tr>
+<tr>
+<td>mild</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1.046</td>
+<td style="text-align: right;">2.306</td>
+<td style="text-align: right;">&gt;240</td>
+</tr>
+<tr>
+<td>mild</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.046</td>
+<td style="text-align: right;">2.938</td>
+<td style="text-align: right;">72.66666666666667</td>
+</tr>
+<tr>
+<td>mild</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1.046</td>
+<td style="text-align: right;">2.938</td>
+<td style="text-align: right;">&gt;240</td>
+</tr>
+<tr>
+<td>mild</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.046</td>
+<td style="text-align: right;">6.300</td>
+<td style="text-align: right;">34.0</td>
+</tr>
+<tr>
+<td>mild</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1.046</td>
+<td style="text-align: right;">6.300</td>
+<td style="text-align: right;">56.0</td>
+</tr>
+<tr>
+<td>hills</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4.410</td>
+<td style="text-align: right;">5.670</td>
+<td style="text-align: right;">38.333333333333336</td>
+</tr>
+<tr>
+<td>hills</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4.410</td>
+<td style="text-align: right;">5.670</td>
+<td style="text-align: right;">65.5</td>
+</tr>
+<tr>
+<td>hills</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4.410</td>
+<td style="text-align: right;">6.302</td>
+<td style="text-align: right;">33.166666666666664</td>
+</tr>
+<tr>
+<td>hills</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4.410</td>
+<td style="text-align: right;">6.302</td>
+<td style="text-align: right;">54.5</td>
+</tr>
+<tr>
+<td>hills</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4.410</td>
+<td style="text-align: right;">9.664</td>
+<td style="text-align: right;">22.333333333333332</td>
+</tr>
+<tr>
+<td>hills</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4.410</td>
+<td style="text-align: right;">9.664</td>
+<td style="text-align: right;">30.166666666666668</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Mission energy replay" src="assets/mission-mission.png" /></p>
+<h2 id="interpretation-and-limits">Interpretation and limits</h2>
+<p>These modeled motor loads differ greatly from the independent energy study’s assumed 20 W moving load. That discrepancy is the useful result: battery sizing is dominated by an unmeasured drive demand. Repeated startup transients, fixed motor constants, no calibrated ESC loss and no terrain-induced stall mean the replay cannot replace measured current. A motor trace that hold s at 30° under its assumed traction does not prove that the separate rigid-body crawler can climb that grade. Neither model is calibrated, and their drivetrains differ. No mission success is inferred from an energy budget.</p>
+<p>Panel input here is a constant sensitivity case; field irradiance, charging protection, SOC-voltage mapping and payload mass remain unvalidated. Reserve clamps served energy and records unserved load rather than silently pretending the mission completed. Exact CSV input hashes are preserved in summary.json. All battery ledgers are checked for conservation.</p>
+<h2 id="reproduce">Reproduce</h2>
+<p><code>MPLCONFIGDIR=/tmp/crawler-mpl XDG_CACHE_HOME=/tmp/crawler-cache .venv/bin/python -m experiments.mission</code></p>
+<p>Run the drive model first. Inspect results/mission/summary.json and the12 time-series CSVs. Test resampling energy conservation and the connected ledgers with tests/test_mission.py.</p><aside class="source-note">Source: <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/notes/mission.md">notes/mission.md</a>. Lab snapshot <code>69301e045d50</code>. Raw data and inputs are in the lab repository.</aside></main><footer class="wrap"><a href="../index.html">Project home</a><a href="https://github.com/pwdel/autonomous-crawler-docs">Documentation repository</a></footer></body></html>
