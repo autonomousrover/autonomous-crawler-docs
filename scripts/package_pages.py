@@ -6,6 +6,7 @@ one byte. No service worker, remote service or source working-tree read is used.
 """
 from __future__ import annotations
 import argparse
+from collections import Counter
 import hashlib
 import html
 from html.parser import HTMLParser
@@ -17,9 +18,10 @@ import re
 import shutil
 import subprocess
 from urllib.parse import unquote, urlsplit, urlunsplit
+from xml.etree import ElementTree
 
 EXCLUDED={'.github','tests','tools','scripts','_sources','node_modules','.git'}
-LEAVES={'.json','.gz','.txt','.step','.stl','.glb','.png','.jpg','.jpeg','.webp','.gif','.csv','.tif','.gpkg','.npz','.pdf','.bin'}
+LEAVES={'.json','.gz','.txt','.step','.stl','.glb','.png','.jpg','.jpeg','.webp','.gif','.csv','.tif','.gpkg','.npz','.pdf','.bin','.svg'}
 # Medium native traces recur in many immutable editions; share exact bytes too.
 THRESHOLD=16*1024
 DOWNLOADS={'.tif','.gpkg','.npz','.step','.stl','.glb','.gz','.bin','.pdf','.csv'}
@@ -31,6 +33,64 @@ ATTRIBUTE=re.compile(r'''(?P<prefix>(?<![\w:-])(?:src|href|poster|data)\s*=\s*)(
 CSS_URL=re.compile(r'''url\(\s*(?:(?P<q>["'])(?P<quoted>.*?)(?P=q)|(?P<bare>[^\s)'";]+))\s*\)''',re.I|re.S)
 
 def sha(raw):return hashlib.sha256(raw).hexdigest()
+
+# Only relocate the static drawing vocabulary used in our exported figures.
+# Keep unfamiliar extensions, documents and styles at their original URLs.
+SVG='{http://www.w3.org/2000/svg}'
+RDF='{http://www.w3.org/1999/02/22-rdf-syntax-ns#}'
+HREF='{http://www.w3.org/1999/xlink}href'
+STATIC_ELEMENTS={SVG+e for e in (
+    'svg g title desc defs metadata style path rect circle ellipse line polyline polygon '
+    'text tspan clipPath use symbol mask marker linearGradient radialGradient stop').split()}
+STATIC_ELEMENTS.add(RDF+'RDF')
+STATIC_ELEMENTS.update('{http://creativecommons.org/ns#}'+e for e in ('Work','Agent'))
+STATIC_ELEMENTS.update('{http://purl.org/dc/elements/1.1/}'+e for e in
+                       ('type','date','description','format','creator','title'))
+STATIC_ATTRS=set(('width height version viewBox preserveAspectRatio id class role aria-label type '
+    'x y dx dy d cx cy r rx ry points x1 y1 x2 y2 transform style fill fill-opacity fill-rule '
+    'stroke stroke-width stroke-linejoin stroke-linecap stroke-opacity opacity clip-path '
+    'font-size font-family textLength lengthAdjust text-anchor offset stop-color').split())
+SVG_DTD=re.compile(r'<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1\.1//EN"\s+'
+                   r'"http://www\.w3\.org/Graphics/SVG/1\.1/DTD/svg11\.dtd"\s*>')
+FRAGMENT=re.compile(r'#[\w.:-]+',re.ASCII)
+FRAGMENT_URL=re.compile(r"""\burl\(\s*(['"]?)#[\w.:-]+\1\s*\)""",re.I|re.ASCII)
+GEOMETRY_FUNCTIONS={'rgb','rgba','translate','scale','rotate','matrix','skewX','skewY'}
+
+
+def local_style(text):
+    if any(token in text for token in ('@','\\','/*')):
+        return False
+    residual=FRAGMENT_URL.sub('',text)
+    return all(fn in GEOMETRY_FUNCTIONS for fn in re.findall(r'([\w-]+)\s*\(',residual))
+
+
+def portable_svg(raw):
+    try:
+        text=raw.decode('utf-8-sig')
+        if '\x00' in text or re.search(r'<\?(?!xml\s)',text):
+            return False
+        if '<!DOCTYPE' in SVG_DTD.sub('',text) or '<!ENTITY' in text:
+            return False
+        root=ElementTree.fromstring(text)
+    except (ValueError,ElementTree.ParseError):
+        return False
+    if root.tag!=SVG+'svg':
+        return False
+    for el in root.iter():
+        if el.tag not in STATIC_ELEMENTS:
+            return False
+        if el.tag==SVG+'style' and (len(el) or not local_style(el.text or '')):
+            return False
+        for key,value in el.attrib.items():
+            if key in ('href',HREF):
+                if not FRAGMENT.fullmatch(value):
+                    return False
+            elif key==RDF+'resource' and el.tag=='{http://purl.org/dc/elements/1.1/}type':
+                if value!='http://purl.org/dc/dcmitype/StillImage':
+                    return False
+            elif key not in STATIC_ATTRS or not local_style(value):
+                return False
+    return True
 
 def git(root,*args):return subprocess.check_output(['git','-C',str(root),*args])
 
@@ -165,18 +225,25 @@ def build(root,output,source='HEAD',max_bytes=LIMIT):
     output=safe_output(root,output);pool=output/'assets/preserved';pool.mkdir(parents=True,exist_ok=True)
     aliases={};assets=[];transformed=[];oid_pool={};hash_pool={};copied={};blob=GitBlobs(root)
     try:
+        svg_counts=Counter(m['oid'] for p,m in selected.items()
+                           if p.lower().endswith('.svg') and m['bytes']>=THRESHOLD)
+        portable={oid for oid,count in svg_counts.items() if count>1 and portable_svg(blob.read(oid))}
         for path,meta in sorted(selected.items()):
             suffix=PurePosixPath(path).suffix.lower()
             if meta['bytes']<THRESHOLD or suffix not in LEAVES:continue
             oid=meta['oid']
-            if oid not in oid_pool:
+            drawing=suffix=='.svg'
+            if drawing and oid not in portable:continue
+            identity=(oid,drawing)
+            if identity not in oid_pool:
                 temporary=pool/('.'+oid)
                 with temporary.open('wb')as stream:digest=blob.read(oid,stream)
-                public=hash_pool.get(digest,'assets/preserved/'+digest+suffix)
-                if digest in hash_pool:temporary.unlink()
-                else:temporary.rename(output/public);hash_pool[digest]=public
-                oid_pool[oid]=(digest,public)
-            digest,public=oid_pool[oid];aliases[path]=public
+                key=(digest,drawing)
+                public=hash_pool.get(key,'assets/preserved/'+digest+suffix)
+                if key in hash_pool:temporary.unlink()
+                else:temporary.rename(output/public);hash_pool[key]=public
+                oid_pool[identity]=(digest,public)
+            digest,public=oid_pool[identity];aliases[path]=public
             assets.append({'path':path,'pool_path':public,'bytes':meta['bytes'],'original_sha256':digest,'pool_sha256':digest,'git_blob':oid})
         for path,meta in sorted(selected.items()):
             if path in aliases:continue
@@ -201,6 +268,7 @@ def build(root,output,source='HEAD',max_bytes=LIMIT):
     counts={'source_files':len(selected),'source_bytes':sum(m['bytes']for m in selected.values()),'pooled_original_paths':len(aliases),'unique_pool_files':len(hash_pool),'transformed_files':len(transformed),'bundle_bytes':0}
     manifest={'schema_version':1,'source_commit':commit,'source_kind':'Tracked Git blobs only; no working or untracked bytes','aliases':aliases,'assets':assets,'transformed':transformed,'counts':counts,
               'transport_policy':{'runtime_path':runtime_path,'legacy_runtime_path':RUNTIME,'threshold_bytes':THRESHOLD,'extensions':sorted(LEAVES),'excluded_root_directories':sorted(EXCLUDED),'queries':'Preserved with fragments; aliases match normalized same-origin site-relative path only','payloads':'Byte-identical; no recompression, JSON rewriting or image conversion','archives':'Repository archive bytes remain unchanged. Deployment HTML/CSS are declared transport variants; source Git blobs retain scientific evidence. All HTML URLs remain stable.','runtime':'Synchronous classic bootstrap before page scripts, same-origin known GET/HEAD fetch/Request/XHR aliases and dynamic image src aliases; no external CDN/service worker/service.'}}
+    manifest['transport_policy']['svg']='Only identical repeated static drawings with self-contained rendering references'
     # Include the manifest itself in the recorded budget, converging its digit count.
     for _ in range(4):
         (output/MANIFEST).write_text(json.dumps(manifest,indent=2,ensure_ascii=True)+'\n')
