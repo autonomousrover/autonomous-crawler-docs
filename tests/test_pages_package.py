@@ -46,32 +46,41 @@ class PagesPackageTests(unittest.TestCase):
     def test_duplicate_static_svg_preserves_internal_references_and_transport(self):
         path = 'assets/plot.svg'
         archive = 'showcase/archive/edition/plot.svg'
+        second = 'showcase/archive/other/plot.svg'
         payload = (b'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">'
                    b'<defs><path id="point" d="M0 0"/><clipPath id="clip"><rect width="20" height="20"/></clipPath></defs>'
                    b'<style>.sample{clip-path:url("#clip")}</style><use class="sample" xlink:href="#point"/>'
                    + b' '*17000 + b'</svg>')
-        for name in (path,archive):
+        for name in (path,archive,second):
             self.write(name,payload)
-        self.write('unique.svg',payload+b'\n')
+        unique='showcase/archive/edition/unique.svg'
+        self.write(unique,payload+b'\n')
         page = 'showcase/archive/edition/plot.html'
         self.write(page,b'<head></head><img src="plot.svg?v=2#point"><a href="plot.svg" download>Plot</a>')
         self.write('assets/plot.css',b'body{background:url(plot.svg#point)}')
+        archive_style = 'showcase/archive/edition/plot.css'
+        self.write(archive_style,b'body{background:url(plot.svg#point)}')
+        self.write('reference.json',json.dumps({'drawing':path}).encode())
         self.git('add','.');self.git('commit','-qm','portable plot')
         self.source=self.git('rev-parse','HEAD').strip()
         result=self.build()
-        pool=result['aliases'][path]
-        self.assertEqual(pool,result['aliases'][archive])
+        self.assertFalse(path in result['aliases'], 'canonical SVG must remain directly addressable')
+        direct=json.loads((self.out/'reference.json').read_bytes())['drawing']
+        self.assertEqual((self.out/direct).read_bytes(),payload)
+        pool=result['aliases'][archive]
+        self.assertEqual(pool,result['aliases'][second])
         self.assertTrue(pool.endswith('.svg'))
         self.assertEqual((self.out/pool).read_bytes(),payload)
-        for name in (path,archive):
+        for name in (archive,second):
             self.assertEqual((self.root/name).read_bytes(),payload)
             row=next(r for r in result['assets'] if r['path']==name)
             self.assertEqual(row['original_sha256'],hashlib.sha256(payload).hexdigest())
             self.assertEqual(row['original_sha256'],row['pool_sha256'])
         self.assertIn('../../../'+pool+'?v=2#point',(self.out/page).read_text())
         self.assertIn('download="plot.svg"',(self.out/page).read_text())
-        self.assertIn(pool.removeprefix('assets/')+'#point',(self.out/'assets/plot.css').read_text())
-        self.assertNotIn('unique.svg',result['aliases'])
+        self.assertIn('../../../'+pool+'#point',(self.out/archive_style).read_text())
+        self.assertIn('url(plot.svg#point)',(self.out/'assets/plot.css').read_text())
+        self.assertNotIn(unique,result['aliases'])
 
     def test_location_dependent_or_active_duplicate_svgs_stay_in_place(self):
         prefix=b'<svg xmlns="http://www.w3.org/2000/svg">'
@@ -85,7 +94,7 @@ class PagesPackageTests(unittest.TestCase):
         drawings.append(b'<!DOCTYPE svg SYSTEM "plot.dtd">'+prefix+suffix)
         paths={}
         for i,raw in enumerate(drawings):
-            for folder in ('assets','showcase/archive/edition'):
+            for folder in ('assets','showcase/archive/edition','showcase/archive/other'):
                 name=f'{folder}/plot{i}.svg';self.write(name,raw);paths[name]=raw
         self.git('add','.');self.git('commit','-qm','location-dependent drawings')
         self.source=self.git('rev-parse','HEAD').strip()

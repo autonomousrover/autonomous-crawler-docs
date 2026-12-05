@@ -225,15 +225,16 @@ def build(root,output,source='HEAD',max_bytes=LIMIT):
     output=safe_output(root,output);pool=output/'assets/preserved';pool.mkdir(parents=True,exist_ok=True)
     aliases={};assets=[];transformed=[];oid_pool={};hash_pool={};copied={};blob=GitBlobs(root)
     try:
-        svg_counts=Counter(m['oid'] for p,m in selected.items()
-                           if p.lower().endswith('.svg') and m['bytes']>=THRESHOLD)
+        archive_drawings={p:m['oid'] for p,m in selected.items() if p.startswith('showcase/archive/')
+                          and p.lower().endswith('.svg') and m['bytes']>=THRESHOLD}
+        svg_counts=Counter(archive_drawings.values())
         portable={oid for oid,count in svg_counts.items() if count>1 and portable_svg(blob.read(oid))}
         for path,meta in sorted(selected.items()):
             suffix=PurePosixPath(path).suffix.lower()
             if meta['bytes']<THRESHOLD or suffix not in LEAVES:continue
             oid=meta['oid']
             drawing=suffix=='.svg'
-            if drawing and oid not in portable:continue
+            if drawing and archive_drawings.get(path) not in portable:continue
             identity=(oid,drawing)
             if identity not in oid_pool:
                 temporary=pool/('.'+oid)
@@ -268,7 +269,7 @@ def build(root,output,source='HEAD',max_bytes=LIMIT):
     counts={'source_files':len(selected),'source_bytes':sum(m['bytes']for m in selected.values()),'pooled_original_paths':len(aliases),'unique_pool_files':len(hash_pool),'transformed_files':len(transformed),'bundle_bytes':0}
     manifest={'schema_version':1,'source_commit':commit,'source_kind':'Tracked Git blobs only; no working or untracked bytes','aliases':aliases,'assets':assets,'transformed':transformed,'counts':counts,
               'transport_policy':{'runtime_path':runtime_path,'legacy_runtime_path':RUNTIME,'threshold_bytes':THRESHOLD,'extensions':sorted(LEAVES),'excluded_root_directories':sorted(EXCLUDED),'queries':'Preserved with fragments; aliases match normalized same-origin site-relative path only','payloads':'Byte-identical; no recompression, JSON rewriting or image conversion','archives':'Repository archive bytes remain unchanged. Deployment HTML/CSS are declared transport variants; source Git blobs retain scientific evidence. All HTML URLs remain stable.','runtime':'Synchronous classic bootstrap before page scripts, same-origin known GET/HEAD fetch/Request/XHR aliases and dynamic image src aliases; no external CDN/service worker/service.'}}
-    manifest['transport_policy']['svg']='Only identical repeated static drawings with self-contained rendering references'
+    manifest['transport_policy']['svg']='Only identical static drawings repeated under showcase/archive/ with self-contained rendering references'
     # Include the manifest itself in the recorded budget, converging its digit count.
     for _ in range(4):
         (output/MANIFEST).write_text(json.dumps(manifest,indent=2,ensure_ascii=True)+'\n')
