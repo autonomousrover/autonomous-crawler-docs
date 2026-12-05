@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "interactive-engineering-2026-12",
+  "cards": [
+    {
+      "node_id": "enclosure-complete-opening-013",
+      "title": "A home for the rover\u2019s electronics",
+      "caption": "Rotate the native CAD and reveal its component and service zones. Allocated envelopes fit; physical vehicle fit remains unverified.",
+      "scope_label": "CAD study",
+      "why_featured": "Shows integrated design behavior with inspectable source evidence and retained limitations.",
+      "preview": {
+        "path": "results/visual-captures-integrated-20261202/cad-service-v3.jpg",
+        "sha256": "26ec7434b85536b05a68f8468e03306a831a0e0b9381d1f60a57eced553ba980"
+      },
+      "experiment_page": "history/stages/enclosure-complete-opening-013.html",
+      "results_page": "engineering/packaging.html",
+      "interactive": {
+        "path": "engineering/packaging.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
+          "path": "engineering/packaging.html"
+        }
+      }
+    },
+    {
+      "node_id": "loaded-crawler-011",
+      "title": "What happens after the drive ends?",
+      "caption": "Replay saved motion, including rollback and rollover. Positive drive progress did not establish controlled stopping.",
+      "scope_label": "Recorded simulation",
+      "why_featured": "Shows integrated design behavior with inspectable source evidence and retained limitations.",
+      "preview": {
+        "path": "results/loaded-crawler/poster.png",
+        "sha256": "b27bc2a90fe6592b67c512f03e9dc9688e6059975fbd27a7a18d2c70a9911216"
+      },
+      "experiment_page": "history/stages/loaded-crawler-011.html",
+      "results_page": "engineering/loaded.html",
+      "interactive": {
+        "path": "engineering/loaded.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
+          "path": "engineering/loaded.html"
+        }
+      }
+    },
+    {
+      "node_id": "integrated-electronics-009",
+      "title": "Follow the power and signal paths",
+      "caption": "Explore candidate wiring, power cases and the full parts list. Logical connections still need physical bench qualification.",
+      "scope_label": "Circuit and host models",
+      "why_featured": "Shows integrated design behavior with inspectable source evidence and retained limitations.",
+      "preview": {
+        "path": "results/integrated-electronics/overview.svg",
+        "sha256": "9f54ce6be0f798edda5f2c34fd1912ae492e9c1c8be9e461ce2ccac0e2866599"
+      },
+      "experiment_page": "history/stages/integrated-electronics-009.html",
+      "results_page": "engineering/electronics.html",
+      "interactive": {
+        "path": "engineering/electronics.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
+          "path": "engineering/electronics.html"
+        }
+      }
+    },
+    {
+      "node_id": "controller-command-replay-001",
+      "title": "See a lost-link stop command",
+      "caption": "Try the host control model and inspect the recorded command traces. Firmware, radio behavior and physical braking remain unmeasured.",
+      "scope_label": "Host software model",
+      "why_featured": "Shows integrated design behavior with inspectable source evidence and retained limitations.",
+      "preview": {
+        "path": "review/screenshots/case-link-loss.jpg",
+        "sha256": "c81d4f877d009b56f1b6b71e0f8b8e8b2451310c833e832430396fb31679a9e5"
+      },
+      "experiment_page": "history/stages/controller-command-replay-001.html",
+      "results_page": "controller/index.html",
+      "interactive": {
+        "path": "controller/index.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "commit": "db8c7655ac74ea0f2d889d1ccc3a841fda44c18a",
+          "path": "controller/index.html"
+        }
+      }
+    }
+  ]
+}

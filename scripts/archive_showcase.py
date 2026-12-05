@@ -78,6 +78,8 @@ def dependencies(path,content,committed_paths=None,runtime_paths=None):
     # Dynamic path construction also needs the owning viewer tree or --extra-path.
     for match in re.finditer(r'[\"\']([^\"\'\n]+)[\"\']',text):
         value=match[1]
+        # Exclude only this separator occurrence; fetch/import/href roots stay strict.
+        if value=='/' and re.search(r'\.(?:split|lastIndexOf)\s*\(\s*$',text[:match.start()]):continue
         if '\\' in value:continue
         if text[max(0,match.start()-80):match.start()].rstrip().endswith('+'):continue
         if value.startswith(('./','../','/')) or ('/' in value and (value.endswith('/') or PurePosixPath(urlsplit(value).path).suffix.lower() in ASSET_EXTENSIONS)):
@@ -87,7 +89,7 @@ def dependencies(path,content,committed_paths=None,runtime_paths=None):
     result=[]
     for value in values:
         value=unescape(value).strip()
-        if value.startswith('/') and not urlsplit(value).netloc and (path.endswith(('.html','.css','.svg')) or len(value)>1):
+        if value.startswith('/') and not urlsplit(value).netloc :
             raise ValueError('Root-relative runtime/navigation URL cannot replay inside an immutable archive: '+value)
         target=relative(path,value)
         if target is None:continue

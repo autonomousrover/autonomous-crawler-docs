@@ -1,0 +1,188 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Electrical transients and PCB — Autonomous Crawler</title><link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/site.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header wrap"><a class="brand" href="../index.html"><img src="../assets/logo.png" alt="" width="42" height="42">Autonomous Crawler</a><nav aria-label="Main navigation"><a href="../index.html">Project</a><a href="../systems/index.html">Systems</a><a href="../systems/evidence.html">Evidence</a><a href="../history/graph.html">History</a></nav></header><main class="wrap report" id="main"><!-- system-context:start --><p class="system-context">Contributes to: <a href="../systems/system-energy.html">Energy system</a> · <a href="../systems/capability-power-distribution.html">Power distribution and interfaces</a>. <a href="../systems/graph.html">Milestone graph</a></p><!-- system-context:end -->
+<!-- research-stage-facts:start -->
+<section class="research-stage-facts" aria-label="Registered research stage facts">
+<p><a href="../history/graph.html">Directed research history</a> · <a href="../history/index.html">Stage notebooks and next experiments</a></p>
+<details><summary>Research stage facts, tool versions and evidence</summary>
+<h2><a href="../history/stages/lab-electrical-v1.html">V1 electrical rail, inrush and interlock simulations</a></h2>
+<p><strong>simulation · completed</strong> · Evidence: simulation · ID <code>lab-electrical-v1</code></p>
+<p>First recorded: <time>2026-11-30T23:28:43-06:00</time>. Record updated: <time>2026-12-02T02:48:24.322792Z</time>.</p>
+<h3>Software and versions at this stage</h3><ul>
+<li>Python <strong>3.11.15</strong> — numerical runtime. Evidence: results/run-manifest.json at 2246336bd93e7b0ac60c47d7d0b83aba60bcb342</li>
+<li>numpy <strong>2.4.6</strong> — numerical/test toolchain. Evidence: results/run-manifest.json at 2246336bd93e7b0ac60c47d7d0b83aba60bcb342</li>
+<li>matplotlib <strong>3.11.2</strong> — numerical/test toolchain. Evidence: results/run-manifest.json at 2246336bd93e7b0ac60c47d7d0b83aba60bcb342</li>
+<li>pytest <strong>9.2.0</strong> — numerical/test toolchain. Evidence: results/run-manifest.json at 2246336bd93e7b0ac60c47d7d0b83aba60bcb342</li>
+<li>ngspice <strong>47</strong> — circuit transient solver. Evidence: results/electrical/versions.txt at a66a13d70cffb086154cdf66b55ad77e7207804f</li>
+</ul><h3>Parts and manuals</h3><ul>
+<li>ESP32-S3-DEVKITC-1-N8R8 — v1.1 header allocation; actual board unconfirmed. <a href="https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-DEVKITC-1-N8R8/15295894">Product reference</a> · <a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html">Manual or datasheet</a></li>
+<li>Raspberry Pi secondary compute candidate — Zero/4B alternatives; no board selected. <a href="https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/">Product reference</a> · <a href="https://www.raspberrypi.com/documentation/computers/getting-started.html#power-supply">Manual or datasheet</a></li>
+<li>TI TPS259470ARPWR candidate — TPS25947 family; actual suffix/behavior requires review. <a href="https://www.digikey.com/en/products/detail/texas-instruments/TPS259470ARPWR/14123984">Product reference</a> · <a href="https://www.ti.com/lit/ds/symlink/tps25947.pdf">Manual or datasheet</a></li>
+<li>TI TPS3431SDRBR candidate — TPS3431; external implementation not validated. <a href="https://www.ti.com/product/TPS3431">Product reference</a> · <a href="https://www.ti.com/lit/ds/symlink/tps3431.pdf">Manual or datasheet</a></li>
+</ul><p>Retrospective import. Dates identify first/current committed evidence, not inferred run times; within-commit ordering is unresolved. Parts are unvalidated candidates, not an assembled inventory. Visual backfill: later browser capture and figure presentation retain original historical tool versions and artifact hashes. Inspected: assumptions, transient results and transient plot are visible; PCB poster/carrier images are absent from the capture despite source references. Screenshot is not PCB assembly evidence.</p>
+<p>Eight real ngspice transient runs and their console logs are preserved; generic circuits are not vendor-model or physical validation.</p>
+<p>Sources:
+<a href="https://github.com/pwdel/autonomous-crawler-lab/blob/a66a13d70cffb086154cdf66b55ad77e7207804f/notes/electrical-pcb.md">notes/electrical-pcb.md at a66a13d70cff</a>
+. <a href="../history/stages/lab-electrical-v1.html">Notebook and 41 registered artifacts</a>.</p>
+<p><a href="../history/stages/v1-power-architecture.html">Earlier: Sourced power, watchdog and signal-allocation proposal</a> · <a href="../history/stages/v1-notebook-publication.html">Later: First published executed engineering notebook</a> · <a href="../history/stages/lab-foundation.html">Earlier: Reproducible lab foundation</a> · <a href="../history/stages/bench-drive-stop.html">Later: Bench-measure drive, steering and stopping</a> · <a href="../history/stages/pi-lifecycle-002.html">Later: EXP-002: scheduled and requested Pi power lifecycle</a></p>
+<h2><a href="../history/stages/lab-carrier-layout-v1.html">V1 preliminary connector carrier layout</a></h2>
+<p><strong>layout · completed</strong> · Evidence: documentation · ID <code>lab-carrier-layout-v1</code></p>
+<p>First recorded: <time>2026-11-30T23:28:43-06:00</time>. Record updated: <time>2026-12-01T22:59:06.710796Z</time>.</p>
+<h3>Software and versions at this stage</h3><ul>
+<li>KiCad <strong>10.0.8</strong> — layout/native CAD export. Evidence: pcb/tool-version.txt and generation/export metadata at a66a13d70cffb086154cdf66b55ad77e7207804f</li>
+</ul><h3>Parts and manuals</h3><ul>
+<li>ESP32-S3-DEVKITC-1-N8R8 — v1.1 header allocation; actual board unconfirmed. <a href="https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-DEVKITC-1-N8R8/15295894">Product reference</a> · <a href="https://documentation.espressif.com/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html">Manual or datasheet</a></li>
+<li>SparkFun GPS-18037 / u-blox MAX-M10S — MAX-M10S datasheet UBX-20035208 R08; breakout revision unconfirmed. <a href="https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html">Product reference</a> · <a href="https://content.u-blox.com/sites/default/files/MAX-M10S_DataSheet_UBX-20035208.pdf">Manual or datasheet</a></li>
+<li>Raspberry Pi secondary compute candidate — Zero/4B alternatives; no board selected. <a href="https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/">Product reference</a> · <a href="https://www.raspberrypi.com/documentation/computers/getting-started.html#power-supply">Manual or datasheet</a></li>
+<li>TI TPS259470ARPWR candidate — TPS25947 family; actual suffix/behavior requires review. <a href="https://www.digikey.com/en/products/detail/texas-instruments/TPS259470ARPWR/14123984">Product reference</a> · <a href="https://www.ti.com/lit/ds/symlink/tps25947.pdf">Manual or datasheet</a></li>
+<li>TI TPS3431SDRBR candidate — TPS3431; external implementation not validated. <a href="https://www.ti.com/product/TPS3431">Product reference</a> · <a href="https://www.ti.com/lit/ds/symlink/tps3431.pdf">Manual or datasheet</a></li>
+</ul><p>Retrospective import. Dates identify first/current committed evidence, not inferred run times; within-commit ordering is unresolved. Parts are unvalidated candidates, not an assembled inventory.</p>
+<p>Preserved native KiCad board, nine footprints, 23 nets, routed copper, net/pin map, DRC and STEP evidence. This is preliminary CAD.</p>
+<p>Sources:
+<a href="https://github.com/pwdel/autonomous-crawler-lab/blob/a66a13d70cffb086154cdf66b55ad77e7207804f/notes/electrical-pcb.md">notes/electrical-pcb.md at a66a13d70cff</a>
+. <a href="../history/stages/lab-carrier-layout-v1.html">Notebook and 25 registered artifacts</a>.</p>
+<p><a href="../history/stages/v1-power-architecture.html">Earlier: Sourced power, watchdog and signal-allocation proposal</a> · <a href="../history/stages/v1-notebook-publication.html">Later: First published executed engineering notebook</a> · <a href="../history/stages/lab-foundation.html">Earlier: Reproducible lab foundation</a> · <a href="../history/stages/lab-native-pcb-glb-v1.html">Later: V1 native KiCad board GLB export</a> · <a href="../history/stages/controller-power-layout-007.html">Later: EXP-007: integrated power, wake and sensor wiring workbench</a></p>
+</details></section>
+<!-- research-stage-facts:end -->
+<h1 id="electrical-transients-and-connector-carrier">Electrical transients and connector carrier</h1><p><a href="../visuals/?mode=pcb">Open the interactive 3-D view</a></p><figure><a href="../visuals/?mode=pcb"><img src="../visuals/posters/pcb.png" alt="Static 3-D rendition from the recorded simulation or native CAD geometry"></a><figcaption>Geometry rendition; use the linked 3-D viewer to orbit and inspect the source model.</figcaption></figure>
+<p>Executed 2026-11-30 with ngspice 47 and KiCad 10.0.8. All circuit loads, source impedances, thresholds, and component equivalents below are assumptions. The starting pack envelope is <strong>2S, 6.0–8.4 V</strong>, not a selected battery or approved discharge policy. These experiments identify dependencies and failure cases; they do not certify a vehicle or validate a regulator design.</p>
+<h2 id="what-ran-and-what-it-means">What ran and what it means</h2>
+<p><code>experiments.electrical.run(output_dir: Path)</code> calls the installed <strong>ngspice executable</strong>, writes exact expanded decks and console logs, reads its time-domain traces, and returns a JSON-serializable summary. It has no numerical fallback. Six integration tests exercised eight ngspice runs. Each case preserves <code>.cir</code>, <code>.log</code>, and header-bearing ASCII <code>.dat</code> traces. <code>results/electrical/summary.json</code>, <code>versions.txt</code>, and PNG/SVG figures preserve the recorded run.</p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Deliberately declared equivalent</th>
+<th>Observed result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Poor shared rail</td>
+<td>7.4 V pack, 80 mΩ pack impedance, 0.5→8.5 A input disturbance; 5.1 V equivalent with 240 mΩ output path and 470 µF; an additional 8 A disturbance referred to the shared 5 V rail; 3.3 V LDO equivalent with 0.4 V dropout</td>
+<td>Logic minimum <strong>2.708 V</strong>; shared compute supply <strong>3.108 V</strong>; pack <strong>6.720 V</strong></td>
+</tr>
+<tr>
+<td>Separate regulators</td>
+<td>Same imposed pack disturbance; separate 5.1/3.3 V equivalents with 50 mΩ output paths; compute 1 A, logic 0.3 A</td>
+<td>Logic minimum <strong>3.285 V</strong>, compute <strong>5.050 V</strong>, pack <strong>6.720 V</strong></td>
+</tr>
+<tr>
+<td>Pi inrush: fast / large</td>
+<td>0→5.1 V ramp in 1 ms; 6,800 µF; 80 mΩ path; 10.2 Ω load</td>
+<td>Peak <strong>29.285 A</strong></td>
+</tr>
+<tr>
+<td>Pi inrush: slow / large</td>
+<td>20 ms ramp, other parameters unchanged</td>
+<td>Peak <strong>2.203 A</strong></td>
+</tr>
+<tr>
+<td>Pi inrush: slow / small</td>
+<td>20 ms ramp; 1,000 µF</td>
+<td>Peak <strong>0.747 A</strong></td>
+</tr>
+<tr>
+<td>Undervoltage</td>
+<td>Pack ramps 7.4→3.0 V; ideal 6.2 V comparator; ideal 3.3 V regulator with 0.5 V dropout</td>
+<td>Inhibit asserts at <strong>36.365 ms</strong>, logic crosses below 3 V at <strong>73.185 ms</strong></td>
+</tr>
+<tr>
+<td>Reset and operator stop</td>
+<td>Explicit waveform-driven request, ESP health, stop and watchdog; AND-equivalent motor gate</td>
+<td>Motor permit defaults low, drops during ESP reset and after operator kill</td>
+</tr>
+<tr>
+<td>Independent watchdog</td>
+<td>Repeat without operator kill</td>
+<td>Watchdog failure independently drops motor permit</td>
+</tr>
+</tbody>
+</table>
+<p>Both interlock cases separately hold Pi power-latch state through ESP reset, then clear it on an explicit off request. The actual ngspice state-memory equivalent is a charged capacitor with controlled switches and leakage, <strong>not</strong> a validated latch implementation. The comparator has no delay/hysteresis, and the watchdog-health input is a stimulus rather than a simulated TPS3431 timer. These distinctions are intentional and visible in the decks.</p>
+<p>The shared-rail case is a constructed bad example. Its pack current and output-referred disturbance are independently imposed; the ideal behavioral regulator is not an energy-conserving switching converter. Do not derive battery power, efficiency, thermal rating, conducted EMI, or a real motor model from those currents. The comparison illustrates coupling through assumed impedance and dropout, not a universal guarantee for all shared or separate supplies. The separate-rail case can also fail when pack sag exceeds regulator headroom.</p>
+<p>The 29 A inrush result deliberately excludes current limiting, switch thermal limits, and supply foldback; it is <strong>not</strong> a predicted Pi current or acceptable design. It shows why both capacitance and ramp timing matter before selecting current limiting. All three cases settle at 5.060 V under the equivalent resistor load. A real Pi is not a constant resistor, and its boot workload must be measured. Likewise, the modeled 6.2 V threshold is not a recommended lithium-cell cutoff. No battery charger, BMS, solar controller, reverse-polarity network, fuse, or transient suppressor was validated here.</p>
+<h2 id="native-pcb-deliverable">Native PCB deliverable</h2>
+<p><a href="https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/pcb/crawler-carrier.kicad_pcb"><code>pcb/crawler-carrier.kicad_pcb</code></a> is a native KiCad two-layer <strong>165 × 100 mm connector interconnect carrier</strong>, generated with <code>pcbnew</code>, containing nine footprints, 23 nets, and 102 tracks/vias. The generous rectangular matrix layout is intended for reviewing connectivity, not compact mechanical packaging. It contains six headers and three 100 kΩ pull-down positions. Every intended copper connection is routed. <strong>J1 pin 23 is an intentional unassigned spare.</strong></p>
+<p>An actual KiCad CLI DRC run reported <strong>0 violations and 0 unconnected pads</strong>. The full <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/pcb/drc-report.txt"><code>drc-report.txt</code></a> is preserved, including KiCad's default ignored-check list. No schematic ERC or schematic-to-board parity check was run: the deliverable includes a netlist-generated <strong>SVG connector schematic</strong>, not an editable KiCad schematic. DRC success does not approve the external module circuits, connectors, resistor packages, current capacity, environmental protection, or manufacturing readiness.</p>
+<p>The connector footprints are generated and embedded, with a matching local <code>CrawlerLab.pretty</code> library and <code>fp-lib-table</code>. They are generic 2.54 mm prototyping geometries, not verified manufacturer part footprints or a keyed production connector selection. R1–R3 use generic two-hole positions rather than a selected resistor body. Connector mating orientation, strain relief, actual resistor package, courtyards, mounting holes, mechanical clearance, test points, enclosure, ESD, trace/current/temperature limits, and purchased-part verification remain open. <strong>This is not fabrication ready.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Interface</th>
+<th>Implemented copper connectivity / external contract</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>J1</td>
+<td>24-position cable to an off-board ESP32; detailed pin/net/GPIO mapping in <code>pin-net-map.csv</code></td>
+</tr>
+<tr>
+<td>J2</td>
+<td>3.3 V reference/small-load supply, ground, crossed UART and optional GNSS PPS to a receiver module</td>
+</tr>
+<tr>
+<td>J3</td>
+<td>Hardware-gated <code>ESC_PWM_SAFE</code>, <code>STEER_PWM_SAFE</code>, and logic ground only; servo and motor power remain off board</td>
+</tr>
+<tr>
+<td>J4</td>
+<td>On/off latch requests, shutdown request, poweroff completion, heartbeat, 5 V good and UART to an <strong>external Pi power-latch/isolation module</strong></td>
+</tr>
+<tr>
+<td>J5</td>
+<td>Raw PWM, permit request, watchdog tick and kill status to an <strong>external independent motor interlock</strong>; safe PWM returns to J3</td>
+</tr>
+<tr>
+<td>J6</td>
+<td>I2C/fault and logic ground to an external protected-power/current-monitor module</td>
+</tr>
+<tr>
+<td>R1</td>
+<td>Physical pull-down on actuator-permit request: ESP GPIO reset/high impedance removes the request</td>
+</tr>
+<tr>
+<td>R2 / R3</td>
+<td>Physical pull-downs on Pi power-on and power-off request inputs: prevent floating latch commands</td>
+</tr>
+</tbody>
+</table>
+<p><strong>External J5 module requirement:</strong> independent watchdog timeout and physical latching stop must clear motor permission; missing request must disable the PWM buffer; manual rearm is required. The independent physical stop must interrupt a suitably rated motor-energy path outside this board. Restoring Wi-Fi or rebooting either CPU must not restart motion. The external module has <strong>not</strong> been designed or validated, so the passive carrier alone provides no complete stop function. The ESC's actual signal-loss and braking behavior is also unresolved.</p>
+<p><strong>External J4 module requirement:</strong> its Pi power latch is powered from an always-on supply and retains state through ESP reset. Off requests or defined hardware protection clear it. Pi-side UART/GPIO buffers must be safe when either domain is unpowered, and the switched Pi supply must be independently measured. All Pi 5 V load current bypasses this carrier. This separates an ESP reset from a Pi hard power cycle; a direct MCU enable-to-switch wire would cut power during reset and defeat the distinction. The carrier wires this contract; it does not implement the latch or isolation.</p>
+<p>The native board and CSV use <strong>GPIO41 for I2C SCL</strong>, reserving GPIO38 because the selected DevKitC-1 v1.1 direction uses it for an RGB LED. GPIO39/40/41 are consequently unavailable for pad JTAG in this allocation; USB/service UART are the intended debug interfaces. Confirm the exact board revision and cable map before assembly. This supersedes the earlier GPIO38 proposal.</p>
+<p>There is no raw GNSS RF layout on this board. J2 is a module connector: antenna ground plane, keepout, RF trace, bias, lightning/ESD and cable requirements belong to the selected receiver/antenna assembly. Keep that module away from motor wiring, regulator inductors and Wi-Fi antennas according to its manufacturer requirements. Do not treat the PCB's open matrix area as a validated antenna keepout.</p>
+<h2 id="artifacts-and-reproduction">Artifacts and reproduction</h2>
+<ul>
+<li><a href="assets/electrical-pcb-electrical-transients.png"><code>electrical-transients.png</code></a> and SVG: simulated transient comparisons.</li>
+<li><a href="assets/electrical-pcb-carrier-routed.png"><code>carrier-routed.png</code></a>: readable projection of native KiCad route geometry; red front copper, blue back copper.</li>
+<li><a href="assets/electrical-pcb-carrier-routed.svg"><code>carrier-routed.svg</code></a>: actual KiCad CLI multilayer export.</li>
+<li><a href="assets/electrical-pcb-connector-schematic.svg"><code>connector-schematic.svg</code></a>: connector schematic generated from the exact PCB pin map; identical net labels connect.</li>
+<li><a href="https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/pcb/carrier.net"><code>carrier.net</code></a>, <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/pcb/pin-net-map.csv"><code>pin-net-map.csv</code></a>, and <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/pcb/route-geometry.json"><code>route-geometry.json</code></a>: machine-readable connectivity and geometry.</li>
+<li><a href="https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/pcb/carrier.step"><code>carrier.step</code></a>: real KiCad/Open CASCADE STEP export with board/copper; <strong>no assembled connector/module 3D models</strong>.</li>
+<li><code>tool-version.txt</code>, <code>generation.json</code>, <code>export-*.log</code>, <code>drc-cli-help.txt</code>: actual tool/version/export records.</li>
+</ul>
+<p>From repository root:</p>
+<pre><code class="language-sh">.venv/bin/python -m pytest tests/test_electrical.py -q
+.venv/bin/python -m experiments.electrical
+
+# On this Mac, using the already installed official KiCad app copy:
+export KICAD_CONFIG_HOME=/private/tmp/crawler-kicad-config
+.tools/KiCad.app/Contents/Frameworks/Python.framework/Versions/3.9/bin/python3.9 pcb/build_carrier.py
+.venv/bin/python pcb/connectivity_visual.py
+.venv/bin/python pcb/render_carrier.py
+.tools/KiCad.app/Contents/MacOS/kicad-cli pcb drc -o pcb/drc-report.txt pcb/crawler-carrier.kicad_pcb
+.tools/KiCad.app/Contents/MacOS/kicad-cli pcb export svg -l F.Cu,B.Cu,F.Silkscreen,Edge.Cuts --mode-single --fit-page-to-board --exclude-drawing-sheet -o pcb/carrier-routed.svg pcb/crawler-carrier.kicad_pcb
+.tools/KiCad.app/Contents/MacOS/kicad-cli pcb export step --board-only --include-tracks --include-pads -f -o pcb/carrier.step pcb/crawler-carrier.kicad_pcb
+</code></pre>
+<p>The local <code>.tools</code> app is an execution environment, not a checked-in dependency. On other systems, use the installed KiCad CLI and a Python interpreter with matching <code>pcbnew</code> bindings. The experiment virtualenv is distinct from KiCad's bundled Python. The board generator and export helpers create artifacts; they do not implement vehicle firmware.</p>
+<h2 id="evidence-sources">Evidence sources</h2>
+<p>The companion research record <code>autonomous-crawler-docs/docs/research/004-power-controls-sources.md</code> contains the broader power architecture and reviewed manufacturer/distributor links. Direct primary references behind the design constraints are:</p>
+<ul>
+<li><a href="https://documentation.espressif.com/esp32-s3_datasheet_en.pdf">Espressif ESP32-S3 electrical/boot/peripheral datasheet</a> and <a href="https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html">hardware checklist</a>: logic supply, startup and pin reservations. The 3.0 V experiment criterion follows the recommended operating range; it is not a modeled brownout-detector threshold.</li>
+<li><a href="https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html">Espressif DevKitC-1 v1.1 guide</a>: selected-board pin availability, including the GPIO38 RGB LED. Root engineering research identified this module-board conflict; this PCB allocation reserves that pin.</li>
+<li><a href="https://www.raspberrypi.com/documentation/computers/getting-started.html#power-supply">Raspberry Pi supply recommendations</a>: Zero models 5 V/2.5 A, Pi 4B 5 V/3 A; these capacities do not specify actual mission consumption.</li>
+<li><a href="https://raw.githubusercontent.com/raspberrypi/firmware/master/boot/overlays/README">Raspberry Pi official overlay reference</a>: shutdown request and poweroff-complete semantics; <code>gpio-poweroff</code> changes halt/reboot behavior and requires external power switching.</li>
+<li><a href="https://www.ti.com/product/TPS22990">TI TPS22990</a>, <a href="https://www.ti.com/lit/ds/symlink/tps25947.pdf">TPS25947</a>, <a href="https://www.ti.com/product/TPS3431">TPS3431</a>, <a href="https://www.ti.com/product/SN74LVC2G125">SN74LVC2G125</a>: candidate switch, protected eFuse, independent watchdog and off-domain buffer functions. <strong>No vendor SPICE models were used.</strong></li>
+<li><a href="https://ngspice.sourceforge.io/docs.html">ngspice project documentation</a>: simulator documentation; the actual invoked version is preserved in <code>results/electrical/versions.txt</code>.</li>
+<li>Installed official KiCad CLI <code>version</code>, <code>pcb drc --help</code>, export output and native board parsing provide the tool evidence recorded beside the PCB artifacts.</li>
+</ul>
+<p>Next useful evidence is physical bench measurement: rails at startup/stall/radio peaks, fault/kill behavior with disconnected CPUs, Pi rail discharge and cable backfeed, power-latch reset retention, and thermal behavior at low pack voltage. None of those bench tests has been performed.</p><h2>Experiment figures</h2><figure><img src="assets/electrical-pcb-electrical-transients.png" alt="electrical transients"></figure><figure><img src="assets/electrical-pcb-carrier-routed.png" alt="carrier routed"></figure><aside class="source-note">Source: <a href="https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/notes/electrical-pcb.md">notes/electrical-pcb.md</a>. Lab snapshot <code>69301e045d50</code>. Raw data and inputs are in the lab repository.</aside></main><footer class="wrap"><a href="../index.html">Project home</a><a href="https://github.com/pwdel/autonomous-crawler-docs">Documentation repository</a></footer></body></html>

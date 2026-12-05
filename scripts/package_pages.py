@@ -21,10 +21,12 @@ from urllib.parse import unquote, urlsplit, urlunsplit
 from xml.etree import ElementTree
 
 EXCLUDED={'.github','tests','tools','scripts','_sources','node_modules','.git'}
-LEAVES={'.json','.gz','.txt','.step','.stl','.glb','.png','.jpg','.jpeg','.webp','.gif','.csv','.tif','.gpkg','.npz','.pdf','.bin','.svg'}
-# Medium native traces recur in many immutable editions; share exact bytes too.
+LEAVES={'.json','.gz','.txt','.step','.stl','.glb','.png','.jpg','.jpeg','.webp','.gif','.csv','.tif','.gpkg','.npz','.pdf','.bin','.svg','.stp','.zip','.fzz'}
+# Preserve existing canonical URL eligibility; new savings apply to archives only.
 THRESHOLD=16*1024
-DOWNLOADS={'.tif','.gpkg','.npz','.step','.stl','.glb','.gz','.bin','.pdf','.csv'}
+ARCHIVE_THRESHOLD=4*1024
+NATIVE_DOWNLOADS={'.stp','.zip','.fzz'}
+DOWNLOADS={'.tif','.gpkg','.npz','.step','.stl','.glb','.gz','.bin','.pdf','.csv','.stp','.zip','.fzz'}
 LIMIT=900_000_000
 MARKER='.pages-package-owned.json'
 RUNTIME='assets/pages-transport.js'
@@ -226,12 +228,17 @@ def build(root,output,source='HEAD',max_bytes=LIMIT):
     aliases={};assets=[];transformed=[];oid_pool={};hash_pool={};copied={};blob=GitBlobs(root)
     try:
         archive_drawings={p:m['oid'] for p,m in selected.items() if p.startswith('showcase/archive/')
-                          and p.lower().endswith('.svg') and m['bytes']>=THRESHOLD}
+                          and p.lower().endswith('.svg') and m['bytes']>=ARCHIVE_THRESHOLD}
         svg_counts=Counter(archive_drawings.values())
         portable={oid for oid,count in svg_counts.items() if count>1 and portable_svg(blob.read(oid))}
+        archive_counts=Counter(m['oid'] for p,m in selected.items() if p.startswith('showcase/archive/')
+                               and PurePosixPath(p).suffix.lower()in LEAVES and m['bytes']>=ARCHIVE_THRESHOLD)
         for path,meta in sorted(selected.items()):
             suffix=PurePosixPath(path).suffix.lower()
-            if meta['bytes']<THRESHOLD or suffix not in LEAVES:continue
+            legacy=meta['bytes']>=THRESHOLD and suffix in LEAVES-NATIVE_DOWNLOADS
+            repeated_archive=(path.startswith('showcase/archive/') and meta['bytes']>=ARCHIVE_THRESHOLD
+                              and suffix in LEAVES and archive_counts[meta['oid']]>1)
+            if not (legacy or repeated_archive):continue
             oid=meta['oid']
             drawing=suffix=='.svg'
             if drawing and archive_drawings.get(path) not in portable:continue
@@ -268,7 +275,7 @@ def build(root,output,source='HEAD',max_bytes=LIMIT):
     finally:blob.close()
     counts={'source_files':len(selected),'source_bytes':sum(m['bytes']for m in selected.values()),'pooled_original_paths':len(aliases),'unique_pool_files':len(hash_pool),'transformed_files':len(transformed),'bundle_bytes':0}
     manifest={'schema_version':1,'source_commit':commit,'source_kind':'Tracked Git blobs only; no working or untracked bytes','aliases':aliases,'assets':assets,'transformed':transformed,'counts':counts,
-              'transport_policy':{'runtime_path':runtime_path,'legacy_runtime_path':RUNTIME,'threshold_bytes':THRESHOLD,'extensions':sorted(LEAVES),'excluded_root_directories':sorted(EXCLUDED),'queries':'Preserved with fragments; aliases match normalized same-origin site-relative path only','payloads':'Byte-identical; no recompression, JSON rewriting or image conversion','archives':'Repository archive bytes remain unchanged. Deployment HTML/CSS are declared transport variants; source Git blobs retain scientific evidence. All HTML URLs remain stable.','runtime':'Synchronous classic bootstrap before page scripts, same-origin known GET/HEAD fetch/Request/XHR aliases and dynamic image src aliases; no external CDN/service worker/service.'}}
+              'transport_policy':{'runtime_path':runtime_path,'legacy_runtime_path':RUNTIME,'threshold_bytes':THRESHOLD,'repeated_archive_threshold_bytes':ARCHIVE_THRESHOLD,'native_archive_extensions':sorted(NATIVE_DOWNLOADS),'extensions':sorted(LEAVES),'excluded_root_directories':sorted(EXCLUDED),'queries':'Preserved with fragments; aliases match normalized same-origin site-relative path only','payloads':'Byte-identical; no recompression, JSON rewriting or image conversion','archives':'Repository archive bytes remain unchanged. Deployment HTML/CSS are declared transport variants; source Git blobs retain scientific evidence. All HTML URLs remain stable.','runtime':'Synchronous classic bootstrap before page scripts, same-origin known GET/HEAD fetch/Request/XHR aliases and dynamic image src aliases; no external CDN/service worker/service.'}}
     manifest['transport_policy']['svg']='Only identical static drawings repeated under showcase/archive/ with self-contained rendering references'
     # Include the manifest itself in the recorded budget, converging its digit count.
     for _ in range(4):

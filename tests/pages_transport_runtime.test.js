@@ -20,6 +20,7 @@ async function run(prefix) {
     fetch:async (...args)=>{calls.push(args);return new Response(bytes);}});
   context.window=context;
   const config={aliases:{'assets/original.bin':'assets/preserved/abc.bin','assets/next.bin':'assets/preserved/def.bin'}};
+  for(const ext of ['stp','zip','fzz'])config.aliases['assets/native.'+ext]='assets/preserved/native.'+ext;
   vm.runInContext(source.replace('/*__PAGES_TRANSPORT_CONFIG__*/ null',JSON.stringify(config)),context);
   const original=root+'assets/original.bin?cache=7#frame';const pooled=root+'assets/preserved/abc.bin?cache=7#frame';
   const response=await context.fetch('../../../assets/original.bin?cache=7#frame');
@@ -33,6 +34,7 @@ async function run(prefix) {
   const xhr=new context.XMLHttpRequest();xhr.open('HEAD',original,false,'user','pass');assert.equal(xhr.args[1],pooled);assert.deepEqual(xhr.args.slice(2),[false,'user','pass']);xhr.open('POST',original);assert.equal(xhr.args[1],original);
   const image=new context.HTMLImageElement();image.src=original;assert.equal(image.src,pooled);image.setAttribute('src',original);assert.equal(image.attributes.src,pooled);image.setAttribute('alt','unchanged');assert.equal(image.attributes.alt,'unchanged');
   const anchor=new context.HTMLAnchorElement();anchor.setAttribute('download','');anchor.href=original;assert.equal(anchor.href,pooled);assert.equal(anchor.getAttribute('download'),'original.bin');anchor.setAttribute('href',original);assert.equal(anchor.attributes.href,pooled);anchor.href=root+'assets/next.bin';assert.equal(anchor.getAttribute('download'),'next.bin');
+  for(const ext of ['stp','zip','fzz']){const a=new context.HTMLAnchorElement();a.href=root+'assets/native.'+ext;assert.equal(a.getAttribute('download'),'native.'+ext);a.setAttribute('href',root+'assets/native.'+ext);assert.equal(a.getAttribute('download'),'native.'+ext);}
   const link=new context.HTMLElement();link.setAttribute('src',original);assert.equal(link.attributes.src,original);
 }
 (async()=>{await run('/project/');await run('/');console.log('Runtime GET/HEAD, Request, XHR, image and exact-byte invariants passed.');})().catch(error=>{console.error(error);process.exitCode=1;});

@@ -7156,6 +7156,948 @@
     ],
     "engineering/interconnect/assets/fixture/review.html": [
       "rover-breadboard-045"
+    ],
+    "showcase/archive/rover-interconnect-20261205/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/controller/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/controller/results.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/afton/camera.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/afton/mission.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/afton/reconstruction.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/afton/route.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/afton/terrain.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/afton72/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/assets/lab/results/solar-energy/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/assets/lab/results/solar-power/viewer.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/assets/lab/results/solar-revised-energy/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/assets/lab/web/solar/cad.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/assets/lab/web/solar/dynamics.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/assets/lab/web/solar/revision-cad.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/assets/lab/web/solar/revision-dynamics.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/breadboards.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/electronics.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/interconnect/assets/fixture/review.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/interconnect/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/loaded.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/packaging.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/pi-wake-battery/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/solar-cad.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/solar-dynamics.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/solar-energy.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/solar-power.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/engineering/solar.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/experiments/controller-program.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/experiments/drive-navigation.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/experiments/electrical-pcb.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/experiments/energy-compute.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/experiments/hardware-sources.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/experiments/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/experiments/mechanics.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/experiments/mission.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/experiments/power-architecture.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/graph.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/afton-camera-tunnel-033.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/afton-colmap-032.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/afton-imagery-route-030.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/afton-power-budget-035.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/afton-route-energy-036.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/afton-rover-replay-034.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/afton-solar-mission-037.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/afton-solar-mission-038.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/afton-terrain-gis-031.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/battery-mass-screen-040.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/bench-drive-stop.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/camera-capture-options-004.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/controller-command-replay-001.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/controller-integration-review-008.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/controller-platform-baseline.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/controller-power-layout-007.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/controller-results-visuals-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/controller-study-program.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/edge-cloud-hybrid-005.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/electrical-interface-closure-044-run-01.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/electrical-interface-closure-044-run-02.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/electrical-interface-closure-044-run-03.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/electrical-interface-closure-044-run-04.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/electrical-interface-closure-044-run-05.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/electrical-interface-closure-044-run-06.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/electrical-interface-closure-044-run-07.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/electrical-interface-closure-044-run-08.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/electrical-interface-closure-044-run-09.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/electrical-interface-closure-044.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/enclosure-complete-opening-013.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/enclosure-fit-010.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/enclosure-service-revision-012.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/evaluate-perception.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/fresh-observation-fusion-006.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/gnss-uart-breadboard-003.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/homepage-showcase-publication-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/integrated-electronics-009.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/integrated-engineering-publication-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/interconnect-sourcing-043.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/junction-carrier-046-routing-01.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/junction-carrier-046-routing-02.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/junction-carrier-046-routing-03.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/junction-carrier-046-run-01.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/junction-carrier-046-run-02.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/junction-carrier-046-run-03.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/junction-carrier-046-run-04.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/junction-carrier-046-run-05.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/junction-carrier-046.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/lab-carrier-layout-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/lab-drive-navigation-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/lab-electrical-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/lab-energy-compute-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/lab-foundation.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/lab-mechanics-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/lab-mission-replay-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/lab-native-pcb-glb-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/lab-recorded-replays-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/lab-static-renditions-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/loaded-crawler-011.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/measure-energy-solar.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/measure-platform.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/pi-battery-mission-041.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/pi-lifecycle-002.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/pi-service-priority-042.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/pi-wake-control-039.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/project-provenance.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/research-site-organization-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/rover-breadboard-045-run-01.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/rover-breadboard-045-run-02.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/rover-breadboard-045-run-03.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/rover-breadboard-045.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/software-platforms-catalog.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-assembly-017.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-energy-016.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-feasibility-019.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-feasibility-022.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-hardware-014.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-isolated-load-020.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-loaded-018.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-mast-dynamics-024.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-powerpath-015.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-revised-energy-026.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-revision-decision-025.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-revision-final-027.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-routed-clearance-028.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-routed-dynamics-029.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-routed-feasibility-030.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-service-revision-023.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-showcase-publication-v2.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/solar-trace-adjudication-021.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/supervised-route-trial.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/survey-wireless.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/system-milestone-publication-v1.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/v1-browser-gallery.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/v1-controller-guide.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/v1-hardware-shortlist.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/v1-notebook-publication.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/v1-power-architecture.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/history/stages/v1-scope.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/review/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/software/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/capability-compute-lifecycle.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/capability-controller.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/capability-generation-storage.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/capability-mobility.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/capability-position-perception.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/capability-power-distribution.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/capability-wireless.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/evidence.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/graph.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/product-rover.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/system-communications.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/system-energy.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/system-navigation-compute.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/systems/system-vehicle.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
+    ],
+    "showcase/archive/rover-interconnect-20261205/visuals/index.html": [
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038",
+      "afton-imagery-route-030"
     ]
   }
 }

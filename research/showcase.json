@@ -51,6 +51,10 @@
     {
       "path": "research/showcases/pi-policy-clarity-20261203.json",
       "sha256": "b5b1c55fd584225295ddfea0a0647e5bc732ec7bfbea0d1ebd3d2b0160b7f424"
+    },
+    {
+      "path": "research/showcases/rover-interconnect-20261205.json",
+      "sha256": "e4a19254c69d5c003443ef201815f5a74bb46e50a19404c7306278b3faa4cdc9"
     }
   ],
   "output": ".showcase-build",
