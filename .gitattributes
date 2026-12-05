@@ -28,3 +28,7 @@ results/pi-wake-battery/** -text -whitespace
 results/pi-service-priority/** -text -whitespace
 results/pi-wake-control/** -text -whitespace
 results/battery-mass-screen/** -text -whitespace
+
+# Preserve source-pinned interconnect CSV, CAD, native packages and viewer bytes.
+engineering/interconnect/** -text -whitespace
+results/junction-carrier/** -text -whitespace
