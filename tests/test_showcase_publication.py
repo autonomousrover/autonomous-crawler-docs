@@ -12,6 +12,41 @@ sys.path.insert(0,str(ROOT/'scripts'))
 
 
 class ShowcasePublicationTests(unittest.TestCase):
+    def test_selection_requires_executed_layout_provenance(self):
+        from build_showcase_site import presentation
+        source = dict(repository='https://github.com/pwdel/autonomous-crawler-lab',
+                      commit='a019ecfc63d7610c69892f09fd2868c2f7ef4444',
+                      path='experiments/interconnect_carrier_run.py')
+        software = dict(name='KiCad', version='10.0.8', evidence='results/junction-carrier/run-05/manifest.json')
+        preview = dict(path='preview.png', sha256=hashlib.sha256(b'fixture').hexdigest())
+        layout = dict(id='junction-carrier-046', stage='layout', evidence_kind='documentation',
+                      status='completed', sources=[source], software=[software], artifacts=[preview])
+        others = [dict(layout, id=name, evidence_kind='simulation') for name in ('one','two','three')]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            research = root/'research'
+            research.mkdir()
+            def save(name, value):
+                (research/(name+'.json')).write_text(json.dumps(value))
+            (root/'preview.png').write_bytes(b'fixture')
+            (root/'page.html').write_text('<main>Fixture</main>')
+            save('registry', dict(nodes=[layout]+others))
+            save('software', json.loads((ROOT/'research/software.json').read_text()))
+            save('showcase', dict(schema_version=1, editions=[], research_graph='page.html', output='out'))
+            save('showcase-selection', dict(cards=[
+                dict(node_id=n['id'], preview=preview, experiment_page='page.html', results_page='page.html',
+                     interactive=dict(path='page.html', source=source)) for n in [layout]+others]))
+            data = presentation(root)
+            self.assertEqual(data['registry']['nodes'][0], layout)
+            self.assertEqual(data['selection']['cards'][0]['node_id'], layout['id'])
+            for change in (dict(status='planned'), dict(stage='research'), dict(sources=[]),
+                           dict(artifacts=[]), dict(software=[]), dict(software=[dict(software,version=None)]),
+                           dict(software=[dict(software,evidence='')])):
+                with self.subTest(change=change):
+                    save('registry',dict(nodes=[dict(layout,**change)]+others))
+                    with self.assertRaisesRegex(ValueError,'Selected experiment lacks executed evidence'):
+                        presentation(root)
+
     def test_latest_visual_evidence_precedes_legacy_images(self):
         from build_showcase_site import review_page
         text=review_page('<main><h1>Visual evidence</h1><img src="old.jpg"></main>',ROOT)
