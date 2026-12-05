@@ -21,10 +21,11 @@ from urllib.parse import unquote, urlsplit, urlunsplit
 from xml.etree import ElementTree
 
 EXCLUDED={'.github','tests','tools','scripts','_sources','node_modules','.git'}
-LEAVES={'.json','.gz','.txt','.step','.stl','.glb','.png','.jpg','.jpeg','.webp','.gif','.csv','.tif','.gpkg','.npz','.pdf','.bin','.svg'}
-# Medium native traces recur in many immutable editions; share exact bytes too.
-THRESHOLD=16*1024
-DOWNLOADS={'.tif','.gpkg','.npz','.step','.stl','.glb','.gz','.bin','.pdf','.csv'}
+LEAVES={'.json','.gz','.txt','.step','.stl','.glb','.png','.jpg','.jpeg','.webp','.gif','.csv','.tif','.gpkg','.npz','.pdf','.bin','.svg','.stp','.zip','.fzz'}
+# Small summaries and native downloads recur throughout immutable editions.
+# Share exact bytes while keeping room for the complete History replay.
+THRESHOLD=4*1024
+DOWNLOADS={'.tif','.gpkg','.npz','.step','.stl','.glb','.gz','.bin','.pdf','.csv','.stp','.zip','.fzz'}
 LIMIT=900_000_000
 MARKER='.pages-package-owned.json'
 RUNTIME='assets/pages-transport.js'

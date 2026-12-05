@@ -32,6 +32,24 @@ class PagesPackageTests(unittest.TestCase):
         self.assertTrue(SCRIPT.exists(),'package_pages implementation is missing')
         spec=importlib.util.spec_from_file_location('package_pages',SCRIPT);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
         return module.build(self.root,self.out,source=self.source,**kw)
+    def test_small_repeated_summaries_and_native_downloads_pool_without_byte_changes(self):
+        payload=b'exact native or summary bytes\r\n'*180
+        names=['summary.json','model.stp','schematics.zip','fixture.fzz']
+        for name in names:
+            self.write('downloads/'+name,payload)
+            self.write('showcase/archive/edition/'+name,payload)
+        self.write('downloads.html',('<head></head>'+''.join('<a href="downloads/'+n+'">Open</a>'for n in names)).encode())
+        self.git('add','.');self.git('commit','-qm','Small native downloads')
+        self.source=self.git('rev-parse','HEAD').strip()
+        result=self.build()
+        for name in names:
+            a=result['aliases']['downloads/'+name]
+            self.assertEqual(a,result['aliases']['showcase/archive/edition/'+name])
+            self.assertEqual((self.out/a).read_bytes(),payload)
+            self.assertEqual((self.root/'downloads'/name).read_bytes(),payload)
+            if not name.endswith('.json'):
+                self.assertIn('download="'+name+'"',(self.out/'downloads.html').read_text())
+
     def test_medium_native_traces_pool_across_showcase_editions(self):
         payload=b'native trace bytes\r\n'*2000
         self.write('results/native.csv.gz',payload)
