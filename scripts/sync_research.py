@@ -14,25 +14,50 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools/research-workflow/scripts'))
 from model import LINK,load,validate,within,write_json
 from research import commit_change
+from check_research import GitBatch
 
 
 def git(lab,*args):
     return subprocess.check_output(['git',*args],cwd=lab)
 
 
+class LabSnapshot(GitBatch):
+    """Read one commit and remember digests without retaining large artifact bytes."""
+
+    def __init__(self,lab,sha):
+        super().__init__(lab.resolve())
+        self.sha=sha
+        self.digests={}
+
+    def content(self,path):
+        if '\n' in path or '\r' in path:
+            # Line breaks in filenames cannot be framed by the batch protocol.
+            return git(self.root,'show',self.sha+':'+path)
+        return self.read(self.sha,path)
+
+    def digest(self,path):
+        if path not in self.digests:
+            self.digests[path]=hashlib.sha256(self.content(path)).hexdigest()
+        return self.digests[path]
+
+
 def prepare_lab_node(lab,sha,node,notebook_paths,repository):
-    """Translate lab-local evidence to immutable publication references."""
-    lab=lab.resolve()
+    """Translate one node independently of a full register import."""
+    with LabSnapshot(lab,sha) as snapshot:
+        return _prepare_node(snapshot,node,notebook_paths,repository)
+
+
+def _prepare_node(snapshot,node,notebook_paths,repository):
+    lab,sha=snapshot.root,snapshot.sha
     prepared=copy.deepcopy(node)
     for artifact in prepared['artifacts']:
         if 'repository' in artifact: continue
         path=within(lab,artifact['path']).relative_to(lab).as_posix()
-        content=git(lab,'show',sha+':'+path)
-        if hashlib.sha256(content).hexdigest()!=artifact['sha256']:
+        if snapshot.digest(path)!=artifact['sha256']:
             raise ValueError('Committed lab artifact hash mismatch: '+path)
         artifact.update(repository=repository,commit=sha,path=path)
     notebook=node['notebook']
-    text=git(lab,'show',sha+':'+notebook).decode()
+    text=snapshot.content(notebook).decode()
     def replace(match):
         href=match.group(1)
         url=urlsplit(href)
@@ -43,7 +68,7 @@ def prepare_lab_node(lab,sha,node,notebook_paths,repository):
             raise ValueError('Notebook link escapes lab: '+href)
         relative=target.relative_to(lab).as_posix()
         if relative in notebook_paths: return match.group(0)
-        git(lab,'show',sha+':'+relative) # A published link must identify a committed file.
+        snapshot.digest(relative) # A published link must identify committed content.
         if match.group(0).startswith('!'):
             if not repository.startswith('https://github.com/'):
                 raise ValueError('Raw image publication needs a GitHub source repository')
@@ -57,13 +82,14 @@ def prepare_lab_node(lab,sha,node,notebook_paths,repository):
 
 
 def prepare_history(lab,sha,repository):
-    incoming=json.loads(git(lab,'show',sha+':research/registry.json'))
-    paths={n['notebook'] for n in incoming['nodes']}
-    notebooks={}
-    nodes=[]
-    for node in incoming['nodes']:
-        prepared,content=prepare_lab_node(lab,sha,node,paths,repository)
-        nodes.append(prepared); notebooks[prepared['notebook']]=content
+    with LabSnapshot(lab,sha) as snapshot:
+        incoming=json.loads(snapshot.content('research/registry.json'))
+        paths={n['notebook'] for n in incoming['nodes']}
+        notebooks={}
+        nodes=[]
+        for node in incoming['nodes']:
+            prepared,content=_prepare_node(snapshot,node,paths,repository)
+            nodes.append(prepared); notebooks[prepared['notebook']]=content
     incoming['nodes']=nodes
     return incoming,notebooks
 
@@ -79,7 +105,9 @@ def sync(lab,check=False):
     old_ids=set(imported['node_ids'])
     if old_ids-ids:
         raise ValueError('Lab removed historical stage IDs; preserve/supersede them upstream before syncing.')
-    old,_=prepare_history(lab,imported['commit'],imported['repository'])
+    old=incoming
+    if sha!=imported['commit']:
+        old,_=prepare_history(lab,imported['commit'],imported['repository'])
     actual={n['id']:n for n in registry['nodes']}
     for expected in old['nodes']:
         if actual.get(expected['id'])!=expected:
