@@ -24,7 +24,7 @@ ASSETS=('results/junction-carrier/run-05/','results/interconnect-schematic/run-0
         'results/interconnect-review/run-01/','results/rover-breadboard/run-03/',
         'breadboard/interconnect/','configs/interconnect/','research/sources/interconnect-2026-12-04/',CAPTURES)
 STAGES=['interconnect-sourcing-043','electrical-interface-closure-044','rover-breadboard-045','junction-carrier-046']
-UI=['index.html','style.css','app.js','display.json','display-manifest.json','system-schematics.zip']
+UI=['index.html','style.css','costs.js','app.js','display.json','display-manifest.json','system-schematics.zip']
 
 
 def encode(value):

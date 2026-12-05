@@ -1,6 +1,6 @@
 {
-  "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
-  "producer": "76da622b6e2ee1ef7b42085ffae2e96c5863c391",
+  "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
+  "producer": "674a637346c8a95578d4c0c1659ef28944de1ac2",
   "stages": [
     "interconnect-sourcing-043",
     "electrical-interface-closure-044",
@@ -11,7 +11,7 @@
     "engineering/interconnect/index.html",
     "engineering/interconnect/assets/fixture/review.html"
   ],
-  "builder_sha256": "66bce3785500eb4d2532e620d61e19e10d5f5bc1174a7e0e72e57b43b9d890c4",
+  "builder_sha256": "879cc1c650bfa8c2e09e2560a798711b1984b59f6a5d56dfd2a42c2dda70c572",
   "copied_files": [
     {
       "public_path": "engineering/interconnect/assets/board/README.md",
@@ -1487,7 +1487,7 @@
     {
       "public_path": "engineering/interconnect/assets/captures/stage-043/capture-final.json",
       "source_path": "results/interconnect-captures/stage-043/capture-final.json",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "24c59294be36347df7e2647919c4c412786ab4b0e0e0d799f62a88d343fbdb30",
       "initial_public_sha256": "24c59294be36347df7e2647919c4c412786ab4b0e0e0d799f62a88d343fbdb30",
       "public_sha256": "24c59294be36347df7e2647919c4c412786ab4b0e0e0d799f62a88d343fbdb30",
@@ -1497,7 +1497,7 @@
     {
       "public_path": "engineering/interconnect/assets/captures/stage-043/sourcing-five-final.jpg",
       "source_path": "results/interconnect-captures/stage-043/sourcing-five-final.jpg",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "42d5f805f6461aa047de67818cd7efd20600b4bc32aab059d7431ebc3acebcd8",
       "initial_public_sha256": "42d5f805f6461aa047de67818cd7efd20600b4bc32aab059d7431ebc3acebcd8",
       "public_sha256": "42d5f805f6461aa047de67818cd7efd20600b4bc32aab059d7431ebc3acebcd8",
@@ -1507,7 +1507,7 @@
     {
       "public_path": "engineering/interconnect/assets/captures/stage-044/capture-final.json",
       "source_path": "results/interconnect-captures/stage-044/capture-final.json",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "8212ed1b5bf5c05d3f70c89a10759799db9e80664835f1960b198c7737a4ac1d",
       "initial_public_sha256": "8212ed1b5bf5c05d3f70c89a10759799db9e80664835f1960b198c7737a4ac1d",
       "public_sha256": "8212ed1b5bf5c05d3f70c89a10759799db9e80664835f1960b198c7737a4ac1d",
@@ -1517,7 +1517,7 @@
     {
       "public_path": "engineering/interconnect/assets/captures/stage-044/solar-schematic-final.jpg",
       "source_path": "results/interconnect-captures/stage-044/solar-schematic-final.jpg",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "541e00402202cc6676c5cf53a3b6ca659ebfecad43e9f60edf77271bd66a4afd",
       "initial_public_sha256": "541e00402202cc6676c5cf53a3b6ca659ebfecad43e9f60edf77271bd66a4afd",
       "public_sha256": "541e00402202cc6676c5cf53a3b6ca659ebfecad43e9f60edf77271bd66a4afd",
@@ -1527,7 +1527,7 @@
     {
       "public_path": "engineering/interconnect/assets/captures/stage-045/capture-run03.json",
       "source_path": "results/interconnect-captures/stage-045/capture-run03.json",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "25a1d5f56ebc3b8ffbe347d047f4072d37b5f18d938fee55c53b3ef202356876",
       "initial_public_sha256": "25a1d5f56ebc3b8ffbe347d047f4072d37b5f18d938fee55c53b3ef202356876",
       "public_sha256": "25a1d5f56ebc3b8ffbe347d047f4072d37b5f18d938fee55c53b3ef202356876",
@@ -1537,7 +1537,7 @@
     {
       "public_path": "engineering/interconnect/assets/captures/stage-045/coax-conductor-run03.jpg",
       "source_path": "results/interconnect-captures/stage-045/coax-conductor-run03.jpg",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "9673242f34c0d50073d210f74e654d9407713878a770c4f9c8532da19b438d6e",
       "initial_public_sha256": "9673242f34c0d50073d210f74e654d9407713878a770c4f9c8532da19b438d6e",
       "public_sha256": "9673242f34c0d50073d210f74e654d9407713878a770c4f9c8532da19b438d6e",
@@ -1547,7 +1547,7 @@
     {
       "public_path": "engineering/interconnect/assets/captures/stage-045/stop-held-rearm-run03.jpg",
       "source_path": "results/interconnect-captures/stage-045/stop-held-rearm-run03.jpg",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "05486f60e64a3de0ba2f880f61c579e4e29f1723652ce267f6a975524ea47afb",
       "initial_public_sha256": "05486f60e64a3de0ba2f880f61c579e4e29f1723652ce267f6a975524ea47afb",
       "public_sha256": "05486f60e64a3de0ba2f880f61c579e4e29f1723652ce267f6a975524ea47afb",
@@ -1557,7 +1557,7 @@
     {
       "public_path": "engineering/interconnect/assets/captures/stage-045/bb1-current-run03.jpg",
       "source_path": "results/interconnect-captures/stage-045/bb1-current-run03.jpg",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "76c5e6f9d48d420fd4070adc9bd5352e1e17f13fdc1dd30155cd7e14f1816ae4",
       "initial_public_sha256": "76c5e6f9d48d420fd4070adc9bd5352e1e17f13fdc1dd30155cd7e14f1816ae4",
       "public_sha256": "76c5e6f9d48d420fd4070adc9bd5352e1e17f13fdc1dd30155cd7e14f1816ae4",
@@ -1567,7 +1567,7 @@
     {
       "public_path": "engineering/interconnect/assets/captures/stage-046/capture-final.json",
       "source_path": "results/interconnect-captures/stage-046/capture-final.json",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "0b9ca1d995992d077caaa8efa0e203c74c089233ee7ade701ce74d5e428ed374",
       "initial_public_sha256": "0b9ca1d995992d077caaa8efa0e203c74c089233ee7ade701ce74d5e428ed374",
       "public_sha256": "0b9ca1d995992d077caaa8efa0e203c74c089233ee7ade701ce74d5e428ed374",
@@ -1577,7 +1577,7 @@
     {
       "public_path": "engineering/interconnect/assets/captures/stage-046/eaton-basis.jpg",
       "source_path": "results/interconnect-captures/stage-046/eaton-basis.jpg",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "b99408355ca1dfdbf9596c653a4ecf156e6682e1faaebd834da0677e724912e5",
       "initial_public_sha256": "b99408355ca1dfdbf9596c653a4ecf156e6682e1faaebd834da0677e724912e5",
       "public_sha256": "b99408355ca1dfdbf9596c653a4ecf156e6682e1faaebd834da0677e724912e5",
@@ -1587,7 +1587,7 @@
     {
       "public_path": "engineering/interconnect/assets/captures/stage-046/unverified-minimum.jpg",
       "source_path": "results/interconnect-captures/stage-046/unverified-minimum.jpg",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "0d7e9872bff2e5feff84e23d23f8affe83818fa0a736508bebe601dfa2eeb8d5",
       "initial_public_sha256": "0d7e9872bff2e5feff84e23d23f8affe83818fa0a736508bebe601dfa2eeb8d5",
       "public_sha256": "0d7e9872bff2e5feff84e23d23f8affe83818fa0a736508bebe601dfa2eeb8d5",
@@ -1597,58 +1597,68 @@
     {
       "public_path": "engineering/interconnect/index.html",
       "source_path": "web/interconnect/index.html",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
-      "source_sha256": "f0c0b4858263701e2643be7617f240893bd726f6ba5e9a0e10618cd466cbfdb6",
-      "initial_public_sha256": "f0c0b4858263701e2643be7617f240893bd726f6ba5e9a0e10618cd466cbfdb6",
-      "public_sha256": "1aa6cec1de33a6364e76474eb6401eb5e83d5789e0fe317f22473e3679f3d1e3",
-      "public_bytes": 23786,
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
+      "source_sha256": "6d1d8bec875af2dff285082802de1fa2708b5e2d0829335ede432058583eafb4",
+      "initial_public_sha256": "6d1d8bec875af2dff285082802de1fa2708b5e2d0829335ede432058583eafb4",
+      "public_sha256": "7659be63ba37b3746b1b10ef1502d46c6a80eec83995986691035a7cb9a338b6",
+      "public_bytes": 24708,
       "transformation": "verbatim",
-      "study_content_sha256": "fa045834e84d3acaf906626e24b70c0cd03e969fceead40a75f5ac10ab6f6d48"
+      "study_content_sha256": "d7f8d24e752c8340beaaf5d47c362f6393cb776d86565980abd0665806fce0a5"
     },
     {
       "public_path": "engineering/interconnect/style.css",
       "source_path": "web/interconnect/style.css",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
-      "source_sha256": "0b206c30d347c40d46994b899f80a8b2aa537536aa198980ad9c976cd14c0c8a",
-      "initial_public_sha256": "bf6a3c4b3c178b34d4bd33884b1564295f4badb5f7ec79bdfa646895cc7b385c",
-      "public_sha256": "bf6a3c4b3c178b34d4bd33884b1564295f4badb5f7ec79bdfa646895cc7b385c",
-      "public_bytes": 3882,
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
+      "source_sha256": "3ab65604519bca2723e381749c93d16037561a028064d9d2aa3ab452187f80e1",
+      "initial_public_sha256": "706e0891cb9df944845b214e55ad83a6f37d9a130a96d6b774453e704f49ed46",
+      "public_sha256": "706e0891cb9df944845b214e55ad83a6f37d9a130a96d6b774453e704f49ed46",
+      "public_bytes": 4631,
       "transformation": "style added site navigation and provenance section"
+    },
+    {
+      "public_path": "engineering/interconnect/costs.js",
+      "source_path": "web/interconnect/costs.js",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
+      "source_sha256": "2891880fa2ca4c803dd4da7f2f54a6cf41999507a738cc2ead9a62315adf0a05",
+      "initial_public_sha256": "2891880fa2ca4c803dd4da7f2f54a6cf41999507a738cc2ead9a62315adf0a05",
+      "public_sha256": "2891880fa2ca4c803dd4da7f2f54a6cf41999507a738cc2ead9a62315adf0a05",
+      "public_bytes": 2620,
+      "transformation": "verbatim"
     },
     {
       "public_path": "engineering/interconnect/app.js",
       "source_path": "web/interconnect/app.js",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
-      "source_sha256": "8f49719aec7d41a64db57557218fcca688c691d6774ea8347637d9700bd59c3b",
-      "initial_public_sha256": "8f49719aec7d41a64db57557218fcca688c691d6774ea8347637d9700bd59c3b",
-      "public_sha256": "8f49719aec7d41a64db57557218fcca688c691d6774ea8347637d9700bd59c3b",
-      "public_bytes": 19101,
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
+      "source_sha256": "56edbe12b6db389a6a15971a47ba93b04e40a31a61fc6f760a0e41b9bd54d9ec",
+      "initial_public_sha256": "56edbe12b6db389a6a15971a47ba93b04e40a31a61fc6f760a0e41b9bd54d9ec",
+      "public_sha256": "56edbe12b6db389a6a15971a47ba93b04e40a31a61fc6f760a0e41b9bd54d9ec",
+      "public_bytes": 21411,
       "transformation": "verbatim"
     },
     {
       "public_path": "engineering/interconnect/display.json",
       "source_path": "web/interconnect/display.json",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "00cdf23fc224c95a8f52d277a2a133173519ecfdb6821eac931cb753dc9e746b",
-      "initial_public_sha256": "c2fcd48db3e960ace5e2444e2c1e3bcbc8ff12dff91460ac73eeecba330faafc",
-      "public_sha256": "c2fcd48db3e960ace5e2444e2c1e3bcbc8ff12dff91460ac73eeecba330faafc",
+      "initial_public_sha256": "37621fc9a3d23d8daf3e690299714deabc3e86c4ff42d868331dc5f2fef589af",
+      "public_sha256": "37621fc9a3d23d8daf3e690299714deabc3e86c4ff42d868331dc5f2fef589af",
       "public_bytes": 149166,
       "transformation": "replace local URLs with public asset, compressed sheet or pinned raw URL, point notebooks to history, append committed captures"
     },
     {
       "public_path": "engineering/interconnect/display-manifest.json",
       "source_path": "web/interconnect/display-manifest.json",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
-      "source_sha256": "47125fc37f0829fa167f7b056a7ced23e3723609948d25fd3ab9cee65b59e994",
-      "initial_public_sha256": "47125fc37f0829fa167f7b056a7ced23e3723609948d25fd3ab9cee65b59e994",
-      "public_sha256": "47125fc37f0829fa167f7b056a7ced23e3723609948d25fd3ab9cee65b59e994",
-      "public_bytes": 1283,
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
+      "source_sha256": "fac370f6be3ffcfcc5e5c85ddc1b1425c64cbeac7cfc350ebf3ab01e79f0f3cf",
+      "initial_public_sha256": "fac370f6be3ffcfcc5e5c85ddc1b1425c64cbeac7cfc350ebf3ab01e79f0f3cf",
+      "public_sha256": "fac370f6be3ffcfcc5e5c85ddc1b1425c64cbeac7cfc350ebf3ab01e79f0f3cf",
+      "public_bytes": 1489,
       "transformation": "verbatim"
     },
     {
       "public_path": "engineering/interconnect/system-schematics.zip",
       "source_path": "web/interconnect/system-schematics.zip",
-      "source_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+      "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "8101b366d78f21de3458a68f1bf1ab54189d88b47f156a561138ad08c805c9b2",
       "initial_public_sha256": "8101b366d78f21de3458a68f1bf1ab54189d88b47f156a561138ad08c805c9b2",
       "public_sha256": "8101b366d78f21de3458a68f1bf1ab54189d88b47f156a561138ad08c805c9b2",
@@ -2780,7 +2790,7 @@
       "sha256": "d8eef60aac2f3c4e38a40b39beabbb9a4ccd0df396d6b7348aac8206f001e4db"
     }
   ],
-  "package_bytes": 22042485,
+  "package_bytes": 22049292,
   "site_postprocessing": {
     "change": "Registered stage facts, system context and main navigation on both HTML routes",
     "inputs": {
