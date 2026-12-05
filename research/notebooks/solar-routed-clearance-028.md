@@ -7,21 +7,21 @@ Do explicit printed passages and length-preserving cable routes resolve all six 
 A disclosed engineering repair should remove the six known routing failures using bounded printed cuts and full cable lengths. All six cases were used in pre-freeze regression design; this is not blind validation.
 
 ## Inputs and assumptions
-The [151-row inventory](https://github.com/pwdel/autonomous-crawler-lab/blob/c046fa9f576c4b91327e1fbe051918c40cf14f89/configs/solar/revision-inventory.csv) distinguishes row-total allocations from manufacturer specifications. Battery/payload are counted once; the provisional 600 g glider is separate and is not an OEM measured mass. Native panel solids are retained; most electronics, connectors and antenna geometry are dimensional proxies. The [primary source bundle](https://github.com/pwdel/autonomous-crawler-lab/blob/c046fa9f576c4b91327e1fbe051918c40cf14f89/research/sources/solar-revision-2026-12-02/findings.md) records exact documents, hashes and the antenna-feed caveat.
+The [151-row inventory](https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/configs/solar/revision-inventory.csv) distinguishes row-total allocations from manufacturer specifications. Battery/payload are counted once; the provisional 600 g glider is separate and is not an OEM measured mass. Native panel solids are retained; most electronics, connectors and antenna geometry are dimensional proxies. The [primary source bundle](https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/research/sources/solar-revision-2026-12-02/findings.md) records exact documents, hashes and the antenna-feed caveat.
 
 ## Procedure
-Producing source: cd66ba550a02d31703a8947cefb9b8f8503d8df4. The [unchanged execution manifest](https://github.com/pwdel/autonomous-crawler-lab/blob/c046fa9f576c4b91327e1fbe051918c40cf14f89/results/solar-routed-clearance/run-manifest.json) records exact versions, input/output hashes and invocation. Working directory: the FAST lab checkout on macOS 26.6.2 arm64. Reproduce only into a new result directory after preregistration:
+Producing source: cd66ba550a02d31703a8947cefb9b8f8503d8df4. The [unchanged execution manifest](https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/results/solar-routed-clearance/run-manifest.json) records exact versions, input/output hashes and invocation. Working directory: the FAST lab checkout on macOS 26.6.2 arm64. Reproduce only into a new result directory after preregistration:
 
     /private/tmp/solar-cad-venv/bin/python -m experiments.solar_revision_clearance results/solar-routed-clearance
 
-Later actual browser captures have their own source/time/tool metadata in [capture provenance](https://github.com/pwdel/autonomous-crawler-lab/blob/c046fa9f576c4b91327e1fbe051918c40cf14f89/results/visual-captures-solar-revision-20261202/routed-capture.json); they do not replace producing versions.
+Later actual browser captures have their own source/time/tool metadata in [capture provenance](https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/results/visual-captures-solar-revision-20261202/routed-capture.json); they do not replace producing versions.
 
 ## Observations and raw results
 All six cases pass the represented hard/keepout gates. Every one of 151 input rows and 22 native material parts is retained. Printed removal reduces P126 payload by 5.692477 g and P105 by 5.387677 g; nominal 100 mm/folded payloads are 796.260689 g and 909.824241 g. The 50 mm controls are 795.381043 g and 908.944596 g. All cable AABB candidates are checked; outside bounded terminal volumes, recorded overlap is zero.
 
-![Actual result figure](https://raw.githubusercontent.com/pwdel/autonomous-crawler-lab/c046fa9f576c4b91327e1fbe051918c40cf14f89/results/solar-routed-clearance/revision-P126-camera100-upright/dimensions-top.svg)
+![Actual result figure](https://raw.githubusercontent.com/pwdel/autonomous-crawler-lab/69301e045d50d9a1932e2e178c49dc2361224709/results/solar-routed-clearance/revision-P126-camera100-upright/dimensions-top.svg)
 
-![Actual later browser screenshot](https://raw.githubusercontent.com/pwdel/autonomous-crawler-lab/c046fa9f576c4b91327e1fbe051918c40cf14f89/results/visual-captures-solar-revision-20261202/routed-cad-P126.jpg)
+![Actual later browser screenshot](https://raw.githubusercontent.com/pwdel/autonomous-crawler-lab/69301e045d50d9a1932e2e178c49dc2361224709/results/visual-captures-solar-revision-20261202/routed-cad-P126.jpg)
 
 ## Failures and exclusions
 No recorded cases were excluded. All shortfalls or failed criteria, raw traces/native exports and original manifests remain available. Later review and capture artifacts are separate from the execution record.

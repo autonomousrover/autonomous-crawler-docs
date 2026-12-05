@@ -12,7 +12,11 @@
       "pi-wake-control-039",
       "battery-mass-screen-040",
       "pi-battery-mission-041",
-      "pi-service-priority-042"
+      "pi-service-priority-042",
+      "interconnect-sourcing-043",
+      "electrical-interface-closure-044",
+      "rover-breadboard-045",
+      "junction-carrier-046"
     ],
     "404.html": [
       "research-site-organization-v1"
@@ -7143,6 +7147,15 @@
       "afton-solar-mission-038",
       "afton-imagery-route-030",
       "afton-terrain-gis-031"
+    ],
+    "engineering/interconnect/index.html": [
+      "interconnect-sourcing-043",
+      "electrical-interface-closure-044",
+      "rover-breadboard-045",
+      "junction-carrier-046"
+    ],
+    "engineering/interconnect/assets/fixture/review.html": [
+      "rover-breadboard-045"
     ]
   }
 }

@@ -457,11 +457,45 @@
       "documentation_url": "https://docs.h5py.org/",
       "license_evidence": "https://github.com/h5py/h5py/blob/master/LICENSE",
       "overview": "HDF5 scientific data access"
+    },
+    {
+      "id": "fritzing",
+      "name": "Fritzing",
+      "matches": [
+        "Fritzing"
+      ],
+      "overview": "Editable physical wiring layouts",
+      "repository_url": "https://github.com/fritzing/fritzing-app",
+      "documentation_url": "https://fritzing.org/learning/",
+      "license_evidence": "https://github.com/fritzing/fritzing-app/blob/develop/LICENSE.GPL3"
+    },
+    {
+      "id": "freerouting",
+      "name": "Freerouting",
+      "matches": [
+        "Freerouting"
+      ],
+      "overview": "Automatic PCB trace routing",
+      "repository_url": "https://github.com/freerouting/freerouting",
+      "documentation_url": "https://github.com/freerouting/freerouting/blob/master/README.md",
+      "license_evidence": "https://github.com/freerouting/freerouting/blob/master/LICENSE"
+    },
+    {
+      "id": "qt",
+      "name": "Qt",
+      "matches": [
+        "Qt"
+      ],
+      "overview": "Native application UI runtime",
+      "repository_url": "https://github.com/qt/qtbase",
+      "documentation_url": "https://doc.qt.io/archives/qt-5.15/qtcore-index.html",
+      "license_evidence": "https://doc.qt.io/archives/qt-5.15/lgpl.html"
     }
   ],
   "excluded_software": {
     "Engineering Story": "Internal project workflow plugin; not a publicly accessible simulation platform.",
     "Research Workflow": "Internal project workflow plugin; not a publicly accessible simulation platform.",
-    "Mapillary Graph API": "Proprietary imagery service, not an open-source simulation platform. Imagery is separately CC BY-SA4.0; API and per-image provenance are linked in the Afton source experiment."
+    "Mapillary Graph API": "Proprietary imagery service, not an open-source simulation platform. Imagery is separately CC BY-SA4.0; API and per-image provenance are linked in the Afton source experiment.",
+    "Autodesk EAGLE / Fusion Electronics": "Proprietary PCB tools researched for historical availability, not executed in this study. EAGLE ordinary access/support retired 7 June 2026; legacy perpetual-license exceptions apply."
   }
 }

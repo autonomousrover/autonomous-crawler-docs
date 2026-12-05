@@ -453,6 +453,12 @@
       ],
       "views": [
         {
+          "label": "Complete rover wiring and procurement study",
+          "path": "engineering/interconnect/index.html",
+          "kind": "page",
+          "description": "Full 20-sheet circuit alternatives, editable bench fixture, bounded failures, passive routed carrier and complete BOM/source-classified cost and mass. No hardware acceptance."
+        },
+        {
           "label": "Generic electrical transients",
           "path": "experiments/assets/electrical-pcb-electrical-transients.png",
           "kind": "image",
@@ -1227,6 +1233,244 @@
         "capability-mobility"
       ],
       "rationale": "Prospective pending-service motor gate; finite-route service improves, sustained synthetic90%service fails; no hardware acceptance."
+    },
+    "interconnect-sourcing-043": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "electrical-interface-closure-044": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "rover-breadboard-045": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "junction-carrier-046": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "electrical-interface-closure-044-run-01": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "electrical-interface-closure-044-run-02": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "electrical-interface-closure-044-run-03": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "electrical-interface-closure-044-run-04": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "electrical-interface-closure-044-run-05": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "electrical-interface-closure-044-run-06": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "electrical-interface-closure-044-run-07": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "electrical-interface-closure-044-run-08": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "electrical-interface-closure-044-run-09": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "rover-breadboard-045-run-01": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "rover-breadboard-045-run-02": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "rover-breadboard-045-run-03": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "capability-generation-storage",
+        "capability-compute-lifecycle"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "junction-carrier-046-routing-01": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "junction-carrier-046-routing-02": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "junction-carrier-046-routing-03": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "junction-carrier-046-run-01": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "junction-carrier-046-run-02": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "junction-carrier-046-run-03": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "junction-carrier-046-run-04": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "junction-carrier-046-run-05": {
+      "kind": "evidence",
+      "milestones": [
+        "system-energy",
+        "capability-power-distribution",
+        "system-vehicle",
+        "capability-mobility"
+      ],
+      "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
     }
   }
 }

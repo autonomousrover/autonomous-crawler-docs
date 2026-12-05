@@ -1,4 +1,4 @@
-Archived from [lab ea2df8973e9e](https://github.com/pwdel/autonomous-crawler-lab/blob/ea2df8973e9ece6291877d6fb122f14630e0b34c/notes/energy-compute.md).
+Archived from [lab 69301e045d50](https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/notes/energy-compute.md).
 
 # Energy, solar, compute supervision and task scheduling — version one
 
@@ -13,7 +13,7 @@ From the lab repository, with its dependencies installed:
 MPLCONFIGDIR=/tmp/crawler-lab-mpl XDG_CACHE_HOME=/tmp/crawler-lab-cache .venv/bin/python -m experiments.energy_compute --output results/energy_compute
 ```
 
-The runner exposes `run(output_dir: pathlib.Path)` and returns a JSON-serializable summary. The versioned inputs are [configs/energy_compute.json](https://github.com/pwdel/autonomous-crawler-lab/blob/ea2df8973e9ece6291877d6fb122f14630e0b34c/configs/energy_compute.json); each run also saves an `inputs.json` copy. [summary.json](https://github.com/pwdel/autonomous-crawler-lab/blob/ea2df8973e9ece6291877d6fb122f14630e0b34c/results/energy_compute/summary.json) holds the results. CSVs preserve every battery step, supervisor state, CPU job, solar input and sensitivity point. Four PNGs show SOC, panel/duty sensitivity, state transitions and scheduling deadline failures.
+The runner exposes `run(output_dir: pathlib.Path)` and returns a JSON-serializable summary. The versioned inputs are [configs/energy_compute.json](https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/configs/energy_compute.json); each run also saves an `inputs.json` copy. [summary.json](https://github.com/pwdel/autonomous-crawler-lab/blob/69301e045d50d9a1932e2e178c49dc2361224709/results/energy_compute/summary.json) holds the results. CSVs preserve every battery step, supervisor state, CPU job, solar input and sensitivity point. Four PNGs show SOC, panel/duty sensitivity, state transitions and scheduling deadline failures.
 
 The batch contains **45 PV operating points, 28 battery scenarios, eight Pi cycle cases, seven supervisor scenarios, four CPU workloads and two offload latency cases**. Battery integration uses 10 s steps, Pi energy is averaged from 1 s states, supervision uses 1 s steps, and scheduling uses 1 ms ticks. There are 14 passing tests covering conservation, reserve bounds, PV limiting cases, transition energy, clean/forced power cuts, finite retries, physical switch faults, primary-controller continuity and CPU overload.
 
