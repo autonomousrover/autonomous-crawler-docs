@@ -126,6 +126,290 @@ class MechanicalPublication(unittest.TestCase):
             self.write('configs/mechanical-r2/protocol.json', json.dumps({'system_execution': {'run_id': stage + '-run-01'}}))
         return self.commit_all()
 
+    def interruption(self):
+        stage = 'mechanical-native-guide-055'
+        base = 'research/evidence/' + stage + '/'
+        run = '055-run-01'
+        request = self.adapter.SYSTEM_CASES
+        source_path = 'web/mechanical-r2/style.css'
+        inputs = [{'path': source_path, 'sha256': digest((self.lab / source_path).read_bytes())}]
+        protocol_path = 'configs/mechanical-r2/protocol.json'
+        active_protocol = (self.lab / protocol_path).read_bytes()
+        protocol = json.dumps({'system_execution': dict(
+            run_id=run, stage_id=stage, cases=request, status='frozen',
+            expected_tools={'python': '3.11'}, source_inputs=inputs)}).encode()
+        self.write(protocol_path, protocol)
+        self.interruption_producer = former = self.commit_all()
+        self.write(protocol_path, active_protocol)
+        inputs = [*inputs, {'path': protocol_path, 'sha256': digest(protocol)}]
+        timeout = 'The action \'Execute an explicitly requested registered system study\' has timed out after 90 minutes.'
+        started, completed = '2026-12-06T06:57:09Z', '2026-12-06T08:27:21Z'
+        tick = '2026-12-06T08:27:21.8498571Z'
+        start_path = 'producer-environment/055-run-01-start.json'
+        job_path = 'producer-environment/raw-job-metadata.json'
+        log_path = 'producer-environment/raw-job-log.txt'
+        checks_path = 'native-validation/aggregate/native-checks.json'
+        sources = {}
+
+        def record(path, value):
+            raw = value if isinstance(value, bytes) else json.dumps(value).encode()
+            self.write(base + path, raw)
+            sources[path] = {'path': path, 'sha256': digest(raw), 'bytes': len(raw)}
+
+        record(start_path, dict(stage_id=stage, run_id=run, source_commit=former,
+                                source_repository=self.adapter.REPOSITORY, inputs=inputs,
+                                cases=request, tools={'python': '3.11'},
+                                started_at='2026-12-06T06:57:11.489085+00:00'))
+        record(job_path, dict(head_sha=former, run_id=42, run_attempt=1, status='completed', conclusion='failure',
+                              started_at='2026-12-06T06:55:00Z', completed_at='2026-12-06T08:27:30Z',
+                              steps=[dict(name='Execute an explicitly requested registered system study',
+                                          started_at=started, completed_at=completed,
+                                          status='completed', conclusion='failure')]))
+        build, audit = '2026-12-06T06:57:12.0000000Z', '2026-12-06T07:59:39.0000000Z'
+        artifact_name = 'mechanical-r2-toolchain-' + former
+        upload = '2026-12-06T08:27:26.3000000Z'
+        run_url = self.adapter.REPOSITORY + '/actions/runs/42'
+        record(log_path, (f'\ufeff{started}   SOURCE_SHA: {former}\n'
+                          f'{started}   EVIDENCE_SUFFIX: {former}-42-1\n'
+                          f'{build} Building registered native assembly\n'
+                          f'{audit} Checking selected per-solid interference and supports\n'
+                          f'{tick} ##[error]{timeout}\n'
+                          f'{upload} SHA256 digest of uploaded artifact is ' + 'b' * 64 + '\n'
+                          f'{upload} Artifact {artifact_name} successfully finalized. Artifact ID 99\n'
+                          f'{upload} Artifact {artifact_name} has been successfully uploaded! Final size is 100 bytes. Artifact ID is 99\n'
+                          f'{upload} Artifact download URL: {run_url}/artifacts/99\n').encode())
+        record(checks_path, dict(status='PASS', count=349))
+        record('build_interruption_figure.py', b'# figure generator\n')
+        record('interruption-acquisition.json', dict(
+            source_commit=former, verified_inputs=len(inputs), actual_result_files=0,
+            archive_sha256='b' * 64, archive_bytes=100,
+            artifact=dict(id=99, name=artifact_name, digest='sha256:' + 'b' * 64,
+                          size_in_bytes=100, archive_download_url=
+                          'https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/99/zip',
+                          workflow_run=dict(id=42, head_sha=former)),
+            raw_job_log_sha256=sources[log_path]['sha256'],
+            raw_job_metadata_sha256=sources[job_path]['sha256'],
+            archive_entries=[dict(sources[path], archive_path='.tools/mechanical-r2-runner/' + Path(path).name)
+                             for path in (start_path, checks_path)]))
+        record('interrupted-input-git-audit.json', dict(source_commit=former, verified_inputs=len(inputs),
+                                                        inputs=[dict(item, verified=True) for item in inputs]))
+        record('native-study-interruption.svg', b'<svg/>')
+        record('interruption-summary.json', dict(
+            stage_id=stage, run_id=run, source_commit=former, status='interrupted',
+            reason='Declared 90 minute step limit', step_started_at=started, step_completed_at=completed,
+            build_and_helpers_started_at=build, selected_audit_block_reached_at=audit, timeout_log_at=tick, verified_inputs=len(inputs), native_fixture_methods_passed=349,
+            actual_result_files=0, persisted_final_case_records=0, requested_cases=len(request),
+            tools={'python': '3.11'}, archive_sha256='b' * 64,
+            source_files=[row for path, row in sources.items()
+                          if path not in ('interrupted-input-git-audit.json', 'native-study-interruption.svg')]))
+        links = ['interruption-summary.json', 'interruption-acquisition.json',
+                 'interrupted-input-git-audit.json', start_path, job_path]
+        html = '<html><main><h1>Native study interrupted at its time limit</h1><details id="trace"><summary>Read the retained execution log</summary><pre id="exception"></pre></details>'
+        html += ''.join('<a href="../../../' + base + item + '">Evidence</a>' for item in links)
+        html += '<a href="' + self.adapter.REPOSITORY + '/actions/runs/42">Hosted run</a>'
+        html += '<img src="../../../' + base + 'native-study-interruption.svg"></main>'
+        html += "<script type=\"module\">const base=new URL('../../../" + base + "',location.href);const [s,log]=await Promise.all([fetch(new URL('interruption-summary.json',base)).then(r=>{if(!r.ok)throw Error('Summary HTTP '+r.status);return r.json()}),fetch(new URL('producer-environment/raw-job-log.txt',base)).then(r=>{if(!r.ok)throw Error('Log HTTP '+r.status);return r.text()})]);document.querySelector('#exception').textContent=log;</script></html>"
+        page = 'web/mechanical-r2/trials/055.html'
+        self.write(page, html)
+        captured = self.commit_all()
+        paths = [page, *(base + name for name in (
+            'native-study-interruption.svg', 'interruption-summary.json', log_path))]
+        record('capture-02/capture-audit.json', dict(
+            source=dict(repository=self.adapter.REPOSITORY, commit=captured, path=page), status='passed',
+            native_execution=dict(stage_id=stage, source_commit=former, status='interrupted',
+                                  started_at=started, finished_at=completed),
+            served_committed_bytes=[dict(path=path, sha256=digest((self.lab / path).read_bytes()))
+                                    for path in paths]))
+        return base
+
+    def test_interrupted_055_route_with_completed_056(self):
+        self.future_active(stage='056')
+        base = self.interruption()
+        selected = self.commit_all()
+        record = self.adapter.build(self.site, self.lab, source=selected)
+        self.assertEqual(record['active_run'], '056-run-01')
+        self.assertEqual(record['failed_runs'], ['052-run-01', '053-run-01', '054-run-01'])
+        self.assertNotIn('055-run-01', record['producers'])
+        public = self.site / self.adapter.PREFIX / 'trials/055.html'
+        html = public.read_text()
+        self.assertIn('Native study interrupted at its time limit', html)
+        self.assertIn('Read the retained execution log', html)
+        self.assertNotIn('../../../' + base, html)
+        self.assertIn('/' + selected + '/' + base, html)
+        self.assertNotIn('results/mechanical-r2/055-run-01', html)
+        self.assertIn('arrayBuffer()', html)
+        log = base + 'producer-environment/raw-job-log.txt'
+        raw = (self.lab / log).read_bytes()
+        self.assertTrue(raw.startswith(b'\xef\xbb\xbf'))
+        remote = {row['source_path']: row for row in record['remote_outputs']}
+        self.assertEqual(remote[log]['source_sha256'], digest(raw))
+        self.assertEqual(remote[log]['source_bytes'], len(raw))
+        self.assertIn(digest(raw), html)
+        self.assertEqual(record['interruption']['producer_commit'], self.interruption_producer)
+        first = (self.site / self.adapter.MANIFEST).read_bytes()
+        self.assertEqual(record, self.adapter.build(self.site, self.lab, source=selected))
+        self.assertEqual(first, (self.site / self.adapter.MANIFEST).read_bytes())
+        with self.assertRaisesRegex(ValueError, 'selected.*pin'):
+            self.adapter.audit_sources(self.site, self.lab)
+        (self.site / 'research/lab-import.json').write_text(json.dumps({
+            'repository': self.adapter.REPOSITORY, 'commit': selected}))
+        self.adapter.record_site_derivatives(self.site)
+        self.adapter.audit_sources(self.site, self.lab)
+
+    def test_interruption_rejects_missing_or_tampered_evidence(self):
+        self.future_active(stage='056')
+        base = self.interruption()
+        self.commit_all()
+        for name in ('interruption-summary.json', 'producer-environment/raw-job-log.txt',
+                     'producer-environment/055-run-01-start.json', 'producer-environment/raw-job-metadata.json',
+                     'interruption-acquisition.json', 'interrupted-input-git-audit.json'):
+            with self.subTest(name=name):
+                path = self.lab / (base + name)
+                raw = path.read_bytes()
+                path.unlink()
+                with self.assertRaisesRegex(ValueError, 'missing'):
+                    self.adapter.build(self.site, self.lab, source=self.commit_all())
+                self.write(base + name, raw + b' ')
+                if name not in ('interruption-summary.json', 'interrupted-input-git-audit.json'):
+                    with self.assertRaisesRegex(ValueError, 'interruption evidence bytes'):
+                        self.adapter.build(self.site, self.lab, source=self.commit_all())
+                self.write(base + name, raw)
+                self.commit_all()
+
+    def test_interruption_rejects_contradictory_summary_and_verdicts(self):
+        self.future_active(stage='056')
+        base = self.interruption()
+        path = base + 'interruption-summary.json'
+        summary = json.loads((self.lab / path).read_bytes())
+        for key, value in (('actual_result_files', 1), ('persisted_final_case_records', 1),
+                           ('timeout_log_at', '2026-12-06T08:27:22Z'), ('source_commit', self.commit),
+                           ('step_started_at', '2026-12-06T06:57:10Z')):
+            with self.subTest(key=key):
+                self.write(path, json.dumps(dict(summary, **{key: value})))
+                with self.assertRaisesRegex(ValueError, 'Interruption'):
+                    self.adapter.build(self.site, self.lab, source=self.commit_all())
+        self.write(path, json.dumps(summary))
+        self.write('results/mechanical-r2/055-run-01/partial.json', '{}')
+        with self.assertRaisesRegex(ValueError, 'Interrupted.*result'):
+            self.adapter.build(self.site, self.lab, source=self.commit_all())
+
+    def test_interruption_rejects_audit_with_different_producing_inputs(self):
+        self.future_active(stage='056')
+        base = self.interruption()
+        path = base + 'interrupted-input-git-audit.json'
+        audit = json.loads((self.lab / path).read_bytes())
+        audit['inputs'][0]['sha256'] = 'f' * 64
+        self.write(path, json.dumps(audit))
+        with self.assertRaisesRegex(ValueError, 'inputs disagree with the frozen producing commit'):
+            self.adapter.build(self.site, self.lab, source=self.commit_all())
+
+    def test_interruption_rejects_log_with_rehashed_missing_timeout(self):
+        self.future_active(stage='056')
+        base = self.interruption()
+        log = 'producer-environment/raw-job-log.txt'
+        raw_log = (self.lab / (base + log)).read_bytes().replace(b'has timed out', b'has finished')
+        self.reseal_interruption(base, log=raw_log)
+        with self.assertRaisesRegex(ValueError, 'log disagrees with recorded timeout'):
+            self.adapter.build(self.site, self.lab, source=self.commit_all())
+
+    def reseal_interruption(self, base, *, log=None, job=None, summary_updates=None):
+        summary_name = base + 'interruption-summary.json'
+        acquisition_name = base + 'interruption-acquisition.json'
+        summary = json.loads((self.lab / summary_name).read_bytes())
+        acquisition = json.loads((self.lab / acquisition_name).read_bytes())
+        changed = {}
+        for kind, raw in (('log', log), ('metadata', job)):
+            if raw is not None:
+                suffix = 'log.txt' if kind == 'log' else 'metadata.json'
+                changed['producer-environment/raw-job-' + suffix] = raw
+                acquisition['raw_job_' + kind + '_sha256'] = digest(raw)
+        changed['interruption-acquisition.json'] = json.dumps(acquisition).encode()
+        for row in summary['source_files']:
+            if row['path'] in changed:
+                raw = changed[row['path']]
+                self.write(base + row['path'], raw)
+                row.update(sha256=digest(raw), bytes=len(raw))
+        summary.update(summary_updates or {})
+        self.write(summary_name, json.dumps(summary))
+
+    def test_interruption_rejects_resealed_job_and_archive_log_mismatches(self):
+        self.future_active(stage='056')
+        base = self.interruption()
+        raw = (self.lab / (base + 'producer-environment/raw-job-log.txt')).read_bytes()
+        for before, after in (
+            (b'-42-1', b'-43-1'), (b'-42-1', b'-42-2'),
+            (self.interruption_producer.encode(), b'a' * 40),
+            (b'b' * 64, b'c' * 64),
+            (b'Artifact ID 99', b'Artifact ID 98'),
+            (b'100 bytes', b'900 bytes'),
+            (b'/artifacts/99', b'/artifacts/98'),
+        ):
+            with self.subTest(before=before, after=after):
+                self.assertIn(before, raw)
+                self.reseal_interruption(base, log=raw.replace(before, after))
+                with self.assertRaisesRegex(ValueError, 'Interruption log.*hosted job|Interruption log.*uploaded archive'):
+                    self.adapter.build(self.site, self.lab, source=self.commit_all())
+
+    def test_interruption_rejects_resealed_inconsistent_timing(self):
+        self.future_active(stage='056')
+        base = self.interruption()
+        job = json.loads((self.lab / (base + 'producer-environment/raw-job-metadata.json')).read_bytes())
+        for started in ('2026-12-06T08:27:20Z', '2026-12-06T06:57:22Z', '2026-12-06T06:55:00Z'):
+            with self.subTest(started=started):
+                job['steps'][0]['started_at'] = started
+                self.reseal_interruption(base, job=json.dumps(job).encode(),
+                                         summary_updates={'step_started_at': started})
+                with self.assertRaisesRegex(ValueError, 'Interruption.*chronology|Interruption.*duration'):
+                    self.adapter.build(self.site, self.lab, source=self.commit_all())
+
+    def test_interruption_rejects_contradictory_figure(self):
+        self.future_active(stage='056')
+        base = self.interruption()
+        figure = base + 'native-study-interruption.svg'
+        altered = b'<svg xmlns="http://www.w3.org/2000/svg"><text>All cases passed</text></svg>'
+        self.write(figure, altered)
+        with self.assertRaisesRegex(ValueError, 'Interruption figure'):
+            self.adapter.build(self.site, self.lab, source=self.commit_all())
+        capture_path = base + 'capture-02/capture-audit.json'
+        capture = json.loads((self.lab / capture_path).read_bytes())
+        row = next(row for row in capture['served_committed_bytes'] if row['path'] == figure)
+        row['sha256'] = digest(altered)
+        self.write(capture_path, json.dumps(capture))
+        with self.assertRaisesRegex(ValueError, 'Interruption figure'):
+            self.adapter.build(self.site, self.lab, source=self.commit_all())
+
+    def test_interruption_preserves_active_056_manifest_and_output_checks(self):
+        self.future_active(stage='056')
+        self.interruption()
+        folder = self.lab / 'results/mechanical-r2/056-run-01'
+        manifest = folder / 'manifest.json'
+        raw = manifest.read_bytes()
+        manifest.unlink()
+        with self.assertRaisesRegex(ValueError, 'no committed output manifest'):
+            self.adapter.build(self.site, self.lab, source=self.commit_all())
+        manifest.write_bytes(raw)
+        step = folder / 'parts/floor.step.gz'
+        step.write_bytes(b'changed')
+        with self.assertRaisesRegex(ValueError, 'Recorded output mismatch'):
+            self.adapter.build(self.site, self.lab, source=self.commit_all())
+        step.write_bytes(b'fixture STEP')
+        step.unlink()
+        updated = json.loads(raw)
+        updated['outputs'] = [row for row in updated['outputs'] if row['path'] != 'parts/floor.step.gz']
+        manifest.write_text(json.dumps(updated))
+        with self.assertRaisesRegex(ValueError, 'not a verified output'):
+            self.adapter.build(self.site, self.lab, source=self.commit_all())
+        step.write_bytes(b'fixture STEP')
+        updated = json.loads(raw)
+        unit = b'{"floor":{"step":"units/floor.step.gz"}}'
+        (folder / 'unit-schedule.json').write_bytes(unit)
+        for row in updated['outputs']:
+            if row['path'] == 'unit-schedule.json':
+                row.update(sha256=digest(unit), bytes=len(unit))
+        manifest.write_text(json.dumps(updated))
+        with self.assertRaisesRegex(ValueError, 'not a verified output.*units/floor.step.gz'):
+            self.adapter.build(self.site, self.lab, source=self.commit_all())
+
     def test_active_054_is_recorded_from_exact_viewer_base(self):
         record = self.adapter.build(self.site, self.lab)
         self.assertEqual(record.get('active_run'), '054-run-01')
@@ -286,7 +570,7 @@ class MechanicalPublication(unittest.TestCase):
         self.assertNotIn('unrelated/native-huge.step', str(record))
         self.assertEqual(record['consumer_commit'], self.commit)
         self.assertEqual(record['producers']['054-run-01'], PRODUCER)
-        self.assertEqual(record['routes'], [route for route in self.adapter.ROUTES if not route.endswith(('trials/054.html', 'sourcing.html'))])
+        self.assertEqual(record['routes'], [route for route in self.adapter.ROUTES if not route.endswith(('trials/054.html', 'trials/055.html', 'sourcing.html'))])
         self.assertIn('../solar-cad.html', (root / 'index.html').read_text())
         self.assertIn('../../history/stages/', (root / 'subassemblies.js').read_text())
         self.assertLess(record['package_bytes'], 100_000)

@@ -7,6 +7,7 @@ This script owns only engineering/mechanical-r2 and does not register routes.
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timedelta
 import hashlib
 import gzip
 from html.parser import HTMLParser
@@ -31,7 +32,7 @@ RESULTS = 'results/mechanical-r2/'
 UI = ('index.html', 'app.js', 'style.css', 'subassemblies.html',
       'subassemblies.js', 'subassemblies.css')
 ROUTES = [PREFIX + p for p in ('index.html', 'subassemblies.html', 'sourcing.html', 'trials/052.html',
-                              'trials/053.html', 'trials/054.html', 'features.html')]
+                              'trials/053.html', 'trials/054.html', 'trials/055.html', 'features.html')]
 VENDOR = 'engineering/assets/lab/web/solar/vendor/'
 BUDGET = 1_048_576
 GIT = '/Library/Developer/CommandLineTools/usr/bin/git'
@@ -245,10 +246,15 @@ def run_selection(snapshot, active):
     trial_sources = {LAB + 'trials/' + run[:3] + '.html' for run in failed}
     actual_trials = {path for path in snapshot.entries
                      if re.fullmatch(re.escape(LAB) + r'trials/[0-9]{3}\.html', path)}
+    has_interruption = (LAB + INTERRUPTION_PAGE in actual_trials
+                        or any(INTERRUPTION_DIR + name in snapshot.entries
+                               for name in (INTERRUPTION_SUMMARY, INTERRUPTION_ACQUISITION, INTERRUPTION_AUDIT)))
+    if has_interruption:
+        trial_sources.add(LAB + INTERRUPTION_PAGE)
     if trial_sources != actual_trials or not {'052-run-01', '053-run-01'} <= set(failed):
         raise ValueError('Failed-run replay source closure mismatch')
     runs = ('048-run-01', '051-run-01', *failed, active)
-    return manifests, failed, runs
+    return manifests, failed, runs, has_interruption
 
 
 SOURCING = 'research/evidence/mechanical-sourcing-047/'
@@ -258,6 +264,233 @@ SOURCE_INPUTS = {SOURCE_DIR + name for name in (
     'baseline-harness-bom.json', 'baseline-placement-register.csv', 'sourcing-observations.json',
     'battery-gea352s60x6gt-manufacturer.html', 'battery-gea352s60x6gt-eu-manufacturer.html',
     'battery-family-operating-instructions.pdf')} | {'configs/mechanical-r2/selection.json'}
+
+
+INTERRUPTED_RUN = '055-run-01'
+INTERRUPTED_STAGE = 'mechanical-native-guide-055'
+INTERRUPTION_PAGE = 'trials/055.html'
+INTERRUPTION_DIR = 'research/evidence/' + INTERRUPTED_STAGE + '/'
+INTERRUPTION_SUMMARY = 'interruption-summary.json'
+INTERRUPTION_ACQUISITION = 'interruption-acquisition.json'
+INTERRUPTION_AUDIT = 'interrupted-input-git-audit.json'
+INTERRUPTION_FIGURE = 'native-study-interruption.svg'
+INTERRUPTION_CAPTURE = 'capture-02/capture-audit.json'
+INTERRUPTION_START = 'producer-environment/055-run-01-start.json'
+INTERRUPTION_JOB = 'producer-environment/raw-job-metadata.json'
+INTERRUPTION_LOG = 'producer-environment/raw-job-log.txt'
+INTERRUPTION_CHECKS = 'native-validation/aggregate/native-checks.json'
+INTERRUPTION_SOURCES = (INTERRUPTION_START, INTERRUPTION_JOB, INTERRUPTION_LOG,
+                        INTERRUPTION_ACQUISITION, INTERRUPTION_CHECKS, 'build_interruption_figure.py')
+INTERRUPTION_LINKS = (INTERRUPTION_SUMMARY, INTERRUPTION_ACQUISITION, INTERRUPTION_AUDIT,
+                      INTERRUPTION_START, INTERRUPTION_JOB, INTERRUPTION_FIGURE)
+SYSTEM_STEP = 'Execute an explicitly requested registered system study'
+PROTOCOL = 'configs/mechanical-r2/protocol.json'
+
+
+def interruption_job_log(raw, summary, job, start, artifact, run_url):
+    log = [tuple(line.split(' ', 1)) for line in raw.decode('utf-8-sig').splitlines() if ' ' in line]
+    for label, expected in (
+        ('SOURCE_SHA:', job['head_sha']),
+        ('EVIDENCE_SUFFIX:', f"{job['head_sha']}-{job['run_id']}-{job['run_attempt']}"),
+    ):
+        values = {message.strip().removeprefix(label).strip() for _, message in log
+                  if message.lstrip().startswith(label)}
+        if values != {expected}:
+            raise ValueError('Interruption log does not identify the hosted job: ' + label)
+
+    phases = {
+        'build_and_helpers_started_at': 'Building registered native assembly',
+        'selected_audit_block_reached_at': 'Checking selected per-solid interference and supports',
+        'timeout_log_at': "##[error]The action '" + SYSTEM_STEP + "' has timed out after 90 minutes.",
+    }
+    for key, message in phases.items():
+        occurrences = [timestamp for timestamp, line in log if line == message]
+        if occurrences != [summary[key]]:
+            raise ValueError('Interruption log disagrees with recorded ' + key)
+    steps = [step for step in job['steps'] if step['name'] == SYSTEM_STEP]
+    if (job.get('status') != 'completed' or job.get('conclusion') != 'failure' or len(steps) != 1
+            or steps[0].get('status') != 'completed' or steps[0].get('conclusion') != 'failure'
+            or steps[0]['started_at'] != summary['step_started_at']
+            or steps[0]['completed_at'] != summary['step_completed_at']):
+        raise ValueError('Interruption job does not record the stated timeout')
+
+    def stamp(value):
+        if not re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,9})?(?:Z|\+00:00)', value):
+            raise ValueError('Invalid interruption chronology timestamp: ' + value)
+        return datetime.fromisoformat(value)
+
+    job_started, job_completed = (stamp(job[key]) for key in ('started_at', 'completed_at'))
+    step_started, step_completed = (stamp(summary[key]) for key in ('step_started_at', 'step_completed_at'))
+    build, audit, timeout = (stamp(summary[key]) for key in phases)
+    if (not job_started <= step_started <= stamp(start['started_at']) <= build < audit < timeout <= job_completed
+            or timeout.replace(microsecond=0) != step_completed):
+        raise ValueError('Interruption job and log chronology disagree')
+    # The provider records step timestamps to the second and can stop after its
+    # declared limit. Allow up to one minute of runner overhead (12s recorded).
+    elapsed = step_completed - step_started
+    if not timedelta(minutes=90) <= elapsed <= timedelta(minutes=91):
+        raise ValueError('Interruption step duration disagrees with the 90-minute limit')
+
+    archive = artifact['digest'].removeprefix('sha256:')
+    name, identifier, size = (artifact[key] for key in ('name', 'id', 'size_in_bytes'))
+    expected = [
+        'SHA256 digest of uploaded artifact is ' + archive,
+        f'Artifact {name} successfully finalized. Artifact ID {identifier}',
+        f'Artifact {name} has been successfully uploaded! Final size is {size} bytes. Artifact ID is {identifier}',
+        f'Artifact download URL: {run_url}/artifacts/{identifier}',
+    ]
+    uploaded = [(stamp(timestamp), message) for timestamp, message in log
+                if message.startswith(('SHA256 digest of uploaded artifact is ', 'Artifact download URL: '))
+                or (message.startswith('Artifact ') and
+                    (' successfully finalized. Artifact ID ' in message or ' has been successfully uploaded!' in message))]
+    if ([message for _, message in uploaded] != expected
+            or [time for time, _ in uploaded] != sorted(time for time, _ in uploaded)
+            or not all(timeout < time <= job_completed for time, _ in uploaded)):
+        raise ValueError('Interruption log disagrees with the uploaded archive')
+
+
+def check_interruption_capture(snapshot, capture, summary, rows):
+    source = capture['source']
+    page = LAB + INTERRUPTION_PAGE
+    if (capture.get('status') != 'passed' or source.get('repository') != REPOSITORY or source.get('path') != page
+            or capture.get('native_execution') != dict(
+                stage_id=INTERRUPTED_STAGE, source_commit=summary['source_commit'], status='interrupted',
+                started_at=summary['step_started_at'], finished_at=summary['step_completed_at'])):
+        raise ValueError('Interruption figure capture does not identify the retained evidence')
+    capture_source = Snapshot(snapshot.lab, pin(source['commit']))
+    expected = {INTERRUPTION_DIR + name: rows[name]['source_sha256']
+                for name in (INTERRUPTION_FIGURE, INTERRUPTION_SUMMARY, INTERRUPTION_LOG)}
+    expected[page] = snapshot.describe(page)['source_sha256']
+    declared = capture['served_committed_bytes']
+    if (len(declared) != len(expected) or {row['path']: row['sha256'] for row in declared} != expected
+            or any(capture_source.describe(path)['source_sha256'] != digest for path, digest in expected.items())):
+        raise ValueError('Interruption figure or evidence differs from the retained capture')
+
+
+def interruption_evidence(snapshot, remote_source):
+    """Bind the interruption report to its retained job and frozen producer request."""
+    if any(path.startswith(RESULTS + INTERRUPTED_RUN + '/') for path in snapshot.entries):
+        raise ValueError('Interrupted 055 has committed result files')
+    rows = {name: remote_source(INTERRUPTION_DIR + name)
+            for name in (*INTERRUPTION_SOURCES, INTERRUPTION_SUMMARY, INTERRUPTION_AUDIT,
+                         INTERRUPTION_FIGURE, INTERRUPTION_CAPTURE)}
+
+    def read(name):
+        return snapshot.read(INTERRUPTION_DIR + name)
+
+    def evidence(name):
+        row = rows[name]
+        return dict(path=name, sha256=row['source_sha256'], bytes=row['source_bytes'])
+
+    summary = json.loads(read(INTERRUPTION_SUMMARY))
+    declared = summary['source_files']
+    if (len(declared) != len(INTERRUPTION_SOURCES)
+            or {item['path']: item for item in declared} != {name: evidence(name) for name in INTERRUPTION_SOURCES}):
+        raise ValueError('Changed interruption evidence bytes or source closure')
+    producer = pin(summary['source_commit'])
+    start = json.loads(read(INTERRUPTION_START))
+    acquisition = json.loads(read(INTERRUPTION_ACQUISITION))
+    audit = json.loads(read(INTERRUPTION_AUDIT))
+    checks = json.loads(read(INTERRUPTION_CHECKS))
+    job = json.loads(read(INTERRUPTION_JOB))
+    identity = dict(stage_id=INTERRUPTED_STAGE, run_id=INTERRUPTED_RUN, source_commit=producer)
+    tools = start['tools']
+    if (any(record.get(key) != value for record in (summary, start) for key, value in identity.items())
+            or summary.get('status') != 'interrupted'
+            or summary.get('reason') != 'Declared 90 minute step limit'
+            or type(summary.get('actual_result_files')) is not int or summary['actual_result_files'] != 0
+            or type(summary.get('persisted_final_case_records')) is not int or summary['persisted_final_case_records'] != 0
+            or start.get('source_repository') != REPOSITORY
+            or start['cases'] != list(SYSTEM_CASES) or summary.get('requested_cases') != len(SYSTEM_CASES)
+            or summary.get('tools') != tools or checks.get('status') != 'PASS'
+            or summary.get('native_fixture_methods_passed') != checks['count']):
+        raise ValueError('Interruption outcome, start snapshot or prerequisite evidence disagrees')
+
+    artifact = acquisition['artifact']
+    archive = summary['archive_sha256']
+    job_run = job['run_id']
+    run_ref = artifact['workflow_run']
+    archive_entries = acquisition['archive_entries']
+    artifact_id = artifact.get('id')
+    archive_size = acquisition['archive_bytes']
+    run_url = REPOSITORY + '/actions/runs/' + str(job_run)
+    api_repo = REPOSITORY.replace('github.com/', 'api.github.com/repos/', 1)
+    if (acquisition.get('source_commit') != producer or job.get('head_sha') != producer
+            or run_ref.get('head_sha') != producer or run_ref.get('id') != job_run
+            or type(job_run) is not int or job_run <= 0
+            or type(job.get('run_attempt')) is not int or job['run_attempt'] <= 0
+            or type(artifact_id) is not int or artifact_id <= 0
+            or type(archive_size) is not int or archive_size <= 0
+            or artifact.get('name') != 'mechanical-r2-toolchain-' + producer
+            or artifact.get('archive_download_url') != f'{api_repo}/actions/artifacts/{artifact_id}/zip'
+            or acquisition.get('actual_result_files') != 0
+            or not re.fullmatch('[0-9a-f]{64}', archive) or acquisition.get('archive_sha256') != archive
+            or artifact.get('digest') != 'sha256:' + archive
+            or artifact.get('size_in_bytes') != acquisition['archive_bytes']
+            or acquisition.get('raw_job_log_sha256') != rows[INTERRUPTION_LOG]['source_sha256']
+            or acquisition.get('raw_job_metadata_sha256') != rows[INTERRUPTION_JOB]['source_sha256']
+            or any(item['archive_path'].startswith(RESULTS + INTERRUPTED_RUN + '/') for item in archive_entries)):
+        raise ValueError('Interruption acquisition and hosted job disagree')
+    for name in (INTERRUPTION_START, INTERRUPTION_CHECKS):
+        target = '.tools/mechanical-r2-runner/' + PurePosixPath(name).name
+        entries = [item for item in archive_entries if item['archive_path'] == target]
+        row = rows[name]
+        if (len(entries) != 1 or entries[0]['sha256'] != row['source_sha256']
+                or entries[0]['bytes'] != row['source_bytes']):
+            raise ValueError('Interruption acquisition does not bind ' + name)
+
+    interruption_job_log(read(INTERRUPTION_LOG), summary, job, start, artifact, run_url)
+
+    original = Snapshot(snapshot.lab, producer)
+    protocol_raw = original.read(PROTOCOL)
+    protocol = json.loads(protocol_raw)['system_execution']
+    inputs = start['inputs']
+    registered = [*protocol['source_inputs'], dict(path=PROTOCOL, sha256=sha(protocol_raw))]
+    input_paths = {row['path'] for row in inputs}
+    if (protocol.get('status') != 'frozen' or protocol.get('run_id') != INTERRUPTED_RUN
+            or protocol.get('stage_id') != INTERRUPTED_STAGE or protocol.get('cases') != start['cases']
+            or protocol.get('expected_tools') != tools
+            or sorted(inputs, key=lambda row: row['path']) != sorted(registered, key=lambda row: row['path'])
+            or len(input_paths) != len(inputs)
+            or any(original.entries.get(path, (None,))[0] not in ('100644', '100755') for path in input_paths)
+            or any(not re.fullmatch('[0-9a-f]{64}', row['sha256']) for row in inputs)
+            or audit.get('source_commit') != producer
+            or audit.get('inputs') != [dict(row, verified=True) for row in inputs]
+            or any(record.get('verified_inputs') != len(inputs) for record in (audit, acquisition, summary))):
+        raise ValueError('Interruption inputs disagree with the frozen producing commit')
+    check_interruption_capture(snapshot, json.loads(read(INTERRUPTION_CAPTURE)), summary, rows)
+    return dict(stage_id=INTERRUPTED_STAGE, run_id=INTERRUPTED_RUN,
+                producer_commit=producer, verified_input_count=len(inputs),
+                status='interrupted', actual_result_files=0, persisted_final_case_records=0,
+                hosted_run_url=run_url,
+                summary_sha256=rows[INTERRUPTION_SUMMARY]['source_sha256'],
+                log_sha256=rows[INTERRUPTION_LOG]['source_sha256'])
+
+
+def interruption_view(text, raw_base, evidence):
+    """Verify exact response bytes at runtime before rendering the retained evidence."""
+    local_base = '../../../' + INTERRUPTION_DIR
+    for name in INTERRUPTION_LINKS:
+        text = replace(text, local_base + name, raw_base + INTERRUPTION_DIR + name)
+    text = replace(text, "new URL('" + local_base + "',location.href)",
+                   'new URL(' + json.dumps(raw_base + INTERRUPTION_DIR) + ')')
+    if text.count('href="' + evidence['hosted_run_url'] + '"') != 1:
+        raise ValueError('Interruption page links to a different hosted run')
+    if re.search(r'(\.\./)+(research/|results/)', text):
+        raise ValueError('Unexpected relative interruption evidence dependency')
+    verifier = """async function verified(response,expected){
+ if(!response.ok)throw Error('Evidence HTTP '+response.status);
+ const raw=await response.arrayBuffer();
+ const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),x=>x.toString(16).padStart(2,'0')).join('');
+ if(digest!==expected)throw Error('Interruption evidence hash mismatch');
+ return new TextDecoder().decode(raw);
+}
+"""
+    text = replace(text, 'const [s,log]=', verifier + 'const [s,log]=')
+    text = replace(text, ".then(r=>{if(!r.ok)throw Error('Summary HTTP '+r.status);return r.json()})",
+                   '.then(r=>verified(r,' + json.dumps(evidence['summary_sha256']) + ')).then(JSON.parse)')
+    return replace(text, ".then(r=>{if(!r.ok)throw Error('Log HTTP '+r.status);return r.text()})",
+                   '.then(r=>verified(r,' + json.dumps(evidence['log_sha256']) + '))')
 
 
 def sourcing_inputs(snapshot, remote_source):
@@ -316,10 +549,11 @@ def prepare(root, snapshot):
     payloads, copied, remote, vendors, indexes, producers = {}, [], {}, [], [], {}
     verified = set()
     active = active_selection(snapshot)
-    run_manifests, failed, runs = run_selection(snapshot, active)
+    run_manifests, failed, runs, has_interruption = run_selection(snapshot, active)
     has_sourcing = any(LAB + name in snapshot.entries for name in ('sourcing.html', 'sourcing.js'))
     ui = (*UI, *(('sourcing.html', 'sourcing.js') if has_sourcing else ()),
-          *('trials/' + run[:3] + '.html' for run in failed))
+          *('trials/' + run[:3] + '.html' for run in failed),
+          *((INTERRUPTION_PAGE,) if has_interruption else ()))
     routes = [PREFIX + name for name in ui if name.endswith('.html')] + [PREFIX + 'features.html']
 
     def remote_source(path):
@@ -378,6 +612,7 @@ def prepare(root, snapshot):
 
     check_consumed(snapshot, verified, active, failed)
     sourcing = sourcing_inputs(snapshot, remote_source) if has_sourcing else None
+    interruption = interruption_evidence(snapshot, remote_source) if has_interruption else None
 
     for name in ('three.module.js', 'three.core.js', 'OrbitControls.js'):
         path = 'web/solar/vendor/' + name
@@ -428,7 +663,10 @@ def prepare(root, snapshot):
             text = replace(text, '../../research/notebooks/mechanical-sourcing-047.md',
                            '../../history/stages/mechanical-sourcing-047.html')
             changes.append('pin verified sourcing evidence and figure; link registered historical notebook')
-        if name.startswith('trials/'):
+        if name == INTERRUPTION_PAGE and interruption is not None:
+            text = interruption_view(text, raw_base, interruption)
+            changes.append('pin interruption evidence; verify exact summary and log bytes before display')
+        elif name.startswith('trials/'):
             stage = name[7:10]
             trial_run = next(run for run in failed if run[:3] == stage)
             folder = RESULTS + trial_run + '/'
@@ -462,6 +700,8 @@ def prepare(root, snapshot):
                     vendor_files=vendors, package_bytes=0)
     if sourcing is not None:
         manifest['sourcing'] = sourcing
+    if interruption is not None:
+        manifest['interruption'] = interruption
     bound_size(manifest, sum(map(len, payloads.values())))
     payloads[MANIFEST] = encode(manifest)
     return payloads, manifest
@@ -480,7 +720,11 @@ def bound_size(manifest, public_bytes):
 
 def site_manifest(root, manifest):
     routes = [r['public_path'] for r in manifest['copied_files'] if r['public_path'].endswith('.html')]
-    if (manifest['routes'] != routes or not set(ROUTES) - {PREFIX + 'trials/054.html', PREFIX + 'sourcing.html'} <= set(routes)):
+    optional = {'trials/054.html', 'sourcing.html'}
+    if 'interruption' not in manifest:
+        optional.add(INTERRUPTION_PAGE)
+    required = set(ROUTES) - {PREFIX + name for name in optional}
+    if manifest['routes'] != routes or not required <= set(routes):
         raise ValueError('Unexpected Mechanical R2 routes')
     top = output_tree(root)
     found, total = set(), 0
