@@ -111,6 +111,11 @@ def check(root=ROOT,source_repos=None):
                 verified+=1
         publication=root/'engineering/assets/publication-manifest.json'
         if publication.exists():mirrors=verify_publication_mirrors(root,json.loads(publication.read_text()),content)
+        if (root/'engineering/mechanical-r2/publication-manifest.json').is_file():
+            from build_mechanical_r2 import audit_sources as audit_mechanical_sources
+            lab_url='https://github.com/pwdel/autonomous-crawler-lab'
+            if lab_url not in repos:raise ValueError('Mechanical R2 source repository checkout required: '+lab_url)
+            audit_mechanical_sources(root,repos[lab_url])
     source_map=json.loads((root/'research/source-map.json').read_text())['sources']
     ids={n['id'] for n in registry['nodes']}
     tracked=subprocess.check_output(['git','ls-files','-z'],cwd=root).decode().split('\0')

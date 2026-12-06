@@ -167,7 +167,7 @@ def main(check=False):
         if path=='history/graph.html':text=history(text,ROOT)
         if path in pages:
             facts=panel(path,owners,registry)
-            if path in {'index.html','history/graph.html','showcase/demos/cad.html'} or path.startswith(('systems/','engineering/interconnect/')):
+            if path in {'index.html','history/graph.html','showcase/demos/cad.html'} or path.startswith(('systems/','engineering/interconnect/','engineering/mechanical-r2/')):
                 text=re.sub(r'\s*</main>',lambda _:'\n'+facts+'\n</main>',BLOCK.sub('',text),count=1)
             else:text=attach(text,facts)
         if path.startswith('engineering/afton/') and 'assets/afton-integration.css' not in text:
@@ -224,6 +224,9 @@ def main(check=False):
     if (ROOT/'engineering/interconnect/publication-manifest.json').is_file():
         from build_interconnect import record_site_derivatives as record_interconnect_derivatives
         record_interconnect_derivatives(ROOT,check=check)
+    if (ROOT/'engineering/mechanical-r2/publication-manifest.json').is_file():
+        from build_mechanical_r2 import record_site_derivatives as record_mechanical_derivatives
+        record_mechanical_derivatives(ROOT,check=check)
     broken=check_links(files)
     if broken: raise ValueError('Broken local research/site links:\n'+'\n'.join(broken))
     return dict(nodes=len(nodes),edges=len(registry['edges']),registered_pages=len(pages),

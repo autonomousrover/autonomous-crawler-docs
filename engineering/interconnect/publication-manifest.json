@@ -2794,7 +2794,7 @@
   "site_postprocessing": {
     "change": "Registered stage facts, system context and main navigation on both HTML routes",
     "inputs": {
-      "scripts/build_research.py": "5f06c19d85dcaea1d47102b66760c5d0e07d9c0c65233fe3b86ffa36959164b6",
+      "scripts/build_research.py": "47ecea6479298003fa0fd49b346ded8998532e51e29c651e800a643b7d941dbb",
       "scripts/build_milestone_site.py": "d0855ecd5d99a7c66598dc0a512b3e0a32e1bfb7f825de26c1dd97c273867361",
       "research/registry.json": "48329322dc130110242915df4c7612cc7f271b92c1f73804ea3ed9e502245716",
       "research/hierarchy.json": "7668c46e3f7facae2e8ef2a2508158e74f73fe9a3637cd51d151d5b5157bbfbe",
