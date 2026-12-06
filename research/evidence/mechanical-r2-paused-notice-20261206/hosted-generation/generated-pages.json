@@ -1,0 +1,11 @@
+{
+  "output_sha256": {
+    "engineering/afton/publication-manifest.json": "e85dbc2d7556b48e5f5b7e56e69d1f889c20082bda398d11db8aafb0f6279381",
+    "engineering/interconnect/index.html": "ee3aaa609a5a1bbd0f9cfe2b671bba73eb52cf0630478c3f9eefe8550ae49248",
+    "engineering/interconnect/publication-manifest.json": "c30c607405831085ef241507fa0dec0a922929ceae9d65d5e1dbf3ddd793d5a9",
+    "engineering/pi-wake-battery/publication-manifest.json": "b37a8b6e428f88cec4f992def05cf84b0c6b74162a07b18f68d4ac8ced165bb3",
+    "engineering/solar-cad.html": "09859e1c87240d68ad52a36c2a21a28fba413f615cf719f314ca6f2d3663cc6f"
+  },
+  "patch_sha256": "66d698e2d2a233fcad1d5efa16b655ff293048d9199f8b654717598a53f8bbd4",
+  "source": "3ac1950a0a66c49a4a51dcbdaf4cf55c8b8b81df"
+}

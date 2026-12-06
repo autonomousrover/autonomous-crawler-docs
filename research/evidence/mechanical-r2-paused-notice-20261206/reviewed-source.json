@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "scope": "Publication-only paused Mechanical R2 status and guarded production Pages pipeline; no research run",
+  "research_goal": "paused",
+  "base_docs_commit": "fcbbf05f1bf59898b4d723ec53ba5460af673c90",
+  "lab_import_unchanged": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+  "checkpoint": "73774f503c4f8165aaf42ee2943b4efde32cb312",
+  "updated": "2026-12-06",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "4a653958b593764ec917cf1d0098ccb886b02eabecb3f08c4ed85247526bbde0"
+    },
+    {
+      "path": ".github/workflows/research.yml",
+      "sha256": "83e8e4293e55d524461c059954e718e887e06269865e51c378aafa3e3df43738"
+    },
+    {
+      "path": "tools/pages_dispatch.py",
+      "sha256": "71a2af0e0c248acacc0b9316727f94cd43592ea7551e51bcb79aa691afa312f3"
+    },
+    {
+      "path": "tools/pages-dispatch-v0.8.0/PROVENANCE.json",
+      "sha256": "93743224334e0ca43fbae32dfa8449ba217c030c6490b4b51c47da2a5ae4ec18"
+    },
+    {
+      "path": "tools/pages-dispatch-v0.8.0/references/dispatch-policy.json",
+      "sha256": "0e6312ae6049c494d58259f9f1ae59d29ccbc5a18b636dd122aa3581ee4c3398"
+    },
+    {
+      "path": "tools/pages-dispatch-v0.8.0/scripts/job_dispatch.py",
+      "sha256": "517c65631de83c6cda2888d627b73a36398658af0cdf1cd1ef61271d9ef1f604"
+    },
+    {
+      "path": "configs/pages-dispatch-policy.json",
+      "sha256": "12ccda62bc573d85c306944df271e160747b75fa0bb5764f70314649c4400ea8"
+    },
+    {
+      "path": "scripts/build_research.py",
+      "sha256": "da0c40c6a2b9dec0f6503388591437f29e74eef5f4b286cc497cc973f9de7eba"
+    },
+    {
+      "path": "scripts/build_interconnect.py",
+      "sha256": "71513d5f8fd1b7f4e30972b83abc54d0c4d9fd6cec2711967d59bede1676fd33"
+    },
+    {
+      "path": "scripts/progress_notice.py",
+      "sha256": "5c6ffbc6c8552b0436954a36aac60313de1e42a61bc615d04dc70dd5bb984a90"
+    },
+    {
+      "path": "research/mechanical-r2-progress.json",
+      "sha256": "317bd31bda209775e17ddd9ffb481acc15574e20730f71f4b33111c311ec4a8c"
+    },
+    {
+      "path": "docs/mechanical-r2-progress.md",
+      "sha256": "294e49c1ce50995e06d4bd62742c28cecc1e140806992067cf96fbfe6e2db85c"
+    },
+    {
+      "path": "tests/test_pages_dispatch.py",
+      "sha256": "6129b98728f689d929c7cd627dcf77545b83356f8f7117edc1d27ddff65e8953"
+    },
+    {
+      "path": "tests/test_progress_notice.py",
+      "sha256": "6cf6af7e085b101321ffe8e111a77a02146d131e6fb2a6f8249185254b96baf2"
+    }
+  ],
+  "pure_job": "paused-notice-prep-pure-v8-03",
+  "tests_passed": 16,
+  "specification_method_review": "PASS",
+  "quality_review": "PASS",
+  "hosted_validation": "pending after generated output commit",
+  "deployment": "pending",
+  "hosted_generation": {
+    "source": "3ac1950a0a66c49a4a51dcbdaf4cf55c8b8b81df",
+    "run": 47717157798,
+    "artifact_id": 16015973327,
+    "artifact_sha256": "6315a07b27a22e95f250a8b1826159f1b1f43014d4763cdfe9740bbf2fd96691",
+    "result": "Candidate generated; workflow intentionally failed until output review and commit",
+    "independent_output_review": "PASS"
+  }
+}

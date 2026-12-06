@@ -1,0 +1,58 @@
+{
+  "checkpoint": "/home/runner/.local/state/autonomousrover-dispatch/jobs/pages-47717157798-1-validate/checkpoint.json",
+  "checkpoint_sha256": "e7eb076ae15021afc1ac1d435d98acef7eecefafe586d655eed38b77f0a74a46",
+  "command": [
+    "/usr/bin/python3",
+    "-B",
+    "/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs/tools/pages_dispatch.py",
+    "_phase",
+    "validate",
+    "/home/runner/work/_temp/pages-research-evidence",
+    "3ac1950a0a66c49a4a51dcbdaf4cf55c8b8b81df"
+  ],
+  "exit_code": 1,
+  "finished_at": 1796600398.1333401,
+  "group_rss_bytes": 33525760,
+  "heartbeat_at": 1796600397.9411721,
+  "job_id": "pages-47717157798-1-validate",
+  "launcher_exit": 2,
+  "log_sha256": "bb65d801d2bab6108fbac0a1a4a85a2297775c14b3baafb63bc33a2e114019c0",
+  "policy": {
+    "max_concurrent_jobs": 1,
+    "memory_limit_mib": 4096,
+    "min_available_memory_mib": 2048,
+    "min_free_disk_gib": 6,
+    "output_limit_mib": 4,
+    "poll_seconds": 2,
+    "schema_version": 1,
+    "scratch_limit_mib": 2048,
+    "timeout_seconds": 900
+  },
+  "process_group": 2379,
+  "reason": null,
+  "schema_version": 1,
+  "scratch_path": "/home/runner/.local/state/autonomousrover-dispatch/jobs/pages-47717157798-1-validate/scratch-nbdqa_fh",
+  "scratch_removed": true,
+  "started_at": 1796600234.5697002,
+  "status": "failed",
+  "telemetry": {
+    "disk_filesystems": [
+      {
+        "free_bytes": 80137498624,
+        "path": "/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs"
+      },
+      {
+        "free_bytes": 80137498624,
+        "path": "/home/runner/.local/state/autonomousrover-dispatch"
+      }
+    ],
+    "disk_free_bytes": 80137498624,
+    "errors": [],
+    "memory_available_bytes": 15713742848,
+    "memory_is_estimate": false,
+    "memory_pressure": "normal",
+    "memory_source": "/proc/meminfo",
+    "memory_total_bytes": 16760320000
+  },
+  "workspace": "/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs"
+}

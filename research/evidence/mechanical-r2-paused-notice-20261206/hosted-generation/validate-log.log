@@ -1,0 +1,33 @@
++ /usr/bin/python3 scripts/sync_research.py --lab /home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs/_sources/autonomous-crawler-lab --check
+{"changed": false, "lab_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e", "nodes": 84}
++ /usr/bin/python3 scripts/check_research.py --source-repo https://github.com/pwdel/autonomous-crawler-lab=/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs/_sources/autonomous-crawler-lab
+{"covered_sources": 53, "edges": 161, "nodes": 99, "plugin_versions": {"engineering-story": "0.3.1", "pages-dispatch-v0.8.0": "0.8.0", "research-workflow": "0.6.0"}, "runtime_version": "0.6.0", "verified_artifacts": 6507, "verified_mirrors": 2042}
++ /usr/bin/python3 scripts/build_research.py --check
+error: Research output is stale: engineering/solar-cad.html stage facts, engineering/interconnect/index.html stage facts
++ /usr/bin/python3 scripts/build_research.py
+{"broken_links": [], "checked_html_pages": 1526, "edges": 161, "generated_notebooks": 99, "nodes": 99, "registered_pages": 1427}
+Traceback (most recent call last):
+  File "/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs/tools/pages_dispatch.py", line 144, in check_build
+    run(root, sys.executable, "scripts/build_research.py", "--check", env=environment)
+  File "/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs/tools/pages_dispatch.py", line 62, in run
+    subprocess.run(args, cwd=root, env=env, check=True)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '('/usr/bin/python3', 'scripts/build_research.py', '--check')' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs/tools/pages_dispatch.py", line 326, in <module>
+    main()
+  File "/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs/tools/pages_dispatch.py", line 320, in main
+    phase_main(ROOT, args.name, args.evidence, args.docs_sha)
+  File "/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs/tools/pages_dispatch.py", line 265, in phase_main
+    {"hydrate-lab": hydrate_lab, "validate": validate_site, "package": package_site}[
+  File "/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs/tools/pages_dispatch.py", line 160, in validate_site
+    check_build(root, evidence, environment)
+  File "/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs/tools/pages_dispatch.py", line 147, in check_build
+    generate_patch(root, evidence, environment)
+  File "/home/runner/work/autonomous-crawler-docs/autonomous-crawler-docs/tools/pages_dispatch.py", line 139, in generate_patch
+    raise RuntimeError("Generated output must be reviewed and committed before Pages validation")
+RuntimeError: Generated output must be reviewed and committed before Pages validation

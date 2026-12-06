@@ -18,3 +18,5 @@ _site/
 # Copied experiment run logs are published evidence.
 !/results/afton/**/*.log
 !/showcase/archive/**/*.log
+
+.tools/

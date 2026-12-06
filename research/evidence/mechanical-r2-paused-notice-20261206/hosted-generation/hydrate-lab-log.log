@@ -1,0 +1,4 @@
++ git -c gc.auto=0 -c maintenance.auto=false init --quiet
++ git -c gc.auto=0 -c maintenance.auto=false remote add origin https://github.com/pwdel/autonomous-crawler-lab
++ git -c gc.auto=0 -c maintenance.auto=false fetch --quiet --tags origin df07e5b304a9616502be2444951a8372ab4fdc0e +refs/heads/*:refs/remotes/origin/*
++ git -c gc.auto=0 -c maintenance.auto=false checkout --quiet --detach df07e5b304a9616502be2444951a8372ab4fdc0e

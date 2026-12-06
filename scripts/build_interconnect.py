@@ -10,14 +10,14 @@ import tempfile
 from urllib.parse import quote
 import zipfile
 
-from build_afton_mission import SourceSnapshot, safe_target
 from package_pages import GitBlobs, sha
 
 ROOT=Path(__file__).resolve().parents[1]
 LAB='web/interconnect/'
 PREFIX='engineering/interconnect/'
 MANIFEST=PREFIX+'publication-manifest.json'
-ROUTES=[PREFIX+'index.html',PREFIX+'assets/fixture/review.html']
+OVERVIEW_ROUTE=PREFIX+'index.html'
+ROUTES=[OVERVIEW_ROUTE,PREFIX+'assets/fixture/review.html']
 CAPTURES='results/interconnect-captures/'
 RAW='https://raw.githubusercontent.com/pwdel/autonomous-crawler-lab/'
 ASSETS=('results/junction-carrier/run-05/','results/interconnect-schematic/run-09/',
@@ -66,7 +66,10 @@ def compact_sheet(raw):
     return stream.getvalue()
 
 
-def content_hash(raw):
+def content_hash(raw,public_path=None):
+    if public_path==OVERVIEW_ROUTE:
+        from progress_notice import BYTE_BLOCK
+        raw=BYTE_BLOCK.sub(b'',raw)
     raw=raw.replace(b'\r\n',b'\n')
     raw=re.sub(rb'<nav aria-label="Main navigation">.*?</nav>',b'',raw,flags=re.S)
     for name in (b'research-stage-facts',b'system-context'):
@@ -136,7 +139,7 @@ def prepare(snapshot,blobs):
             source_sha256=sha(raw),initial_public_sha256=sha(public),public_sha256=sha(public),
             public_bytes=len(public),transformation=change))
         if name in ROUTES:
-            copies[-1]['study_content_sha256']=content_hash(public)
+            copies[-1]['study_content_sha256']=content_hash(public,name)
         payloads[name]=public
 
     for path,digest in capture_assets(snapshot,blobs).items():
@@ -184,6 +187,7 @@ def prepare(snapshot,blobs):
 
 
 def validate_tree(root):
+    from build_afton_mission import safe_target
     top=safe_target(root,PREFIX.rstrip('/'))
     if top.exists() and any(p.is_symlink() for p in top.rglob('*')):
         raise ValueError('Symlink in output tree')
@@ -191,6 +195,7 @@ def validate_tree(root):
 
 
 def build(root,lab,source='HEAD'):
+    from build_afton_mission import SourceSnapshot
     root=Path(root).resolve()
     snapshot=SourceSnapshot(lab,source)
     with closing(GitBlobs(snapshot.lab)) as blobs:
@@ -232,8 +237,9 @@ def record_site_derivatives(root=ROOT,check=False):
     if manifest['routes']!=ROUTES:
         raise ValueError('Unexpected interconnect routes')
     sources=['scripts/build_research.py','scripts/build_milestone_site.py','research/registry.json',
-             'research/hierarchy.json','research/pages.json']
-    manifest['site_postprocessing']=dict(change='Registered stage facts, system context and main navigation on both HTML routes',
+             'research/hierarchy.json','research/pages.json','scripts/build_interconnect.py',
+             'scripts/progress_notice.py','research/mechanical-r2-progress.json']
+    manifest['site_postprocessing']=dict(change='Registered stage facts, system context and main navigation on both HTML routes, plus the mechanical progress notice on the engineering overview',
         inputs={p:sha((root/p).read_bytes()) for p in sources if (root/p).is_file()})
     found=set()
     for row in manifest['copied_files']:
@@ -243,7 +249,7 @@ def record_site_derivatives(root=ROOT,check=False):
             raise ValueError('Unexpected interconnect output '+path)
         found.add(path)
         raw=(root/path).read_bytes()
-        if path in ROUTES and content_hash(raw)!=row['study_content_sha256']:
+        if path in ROUTES and content_hash(raw,path)!=row['study_content_sha256']:
             raise ValueError('Changed study content '+path)
         if path not in ROUTES and sha(raw)!=row['initial_public_sha256']:
             raise ValueError('Changed study dependency '+path)
