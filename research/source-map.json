@@ -123,6 +123,63 @@
       "electrical-interface-closure-044",
       "rover-breadboard-045",
       "junction-carrier-046"
+    ],
+    ".gitignore": [
+      "integrated-engineering-publication-v1"
+    ],
+    ".github/workflows/research.yml": [
+      "integrated-engineering-publication-v1"
+    ],
+    "tools/pages_dispatch.py": [
+      "integrated-engineering-publication-v1"
+    ],
+    "tools/pages-dispatch-v0.8.0/PROVENANCE.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "tools/pages-dispatch-v0.8.0/references/dispatch-policy.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "tools/pages-dispatch-v0.8.0/scripts/job_dispatch.py": [
+      "integrated-engineering-publication-v1"
+    ],
+    "configs/pages-dispatch-policy.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "scripts/build_research.py": [
+      "integrated-engineering-publication-v1"
+    ],
+    "scripts/build_interconnect.py": [
+      "integrated-engineering-publication-v1"
+    ],
+    "scripts/progress_notice.py": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/mechanical-r2-progress.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "docs/mechanical-r2-progress.md": [
+      "integrated-engineering-publication-v1"
+    ],
+    "tests/test_pages_dispatch.py": [
+      "integrated-engineering-publication-v1"
+    ],
+    "tests/test_progress_notice.py": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/implementation.md": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/independent-review.md": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/reviewed-source.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/pure-verification/checkpoint.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/pure-verification/output.log": [
+      "integrated-engineering-publication-v1"
     ]
   }
 }

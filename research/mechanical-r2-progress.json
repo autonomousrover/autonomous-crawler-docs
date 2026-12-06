@@ -1,0 +1,53 @@
+{
+  "state": "paused",
+  "updated": "2026-12-06",
+  "routes": [
+    "engineering/solar-cad.html",
+    "engineering/interconnect/index.html"
+  ],
+  "summary": "The replacement mechanical design is unfinished. The demonstrations on this site show earlier published revisions. The replacement assembly still needs fit and production verification.",
+  "sections": [
+    {
+      "heading": "Verified preparation and delivery",
+      "text": "Tasks 1–3 covered the component inventory, source-based envelopes and tray and retention preparation, including one approved GEA352S60X6GT 3500 mAh standard 2S battery. The 056 study finished all six native CAD cases. An independent delivery audit verified 2,910 output files."
+    },
+    {
+      "heading": "Failed checks and current blockers",
+      "text": "The selected static, wired-service, fitted and STEP fit checks failed. The audit recorded 245 nominal and 159 post-STEP invalid Common results, three unintended overlaps, and one unmatched occurrence in the STEP correspondence despite equal occurrence counts. Stock and finished dimensions, tool availability, and steering and service clearances also failed. Hosted diagnostic 47707789050 stopped before CAD because the required cached Python was absent. Capture 47707789148 failed at sandbox startup and produced zero images. The integrated 057 run and the Task 5 mass, center-of-gravity, inertia and load study are pending."
+    },
+    {
+      "heading": "Remaining work",
+      "text": "When work resumes, run the prepared bounded diagnostics, apply supported corrections and freeze a new complete CAD model. Verify manufacturing outputs and the recorded viewer, obtain production review, complete the loaded-platform study, then verify the final publication and research catalog."
+    }
+  ],
+  "evidence": [
+    {
+      "label": "Checkpoint and recovery handoff",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/blob/73774f503c4f8165aaf42ee2943b4efde32cb312/research/evidence/mechanical-interface-corrections-057/pause-2026-12-06/RECOVERY.md"
+    },
+    {
+      "label": "Immutable 056 native packet",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/tree/3c6a9e56c2b2158010849db401d04a96ad3782e5/results/mechanical-r2/056-run-01"
+    },
+    {
+      "label": "056 fit failure figure",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/blob/c6cf045e072571ba96ce8b7bd8ee935c8f248de2/research/evidence/mechanical-checkpointed-system-056/native-case-summary.svg"
+    },
+    {
+      "label": "Passing hosted research audit and build",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47707591340"
+    },
+    {
+      "label": "Checkpoint CI",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47710993639"
+    },
+    {
+      "label": "Diagnostic prerequisite failure",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47707789050"
+    },
+    {
+      "label": "Capture startup failure",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47707789148"
+    }
+  ]
+}

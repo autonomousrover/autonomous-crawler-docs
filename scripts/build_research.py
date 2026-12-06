@@ -162,6 +162,8 @@ def main(check=False):
             file=ROOT/path
             if check and (not file.exists() or file.read_text()!=content):raise ValueError('Showcase demo output is stale: '+path)
             if not check:file.parent.mkdir(parents=True,exist_ok=True);file.write_text(content)
+    from progress_notice import apply as apply_progress_notice, load as load_progress_notice
+    progress_notice=load_progress_notice(ROOT,pages,frozen)
     def prepare(text,path,owners):
         if path in frozen:return text
         if path=='history/graph.html':text=history(text,ROOT)
@@ -173,7 +175,7 @@ def main(check=False):
         if path.startswith('engineering/afton/') and 'assets/afton-integration.css' not in text:
             text=text.replace('</head>','<link rel="stylesheet" href="../../assets/afton-integration.css"></head>',1)
         if path!='showcase/demos/cad.html':text=context(text,path,owners,hierarchy)
-        return primary_navigation(text,path)
+        return apply_progress_notice(primary_navigation(text,path),path,progress_notice)
     tracked=subprocess.check_output(['git','ls-files','*.html'],cwd=ROOT,text=True).splitlines()
     legacy={p for p in tracked if not p.startswith('history/')}
     if legacy-set(pages):
