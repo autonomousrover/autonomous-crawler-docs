@@ -3178,7 +3178,7 @@
       "inputs": [
         {
           "path": "scripts/build_research.py",
-          "sha256": "5f06c19d85dcaea1d47102b66760c5d0e07d9c0c65233fe3b86ffa36959164b6"
+          "sha256": "da0c40c6a2b9dec0f6503388591437f29e74eef5f4b286cc497cc973f9de7eba"
         },
         {
           "path": "research/registry.json",
@@ -3207,7 +3207,7 @@
       "inputs": [
         {
           "path": "scripts/build_research.py",
-          "sha256": "5f06c19d85dcaea1d47102b66760c5d0e07d9c0c65233fe3b86ffa36959164b6"
+          "sha256": "da0c40c6a2b9dec0f6503388591437f29e74eef5f4b286cc497cc973f9de7eba"
         },
         {
           "path": "research/registry.json",
@@ -3236,7 +3236,7 @@
       "inputs": [
         {
           "path": "scripts/build_research.py",
-          "sha256": "5f06c19d85dcaea1d47102b66760c5d0e07d9c0c65233fe3b86ffa36959164b6"
+          "sha256": "da0c40c6a2b9dec0f6503388591437f29e74eef5f4b286cc497cc973f9de7eba"
         },
         {
           "path": "research/registry.json",
@@ -3265,7 +3265,7 @@
       "inputs": [
         {
           "path": "scripts/build_research.py",
-          "sha256": "5f06c19d85dcaea1d47102b66760c5d0e07d9c0c65233fe3b86ffa36959164b6"
+          "sha256": "da0c40c6a2b9dec0f6503388591437f29e74eef5f4b286cc497cc973f9de7eba"
         },
         {
           "path": "research/registry.json",
@@ -3294,7 +3294,7 @@
       "inputs": [
         {
           "path": "scripts/build_research.py",
-          "sha256": "5f06c19d85dcaea1d47102b66760c5d0e07d9c0c65233fe3b86ffa36959164b6"
+          "sha256": "da0c40c6a2b9dec0f6503388591437f29e74eef5f4b286cc497cc973f9de7eba"
         },
         {
           "path": "research/registry.json",

@@ -16,3 +16,9 @@ Backend was local read-only inspection. No reservation or process was launched a
 ## Revised diff verdict
 
 Spec and method PASS. Quality PASS. Exact revision SHA-256 `f1420f082f6f500504f68db9256dddd10448e5bf6b65f7d421871d7919d6362e`. Both source-time and derivative interconnect hashes now normalize progress only on the overview. An independent in-memory check confirmed that marker-wrapped changes alter the fixture and default-route hashes. Expanded Pages staging is now under launcher-owned TMPDIR, and the tar and receipts remain under runner temp. The fresh worker receipt passed 16 tests including the staging regression with a synthetic tar. `git diff --check` exited zero. No hosted run was started, no local reservation or scratch was created, and no cleanup remains. Next operation is the guarded hosted preparation push.
+
+## Hosted generated output review
+
+The independent reviewer passed all five outputs from guarded generation run47717157798 at source3ac1950a0a66c49a4a51dcbdaf4cf55c8b8b81df. The artifact ZIP SHA-256 is6315a07b27a22e95f250a8b1826159f1b1f43014d4763cdfe9740bbf2fd96691; the patch SHA-256 is66d698e2d2a233fcad1d5efa16b655ff293048d9199f8b654717598a53f8bbd4. Both pages equal the published baseline plus the authoritative notice and strip to exact baseline bytes. Full parsed manifest comparisons confirmed only the five Afton and one Pi builder input hashes, and the interconnect overview public bytes/hash and precise site-postprocessing provenance changed. Every producer, source, study, dependency and viewer asset entry remains equal. Afton72 has no delta.
+
+The first hosted candidate generation is intentionally a failing check; final validation and deployment remain separate gates. Research stays paused.

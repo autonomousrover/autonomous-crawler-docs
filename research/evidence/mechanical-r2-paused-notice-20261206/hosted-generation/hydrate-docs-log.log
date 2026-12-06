@@ -1,0 +1,2 @@
++ git -c gc.auto=0 -c maintenance.auto=false fetch --quiet --refetch --no-filter --tags --unshallow origin 3ac1950a0a66c49a4a51dcbdaf4cf55c8b8b81df +refs/heads/*:refs/remotes/origin/*
++ git -c gc.auto=0 -c maintenance.auto=false sparse-checkout disable

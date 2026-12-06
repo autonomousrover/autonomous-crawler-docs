@@ -180,6 +180,60 @@
     ],
     "research/evidence/mechanical-r2-paused-notice-20261206/pure-verification/output.log": [
       "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/generated-pages.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/generated-pages.patch": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/hydrate-docs-admission.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/hydrate-docs-checkpoint.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/hydrate-docs-log.log": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/hydrate-docs-terminal.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/hydrate-lab-admission.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/hydrate-lab-checkpoint.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/hydrate-lab-log.log": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/hydrate-lab-terminal.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/preservation-review.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/sources-request.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/sources.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/summary.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/validate-admission.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/validate-checkpoint.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/validate-log.log": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/validate-terminal.json": [
+      "integrated-engineering-publication-v1"
     ]
   }
 }

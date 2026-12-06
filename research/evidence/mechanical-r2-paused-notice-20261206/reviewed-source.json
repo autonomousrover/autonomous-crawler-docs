@@ -68,6 +68,14 @@
   "tests_passed": 16,
   "specification_method_review": "PASS",
   "quality_review": "PASS",
-  "hosted_validation": "pending",
-  "deployment": "pending"
+  "hosted_validation": "pending after generated output commit",
+  "deployment": "pending",
+  "hosted_generation": {
+    "source": "3ac1950a0a66c49a4a51dcbdaf4cf55c8b8b81df",
+    "run": 47717157798,
+    "artifact_id": 16015973327,
+    "artifact_sha256": "6315a07b27a22e95f250a8b1826159f1b1f43014d4763cdfe9740bbf2fd96691",
+    "result": "Candidate generated; workflow intentionally failed until output review and commit",
+    "independent_output_review": "PASS"
+  }
 }

@@ -1,0 +1,50 @@
+{
+  "source": "3ac1950a0a66c49a4a51dcbdaf4cf55c8b8b81df",
+  "generation_run": 47717157798,
+  "patch_sha256": "66d698e2d2a233fcad1d5efa16b655ff293048d9199f8b654717598a53f8bbd4",
+  "files": {
+    "engineering/afton/publication-manifest.json": {
+      "bytes": 143271,
+      "sha256": "e85dbc2d7556b48e5f5b7e56e69d1f889c20082bda398d11db8aafb0f6279381"
+    },
+    "engineering/interconnect/index.html": {
+      "bytes": 27820,
+      "sha256": "ee3aaa609a5a1bbd0f9cfe2b671bba73eb52cf0630478c3f9eefe8550ae49248",
+      "stripped_equals_published_base": true
+    },
+    "engineering/interconnect/publication-manifest.json": {
+      "bytes": 182285,
+      "sha256": "c30c607405831085ef241507fa0dec0a922929ceae9d65d5e1dbf3ddd793d5a9"
+    },
+    "engineering/pi-wake-battery/publication-manifest.json": {
+      "bytes": 162399,
+      "sha256": "b37a8b6e428f88cec4f992def05cf84b0c6b74162a07b18f68d4ac8ced165bb3"
+    },
+    "engineering/solar-cad.html": {
+      "bytes": 48382,
+      "sha256": "09859e1c87240d68ad52a36c2a21a28fba413f615cf719f314ca6f2d3663cc6f",
+      "stripped_equals_published_base": true
+    }
+  },
+  "manifest_changes": {
+    "engineering/afton/publication-manifest.json": [
+      "/site_postprocessing/0/inputs/0/sha256",
+      "/site_postprocessing/1/inputs/0/sha256",
+      "/site_postprocessing/2/inputs/0/sha256",
+      "/site_postprocessing/3/inputs/0/sha256",
+      "/site_postprocessing/4/inputs/0/sha256"
+    ],
+    "engineering/interconnect/publication-manifest.json": [
+      "/copied_files/158/public_bytes",
+      "/copied_files/158/public_sha256",
+      "/site_postprocessing/change",
+      "/site_postprocessing/inputs/research/mechanical-r2-progress.json",
+      "/site_postprocessing/inputs/scripts/build_interconnect.py",
+      "/site_postprocessing/inputs/scripts/build_research.py",
+      "/site_postprocessing/inputs/scripts/progress_notice.py"
+    ],
+    "engineering/pi-wake-battery/publication-manifest.json": [
+      "/site_postprocessing/0/inputs/0/sha256"
+    ]
+  }
+}

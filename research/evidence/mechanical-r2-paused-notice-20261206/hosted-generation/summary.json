@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "docs_sha": "3ac1950a0a66c49a4a51dcbdaf4cf55c8b8b81df",
+  "error": "Phase validate failed; inspect validate-terminal.json and its retained output",
+  "evidence_sha256": {
+    "generated-pages.json": "01e819748a9339e9cd69eef39a6307c31d552ba1a70d1fd512191045e1e3d85c",
+    "generated-pages.patch": "66d698e2d2a233fcad1d5efa16b655ff293048d9199f8b654717598a53f8bbd4",
+    "hydrate-docs-admission.json": "b32e06c569dbb2926797265be51c09829a554e2e77edcc92828e908696cf3091",
+    "hydrate-docs-checkpoint.json": "698c433520d481f0f667add9ebee01e71936309bcda92bf2355b783ee4c4b24c",
+    "hydrate-docs-log.log": "b3edaebb21a040fe7dd86d9f82055f24729c97a5de00cbc756e6d4c7a59b3aac",
+    "hydrate-docs-terminal.json": "b538f48f91be94a26a897ab9c72bf70d754465b1cf5d3d9589255199c6efcf8e",
+    "hydrate-lab-admission.json": "9133bb13a17a308fc26c5c498f8d6fd1cea01ff81993fc843dab0e0d743a5ad7",
+    "hydrate-lab-checkpoint.json": "dd44b3e7debf81cb8fcd4cc72e313f31788add1e161a9a573aa98686bb210eb2",
+    "hydrate-lab-log.log": "ab245c6540c2d91d462937a38d58f02b1212cabf37355d85e1de848eb0258b05",
+    "hydrate-lab-terminal.json": "8a66707cba04cc7d5a380fecddcd9ec871c51541093921d8638fb985e7e9d346",
+    "sources-request.json": "7c967d818428d4c5aa5da24bcd84a1e9bf9d614bdc7671fe6798377453be27bd",
+    "sources.json": "7c967d818428d4c5aa5da24bcd84a1e9bf9d614bdc7671fe6798377453be27bd",
+    "validate-admission.json": "07bf43175433f06dde3fd942bc4a6f3f968236125b5b468eea028566840fe39c",
+    "validate-checkpoint.json": "e7eb076ae15021afc1ac1d435d98acef7eecefafe586d655eed38b77f0a74a46",
+    "validate-log.log": "bb65d801d2bab6108fbac0a1a4a85a2297775c14b3baafb63bc33a2e114019c0",
+    "validate-terminal.json": "4c97e8ccd991a288e85841f7bc68b08624f37dee56d21f804db670859892898f"
+  },
+  "git_version": "git version 2.56.1",
+  "github_run_id": "47717157798",
+  "inputs_sha256": {
+    "configs/pages-dispatch-policy.json": "12ccda62bc573d85c306944df271e160747b75fa0bb5764f70314649c4400ea8",
+    "tools/pages-dispatch-v0.8.0/references/dispatch-policy.json": "0e6312ae6049c494d58259f9f1ae59d29ccbc5a18b636dd122aa3581ee4c3398",
+    "tools/pages-dispatch-v0.8.0/scripts/job_dispatch.py": "517c65631de83c6cda2888d627b73a36398658af0cdf1cd1ef61271d9ef1f604"
+  },
+  "job_id": "pages-47717157798-1-validate",
+  "mode": "research",
+  "phase": "validate",
+  "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "runner_arch": "X64",
+  "runner_os": "Linux",
+  "status": "failed"
+}
