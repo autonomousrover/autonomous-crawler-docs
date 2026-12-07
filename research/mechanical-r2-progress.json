@@ -1,5 +1,5 @@
 {
-  "state": "paused",
+  "state": "resumed",
   "updated": "2026-12-06",
   "routes": [
     "engineering/solar-cad.html",
@@ -17,7 +17,7 @@
     },
     {
       "heading": "Remaining work",
-      "text": "When work resumes, run the prepared bounded diagnostics, apply supported corrections and freeze a new complete CAD model. Verify manufacturing outputs and the recorded viewer, obtain production review, complete the loaded-platform study, then verify the final publication and research catalog."
+      "text": "The next steps are to run the prepared bounded diagnostics, apply supported corrections and freeze a new complete CAD model. Verify manufacturing outputs and the recorded viewer, obtain production review, complete the loaded-platform study, then verify the final publication and research catalog."
     }
   ],
   "evidence": [
