@@ -150,6 +150,16 @@ class PagesDispatchTest(unittest.TestCase):
         self.assertEqual(1, receipt["before_materialization"]["missing"])
         self.assertEqual(0, receipt["after_materialization"]["missing"])
 
+    def test_incomplete_tree_fails_hydration_with_retained_counts(self):
+        counts = {"present": 2, "missing": 1}
+        with patch.object(pages, "verify_head"), patch.object(pages, "git_output", return_value="false"), \
+                patch.object(pages, "run"), patch.object(pages, "pinned_tree_counts", return_value=counts):
+            with self.assertRaisesRegex(ValueError, "missing objects after materialization"):
+                pages.hydrate_docs(ROOT, self.evidence, self.sha, full=False)
+        receipt = json.loads((self.evidence / "docs-tree-closure.json").read_text())
+        self.assertEqual({"source_commit": self.sha, "before_materialization": counts,
+                          "after_materialization": counts}, receipt)
+
     def test_package_matches_official_pages_tar_and_refuses_unsafe_or_missing_entries(self):
         archive = self.evidence / "artifact.tar"
         def make_tar(entries):

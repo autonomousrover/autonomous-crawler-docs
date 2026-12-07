@@ -1,0 +1,21 @@
+{
+  "scope": "Publication-only packaging guard correction; research goal remains paused",
+  "resource_limits_changed": false,
+  "research_runs_started": false,
+  "evidence": [
+    {
+      "path": "timeout-evidence.zip",
+      "sha256": "6169b637b832173f079cb32bcd0d14899824275f6314f248a3639362ab7860b5",
+      "run_id": 47718617958,
+      "artifact_id": 16017661798,
+      "source_commit": "92ccfe97d69b2522a92ac7fb6e19cfdf72570ce4"
+    },
+    {
+      "path": "red-evidence.zip",
+      "sha256": "2999d90009ec8f2138f8af59f997a4ab7bf8041742c245f6fb769e91df9a6777",
+      "run_id": 47721390238,
+      "artifact_id": 16017712778,
+      "source_commit": "3b47ca513f7df93d21d362633ed6944a2105b016"
+    }
+  ]
+}

@@ -234,6 +234,18 @@
     ],
     "research/evidence/mechanical-r2-paused-notice-20261206/hosted-generation/validate-terminal.json": [
       "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/packaging-correction/evidence.json": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/packaging-correction/red-evidence.zip": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/packaging-correction/README.md": [
+      "integrated-engineering-publication-v1"
+    ],
+    "research/evidence/mechanical-r2-paused-notice-20261206/packaging-correction/timeout-evidence.zip": [
+      "integrated-engineering-publication-v1"
     ]
   }
 }
