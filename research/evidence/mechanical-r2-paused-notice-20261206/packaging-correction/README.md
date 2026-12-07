@@ -1,0 +1,12 @@
+# Publication packaging correction — research remains paused
+
+The first guarded main deployment passed normal validation, then packaging hit its unchanged 900-second timeout before producing the Pages tar. The guard terminated the process group and removed owned scratch; deployment was skipped and the prior live site remained available. The full small [timeout evidence archive](timeout-evidence.zip) is preserved with its provider digest in [the evidence manifest](evidence.json).
+
+The successful research hydration materialized the working tree. Package hydration left the checkout sparse, while the packager first requests every blob size with `git ls-tree -rlz`. Git may fetch missing promised objects individually at that point; checkout materializes the required objects in bulk. See [Git's partial-clone contract](https://git-scm.com/docs/partial-clone#_handling_missing_objects). The timeout receipts identify the package boundary; they do not prove that Git ignored the explicit fetch filter option.
+
+The test-only successor reproduced the missing-object condition on a tiny file-protocol sparse repository. Its offline inventory reported `BAD` for the omitted payload; packaging also lacked the required `GIT_NO_LAZY_FETCH=1` environment. Both tests failed for these intended reasons, without test errors. The full [hosted RED evidence](red-evidence.zip) is retained. No local denied test command was run.
+
+The independently reviewed bounded correction materializes the pinned tree inside the existing guarded hydration phase, records no-lazy object counts before and after, rejects missing objects before packaging, and disables lazy fetching for the package subprocess. Resource policy, runtime cap, scratch/RAM/disk guards, the 900MB deployment cap, existing viewer assets and study evidence remain unchanged. Hosted GREEN validation and the final deployment remain separate gates.
+
+
+Independent specification/method and quality reviews passed for wrapper SHA-256284a4be92972c441081e2a83f2b8930933193f1c0e09972d2e611a173f12bb62 and test SHA-256dc345539aec7775f72ab3e8422779f361030513993304a8f96b458d8ec4dec46. The real sparse fixture mocks only the initial history fetch; offline checkout, object enumeration and payload reads exercise Git itself. A companion failure case requires closure evidence to be retained when objects remain missing. Hosted GREEN verification is pending at this committed preparation checkpoint.

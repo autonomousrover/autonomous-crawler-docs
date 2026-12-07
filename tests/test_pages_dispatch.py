@@ -102,6 +102,64 @@ class PagesDispatchTest(unittest.TestCase):
                     pages.check_build(ROOT, self.evidence, {})
                 generate.assert_not_called()
 
+    def test_package_hydrates_pinned_tree_after_fetch_leaves_blobs_missing(self):
+        origin = self.evidence / "origin"
+        clone = self.evidence / "sparse"
+        evidence = self.evidence / "pages-package-evidence"
+        origin.mkdir()
+        evidence.mkdir()
+        local_git = dict(os.environ, GIT_ALLOW_PROTOCOL="file")
+
+        def git(root, *args, offline=False):
+            environment = local_git.copy()
+            if offline:
+                environment.update(GIT_NO_LAZY_FETCH="1", GIT_ALLOW_PROTOCOL="")
+            return subprocess.check_output([*pages.GIT, *args], cwd=root, env=environment,
+                                           text=True, timeout=20).strip()
+
+        git(origin, "init", "--quiet")
+        git(origin, "config", "uploadpack.allowFilter", "true")
+        git(origin, "config", "uploadpack.allowAnySHA1InWant", "true")
+        (origin / "bootstrap.txt").write_text("bootstrap")
+        (origin / "payload.txt").write_text("committed payload")
+        git(origin, "add", ".")
+        git(origin, "-c", "user.name=Fixture", "-c", "user.email=fixture@example.com",
+            "commit", "--quiet", "-m", "sparse checkpoint fixture")
+        sha = git(origin, "rev-parse", "HEAD")
+        payload_oid = git(origin, "rev-parse", "HEAD:payload.txt")
+        git(self.evidence, "clone", "--quiet", "--filter=blob:none", "--no-checkout",
+            origin.as_uri(), str(clone))
+        git(clone, "sparse-checkout", "set", "--no-cone", "/bootstrap.txt")
+        git(clone, "checkout", "--quiet", "--detach", sha)
+        self.assertIn("?" + payload_oid,
+                      git(clone, "rev-list", "--objects", "--missing=print", sha + "^{tree}", offline=True))
+
+        def hydrate_command(root, *args):
+            # Model a successful history fetch that leaves the payload promised.
+            if args[len(pages.GIT)] != "fetch":
+                git(root, *args[len(pages.GIT):])
+
+        with patch.dict(os.environ, local_git | {"RUNNER_TEMP": str(self.evidence), "GITHUB_SHA": sha}), \
+                patch.object(pages, "run", side_effect=hydrate_command):
+            pages.phase_main(clone, "hydrate-package-docs", evidence, sha)
+        inventory = git(clone, "ls-tree", "-rl", sha, offline=True)
+        self.assertNotIn("BAD", inventory)
+        self.assertEqual("committed payload", git(clone, "cat-file", "blob", payload_oid, offline=True))
+        receipt = json.loads((evidence / "docs-tree-closure.json").read_text())
+        self.assertEqual(sha, receipt["source_commit"])
+        self.assertEqual(1, receipt["before_materialization"]["missing"])
+        self.assertEqual(0, receipt["after_materialization"]["missing"])
+
+    def test_incomplete_tree_fails_hydration_with_retained_counts(self):
+        counts = {"present": 2, "missing": 1}
+        with patch.object(pages, "verify_head"), patch.object(pages, "git_output", return_value="false"), \
+                patch.object(pages, "run"), patch.object(pages, "pinned_tree_counts", return_value=counts):
+            with self.assertRaisesRegex(ValueError, "missing objects after materialization"):
+                pages.hydrate_docs(ROOT, self.evidence, self.sha, full=False)
+        receipt = json.loads((self.evidence / "docs-tree-closure.json").read_text())
+        self.assertEqual({"source_commit": self.sha, "before_materialization": counts,
+                          "after_materialization": counts}, receipt)
+
     def test_package_matches_official_pages_tar_and_refuses_unsafe_or_missing_entries(self):
         archive = self.evidence / "artifact.tar"
         def make_tar(entries):
@@ -137,7 +195,8 @@ class PagesDispatchTest(unittest.TestCase):
         site = scratch / "pages-staging"
         artifact = runner / "artifact.tar"
 
-        def package_command(root, *args):
+        def package_command(root, *args, env=None):
+            self.assertEqual((env or {}).get("GIT_NO_LAZY_FETCH"), "1")
             self.assertEqual(args, (sys.executable, "scripts/package_pages.py",
                                     "--output", str(site), "--source", self.sha))
             manifest = site / "assets/pages-transport-manifest.json"

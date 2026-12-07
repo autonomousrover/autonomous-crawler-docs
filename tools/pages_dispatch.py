@@ -84,17 +84,35 @@ def read_lab_pin(root, docs_sha):
     return require_sha(value["commit"])
 
 
-def hydrate_docs(root, docs_sha, full):
+def pinned_tree_counts(root, docs_sha):
+    inventory = subprocess.check_output(
+        [*GIT, "rev-list", "--objects", "--no-object-names", "--missing=print", f"{docs_sha}^{{tree}}"],
+        cwd=root, env=dict(os.environ, GIT_NO_LAZY_FETCH="1"), text=True,
+    ).splitlines()
+    missing = sum(line.startswith("?") for line in inventory)
+    return {"present": len(inventory) - missing, "missing": missing}
+
+
+def hydrate_docs(root, evidence, docs_sha, full):
     verify_head(root, docs_sha)
     shallow = git_output(root, "rev-parse", "--is-shallow-repository") == "true"
     depth = ["--unshallow"] if shallow else []
-    # Sparse checkout's blobless fetch is intentionally small. Explicitly fetch
-    # the full pinned tree before the builder/package opens Git blob streams.
     refs = [docs_sha, HISTORICAL_BRANCHES] if full else [docs_sha]
     run(root, *GIT, "fetch", "--quiet", "--refetch", "--no-filter",
         *(["--tags"] if full else ["--no-tags"]), *depth, "origin", *refs)
-    if full:
-        run(root, *GIT, "sparse-checkout", "disable")
+    closure = evidence / "docs-tree-closure.json"
+    record = {"source_commit": docs_sha, "before_materialization": pinned_tree_counts(root, docs_sha)}
+    write_json(closure, record)
+    print(json.dumps(record, sort_keys=True), flush=True)
+
+    # Checkout batch-prefetches missing blobs. A size or payload query during
+    # packaging could otherwise fetch each missing object individually.
+    run(root, *GIT, "sparse-checkout", "disable")
+    record["after_materialization"] = pinned_tree_counts(root, docs_sha)
+    write_json(closure, record)
+    print(json.dumps(record, sort_keys=True), flush=True)
+    if record["after_materialization"]["missing"]:
+        raise ValueError(f"Pinned Docs tree still has missing objects after materialization: {docs_sha}")
     if git_output(root, "rev-parse", "--is-shallow-repository") != "false":
         raise ValueError("The Docs history is still shallow")
     verify_head(root, docs_sha)
@@ -199,7 +217,9 @@ def package_site(root, evidence, docs_sha):
     staging = evidence.parent
     site = Path(os.environ["TMPDIR"]) / "pages-staging"
     artifact = staging / "artifact.tar"
-    run(root, sys.executable, "scripts/package_pages.py", "--output", str(site), "--source", docs_sha)
+    run(root, sys.executable, "scripts/package_pages.py", "--output", str(site), "--source", docs_sha,
+        env=dict(os.environ, GIT_NO_LAZY_FETCH="1"))
+    print(f"Packaged pinned Docs tree with lazy fetch disabled: {docs_sha}", flush=True)
     archive_site(root, site, artifact)
     receipt = inspect_archive(artifact)
     manifest = site / "assets/pages-transport-manifest.json"
@@ -260,7 +280,7 @@ def phase_main(root, phase, evidence, docs_sha):
     if docs_sha != require_sha(os.environ["GITHUB_SHA"]):
         raise ValueError("Unexpected Pages source commit")
     if phase.startswith("hydrate-") and phase.endswith("docs"):
-        hydrate_docs(root, docs_sha, full=mode == "research")
+        hydrate_docs(root, evidence, docs_sha, full=mode == "research")
     else:
         {"hydrate-lab": hydrate_lab, "validate": validate_site, "package": package_site}[
             phase](root, evidence, docs_sha)
