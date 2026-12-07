@@ -15,6 +15,8 @@ import progress_notice as notice
 class MechanicalProgressTest(unittest.TestCase):
     def setUp(self):
         self.record = json.loads((ROOT / notice.CONFIG).read_text())
+        # Lifecycle examples are stable when the published status/date changes.
+        self.record.update(state="paused", updated="2026-12-06")
         self.html = "<main>\r\n<h1>Native CAD</h1>\r\n<p>Earlier study</p></main>\r\n"
 
     def test_target_pages_receive_identical_notice_and_preserve_original_bytes(self):

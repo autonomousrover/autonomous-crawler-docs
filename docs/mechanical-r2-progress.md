@@ -1,10 +1,10 @@
 # Mechanical R2 publication checkpoint
 
-**IN PROGRESS — checkpoint saved; work paused**
+**IN PROGRESS — checkpoint saved; work resumed**
 
-Updated December 6, 2026 (America/Chicago). The replacement mechanical design still needs fit and production verification. The live [native CAD](../engineering/solar-cad.html) and [wiring demonstrations](../engineering/interconnect/index.html) show earlier published revisions.
+Updated December 7, 2026 (America/Chicago). The replacement mechanical design still needs fit and production verification. The live [native CAD](../engineering/solar-cad.html) and [wiring demonstrations](../engineering/interconnect/index.html) show earlier published revisions.
 
-This publication-only change adds resource guards and a status notice to address the Pages publication blocker recorded in the recovery handoff. Research remains paused. Native tool prerequisites and corrective work remain pending.
+Work resumed from the saved pause checkpoint on December 6, 2026 (America/Chicago). Native tool prerequisites and corrective work remain pending. Verify this status update on the live site before starting a new research run.
 
 ## Verified preparation and delivery
 
@@ -18,6 +18,6 @@ The [first hosted diagnostic](https://github.com/pwdel/autonomous-crawler-lab/ac
 
 ## Remaining work
 
-After authorized resumption, run the prepared bounded diagnostics, apply corrections supported by their results, then freeze a new complete CAD model. Verify manufacturing outputs and the recorded viewer, obtain production review, complete the loaded-platform study, and verify the final publication and research catalog. The [pinned recovery handoff](https://github.com/pwdel/autonomous-crawler-lab/blob/73774f503c4f8165aaf42ee2943b4efde32cb312/research/evidence/mechanical-interface-corrections-057/pause-2026-12-06/RECOVERY.md) records the saved inputs and resumption sequence.
+After live verification of the resumed notice, run the prepared bounded diagnostics, apply corrections supported by their results, then freeze a new complete CAD model. Verify manufacturing outputs and the recorded viewer, obtain production review, complete the loaded-platform study, and verify the final publication and research catalog. The [pinned recovery handoff](https://github.com/pwdel/autonomous-crawler-lab/blob/73774f503c4f8165aaf42ee2943b4efde32cb312/research/evidence/mechanical-interface-corrections-057/pause-2026-12-06/RECOVERY.md) records the saved inputs and resumption sequence.
 
-Update the current status notice and its date to reflect authorized resumption before restarting research. Keep the notice marked **IN PROGRESS** until all original deliverables are complete and final verification has passed.
+Keep the notice marked **IN PROGRESS** until all original deliverables are complete and final verification has passed.
