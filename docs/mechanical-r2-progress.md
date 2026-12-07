@@ -2,22 +2,29 @@
 
 **IN PROGRESS — checkpoint saved; work resumed**
 
-Updated December 7, 2026 (America/Chicago). The replacement mechanical design still needs fit and production verification. The live [native CAD](../engineering/solar-cad.html) and [wiring demonstrations](../engineering/interconnect/index.html) show earlier published revisions.
+Updated December 7, 2026 (America/Chicago). The replacement mechanical design still needs fit and production verification. The demonstrations on this site show earlier published revisions.
 
-Work resumed from the saved pause checkpoint on December 6, 2026 (America/Chicago). Native tool prerequisites and corrective work remain pending. Verify this status update on the live site before starting a new research run.
+Work resumed from the saved pause checkpoint on December 6, 2026 (America/Chicago).
 
-## Verified preparation and delivery
+## Verified preparation and replay
 
-Tasks 1–3 covered the component inventory, source-based envelopes and tray and retention preparation. The selected battery is one GEA352S60X6GT 3500 mAh standard 2S pack. The 056 study finished all six native CAD cases, and an independent delivery audit verified 2,910 output files. The [native packet](https://github.com/pwdel/autonomous-crawler-lab/tree/3c6a9e56c2b2158010849db401d04a96ad3782e5/results/mechanical-r2/056-run-01), [passing research audit and build](https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47707591340) and [checkpoint CI](https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47710993639) record delivery and validation of the research records.
+Tasks 1–3 covered inventory, source-based envelopes and tray and retention preparation. One GEA352S60X6GT 3500 mAh standard 2S pack remains selected. The larger battery and enclosure comparators remain unselected. Study 056 is closed as failed after all six native CAD cases ran and an independent audit checked 2,910 output files. Hosted capture 06 resolved the browser startup, socket-path and memory blockers for the replay. It verified seven screenshots, ten viewer controls and 21 resources against the pinned source.
 
-## Failed checks and current blockers
+## Failed checks and diagnostic follow-up
 
-The selected static, wired-service, fitted and STEP fit checks failed. The [056 failure figure](https://github.com/pwdel/autonomous-crawler-lab/blob/c6cf045e072571ba96ce8b7bd8ee935c8f248de2/research/evidence/mechanical-checkpointed-system-056/native-case-summary.svg) summarizes 245 nominal and 159 post-STEP invalid Common results, three unintended overlaps, and one unmatched STEP occurrence despite equal occurrence counts. Material stock and finished dimensions, tool availability, and steering and service clearances also failed.
-
-The [first hosted diagnostic](https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47707789050) stopped before CAD because the required cached Python was absent. The [hosted capture](https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47707789148) failed at sandbox startup and produced zero images. The integrated 057 run and Task 5 mass, center-of-gravity, inertia and load study are pending.
+The selected static, wired-service, fitted and STEP fit checks failed. The record shows 245 nominal and 159 post-STEP invalid Common results, three unintended overlaps and one unmatched STEP occurrence. Hosted native diagnostic 059 passed the box and cylinder checks and three Common controls. The disjoint case failed the operand-mutation check. Hosted diagnostic 060 collected paired operand states, and their interpretation is under review.
 
 ## Remaining work
 
-After live verification of the resumed notice, run the prepared bounded diagnostics, apply corrections supported by their results, then freeze a new complete CAD model. Verify manufacturing outputs and the recorded viewer, obtain production review, complete the loaded-platform study, and verify the final publication and research catalog. The [pinned recovery handoff](https://github.com/pwdel/autonomous-crawler-lab/blob/73774f503c4f8165aaf42ee2943b4efde32cb312/research/evidence/mechanical-interface-corrections-057/pause-2026-12-06/RECOVERY.md) records the saved inputs and resumption sequence.
+Resolve the interface and panel mechanisms, then run final static, wired and STEP checks, verify manufacturing outputs and obtain production review. Task 5 mass, center-of-gravity, inertia and load work and final publication remain open. Research catalog refresh remains pending under the local disk guard. The site keeps its current Lab import and the client keeps its existing catalog.
 
-Keep the notice marked **IN PROGRESS** until all original deliverables are complete and final verification has passed.
+## Evidence
+
+- [056 failure record](https://github.com/pwdel/autonomous-crawler-lab/blob/b840d2da35db3cab00e8d3a64afaa1ff12a168db/research/notebooks/mechanical-checkpointed-system-056.md)
+- [Immutable 056 native packet](https://github.com/pwdel/autonomous-crawler-lab/tree/3c6a9e56c2b2158010849db401d04a96ad3782e5/results/mechanical-r2/056-run-01)
+- [Hosted capture 06 run](https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47772484728)
+- [Capture audit](https://github.com/pwdel/autonomous-crawler-lab/blob/b840d2da35db3cab00e8d3a64afaa1ff12a168db/research/evidence/mechanical-checkpointed-system-056/capture-06/capture-audit.json)
+- [Capture provenance](https://github.com/pwdel/autonomous-crawler-lab/blob/b840d2da35db3cab00e8d3a64afaa1ff12a168db/research/evidence/mechanical-checkpointed-system-056/capture-06/hosted-provenance.json)
+- [Seven reviewed screenshots](https://github.com/pwdel/autonomous-crawler-lab/blob/b840d2da35db3cab00e8d3a64afaa1ff12a168db/research/evidence/mechanical-checkpointed-system-056/capture-06/independent-visual-review.json)
+- [059 raw evidence](https://github.com/pwdel/autonomous-crawler-lab/blob/b840d2da35db3cab00e8d3a64afaa1ff12a168db/research/evidence/mechanical-native-controls-059/attempt01/hosted-provenance.json)
+- [060 diagnostic run](https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47779153233)

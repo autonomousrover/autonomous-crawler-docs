@@ -5,49 +5,53 @@
     "engineering/solar-cad.html",
     "engineering/interconnect/index.html"
   ],
-  "summary": "The replacement mechanical design is unfinished. The demonstrations on this site show earlier published revisions. The replacement assembly still needs fit and production verification.",
+  "summary": "The replacement mechanical design still needs fit and production verification. The demonstrations on this site show earlier published revisions.",
   "sections": [
     {
-      "heading": "Verified preparation and delivery",
-      "text": "Tasks 1\u20133 covered the component inventory, source-based envelopes and tray and retention preparation, including one approved GEA352S60X6GT 3500 mAh standard 2S battery. The 056 study finished all six native CAD cases. An independent delivery audit verified 2,910 output files."
+      "heading": "Verified preparation and replay",
+      "text": "Tasks 1–3 covered inventory, source-based envelopes and tray and retention preparation. One GEA352S60X6GT 3500 mAh standard 2S pack remains selected. The larger battery and enclosure comparators remain unselected. Study 056 is closed as failed after all six native CAD cases ran and an independent audit checked 2,910 output files. Hosted capture 06 resolved the browser startup, socket-path and memory blockers for the replay. It verified seven screenshots, ten viewer controls and 21 resources against the pinned source."
     },
     {
-      "heading": "Failed checks and current blockers",
-      "text": "The selected static, wired-service, fitted and STEP fit checks failed. The audit recorded 245 nominal and 159 post-STEP invalid Common results, three unintended overlaps, and one unmatched occurrence in the STEP correspondence despite equal occurrence counts. Stock and finished dimensions, tool availability, and steering and service clearances also failed. Hosted diagnostic 47707789050 stopped before CAD because the required cached Python was absent. Capture 47707789148 failed at sandbox startup and produced zero images. The integrated 057 run and the Task 5 mass, center-of-gravity, inertia and load study are pending."
+      "heading": "Failed checks and diagnostic follow-up",
+      "text": "The selected static, wired-service, fitted and STEP fit checks failed. The record shows 245 nominal and 159 post-STEP invalid Common results, three unintended overlaps and one unmatched STEP occurrence. Hosted native diagnostic 059 passed the box and cylinder checks and three Common controls. The disjoint case failed the operand-mutation check. Hosted diagnostic 060 collected paired operand states, and their interpretation is under review."
     },
     {
       "heading": "Remaining work",
-      "text": "The next steps are to run the prepared bounded diagnostics, apply supported corrections and freeze a new complete CAD model. Verify manufacturing outputs and the recorded viewer, obtain production review, complete the loaded-platform study, then verify the final publication and research catalog."
+      "text": "Resolve the interface and panel mechanisms, then run final static, wired and STEP checks, verify manufacturing outputs and obtain production review. Task 5 mass, center-of-gravity, inertia and load work and final publication remain open. Research catalog refresh remains pending under the local disk guard. The site keeps its current Lab import and the client keeps its existing catalog."
     }
   ],
   "evidence": [
     {
-      "label": "Checkpoint and recovery handoff",
-      "url": "https://github.com/pwdel/autonomous-crawler-lab/blob/73774f503c4f8165aaf42ee2943b4efde32cb312/research/evidence/mechanical-interface-corrections-057/pause-2026-12-06/RECOVERY.md"
+      "label": "056 failure record",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/blob/b840d2da35db3cab00e8d3a64afaa1ff12a168db/research/notebooks/mechanical-checkpointed-system-056.md"
     },
     {
       "label": "Immutable 056 native packet",
       "url": "https://github.com/pwdel/autonomous-crawler-lab/tree/3c6a9e56c2b2158010849db401d04a96ad3782e5/results/mechanical-r2/056-run-01"
     },
     {
-      "label": "056 fit failure figure",
-      "url": "https://github.com/pwdel/autonomous-crawler-lab/blob/c6cf045e072571ba96ce8b7bd8ee935c8f248de2/research/evidence/mechanical-checkpointed-system-056/native-case-summary.svg"
+      "label": "Hosted capture 06 run",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47772484728"
     },
     {
-      "label": "Passing hosted research audit and build",
-      "url": "https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47707591340"
+      "label": "Capture audit",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/blob/b840d2da35db3cab00e8d3a64afaa1ff12a168db/research/evidence/mechanical-checkpointed-system-056/capture-06/capture-audit.json"
     },
     {
-      "label": "Checkpoint CI",
-      "url": "https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47710993639"
+      "label": "Capture provenance",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/blob/b840d2da35db3cab00e8d3a64afaa1ff12a168db/research/evidence/mechanical-checkpointed-system-056/capture-06/hosted-provenance.json"
     },
     {
-      "label": "Diagnostic prerequisite failure",
-      "url": "https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47707789050"
+      "label": "Seven reviewed screenshots",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/blob/b840d2da35db3cab00e8d3a64afaa1ff12a168db/research/evidence/mechanical-checkpointed-system-056/capture-06/independent-visual-review.json"
     },
     {
-      "label": "Capture startup failure",
-      "url": "https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47707789148"
+      "label": "059 raw evidence",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/blob/b840d2da35db3cab00e8d3a64afaa1ff12a168db/research/evidence/mechanical-native-controls-059/attempt01/hosted-provenance.json"
+    },
+    {
+      "label": "060 diagnostic run",
+      "url": "https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47779153233"
     }
   ]
 }
