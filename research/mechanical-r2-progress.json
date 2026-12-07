@@ -1,6 +1,6 @@
 {
   "state": "resumed",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "routes": [
     "engineering/solar-cad.html",
     "engineering/interconnect/index.html"
@@ -9,7 +9,7 @@
   "sections": [
     {
       "heading": "Verified preparation and delivery",
-      "text": "Tasks 1–3 covered the component inventory, source-based envelopes and tray and retention preparation, including one approved GEA352S60X6GT 3500 mAh standard 2S battery. The 056 study finished all six native CAD cases. An independent delivery audit verified 2,910 output files."
+      "text": "Tasks 1\u20133 covered the component inventory, source-based envelopes and tray and retention preparation, including one approved GEA352S60X6GT 3500 mAh standard 2S battery. The 056 study finished all six native CAD cases. An independent delivery audit verified 2,910 output files."
     },
     {
       "heading": "Failed checks and current blockers",

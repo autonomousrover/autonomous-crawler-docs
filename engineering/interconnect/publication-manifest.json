@@ -1600,7 +1600,7 @@
       "source_commit": "177812209bdfd83ae3968ca8e006c1d17dd60ce5",
       "source_sha256": "6d1d8bec875af2dff285082802de1fa2708b5e2d0829335ede432058583eafb4",
       "initial_public_sha256": "6d1d8bec875af2dff285082802de1fa2708b5e2d0829335ede432058583eafb4",
-      "public_sha256": "96891b0fadafb03e02cde05992ab9f76261a03c0861c26ec8a4ebc6c86e5798b",
+      "public_sha256": "af5b3da81fc6d509f0422afb3e4127af5a96c692ec79cd7cf0f4881e7121a3dd",
       "public_bytes": 27824,
       "transformation": "verbatim",
       "study_content_sha256": "d7f8d24e752c8340beaaf5d47c362f6393cb776d86565980abd0665806fce0a5"
@@ -2801,7 +2801,7 @@
       "research/pages.json": "914d9b629aaf438603d2e9dd077c9fc3a8371854964e59315a18d43625b9b0ba",
       "scripts/build_interconnect.py": "71513d5f8fd1b7f4e30972b83abc54d0c4d9fd6cec2711967d59bede1676fd33",
       "scripts/progress_notice.py": "5c6ffbc6c8552b0436954a36aac60313de1e42a61bc615d04dc70dd5bb984a90",
-      "research/mechanical-r2-progress.json": "abd6ee92408b9036e5ff7f0d1c31696582f0ec0da1778d55aa9a6c2c218070ca"
+      "research/mechanical-r2-progress.json": "7cfcb03d5a4d3e903581604deb8e3e769e6b2460672e7a6589c54de3f43414de"
     }
   }
 }

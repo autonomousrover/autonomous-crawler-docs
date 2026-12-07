@@ -2,7 +2,7 @@
 
 **IN PROGRESS — checkpoint saved; work resumed**
 
-Updated December 6, 2026 (America/Chicago). The replacement mechanical design still needs fit and production verification. The live [native CAD](../engineering/solar-cad.html) and [wiring demonstrations](../engineering/interconnect/index.html) show earlier published revisions.
+Updated December 7, 2026 (America/Chicago). The replacement mechanical design still needs fit and production verification. The live [native CAD](../engineering/solar-cad.html) and [wiring demonstrations](../engineering/interconnect/index.html) show earlier published revisions.
 
 Work resumed from the saved pause checkpoint on December 6, 2026 (America/Chicago). Native tool prerequisites and corrective work remain pending. Verify this status update on the live site before starting a new research run.
 
