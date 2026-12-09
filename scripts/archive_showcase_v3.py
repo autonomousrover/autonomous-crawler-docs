@@ -242,6 +242,7 @@ def archive(root,commit,ident,interactive=False,extra_paths=()):
             if urlsplit(unescape(value)).scheme or value.startswith(('#','/')):continue
             target=relative(owner,value)
             if target is None or prior_archive(target):continue
+            if target=='.':target='index.html'
             if target not in paths and target.rstrip('/')+'/index.html' in paths:target=target.rstrip('/')+'/index.html'
             if target in selected or target in nav_targets:continue
             if target not in paths:raise ValueError('Missing committed navigation destination: '+target)

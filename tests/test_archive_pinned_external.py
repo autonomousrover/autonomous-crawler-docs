@@ -57,7 +57,7 @@ class PinnedExternalArchive(unittest.TestCase):
   self.assertEqual(nav,[('viewer/index.html','../systems/index.html')])
  def test_navigation_bridge_preserves_viewer_bytes(self):
   with tempfile.TemporaryDirectory() as tmp:
-   root=Path(tmp);files={'index.html':'<main><iframe src="viewer/index.html"></iframe></main>','viewer/index.html':'<main><a href="../systems/index.html">Systems</a></main>','systems/index.html':'<main>Canonical system reference</main>'}
+   root=Path(tmp);files={'index.html':'<main><a href="./">Project</a><iframe src="viewer/index.html"></iframe></main>','viewer/index.html':'<main><a href="../systems/index.html">Systems</a></main>','systems/index.html':'<main>Canonical system reference</main>'}
    for name,content in files.items():p=root/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(content)
    def git(*args):return subprocess.check_output(['git',*args],cwd=root,text=True).strip()
    git('init','-q');git('add','.');git('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Synthetic runtime closure')
