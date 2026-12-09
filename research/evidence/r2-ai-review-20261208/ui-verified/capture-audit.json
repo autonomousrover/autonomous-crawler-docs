@@ -1,0 +1,196 @@
+{
+  "status": "passed",
+  "source": "24bdc1e297aea8cb12a45fd9015ab0d2bbc3ac18",
+  "run": "48211139575",
+  "tools": {
+    "playwright": "1.65.2",
+    "node": "v26.13.1",
+    "chromium": "161.0.8206.0"
+  },
+  "data": [
+    {
+      "path": "report.json",
+      "bytes": 4569,
+      "sha256": "bfc8f58d278e0bfda86ef27626a49c577fa5e3249b2b1c67d19f499356308300",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "unit-schedule.json",
+      "bytes": 66633,
+      "sha256": "00b077c3738cf118e839654295b06e8e37b5e05b56ac8839f9d4eee016621097",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "inventory.json",
+      "bytes": 1157544,
+      "sha256": "adce77aaa0501f4e8b844a077b05196aab96df80d287cdbd7b83991a1cefa812",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 586425,
+      "sha256": "7935f46f80df4a63c5332cd1394efb66ec0131f3b34367f86c5388f9b1f04542",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cut-schedule.json",
+      "bytes": 4327122,
+      "sha256": "f973a66960d7dc161f2e4f7ff16dea41ea28cba7afb7395764148e928acc23e3",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "mesh.json.gz",
+      "bytes": 32969405,
+      "sha256": "2c18a9953b6109cbe1e6d8f6f9d7a710a3d2120c99d280286b2e1bed39e5310d",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cases/nominal-selected.json",
+      "bytes": 9103498,
+      "sha256": "c9ba2e5c2bf99d5c521ea6fac005f81ecd91c8cc2c27996963c9a39079e56a0d",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cases/worst-supplier-print-tolerance.json",
+      "bytes": 97249,
+      "sha256": "1ffd321183561f02b7fa81a4f67cf8353ce54a84d276b30e5c18225f91c6479e",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cases/service-extraction.json",
+      "bytes": 169311,
+      "sha256": "fe67a82c6b5064006773e6d2fb6c810f905ed6bdf7d32cda39643a2b4e786ebe",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cases/old-box-negative-control.mesh.json.gz",
+      "bytes": 3475,
+      "sha256": "f2a605a0cf289cd74fcaa654ffb7fcac00c03bc425b334eb4369cfea7d66bec1",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cases/old-box-negative-control.json",
+      "bytes": 524807,
+      "sha256": "638648b80caf75d521d0250953ed92a99da567beef7fd825179d25586066aad8",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cases/commercial-comparator.mesh.json.gz",
+      "bytes": 4218,
+      "sha256": "61aa3a5561292882837986bebaf22f6e69f6ce11743fa846227284146e7bccdd",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cases/commercial-comparator.json",
+      "bytes": 552413,
+      "sha256": "5342eeb0c5ad44ceab3799944fb9b3debd5fdcf40bb23e71a9d58ff4b64b0929",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cases/larger-pack-adverse.mesh.json.gz",
+      "bytes": 647,
+      "sha256": "8a50c9e3054dfd88028e2c63a193654cb1775e0e86a1f96841a12619179571aa",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cases/larger-pack-adverse.json",
+      "bytes": 8605,
+      "sha256": "9b331d26b04899604c8ca33eb2e7423f7519a26f8384b37c49ff6ee3352bc03d",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cases/nominal-selected.json",
+      "bytes": 9103498,
+      "sha256": "c9ba2e5c2bf99d5c521ea6fac005f81ecd91c8cc2c27996963c9a39079e56a0d",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "report.json",
+      "bytes": 4569,
+      "sha256": "bfc8f58d278e0bfda86ef27626a49c577fa5e3249b2b1c67d19f499356308300",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "unit-schedule.json",
+      "bytes": 66633,
+      "sha256": "00b077c3738cf118e839654295b06e8e37b5e05b56ac8839f9d4eee016621097",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 586425,
+      "sha256": "7935f46f80df4a63c5332cd1394efb66ec0131f3b34367f86c5388f9b1f04542",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "inventory.json",
+      "bytes": 1157544,
+      "sha256": "adce77aaa0501f4e8b844a077b05196aab96df80d287cdbd7b83991a1cefa812",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cut-schedule.json",
+      "bytes": 4327122,
+      "sha256": "f973a66960d7dc161f2e4f7ff16dea41ea28cba7afb7395764148e928acc23e3",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "cases/nominal-selected.json",
+      "bytes": 9103498,
+      "sha256": "c9ba2e5c2bf99d5c521ea6fac005f81ecd91c8cc2c27996963c9a39079e56a0d",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    },
+    {
+      "path": "mesh.json.gz",
+      "bytes": 32969405,
+      "sha256": "2c18a9953b6109cbe1e6d8f6f9d7a710a3d2120c99d280286b2e1bed39e5310d",
+      "verification": "Remote response verified before byte-identical browser delivery"
+    }
+  ],
+  "controls": [
+    "homepage load creates actual recorded 3D frame",
+    "orbit drag changes rendered view",
+    "view inside",
+    "view pack",
+    "view exploded",
+    "view complete",
+    "section plane",
+    "battery search locates actual part and MPN",
+    "clear search restores complete parts register",
+    "case worst-supplier-print-tolerance",
+    "case service-extraction",
+    "case old-box-negative-control",
+    "case commercial-comparator",
+    "case larger-pack-adverse",
+    "case nominal-selected",
+    "visibility and reset",
+    "sourced analysis available",
+    "mobile rendered and inside control, no overflow"
+  ],
+  "captures": [
+    {
+      "path": "homepage-section.jpg",
+      "bytes": 42153,
+      "sha256": "05597dda72bfefa4869715f0f43b454cf4144245eed1fc7c9a670a803dbd9458",
+      "captured_at": "2026-12-09T02:12:31.729Z",
+      "source": "24bdc1e297aea8cb12a45fd9015ab0d2bbc3ac18"
+    },
+    {
+      "path": "desktop-viewer.jpg",
+      "bytes": 63457,
+      "sha256": "4ec01c31b103d3facc314237fefadf91cf1445b49de15e71bd2b919e3f89a4e1",
+      "captured_at": "2026-12-09T02:13:51.157Z",
+      "source": "24bdc1e297aea8cb12a45fd9015ab0d2bbc3ac18"
+    },
+    {
+      "path": "mobile-viewer.jpg",
+      "bytes": 17587,
+      "sha256": "ed26b677b070b3d70069f8c4ac13af60eb644b3ed2e6152f862693b8dc219d38",
+      "captured_at": "2026-12-09T02:14:05.475Z",
+      "source": "24bdc1e297aea8cb12a45fd9015ab0d2bbc3ac18"
+    }
+  ],
+  "errors": [],
+  "research_execution": false,
+  "inventory_rows": 823
+}
