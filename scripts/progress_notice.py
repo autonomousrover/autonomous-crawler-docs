@@ -13,8 +13,8 @@ BLOCK = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
 BYTE_BLOCK = re.compile(BLOCK.pattern.encode(), re.S)
 H1 = re.compile(r"<h1\b[^>]*>.*?</h1\s*>", re.I | re.S)
 HEADINGS = {
-    "paused": "IN PROGRESS — checkpoint saved; work paused",
-    "resumed": "IN PROGRESS — checkpoint saved; work resumed",
+    "paused": "Mechanical R2 design — research paused",
+    "resumed": "Mechanical R2 design — work resumed",
 }
 
 
@@ -51,7 +51,7 @@ def render(record):
     )
     formatted_date = f"{updated:%B} {updated.day}, {updated.year}"
     return f"""{START}
-<section id="mechanical-r2-progress" role="status" aria-labelledby="mechanical-r2-progress-title" style="border:4px solid #9a6700;background:#fff2cc;color:#332500;padding:1.25rem;margin:1.25rem 0;max-width:70ch;overflow-wrap:anywhere">
+<section id="mechanical-r2-progress" role="status" aria-labelledby="mechanical-r2-progress-title" style="border-left:4px solid #9a6700;background:#fff7df;color:#332500;padding:1.25rem;margin:1.25rem 0;max-width:70ch;overflow-wrap:anywhere">
 <h2 id="mechanical-r2-progress-title">{HEADINGS[state]}</h2>
 <p><strong>Updated <time datetime="{updated}">{formatted_date}</time> (America/Chicago).</strong> {escape(record["summary"])}</p>
 {sections}
