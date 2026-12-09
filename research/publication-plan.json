@@ -2,10 +2,15 @@
   "schema_version": 1,
   "baseline_commit": "f72fa65b0184adc0efe936dcbf7d9a820cab00cc",
   "confirmed_deployment": {
-    "commit": "ea65cd269929bf128c8eff7288ae956bd42ce984",
-    "at": "2026-12-05T05:56:58Z",
-    "evidence": "GitHub Pages deployment 8304857304 succeeded 2026-12-05T05:56:58Z at ea65cd269929bf128c8eff7288ae956bd42ce984. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8304857304/statuses ; https://github.com/pwdel/autonomous-crawler-docs/actions/runs/47486020970 . All 164 live study files matched canonical source or declared transport hashes. Desktop/mobile interactions and actual screenshots were verified on the packaged site before deployment. Live manual browser inspection was unavailable because the browser transport disconnected and native Chrome access was declined; no live visual verification is claimed.",
-    "checkpoint_id": "rover-interconnect-20261205"
+    "commit": "7df62f6563ade7d93494e9bd37ceb69fa14e15f9",
+    "at": "2026-12-09T02:28:18Z",
+    "checkpoint_id": "pre-curated-r2-20261208",
+    "extra_paths": [
+      "results/afton",
+      "results/afton72",
+      "results/afton72-v2"
+    ],
+    "evidence": "GitHub Pages deployment8397733675 succeeded at7df62f6563ade7d93494e9bd37ceb69fa14e15f9 on2026-12-09T02:28:18Z. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8397733675/statuses ; main run48212474441 and live receipt saved in prior checkpoint."
   },
   "publication_experiments": [
     {
@@ -57,14 +62,14 @@
       }
     },
     {
-      "node_id": "integrated-engineering-publication-v1",
+      "node_id": "mechanical-r2-publication-v1",
       "major": true,
       "interactive": {
         "path": "engineering/mechanical-r2/index.html",
         "source": {
-          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
-          "commit": "6e364d3813137ac167c4b60e2813b236b64b959a",
-          "path": "web/mechanical-r2/index.html"
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "commit": "7df62f6563ade7d93494e9bd37ceb69fa14e15f9",
+          "path": "engineering/mechanical-r2/index.html"
         }
       }
     }
@@ -91,9 +96,9 @@
       "rationale": "Replace the older terrain-processing card with the complete cross-system wiring and procurement decision. Terrain evidence remains in History and route/system views."
     },
     {
-      "node_id": "integrated-engineering-publication-v1",
-      "decision": "retain-current",
-      "rationale": "Keep the four established cards and software usage table unchanged. Present the existing failed R2 candidate and sourced AI-task review in a separate homepage section; no new experiment or fit acceptance is claimed. Preserve the outgoing homepage source at f9121665 with its immutable full Git dependency tree."
+      "node_id": "mechanical-r2-publication-v1",
+      "decision": "feature",
+      "rationale": "Lead the existing four-card gallery with the current unfinished mechanical assembly and task review. Retain wiring, useful-work budgeting and solar mission; photographed trail stays in its five-phase Afton series. Remove the separate long R2 section. Preserve the actual outgoing deployed homepage and its complete viewer/dependency closure."
     }
   ],
   "software_reconciled": true

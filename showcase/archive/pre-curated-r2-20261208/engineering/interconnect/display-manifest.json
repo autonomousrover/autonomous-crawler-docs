@@ -1,0 +1,22 @@
+{
+  "producer": "674a637346c8a95578d4c0c1659ef28944de1ac2",
+  "command": "python3 scripts/build_interconnect_view.py",
+  "python": "3.15.2",
+  "zlib": "1.2.12",
+  "inputs": {
+    "scripts/build_interconnect_view.py": "48cec54c6d744ba20a155673d6a5f5a6cf3825196732eab806ccd0c1bc1c90e4",
+    "tests/test_interconnect_study_view.py": "3dc4a770b39b14dc53e1164cd1f0871ef54ad8c56c391c59c491baa6e7769301",
+    "tests/check_interconnect_study_view.mjs": "81341cb426f086eacc45b7e21674203d7ee6565489a25a6df6c1c6ba29ea9206",
+    "tests/test_cost_breakdown.cjs": "32750e961aa90e7102d11933b5e252670e386e5911ce8258dd3bfa06b071426f",
+    "web/interconnect/index.html": "6d1d8bec875af2dff285082802de1fa2708b5e2d0829335ede432058583eafb4",
+    "web/interconnect/style.css": "3ab65604519bca2723e381749c93d16037561a028064d9d2aa3ab452187f80e1",
+    "web/interconnect/costs.js": "2891880fa2ca4c803dd4da7f2f54a6cf41999507a738cc2ead9a62315adf0a05",
+    "web/interconnect/app.js": "56edbe12b6db389a6a15971a47ba93b04e40a31a61fc6f760a0e41b9bd54d9ec"
+  },
+  "evidence": "display.json assets and bundle members list pinned Git inputs",
+  "derivation": "Pending-to-cut elapsed seconds. Stop Wh/day from negative SPICE supply currents \u00d7 respective source voltages \u00d7 24 h. Other values selected verbatim.",
+  "outputs": {
+    "display.json": "00cdf23fc224c95a8f52d277a2a133173519ecfdb6821eac931cb753dc9e746b",
+    "system-schematics.zip": "8101b366d78f21de3458a68f1bf1ab54189d88b47f156a561138ad08c805c9b2"
+  }
+}

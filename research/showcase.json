@@ -55,6 +55,10 @@
     {
       "path": "research/showcases/rover-interconnect-20261205.json",
       "sha256": "e4a19254c69d5c003443ef201815f5a74bb46e50a19404c7306278b3faa4cdc9"
+    },
+    {
+      "path": "research/showcases/pre-curated-r2-20261208.json",
+      "sha256": "f1bbd9b00a8cdc6dbeba32337e876505a75989fd6ef2f305500c2fab86af79fc"
     }
   ],
   "output": ".showcase-build",

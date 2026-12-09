@@ -257,13 +257,16 @@
       "integrated-engineering-publication-v1"
     ],
     "research/sources/r2-ai-review-20261208/selected-chat-analysis.json": [
-      "integrated-engineering-publication-v1"
+      "mechanical-r2-publication-v1"
     ],
     "docs/research/010-r2-ai-mechanical-review.md": [
-      "integrated-engineering-publication-v1"
+      "mechanical-r2-publication-v1"
     ],
     "research/r2-homepage.json": [
-      "integrated-engineering-publication-v1"
+      "mechanical-r2-publication-v1"
+    ],
+    "research/notebooks/mechanical-r2-publication-v1.md": [
+      "mechanical-r2-publication-v1"
     ]
   }
 }
