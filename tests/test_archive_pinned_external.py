@@ -1,9 +1,9 @@
 """Pinned remote helper requests never turn missing local imports into success."""
 from pathlib import Path
-import sys,unittest,hashlib
+import sys,unittest,hashlib,tempfile,subprocess
 from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
-from archive_showcase_v3 import dependencies,pinned_external_runtime,VERIFIED_EXTERNAL_MODULES
+from archive_showcase_v3 import dependencies,pinned_external_runtime,VERIFIED_EXTERNAL_MODULES,archive
 BASE='https://raw.githubusercontent.com/owner/repo/'+'a'*40+'/results/run/'
 def module(base=BASE):
  return "const base=new URL('"+base+"');const url=name=>new URL(name,base).href;async function get(name){return fetch(url(name))};get('mesh.json.gz');const downloads={'Stock':'stock.json'};"
@@ -51,4 +51,18 @@ class PinnedExternalArchive(unittest.TestCase):
  def test_dynamic_dotted_suffix_uses_concrete_selected_files(self):
   selected={'results/cases/one.json.gz'}
   self.assertEqual(dependencies('viewer/app.js',b"const ending=compressed ? '.json.gz' : '.json';",selected,selected),list(selected))
+ def test_navigation_is_separate_from_runtime(self):
+  nav=[];raw=b'<a href="../systems/index.html">Systems</a><iframe src="scene.html"></iframe><link rel="stylesheet" href="style.css">'
+  self.assertEqual(dependencies('viewer/index.html',raw,set(),set(),nav),['viewer/scene.html','viewer/style.css'])
+  self.assertEqual(nav,[('viewer/index.html','../systems/index.html')])
+ def test_navigation_bridge_preserves_viewer_bytes(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   root=Path(tmp);files={'index.html':'<main><iframe src="viewer/index.html"></iframe></main>','viewer/index.html':'<main><a href="../systems/index.html">Systems</a></main>','systems/index.html':'<main>Canonical system reference</main>'}
+   for name,content in files.items():p=root/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(content)
+   def git(*args):return subprocess.check_output(['git',*args],cwd=root,text=True).strip()
+   git('init','-q');git('add','.');git('-c','user.name=Fixture','-c','user.email=fixture@example.invalid','commit','-qm','Synthetic runtime closure')
+   archive(root,git('rev-parse','HEAD'),'fixture',False)
+   frozen=root/'showcase/archive/fixture';self.assertEqual((frozen/'viewer/index.html').read_bytes(),(root/'viewer/index.html').read_bytes())
+   self.assertIn('Continue to the current project reference',(frozen/'systems/index.html').read_text())
+   self.assertIn('location.search+location.hash',(frozen/'systems/index.html').read_text())
 if __name__=='__main__':unittest.main()

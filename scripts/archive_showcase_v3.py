@@ -34,7 +34,7 @@ def relative(path,value):
 
 
 class References(HTMLParser):
-    def __init__(self):super().__init__();self.values=[];self.styles=[]
+    def __init__(self):super().__init__();self.values=[];self.styles=[];self.navigation=[]
     def handle_starttag(self,tag,attrs):
         attrs=dict(attrs)
         if attrs.get('style'):self.styles.append(attrs['style'])
@@ -42,7 +42,10 @@ class References(HTMLParser):
             if attrs.get(key):self.values.append(attrs[key])
         if attrs.get('srcset'):
             self.values.extend(item.strip().split()[0] for item in attrs['srcset'].split(',') if item.strip())
-        if attrs.get('href'):self.values.append(attrs['href'])
+        if attrs.get('href'):
+            value=attrs['href'];u=urlsplit(unescape(value))
+            if tag=='a' and (u.path.endswith(('.html','/')) or not u.path):self.navigation.append(value)
+            else:self.values.append(value)
         if tag=='object' and attrs.get('data'):self.values.append(attrs['data'])
 
 
@@ -65,7 +68,7 @@ def pinned_external_runtime(text):
     return {'base':bases[0],'declared_helper_inputs':names}
 
 
-def dependencies(path,content,committed_paths=None,runtime_paths=None):
+def dependencies(path,content,committed_paths=None,runtime_paths=None,navigation=None):
     if PurePosixPath(path).suffix.lower() not in {'.html','.css','.js','.mjs','.svg'}:return []
     try:text=content.decode('utf-8')
     except UnicodeDecodeError:return []
@@ -74,6 +77,7 @@ def dependencies(path,content,committed_paths=None,runtime_paths=None):
     values=[]
     if path.endswith('.html'):
         parser=References();parser.feed(text);values.extend(parser.values)
+        if navigation is not None:navigation.extend((path,v) for v in parser.navigation)
         inline_css='\n'.join(re.findall(r'<style\b[^>]*>(.*?)</style>',text,re.S|re.I)+parser.styles)
         values.extend(re.findall(r'url\(\s*[\"\']?([^\"\')\s]+)',inline_css))
         # Import maps and inline modules contain ordinary quoted references too.
@@ -195,11 +199,11 @@ def archive(root,commit,ident,interactive=False,extra_paths=()):
         for path in extra_paths:
             if relative('index.html',path)!=path:raise ValueError('Unsafe explicit dependency path')
             add(path)
-        problems=[]
+        problems=[];navigation=[]
         while set(cache)!=selected:
             for path in sorted(selected-set(cache)):
                 content=reader.read(commit,path);cache[path]=content
-                try:references=dependencies(path,content,paths,selected)
+                try:references=dependencies(path,content,paths,selected,navigation)
                 except ValueError as error:problems.append(f'{path}: {error}');references=[]
                 for dependency in references:
                     try:add(dependency)
@@ -210,7 +214,7 @@ def archive(root,commit,ident,interactive=False,extra_paths=()):
     # content never supplies bytes, even if committed paths were edited locally.
     destination.parent.mkdir(parents=True,exist_ok=True)
     staging=Path(tempfile.mkdtemp(prefix='.'+ident+'-',dir=destination.parent))
-    assets=[];sources=[]
+    assets=[];sources=[];bridges=[]
     def write(path,content):
         target=staging/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(content)
         record={'path':(destination/path).relative_to(root).as_posix(),'sha256':hashlib.sha256(content).hexdigest()}
@@ -230,10 +234,28 @@ def archive(root,commit,ident,interactive=False,extra_paths=()):
             record=write(path,content)
             sources.append({'source_path':path,'source_sha256':hashlib.sha256(original).hexdigest(),'archive':record,
                             **({'original':source_record} if source_record else {})})
+        # Non-runtime navigation keeps current canonical destinations through
+        # small explicit bridges. Viewer HTML remains byte-identical, so its
+        # frozen fingerprint never depends on rewriting its menu links.
+        nav_targets={}
+        for owner,value in navigation:
+            if urlsplit(unescape(value)).scheme or value.startswith(('#','/')):continue
+            target=relative(owner,value)
+            if target is None or prior_archive(target):continue
+            if target not in paths and target.rstrip('/')+'/index.html' in paths:target=target.rstrip('/')+'/index.html'
+            if target in selected or target in nav_targets:continue
+            if target not in paths:raise ValueError('Missing committed navigation destination: '+target)
+            nav_targets[target]=BASE+target
+        for target,url in sorted(nav_targets.items()):
+            original=subprocess.check_output(['git','show',commit+':'+target],cwd=root)
+            js=json.dumps(url).replace('<','\\u003c')
+            content=('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Continue to the project reference</title><meta http-equiv="refresh" content="0;url='+escape(url,quote=True)+'"><script>location.replace('+js+'+location.search+location.hash)</script></head><body><p><a href="'+escape(url,quote=True)+'">Continue to the current project reference</a></p><p><a href="'+REPOSITORY+'/blob/'+commit+'/'+target+'">Read the source at this edition’s revision</a></p></body></html>\n').encode()
+            record=write(target,content);bridges.append({'archive':record,'canonical_destination':url,'source':{'repository':REPOSITORY,'commit':commit,'path':target,'sha256':hashlib.sha256(original).hexdigest()},'scope':'Navigation only; recorded viewer code, data and runtime dependencies remain frozen.'})
         write('original-homepage.html.txt',cache['index.html'])
         write('archive-manifest.json',(json.dumps({'repository':REPOSITORY,'commit':commit,
-            'method':'Exact Git assets and original HTML bytes; earlier showcase archives are linked canonically, never recursively copied. Homepage non-asset links are rebased to the canonical site.',
+            'method':'Freeze committed viewer/runtime closure and original source bytes. Homepage navigation links use canonical destinations; unchanged viewer menu URLs resolve through explicit navigation-only bridges. Prior archives are never recursively copied.',
             'files':sources,
+            'navigation_bridges':bridges,
             'external_runtime_references':[{'source_path':p,'source_sha256':hashlib.sha256(raw).hexdigest(),**ref} for p,raw in sorted(cache.items()) if VERIFIED_EXTERNAL_MODULES.get(p)==hashlib.sha256(raw).hexdigest() and (ref:=pinned_external_runtime(raw.decode('utf-8')))]},indent=2)+'\n').encode())
         if destination.exists() or destination.is_symlink():raise ValueError('Archive appeared during preparation')
         staging.rename(destination)
