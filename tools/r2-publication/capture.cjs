@@ -18,7 +18,7 @@ async function observe(context){
 }
 async function ready(f,key='nominal-selected'){await f.locator('#status').filter({hasText:'Recorded case · '+key+' ·'}).waitFor({timeout:180000});await f.locator('#meshstate').filter({hasText:'objects'}).waitFor();assert.equal(await f.locator('canvas').count(),1);}
 async function analysisCheck(page,mobile){
- const frame=page.frameLocator('#r2-review-viewer');assert.equal(await page.locator('#r2-review-viewer').getAttribute('src'),'mechanical-r2/index.html');await ready(frame);await page.evaluate(()=>scrollTo(0,0));
+ const frame=page.frameLocator('#r2-review-viewer');assert.equal(await page.locator('#r2-review-viewer').getAttribute('src'),'mechanical-r2/index.html#viewport');await ready(frame);await page.evaluate(()=>scrollTo(0,0));
  const canvas=await frame.locator('canvas').boundingBox(),iframe=await page.locator('#r2-review-viewer').boundingBox(),viewport=page.viewportSize();
  audit.analysis_initial_views??=[];audit.analysis_initial_views.push({mobile,canvas,iframe,viewport});
  await shot(page,mobile?'analysis-mobile.jpg':'analysis-desktop.jpg','analysis');
