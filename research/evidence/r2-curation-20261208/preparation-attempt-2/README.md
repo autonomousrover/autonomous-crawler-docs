@@ -1,0 +1,3 @@
+# Preserved notebook-route preparation failure
+
+Run [48226961818](https://github.com/pwdel/autonomous-crawler-docs/actions/runs/48226961818) stopped because the publication gate checks proposed notebook HTML before the full site builder renders it. No outgoing archive, source commit or branch push occurred. The correction renders the new notebook with the existing normal stage renderer first; it also uses public engineering URLs to keep notebook source copies self-contained. Original artifact16247764477/5733B/SHA7944ee59a73be3a3110c433fbb4416dcc62ccc08c8c259587f30ff898aa0f148 is preserved. Shared guards and acceptance unchanged.

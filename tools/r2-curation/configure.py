@@ -55,6 +55,7 @@ Publication does not establish fit, manufacture, loaded behaviour or physical qu
 
 Freeze one BOM, compare at most two enclosures and finish one removable subassembly and acceptance gate at a time. Separate rigid solids, flexible route envelopes and display meshes. Bound each diagnostic by a hypothesis, decision value and time/token/iteration limit. These are recommendations, not a successful vehicle fix. Research remains paused.
 ''')
+ notebook.write_text(notebook.read_text().replace('../../engineering/','https://pwdel.github.io/autonomous-crawler-docs/engineering/'))
  hierarchy=read('research/hierarchy.json');hierarchy['classifications'][ID]={'kind':'reference','milestones':['product-rover','system-vehicle'],'rationale':'Inspect the existing failed mechanical result and task lessons; documentary publication does not close fit/manufacturing/physical gates.'};write('research/hierarchy.json',hierarchy)
  pages=read('research/pages.json')
  for p in ['engineering/mechanical-r2/index.html','engineering/mechanical-r2-preview.html','engineering/ai-mechanical-review.html']:pages['pages'][p]=[ID]
@@ -67,4 +68,11 @@ Freeze one BOM, compare at most two enclosures and finish one removable subassem
  plan=read('research/publication-plan.json');plan['confirmed_deployment']={'commit':PUB,'at':'2026-12-09T02:28:18Z','checkpoint_id':'pre-curated-r2-20261208','evidence':'GitHub Pages deployment8397733675 succeeded at7df62f6563ade7d93494e9bd37ceb69fa14e15f9 on2026-12-09T02:28:18Z. https://api.github.com/repos/pwdel/autonomous-crawler-docs/deployments/8397733675/statuses ; main run48212474441 and live receipt saved in prior checkpoint.'};plan['publication_experiments']=[p for p in plan['publication_experiments'] if p['node_id']!='integrated-engineering-publication-v1']+[{'node_id':ID,'major':True,'interactive':selection['cards'][0]['interactive']}];plan['reviews']=[p for p in plan['reviews'] if p['node_id']!='integrated-engineering-publication-v1']+[{'node_id':ID,'decision':'feature','rationale':'Lead the existing four-card gallery with the current unfinished mechanical assembly and task review. Retain wiring, useful-work budgeting and solar mission; photographed trail stays in its five-phase Afton series. Remove the separate long R2 section. Preserve the actual outgoing deployed homepage and its complete viewer/dependency closure.'}];plan['software_reconciled']=True;write('research/publication-plan.json',plan)
  for p in ['engineering/mechanical-r2/index.html','engineering/ai-mechanical-review.html']:
   path=ROOT/p;s=path.read_text();import re;s=re.sub(r'<p class="hint">The expandable stage facts above identify.*?</p>','',s);path.write_text(s)
+ # The publication gate validates proposed notebook destinations before the full
+ # site build, so render the new notebook with the normal renderer first.
+ import sys
+ sys.path.insert(0,str(ROOT/'tools/research-workflow/scripts'))
+ from render import stage_page
+ output=ROOT/read('research/project.json')['output'];target=output/'stages'/f'{ID}.html';target.parent.mkdir(parents=True,exist_ok=True)
+ target.write_text(stage_page(ROOT,node,registry,output))
 if __name__=='__main__':configure()
