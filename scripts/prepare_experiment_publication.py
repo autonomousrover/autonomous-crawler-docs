@@ -12,7 +12,7 @@ import re
 import shutil
 import sys
 
-from archive_showcase_v2 import archive,GitBatch,REPOSITORY
+from archive_showcase_v3 import archive,GitBatch,REPOSITORY
 
 
 def plugin_at(path):

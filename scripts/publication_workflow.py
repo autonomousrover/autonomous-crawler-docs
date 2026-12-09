@@ -31,7 +31,7 @@ def enforce(root,registry,check=False):
  # Import by script path also supports ordinary `python scripts/build_research.py`.
  sys.path.insert(0,str(root/'scripts'))
  from prepare_experiment_publication import prepare
- deployed=config['confirmed_deployment'];plan=prepare(root,proposal,root/'tools/engineering-story/scripts/showcase.py',deployed['commit'],deployed['evidence'],deployed['at'],deployed['checkpoint_id'],preserve=not check)
+ deployed=config['confirmed_deployment'];plan=prepare(root,proposal,root/'tools/engineering-story/scripts/showcase.py',deployed['commit'],deployed['evidence'],deployed['at'],deployed['checkpoint_id'],preserve=not check,extra_paths=deployed.get('extra_paths',()))
  if not plan['ready']:raise ValueError('Publication gate blocked: '+', '.join(plan['blockers']))
  if plan['checkpoint_created']:
   pages_path=root/'research/pages.json';pages=json.loads(pages_path.read_text());edition=json.loads((root/'research/showcases'/f"{plan['checkpoint_id']}.json").read_text());owners=[c['node_id']for c in edition['cards']]
