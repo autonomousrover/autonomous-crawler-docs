@@ -55,6 +55,18 @@
           "path": "web/interconnect/index.html"
         }
       }
+    },
+    {
+      "node_id": "integrated-engineering-publication-v1",
+      "major": true,
+      "interactive": {
+        "path": "engineering/mechanical-r2/index.html",
+        "source": {
+          "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+          "commit": "6e364d3813137ac167c4b60e2813b236b64b959a",
+          "path": "web/mechanical-r2/index.html"
+        }
+      }
     }
   ],
   "reviews": [
@@ -77,6 +89,11 @@
       "node_id": "junction-carrier-046",
       "decision": "feature",
       "rationale": "Replace the older terrain-processing card with the complete cross-system wiring and procurement decision. Terrain evidence remains in History and route/system views."
+    },
+    {
+      "node_id": "integrated-engineering-publication-v1",
+      "decision": "retain-current",
+      "rationale": "Keep the four established cards and software usage table unchanged. Present the existing failed R2 candidate and sourced AI-task review in a separate homepage section; no new experiment or fit acceptance is claimed. Preserve the outgoing homepage source at f9121665 with its immutable full Git dependency tree."
     }
   ],
   "software_reconciled": true

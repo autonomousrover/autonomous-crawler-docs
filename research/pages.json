@@ -8101,6 +8101,12 @@
     ],
     "engineering/mechanical-r2-preview.html": [
       "integrated-engineering-publication-v1"
+    ],
+    "engineering/mechanical-r2/index.html": [
+      "integrated-engineering-publication-v1"
+    ],
+    "engineering/ai-mechanical-review.html": [
+      "integrated-engineering-publication-v1"
     ]
   }
 }
