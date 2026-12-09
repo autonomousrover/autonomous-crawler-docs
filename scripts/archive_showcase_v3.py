@@ -193,10 +193,17 @@ def archive(root,commit,ident,interactive=False,extra_paths=()):
         for path in extra_paths:
             if relative('index.html',path)!=path:raise ValueError('Unsafe explicit dependency path')
             add(path)
+        problems=[]
         while set(cache)!=selected:
             for path in sorted(selected-set(cache)):
                 content=reader.read(commit,path);cache[path]=content
-                for dependency in dependencies(path,content,paths,selected):add(dependency)
+                try:references=dependencies(path,content,paths,selected)
+                except ValueError as error:problems.append(f'{path}: {error}');references=[]
+                for dependency in references:
+                    try:add(dependency)
+                    except ValueError as error:problems.append(f'{path}: {error}')
+                if len(problems)>100:raise ValueError('Archive closure diagnostics exceeded100 failures')
+        if problems:raise ValueError('Archive closure failed; no output written:\n'+'\n'.join(sorted(set(problems))))
     # Validate the entire closure before creating a destination. Working-tree
     # content never supplies bytes, even if committed paths were edited locally.
     destination.parent.mkdir(parents=True,exist_ok=True)
