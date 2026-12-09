@@ -1,0 +1,14 @@
+{
+  "source_commit": "24bdc1e297aea8cb12a45fd9015ab0d2bbc3ac18",
+  "run": "48211139575",
+  "attempt": 1,
+  "new_cad_or_research_run": false,
+  "files": {
+    "index.html": "30d15e9f4b73e1af35fd0a816ee315c2ad7a3d81d5ebced2671ead776c898ed9",
+    "engineering/mechanical-r2/index.html": "1716644f34f4b6415f784cf5af5a427242ba788c95e74433d4ba137eee9da5bd",
+    "engineering/mechanical-r2/app.js": "9ba3b323b96402c48ceb9fa74e27452794fd4498bac52fc52abdacd7b3cc47e6",
+    "engineering/mechanical-r2/style.css": "ff3c3fb045777a721d564bfa956e864231903f8cff28eb28541d28c489aff80d",
+    "engineering/ai-mechanical-review.html": "acc4d6f3e86bdd6449ac5570350e35361e903f4b74d276ee51dade4631bec503",
+    "assets/showcase.js": "a727429fbacb7c588f5e676a6ab4e01ef72ff61f3ffaedc6732c3268e0b91923"
+  }
+}

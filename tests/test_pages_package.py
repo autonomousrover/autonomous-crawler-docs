@@ -53,6 +53,31 @@ class PagesPackageTests(unittest.TestCase):
             if not name.endswith('.json'):
                 self.assertIn('download="'+name+'"',(self.out/'downloads.html').read_text())
 
+    def test_archive_source_pooling_preserves_canonical_files_and_bytes(self):
+        payload=b'exact source/evidence bytes\r\n'*400
+        extensions=['md','log','py','geojson','gpx','qgz']
+        for ext in extensions:
+            self.write('data/source.'+ext,payload)
+            self.write('showcase/archive/edition/source.'+ext,payload)
+            self.write('showcase/archive/other/source.'+ext,payload)
+        self.git('add','.');self.git('commit','-qm','Archive plain sources');self.source=self.git('rev-parse','HEAD').strip()
+        result=self.build()
+        for ext in extensions:
+            self.assertNotIn('data/source.'+ext,result['aliases'])
+            self.assertEqual((self.out/('data/source.'+ext)).read_bytes(),payload)
+            target=result['aliases']['showcase/archive/edition/source.'+ext]
+            self.assertEqual(target,result['aliases']['showcase/archive/other/source.'+ext])
+            self.assertEqual((self.out/target).read_bytes(),payload)
+
+    def test_compact_wire_map_roundtrips_all_paths_and_targets(self):
+        spec=importlib.util.spec_from_file_location('package_wire',SCRIPT);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+        aliases={'root.json':'assets/preserved/a.json','showcase/archive/one/a b.json':'assets/preserved/a.json','showcase/archive/one/other.json':'assets/preserved/b.json','showcase/archive/two/Unicode-µ.json':'assets/preserved/a.json'}
+        wire=module.compact_alias_config(aliases)
+        decoded={prefix+name:wire['targets'][index] for prefix,items in wire['groups'] for name,index in items}
+        self.assertEqual(decoded,aliases)
+        self.assertEqual(len(wire['targets']),2)
+        self.assertEqual(wire,module.compact_alias_config(dict(reversed(list(aliases.items())))))
+
     def test_medium_native_traces_pool_across_showcase_editions(self):
         payload=b'native trace bytes\r\n'*2000
         self.write('results/native.csv.gz',payload)
@@ -156,9 +181,11 @@ class PagesPackageTests(unittest.TestCase):
         second = self.build(); after = second['transport_policy']['runtime_path']
         self.assertNotEqual(before, after)
         self.assertIn('src="' + after + '"', (self.out / 'index.html').read_text())
-        self.assertIn('showcase/archive/new/data.json', (self.out / after).read_text())
-        self.assertEqual((self.out / after).read_bytes(),
-                         (self.out / 'assets/pages-transport.js').read_bytes())
+        self.assertIn('showcase/archive/new/data.json', second['aliases'])
+        compatibility=(self.out/'assets/pages-transport.js').read_text()
+        self.assertIn(Path(after).name,compatibility)
+        self.assertNotIn(Path(before).name,compatibility)
+        self.assertLess(len(compatibility),1024)
 
     def test_inline_css_and_inline_script_are_handled_in_their_own_contexts(self):
         original=b"<html><head><style>.x{background:url(assets/data.json)}</style><script>const template='<img src=\"assets/data.json\">';</script></head><body style=\"background:url('assets/data.json')\"></body></html>"

@@ -1,0 +1,11 @@
+{
+  "prepared_source": "fe38e96aa403f808614096a4673c9bbc2e524366",
+  "preparation_run": 48237392656,
+  "package_bytes": 896451562,
+  "package_cap": 900000000,
+  "package_gate": "passed; full CI and actual UI required before merge",
+  "original_engineering": "paused; no new native research",
+  "outgoing_published_source": "7df62f6563ade7d93494e9bd37ceb69fa14e15f9",
+  "evidence_artifact": 16252074504,
+  "artifact_sha256": "c0d50ece98a0825b7f626f00dbf16e7df67e57ee85d93a08c512fee6770494ba"
+}

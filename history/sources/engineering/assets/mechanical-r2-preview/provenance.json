@@ -1,0 +1,45 @@
+{
+  "published_preview": "2026-12-08",
+  "research_state": "paused",
+  "new_research_execution": false,
+  "source_repository": "https://github.com/pwdel/autonomous-crawler-lab",
+  "source_commit": "b840d2da35db3cab00e8d3a64afaa1ff12a168db",
+  "displayed_source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "6e364d3813137ac167c4b60e2813b236b64b959a",
+    "path": "web/mechanical-r2/index.html"
+  },
+  "native_execution": {
+    "stage_id": "mechanical-checkpointed-system-056",
+    "source_commit": "ec3613b07d71b56f0af1f5e352ff44840919b4ca",
+    "started_at": "2026-12-06T10:58:54.117733+00:00",
+    "finished_at": "2026-12-06T13:03:57.417182+00:00",
+    "status": "executed"
+  },
+  "capture_tool": {
+    "name": "Playwright (sandbox-enabled Chromium)",
+    "version": "1.65.2"
+  },
+  "capture_tools": {
+    "chromium": "161.0.8206.0",
+    "playwright": "1.65.2",
+    "node": "26.13.1"
+  },
+  "images": [
+    {
+      "source_path": "research/evidence/mechanical-checkpointed-system-056/capture-06/exploded-desktop.png",
+      "public_path": "engineering/assets/mechanical-r2-preview/exploded-desktop.png",
+      "bytes": 336748,
+      "sha256": "8c7378067a267206fb71d0fa7c30d592d84e8a9b2ab4020032a27e30b92c2fee",
+      "captured_at": "2026-12-07T07:33:09.022Z",
+      "scope": "Display spread of actual geometry; cross-deck wires hidden; not a physical removal animation"
+    }
+  ],
+  "links_to_other_screenshots": {
+    "inside-desktop.png": "a661597c6856b0ad0c814b65ef49ee23b89dda787abd04d7e921b49c5c0c1784",
+    "assembled-desktop.png": "cd11cdb4acdd250dd3fd1bd59d8eda4579360c54d7c03c257bbf7762b9651df3",
+    "pack-access-desktop.png": "b4f4059d1510d80530c998eed24ff0610aa5b49f2f4f91024a11e893a807fcc4"
+  },
+  "native_packet_commit": "3c6a9e56c2b2158010849db401d04a96ad3782e5",
+  "no_fit_or_manufacturing_acceptance": true
+}

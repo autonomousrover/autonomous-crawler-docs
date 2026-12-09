@@ -965,6 +965,12 @@
       "rationale": "Retained successive execution; immutable inputs, native evidence and corrections remain separately inspectable.",
       "relation": "informs",
       "to": "junction-carrier-046-run-05"
+    },
+    {
+      "from": "integrated-engineering-publication-v1",
+      "rationale": "Later documentary replay publication follows earlier visual publication practice; neither grants mechanical or physical acceptance.",
+      "relation": "informs",
+      "to": "mechanical-r2-publication-v1"
     }
   ],
   "classified_nodes": [
@@ -58203,6 +58209,135 @@
       "status": "completed",
       "title": "Routed junction carrier and final harness comparison \u2014 run-05",
       "updated_at": "2026-12-05T04:46:47.608061Z"
+    },
+    {
+      "artifacts": [
+        {
+          "description": "Existing published recorded-result replay/capture evidence; no new engineering execution",
+          "path": "engineering/assets/mechanical-r2-preview/exploded-desktop.png",
+          "sha256": "8c7378067a267206fb71d0fa7c30d592d84e8a9b2ab4020032a27e30b92c2fee"
+        },
+        {
+          "description": "Existing published recorded-result replay/capture evidence; no new engineering execution",
+          "path": "engineering/assets/mechanical-r2-preview/provenance.json",
+          "sha256": "ab5808470ab347df3b6b4f67590f36178f038dc625f015b146af7a2f305d6156"
+        },
+        {
+          "description": "Existing published recorded-result replay/capture evidence; no new engineering execution",
+          "path": "research/evidence/r2-ai-review-20261208/ui-verified/mobile-viewer.jpg",
+          "sha256": "ed26b677b070b3d70069f8c4ac13af60eb644b3ed2e6152f862693b8dc219d38"
+        },
+        {
+          "description": "Existing published recorded-result replay/capture evidence; no new engineering execution",
+          "path": "research/evidence/r2-ai-review-20261208/ui-verified/capture-audit.json",
+          "sha256": "2a35c73190c7e891d7a549c8d710ac5016fca4f402339eb869dae8ee379454cf"
+        },
+        {
+          "description": "Existing published recorded-result replay/capture evidence; no new engineering execution",
+          "path": "research/evidence/r2-ai-review-20261208/ui-verified/provenance.json",
+          "sha256": "2c1b606ef4f356e002787dd0be41a0febefb8e38ad911b01e426dc51589000ea"
+        },
+        {
+          "description": "Existing published recorded-result replay/capture evidence; no new engineering execution",
+          "path": "research/evidence/r2-ai-review-20261208/ui-verified/source.json",
+          "sha256": "cbbc778ea7c3b9574702ffb75bfc7a4e8c596d39811701756cf3d8d8badbfd0c"
+        },
+        {
+          "description": "Existing published recorded-result replay/capture evidence; no new engineering execution",
+          "path": "research/evidence/r2-ai-review-20261208/ui-verified/toolchain.json",
+          "sha256": "eafe2ac1bd18eeeea4cbc6ee3e5f702da2ed9d223aca3da34dd135c0161a6348"
+        },
+        {
+          "description": "Existing published recorded-result replay/capture evidence; no new engineering execution",
+          "path": "research/evidence/r2-ai-review-20261208/ui-verified/cleanup.json",
+          "sha256": "a034756331b78a1b0db684f2fa71c2a07d578dd00fa8b01c7de0ef63dcef6b8f"
+        },
+        {
+          "commit": "7df62f6563ade7d93494e9bd37ceb69fa14e15f9",
+          "description": "Immutable previously published recorded-result viewer",
+          "path": "engineering/mechanical-r2/index.html",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+          "sha256": "1716644f34f4b6415f784cf5af5a427242ba788c95e74433d4ba137eee9da5bd"
+        }
+      ],
+      "classification": {
+        "kind": "reference",
+        "milestones": [
+          "product-rover",
+          "system-vehicle"
+        ],
+        "rationale": "Inspect the existing failed mechanical result and task lessons; documentary publication does not close fit/manufacturing/physical gates."
+      },
+      "created_at": "2026-12-09T02:28:18Z",
+      "evidence_kind": "documentation",
+      "id": "mechanical-r2-publication-v1",
+      "metadata_notes": "Retrospective documentation registration of the already deployed December8 R2 publication, not a new experiment or rerun. Producing056 native data remains immutable3c6a9e56c2b2158010849db401d04a96ad3782e5. Capture versions above are later replay tools, not inferred CAD versions. Approved single3500mAh standard2S battery. No physical hardware measured.",
+      "next_steps": "Engineering remains paused. Proposed recovery freezes the BOM, finishes one subassembly/gate at a time and bounds diagnostics; these proposals have not fixed or validated the vehicle.",
+      "notebook": "research/notebooks/mechanical-r2-publication-v1.md",
+      "outcome": "Previously published replay exposes four views, sectioning, 823 parts rows and six failed study cases. Hosted UI48211139575 passed18control checks and15distinct pinned input checks. The mechanical design remains unqualified; publication completion is separate from engineering completion.",
+      "parts": [],
+      "question": "Can the existing unfinished R2 assembly, failed checks, parts and AI task lessons be inspected without implying mechanical acceptance?",
+      "software": [
+        {
+          "evidence": "research/evidence/r2-ai-review-20261208/ui-verified/toolchain.json",
+          "name": "Node.js",
+          "role": "Actual recorded-result capture runtime",
+          "version": "26.13.1"
+        },
+        {
+          "evidence": "research/evidence/r2-ai-review-20261208/ui-verified/toolchain.json",
+          "name": "Playwright",
+          "role": "Actual sandbox-enabled Chromium replay capture",
+          "version": "1.65.2"
+        }
+      ],
+      "sources": [
+        {
+          "commit": "7df62f6563ade7d93494e9bd37ceb69fa14e15f9",
+          "path": "engineering/ai-mechanical-review.html",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+        },
+        {
+          "commit": "7fd175113f8d8f4e90c5769b8faf0772fae113b3",
+          "path": "research/evidence/r2-ai-review-20261208/ui-verified/capture-audit.json",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+        },
+        {
+          "commit": "7df62f6563ade7d93494e9bd37ceb69fa14e15f9",
+          "path": "research/sources/r2-ai-review-20261208/selected-chat-analysis.json",
+          "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+        }
+      ],
+      "stage": "analysis",
+      "status": "completed",
+      "title": "Unfinished Mechanical R2 assembly and AI task review",
+      "updated_at": "2026-12-09T05:02:26.506600+00:00",
+      "visuals": [
+        {
+          "alt": "Actual R2 recorded assembly on mobile, with views and section controls; mechanical checks remain failed.",
+          "artifact": "research/evidence/r2-ai-review-20261208/ui-verified/mobile-viewer.jpg",
+          "caption": "Actual sandboxed Chromium replay capture, not a new CAD or physical test.",
+          "capture": {
+            "captured_at": "2026-12-09T02:14:05.475Z",
+            "context": "Recorded056 result replay; no engineering qualification.",
+            "method": "browser-screenshot",
+            "source": {
+              "commit": "24bdc1e297aea8cb12a45fd9015ab0d2bbc3ac18",
+              "path": "engineering/mechanical-r2/index.html",
+              "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+            },
+            "tool": {
+              "name": "Playwright (sandbox-enabled unbranded Chromium)",
+              "version": "1.65.2"
+            }
+          },
+          "kind": "screenshot",
+          "raw_artifacts": [
+            "research/evidence/r2-ai-review-20261208/ui-verified/capture-audit.json",
+            "research/evidence/r2-ai-review-20261208/ui-verified/provenance.json"
+          ]
+        }
+      ]
     }
   ],
   "hierarchy_edges": [
@@ -59065,7 +59200,8 @@
         "solar-routed-feasibility-030",
         "afton-solar-mission-038",
         "pi-battery-mission-041",
-        "pi-service-priority-042"
+        "pi-service-priority-042",
+        "mechanical-r2-publication-v1"
       ],
       "total_gates": 2
     },
@@ -59247,7 +59383,8 @@
         "junction-carrier-046-run-02",
         "junction-carrier-046-run-03",
         "junction-carrier-046-run-04",
-        "junction-carrier-046-run-05"
+        "junction-carrier-046-run-05",
+        "mechanical-r2-publication-v1"
       ],
       "total_gates": 2
     }
@@ -61089,6 +61226,18 @@
       "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending.",
       "relation": "supports",
       "to": "capability-mobility"
+    },
+    {
+      "from": "mechanical-r2-publication-v1",
+      "rationale": "Inspect the existing failed mechanical result and task lessons; documentary publication does not close fit/manufacturing/physical gates.",
+      "relation": "supports",
+      "to": "product-rover"
+    },
+    {
+      "from": "mechanical-r2-publication-v1",
+      "rationale": "Inspect the existing failed mechanical result and task lessons; documentary publication does not close fit/manufacturing/physical gates.",
+      "relation": "supports",
+      "to": "system-vehicle"
     }
   ]
 }

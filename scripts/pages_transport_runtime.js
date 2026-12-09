@@ -4,7 +4,13 @@
   const config = /*__PAGES_TRANSPORT_CONFIG__*/ null;
   if (!config) return;
   const root = new URL('../', document.currentScript.src);
-  const aliases = config.aliases;
+  let aliases = config.aliases;
+  if (!aliases) {
+    aliases = Object.create(null);
+    for (const [prefix, entries] of config.groups) {
+      for (const [name, index] of entries) aliases[prefix + name] = config.targets[index];
+    }
+  }
   function mapped(value) {
     try {
       const url = new URL(String(value), document.baseURI);
@@ -39,7 +45,7 @@
     const path = new URL(String(original), document.baseURI).pathname;
     const name = decodeURIComponent(path.split('/').pop());
     const suffix = name.split('.').pop().toLowerCase();
-    const binary = ['tif','gpkg','npz','step','stl','glb','gz','bin','pdf','csv','stp','zip','fzz'].includes(suffix);
+    const binary = ['tif','gpkg','npz','step','stl','glb','gz','bin','pdf','csv','stp','zip','fzz','py','geojson','gpx','qgz'].includes(suffix);
     const current = element.getAttribute('download');
     if ((binary || current !== null) && (!current || current === generatedDownloads.get(element))) {
       originalSetAttribute.call(element, 'download', name);

@@ -1471,6 +1471,14 @@
         "capability-mobility"
       ],
       "rationale": "Desktop sourcing, complete-interface, native layout or bounded electrical evidence. Historical reruns retain exact source/failures; physical pack/charging, power, reserve, motor, stop and fit acceptance remain pending."
+    },
+    "mechanical-r2-publication-v1": {
+      "kind": "reference",
+      "milestones": [
+        "product-rover",
+        "system-vehicle"
+      ],
+      "rationale": "Inspect the existing failed mechanical result and task lessons; documentary publication does not close fit/manufacturing/physical gates."
     }
   }
 }
