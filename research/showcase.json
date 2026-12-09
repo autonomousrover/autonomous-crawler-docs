@@ -59,6 +59,10 @@
     {
       "path": "research/showcases/pre-curated-r2-20261208.json",
       "sha256": "f1bbd9b00a8cdc6dbeba32337e876505a75989fd6ef2f305500c2fab86af79fc"
+    },
+    {
+      "path": "research/showcases/mechanical-r2-curated-20261208.json",
+      "sha256": "abb32014f9724c185032e3140145f91df4d39b234659ace5dc148091f92cd422"
     }
   ],
   "output": ".showcase-build",

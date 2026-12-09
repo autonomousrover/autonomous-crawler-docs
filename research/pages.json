@@ -8743,6 +8743,642 @@
       "pi-service-priority-042",
       "afton-solar-mission-038",
       "afton-imagery-route-030"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/index.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/afton72/index.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/ai-mechanical-review.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/interconnect/assets/fixture/review.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/interconnect/index.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/mechanical-r2/index.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/pi-wake-battery/index.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/battery-mass-screen-040.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/pi-battery-mission-041.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/pi-service-priority-042.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/pi-wake-control-039.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/afton/camera.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/afton/mission.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/afton/reconstruction.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/afton/route.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/afton/terrain.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/breadboards.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/engineering/mechanical-r2-preview.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/graph.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/index.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/afton-camera-tunnel-033.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/afton-colmap-032.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/afton-imagery-route-030.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/afton-power-budget-035.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/afton-route-energy-036.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/afton-rover-replay-034.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/afton-solar-mission-037.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/afton-solar-mission-038.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/afton-terrain-gis-031.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/controller-command-replay-001.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/controller-results-visuals-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/controller-study-program.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/edge-cloud-hybrid-005.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/electrical-interface-closure-044-run-01.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/electrical-interface-closure-044-run-02.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/electrical-interface-closure-044-run-03.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/electrical-interface-closure-044-run-04.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/electrical-interface-closure-044-run-05.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/electrical-interface-closure-044-run-06.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/electrical-interface-closure-044-run-07.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/electrical-interface-closure-044-run-08.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/electrical-interface-closure-044-run-09.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/electrical-interface-closure-044.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/enclosure-complete-opening-013.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/enclosure-fit-010.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/enclosure-service-revision-012.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/fresh-observation-fusion-006.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/homepage-showcase-publication-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/integrated-electronics-009.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/integrated-engineering-publication-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/interconnect-sourcing-043.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/junction-carrier-046-routing-01.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/junction-carrier-046-routing-02.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/junction-carrier-046-routing-03.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/junction-carrier-046-run-01.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/junction-carrier-046-run-02.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/junction-carrier-046-run-03.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/junction-carrier-046-run-04.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/junction-carrier-046-run-05.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/junction-carrier-046.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/lab-carrier-layout-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/lab-drive-navigation-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/lab-electrical-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/lab-energy-compute-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/lab-mechanics-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/lab-mission-replay-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/lab-native-pcb-glb-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/lab-recorded-replays-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/lab-static-renditions-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/loaded-crawler-011.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/mechanical-r2-publication-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/pi-lifecycle-002.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/research-site-organization-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/rover-breadboard-045-run-01.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/rover-breadboard-045-run-02.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/rover-breadboard-045-run-03.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/rover-breadboard-045.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/software-platforms-catalog.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-assembly-017.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-energy-016.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-hardware-014.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-isolated-load-020.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-loaded-018.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-powerpath-015.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-revised-energy-026.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-routed-clearance-028.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-routed-dynamics-029.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-routed-feasibility-030.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-service-revision-023.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-showcase-publication-v2.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/solar-trace-adjudication-021.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/system-milestone-publication-v1.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/history/stages/v1-browser-gallery.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/review/index.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/software/index.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/systems/capability-compute-lifecycle.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/systems/capability-generation-storage.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/systems/capability-mobility.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/systems/capability-power-distribution.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/systems/evidence.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/systems/graph.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/systems/index.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/systems/system-communications.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/systems/system-energy.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/systems/system-navigation-compute.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
+    ],
+    "showcase/archive/mechanical-r2-curated-20261208/systems/system-vehicle.html": [
+      "mechanical-r2-publication-v1",
+      "junction-carrier-046",
+      "pi-service-priority-042",
+      "afton-solar-mission-038"
     ]
   }
 }

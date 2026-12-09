@@ -1,5 +1,5 @@
 {
-  "current": "pre-curated-r2-20261208",
+  "current": "mechanical-r2-curated-20261208",
   "nodes": [
     {
       "id": "first-planning",
@@ -135,6 +135,15 @@
         "path": "index.html",
         "repository": "https://github.com/pwdel/autonomous-crawler-docs"
       }
+    },
+    {
+      "id": "mechanical-r2-curated-20261208",
+      "published_at": "2026-12-09T06:05:38Z",
+      "source": {
+        "commit": "8baf467cf9201b0342e51fb7f8190613c5c44667",
+        "path": "index.html",
+        "repository": "https://github.com/pwdel/autonomous-crawler-docs"
+      }
     }
   ],
   "edges": [
@@ -206,6 +215,11 @@
     {
       "from": "rover-interconnect-20261205",
       "to": "pre-curated-r2-20261208",
+      "relation": "replaced_by"
+    },
+    {
+      "from": "pre-curated-r2-20261208",
+      "to": "mechanical-r2-curated-20261208",
       "relation": "replaced_by"
     }
   ]
