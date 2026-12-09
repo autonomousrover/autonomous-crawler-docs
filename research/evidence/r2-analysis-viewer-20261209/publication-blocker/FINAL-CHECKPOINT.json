@@ -1,0 +1,70 @@
+{
+  "saved_at": "2026-12-09T15:30:11.308828+00:00",
+  "scope": "Requested existing R2 viewer embedded immediately after AI review heading; publication only; engineering research paused",
+  "implementation": {
+    "state": "merged and visually verified; NOT LIVE",
+    "main_source": "92892b43c2d4b79f0a32db6be6eed2d63a32907c",
+    "pr": 18,
+    "tested_source": "6aed65665213f7c722ce172c66899779944e837d",
+    "iframe": "mechanical-r2/index.html#viewport",
+    "original_analysis_retained": true,
+    "homepage_native_data_and_archives_unchanged": true
+  },
+  "verified_ui": {
+    "run": 48327845323,
+    "checks": 25,
+    "inventory_rows": 823,
+    "distinct_immutable_inputs": 15,
+    "first_load_desktop_canvas_y": 505.515625,
+    "first_load_mobile_canvas_y": 603.96875,
+    "actual_screenshots_inspected": true,
+    "cleanup_all_true": true
+  },
+  "pipeline": {
+    "run": 48330502059,
+    "source_validation": "passed",
+    "package": "passed",
+    "bundle_bytes": 896843910,
+    "cap_bytes": 900000000,
+    "attempt_1": {
+      "deployment": 8413450765,
+      "state": "failure; timed out syncing_files; cancelled",
+      "ended_at": "2026-12-09T15:16:45Z"
+    },
+    "attempt_2": {
+      "deployment": 8413772816,
+      "state": "failure; deployment-only retry timed out; cancelled",
+      "ended_at": "2026-12-09T15:28:14Z"
+    },
+    "further_runs_started": false,
+    "limits_changed": false
+  },
+  "remote_artifact": {
+    "id": 16300165949,
+    "bytes": 908953738,
+    "expires_at": "2026-12-10T15:06:08Z",
+    "downloaded_locally": false,
+    "note": "Verified site bundle is below cap; tar/upload overhead is separate. Keep artifact remote."
+  },
+  "live": {
+    "checked_at": "2026-12-09T15:29:21.256486+00:00",
+    "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/ai-mechanical-review.html",
+    "http": 200,
+    "bytes": 10516,
+    "sha256": "67439259d69adbbf104f8ea75a65214b81d127ec4fdc15b0b9f8dcc7fc04b40b",
+    "published_source": "8baf467cf9201b0342e51fb7f8190613c5c44667",
+    "previous_live_content_preserved": true,
+    "new_embed_live": false
+  },
+  "mcp": {
+    "exported": "NONE; fresh shared admission denied",
+    "installed": "unchanged;99,350,337B stat only",
+    "active_payload": "2f6ba813dc4241edadbd744311322b292a7105c3e79f36202edb5773ee594f87",
+    "state": "usable but Docs/workflow stale; selected Labdf07/84 correct",
+    "handoff": "mcp-preflight/HANDOFF.json; final blocked handoff pending"
+  },
+  "next": "Inspect same failed deployment and backend state. After external hosting conditions change, consider one bounded deployment-only retry using the retained verified artifact before expiration. Do not repeat CAD, UI captures or source validation when inputs are unchanged. After actual publication verify live with verify_live.py SOURCE OUTPUT; if artifact expired use guarded hosted packaging with unchanged cap, preserving all prior evidence. No new runs from this checkpoint.",
+  "unrelated_history_draft": "66fd6df15e084b6b44b0fc3331c393ee772b8c6c remains separate/unpublished; do not merge",
+  "local_unused_threshold_change": "efa1452 local2KiB threshold is not published; currentmain retains tested4KiB",
+  "research_paused": true
+}
