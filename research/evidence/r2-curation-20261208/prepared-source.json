@@ -1,16 +1,11 @@
 {
-  "prepared_source": "a0d4b8e595c03bc4d1f10316f89c668ae4e34ebc",
-  "tree": "54b91b81c35a46f62c9f0ac0df40accada78f662",
-  "hosted_preparation_run": 48232876610,
-  "artifact": 16251070981,
-  "artifact_sha256": "51389321aaec0078d2a1df933ed901e69692494da4ec250489d753cc0d32c44b",
-  "source_generation": "16 focused fixtures and canonical build passed; outgoing7df frozen with runtime closure and source-pinned navigation bridges",
-  "package_hold": {
-    "bytes": 913923323,
-    "unchanged_cap": 900000000,
-    "publish_or_merge_authorized_by_this_checkpoint": false
-  },
-  "scope": "Publication-only; original engineering goal cleared/research paused; no new native runs",
-  "next": "Actual desktop/mobile gallery and controls; full normal CI; reduce byte-identical archive/transport redundancy without relaxing cap; do not merge before package and UI pass",
-  "recorded_at": "2026-12-09T05:15:43.301377+00:00"
+  "prepared_source": "fe38e96aa403f808614096a4673c9bbc2e524366",
+  "preparation_run": 48237392656,
+  "package_bytes": 896451562,
+  "package_cap": 900000000,
+  "package_gate": "passed; full CI and actual UI required before merge",
+  "original_engineering": "paused; no new native research",
+  "outgoing_published_source": "7df62f6563ade7d93494e9bd37ceb69fa14e15f9",
+  "evidence_artifact": 16252074504,
+  "artifact_sha256": "c0d50ece98a0825b7f626f00dbf16e7df67e57ee85d93a08c512fee6770494ba"
 }
