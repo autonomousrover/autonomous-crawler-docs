@@ -33,4 +33,12 @@ class PinnedExternalArchive(unittest.TestCase):
   p=Path(__file__).resolve().parents[1]/'engineering/mechanical-r2/app.js';raw=p.read_bytes()
   self.assertEqual(hashlib.sha256(raw).hexdigest(),VERIFIED_EXTERNAL_MODULES['engineering/mechanical-r2/app.js'])
   self.assertIsNotNone(pinned_external_runtime(raw.decode()))
+ def test_dynamic_suffix_binds_only_real_selected_files(self):
+  selected={'results/run/a-steps.csv.gz','results/run/b-steps.csv.gz'}
+  d=dependencies('viewer/app.js',b"const suffix=initial ? '.csv' : '-steps.csv.gz';",selected,selected)
+  self.assertEqual(set(d),selected)
+ def test_direct_suffix_request_stays_local(self):
+  selected={'results/run/a-steps.csv.gz'}
+  d=dependencies('viewer/app.js',b"fetch('-steps.csv.gz');",selected,selected)
+  self.assertEqual(d,['viewer/-steps.csv.gz'])
 if __name__=='__main__':unittest.main()

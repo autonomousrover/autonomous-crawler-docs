@@ -141,7 +141,7 @@ def dependencies(path,content,committed_paths=None,runtime_paths=None):
                 else:
                     # Helper arguments may retain a nested result-relative path.
                     # Match only already selected runtime assets; imports stay strict.
-                    matches=sorted(p for p in (runtime_paths or ()) if not prior_archive(p) and any(p.endswith('/'+candidate) for candidate in {basename,basename+'.gz'}))
+                    matches=sorted(p for p in (runtime_paths or ()) if not prior_archive(p) and (any(p.endswith('/'+candidate) for candidate in {basename,basename+'.gz'}) or (basename.startswith('-') and p.endswith(basename))))
                 if matches:result.extend(matches);continue
         result.append(target)
     return result
