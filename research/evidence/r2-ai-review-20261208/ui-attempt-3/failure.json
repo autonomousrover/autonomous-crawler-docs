@@ -1,0 +1,37 @@
+{
+  "run": 48210504702,
+  "source": "3cacfe5d78e537d6b6d0d02d8966b5af13df4e2d",
+  "artifact": 16239359925,
+  "artifact_sha256": "8146b124629f3549b8de1f247cc102887ec4116a56a5883788073dada188619f",
+  "status": "partial; not passing",
+  "controls_observed": [
+    "homepage load creates actual recorded 3D frame",
+    "orbit drag changes rendered view",
+    "view inside",
+    "view pack",
+    "view exploded",
+    "view complete",
+    "section plane",
+    "battery search locates actual part and MPN",
+    "clear search restores complete parts register",
+    "case worst-supplier-print-tolerance",
+    "case service-extraction",
+    "case old-box-negative-control",
+    "case commercial-comparator",
+    "case larger-pack-adverse",
+    "case nominal-selected"
+  ],
+  "inventory_rows": 823,
+  "failure": "TimeoutError: locator.uncheck: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#homepage-r2 iframe').contentFrame().locator('#groups input').first()\n    - locator resolved to <input type=\"checkbox\"/>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not visible\n     - retrying click action\n       - waiting 500ms\n",
+  "data_audit_errors": [
+    "Error: response.body: Protocol error (Network.getResponseBody): Request content was evicted from inspector cache\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+  ],
+  "correction": "Open the visibility disclosure before using checkbox; hash remote response bytes before browser delivery rather than the evictable DevTools response cache. All pinned input hashes, controls and resource limits retained.",
+  "cleanup": {
+    "scratch_removed": true,
+    "owned_group_alive": false,
+    "reservation_present": false,
+    "short_alias_removed": true
+  },
+  "research_execution": false
+}
