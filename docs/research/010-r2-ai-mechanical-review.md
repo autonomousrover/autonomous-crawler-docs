@@ -3,7 +3,7 @@
 This review concerns one unfinished attempt. The AI produced substantial CAD, but did not complete reliable end-to-end fit, manufacturing and loaded-platform validation within the available AI usage budget. It is not evidence that the vehicle is impossible to engineer, or that mesh size alone caused the stall.
 
 ## What was produced
-The saved056-run-01 assembly contains three equipment decks, trays, component and PCB models, wiring, a3500 mAh standard2S battery and solar roof. Its viewer can rotate, section, explode and inspect parts. All six integrated study cases failed their declared checks. Three unintended rigid overlaps, invalid intersection queries and STEP correspondence remain unresolved.
+The saved 056-run-01 assembly contains three equipment decks, trays, component and PCB models, wiring, a 3500 mAh standard 2S battery and solar roof. Its viewer can rotate, section, explode and inspect parts. All six integrated study cases failed their declared checks. Three unintended rigid overlaps, invalid intersection queries and STEP correspondence remain unresolved.
 
 ## Why the task expanded
 The original brief combined updated component research, exact vendor/data-sheet envelopes, retention hardware, trays, enclosure selection, wiring, structural confidence and publication. Each discovery could reopen another subsystem: component changes altered trays, trays changed packaging, and packaging changed cable routes, mounting and loads.
