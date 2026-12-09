@@ -15,7 +15,7 @@ def child():
    d=dict(a)
    if t=="img" and d.get("src","").startswith(("results/","assets/")):self.paths.append("/"+d["src"])
  images=Images();images.feed((ROOT/"index.html").read_text())
- subprocess.run(["git","-c","gc.auto=0","sparse-checkout","add","--no-cone","--stdin"],input="\n".join(sorted(set(images.paths)))+"\n",text=True,cwd=ROOT,check=True)
+ subprocess.run(["git","-c","gc.auto=0","sparse-checkout","add","--stdin"],input="\n".join(sorted(set(images.paths)))+"\n",text=True,cwd=ROOT,check=True)
  p=json.loads((HERE/"runtime-pins.json").read_text());node=p["node"];name=f"node-v{node}-linux-x64.tar.xz";archive=scratch/name
  with urllib.request.urlopen("https://nodejs.org/dist/v"+node+"/"+name,timeout=30) as r,archive.open("xb") as f:
   count=0
