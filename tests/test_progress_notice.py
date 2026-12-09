@@ -21,7 +21,7 @@ class MechanicalProgressTest(unittest.TestCase):
 
     def test_target_pages_receive_identical_notice_and_preserve_original_bytes(self):
         rendered = notice.render(self.record)
-        self.assertIn("<h2 id=\"mechanical-r2-progress-title\">IN PROGRESS — checkpoint saved; work paused", rendered)
+        self.assertIn("<h2 id=\"mechanical-r2-progress-title\">Mechanical R2 design — research paused", rendered)
         self.assertIn('<time datetime="2026-12-06">December 6, 2026</time> (America/Chicago)', rendered)
         self.assertIn('role="status"', rendered)
         for path in notice.ROUTES:
@@ -58,7 +58,7 @@ class MechanicalProgressTest(unittest.TestCase):
         paused = notice.apply(self.html, path, notice.render(self.record))
         self.record.update(state="resumed", updated="2026-12-09")
         resumed = notice.apply(paused, path, notice.render(self.record))
-        self.assertIn("IN PROGRESS — checkpoint saved; work resumed", resumed)
+        self.assertIn("Mechanical R2 design — work resumed", resumed)
         self.assertIn("December 9, 2026", resumed)
         self.assertNotIn("work paused", resumed)
         self.record["state"] = "completed"

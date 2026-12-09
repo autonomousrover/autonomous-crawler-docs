@@ -27,6 +27,7 @@ HISTORICAL_BRANCHES = "+refs/heads/*:refs/remotes/origin/*"
 LAB = Path("_sources/autonomous-crawler-lab")
 LAB_REPO = "https://github.com/pwdel/autonomous-crawler-lab"
 GENERATED_PATHS = {
+    "engineering/mechanical-r2-preview.html",
     "engineering/solar-cad.html",
     "engineering/interconnect/index.html",
     "engineering/interconnect/publication-manifest.json",
