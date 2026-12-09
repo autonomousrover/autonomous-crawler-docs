@@ -9,13 +9,18 @@ def child():
  assert os.environ.get("RUNNER_ENVIRONMENT")=="github-hosted"
  scratch=Path(os.environ["TMPDIR"]);tools=scratch/"runtime";tools.mkdir()
  from html.parser import HTMLParser
+ from urllib.parse import urlsplit,unquote
  class Images(HTMLParser):
-  def __init__(self):super().__init__();self.paths=[]
+  def __init__(self,route):super().__init__();self.paths=[];self.route=route
   def handle_starttag(self,t,a):
-   d=dict(a)
-   if t=="img" and d.get("src","").startswith(("results/","assets/")):self.paths.append("/"+d["src"])
- images=Images();images.feed((ROOT/"index.html").read_text())
- subprocess.run(["git","-c","gc.auto=0","sparse-checkout","add","--stdin"],input="\n".join(sorted(set(images.paths)))+"\n",text=True,cwd=ROOT,check=True)
+   d=dict(a);u=urlsplit(d.get("src",""))
+   if t=="img" and u.path and not u.scheme and not u.netloc:
+    path=((ROOT/self.route).parent/unquote(u.path)).resolve();assert path.is_relative_to(ROOT)
+    self.paths.append("/"+path.relative_to(ROOT).as_posix())
+ paths=[]
+ for route in ["index.html","history/graph.html"]:
+  images=Images(route);images.feed((ROOT/route).read_text());paths.extend(images.paths)
+ subprocess.run(["git","-c","gc.auto=0","sparse-checkout","add","--stdin"],input="\n".join(sorted(set(paths)))+"\n",text=True,cwd=ROOT,check=True)
  p=json.loads((HERE/"runtime-pins.json").read_text());node=p["node"];name=f"node-v{node}-linux-x64.tar.xz";archive=scratch/name
  with urllib.request.urlopen("https://nodejs.org/dist/v"+node+"/"+name,timeout=30) as r,archive.open("xb") as f:
   count=0
@@ -39,7 +44,7 @@ def main():
  assert sha(launcher)=="517c65631de83c6cda2888d627b73a36398658af0cdf1cd1ef61271d9ef1f604"
  assert sha(policy)=="12ccda62bc573d85c306944df271e160747b75fa0bb5764f70314649c4400ea8"
  assert subprocess.check_output(["git","rev-parse","HEAD"],text=True,cwd=ROOT).strip()==os.environ["GITHUB_SHA"]
- write("source.json",{"source_commit":os.environ["GITHUB_SHA"],"run":os.environ["GITHUB_RUN_ID"],"attempt":1,"new_cad_or_research_run":False,"files":{p:sha(ROOT/p) for p in ["index.html","engineering/mechanical-r2/index.html","engineering/mechanical-r2/app.js","engineering/mechanical-r2/style.css","engineering/ai-mechanical-review.html","assets/showcase.js"]}})
+ write("source.json",{"source_commit":os.environ["GITHUB_SHA"],"run":os.environ["GITHUB_RUN_ID"],"attempt":1,"new_cad_or_research_run":False,"files":{p:sha(ROOT/p) for p in ["index.html","engineering/mechanical-r2/index.html","engineering/mechanical-r2/app.js","engineering/mechanical-r2/style.css","engineering/ai-mechanical-review.html","assets/showcase.js","assets/site.css"]}})
  args=["--workspace",str(ROOT),"--policy",str(policy)]
  check=subprocess.run([sys.executable,"-B",str(launcher),"check",*args],capture_output=True,text=True)
  (OUT/"admission.json").write_text(check.stdout);assert check.returncode==0,"Shared admission denied"

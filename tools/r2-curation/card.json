@@ -1,0 +1,21 @@
+{
+  "node_id": "mechanical-r2-publication-v1",
+  "title": "Explore the unfinished rover assembly",
+  "caption": "Three equipment decks, a removable 3500 mAh pack and a solar roof. All six fit cases failed; explore the saved design and why the AI task stalled.",
+  "scope_label": "Recorded CAD and AI task review \u00b7 research paused",
+  "why_featured": "Makes the current unfinished mechanical result inspectable, with explicit failed checks and a bounded task-improvement analysis. Electrical and mission demonstrations remain beside it; photographed trail remains in the Afton series.",
+  "preview": {
+    "path": "engineering/assets/mechanical-r2-preview/exploded-desktop.png",
+    "sha256": "8c7378067a267206fb71d0fa7c30d592d84e8a9b2ab4020032a27e30b92c2fee"
+  },
+  "experiment_page": "history/stages/mechanical-r2-publication-v1.html",
+  "results_page": "engineering/ai-mechanical-review.html",
+  "interactive": {
+    "path": "engineering/mechanical-r2/index.html",
+    "source": {
+      "repository": "https://github.com/pwdel/autonomous-crawler-docs",
+      "commit": "7df62f6563ade7d93494e9bd37ceb69fa14e15f9",
+      "path": "engineering/mechanical-r2/index.html"
+    }
+  }
+}
