@@ -8,6 +8,10 @@ def child():
  assert os.environ['RUNNER_ENVIRONMENT']=='github-hosted' and git('rev-parse','HEAD')==os.environ['GITHUB_SHA']
  subprocess.run([sys.executable,'-B','-m','unittest','discover','-s','tests','-p','test_archive_pinned_external.py','-v'],cwd=ROOT,check=True)
  subprocess.run([sys.executable,'-B','-m','unittest','discover','-s','tests','-p','test_pages_package.py','-v'],cwd=ROOT,check=True)
+ confirmation=ROOT/'tools/r2-curation/confirmed.json'
+ if confirmation.exists():
+  from record_confirmed import record
+  record(ROOT,json.loads(confirmation.read_text()))
  from configure import configure
  if not any(n['id']=='mechanical-r2-publication-v1' for n in json.loads((ROOT/'research/registry.json').read_text())['nodes']):configure()
  subprocess.run([sys.executable,'-B','scripts/build_research.py'],cwd=ROOT,check=True,env={**os.environ,'GIT_NO_LAZY_FETCH':'1'})
@@ -17,7 +21,7 @@ def child():
  assert all(p=='index.html' or p.split('/')[0] in {'research','history','systems','engineering','showcase','software','review'} for p in names),names
  assert all(not p.startswith('tools/') for p in names)
  if names:subprocess.run(['git','add','--',*names],cwd=ROOT,check=True)
- record={'source':os.environ['GITHUB_SHA'],'run':os.environ['GITHUB_RUN_ID'],'new_native_or_simulation_runs':0,'paths':names,'tree':git('write-tree'),'outgoing_source':'7df62f6563ade7d93494e9bd37ceb69fa14e15f9','local_or_remote_limits_changed':False}
+ record={'source':os.environ['GITHUB_SHA'],'run':os.environ['GITHUB_RUN_ID'],'new_native_or_simulation_runs':0,'paths':names,'tree':git('write-tree'),'outgoing_source':json.loads(confirmation.read_text())['source'] if confirmation.exists() else '7df62f6563ade7d93494e9bd37ceb69fa14e15f9','local_or_remote_limits_changed':False}
  pd.write_json(OUT/'prepared.json',record)
  env={**os.environ,'GIT_CONFIG_COUNT':'3','GIT_CONFIG_KEY_0':'user.name','GIT_CONFIG_VALUE_0':'github-actions[bot]','GIT_CONFIG_KEY_1':'user.email','GIT_CONFIG_VALUE_1':'41898282+github-actions[bot]@users.noreply.github.com','GIT_CONFIG_KEY_2':'http.https://github.com/.extraheader','GIT_CONFIG_VALUE_2':'AUTHORIZATION: basic '+base64.b64encode(('x-access-token:'+os.environ['GH_TOKEN']).encode()).decode()}
  branch='refs/heads/publish/paused-status-20261206';assert git('ls-remote','origin',branch,env=env).split()[0]==os.environ['GITHUB_SHA']

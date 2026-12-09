@@ -1,0 +1,10 @@
+{
+  "node": "26.13.1",
+  "node_archive_sha256": "5c063e46bab0fbc1c17cc445d7ff129cbdcd0471be6ed83b6ab864f8143bc864",
+  "playwright": "1.65.2",
+  "chromium_version": "Chromium 161.0.8206.0",
+  "chromium_archive_sha256": "2a540c532358137a668647fb761b718750a604a0f75688f78703e36abd079f42",
+  "chromium_executable_sha256": "6197845a2f5e7de59fe84b9652bf097b729ea980edc9fb78c990e70343b74508",
+  "browser_brand": "unbranded Chromium",
+  "research_execution": false
+}
