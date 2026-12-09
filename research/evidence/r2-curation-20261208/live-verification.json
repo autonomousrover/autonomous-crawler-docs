@@ -1,0 +1,482 @@
+{
+  "verified_at": "2026-12-09T06:09:27.529767+00:00",
+  "source": "8baf467cf9201b0342e51fb7f8190613c5c44667",
+  "pages_and_code": {
+    "index.html": {
+      "bytes": 124480,
+      "sha256": "cb92f68b86efd48dc1a27d2d7a1faca54e851e04e23d99046764ccf9953eba29",
+      "exact_declared_transport_of_source": true,
+      "pooled_aliases_verified": 12
+    },
+    "engineering/mechanical-r2/index.html": {
+      "bytes": 7615,
+      "sha256": "1685eb13b79455f6e97ee7494741d747c439f2e44f2a0a4845c4456b2957949b",
+      "exact_declared_transport_of_source": true,
+      "pooled_aliases_verified": 0
+    },
+    "engineering/ai-mechanical-review.html": {
+      "bytes": 10516,
+      "sha256": "67439259d69adbbf104f8ea75a65214b81d127ec4fdc15b0b9f8dcc7fc04b40b",
+      "exact_declared_transport_of_source": true,
+      "pooled_aliases_verified": 0
+    },
+    "engineering/mechanical-r2-preview.html": {
+      "bytes": 12302,
+      "sha256": "76e4fc53ef3426463c28028ca3ba2f94903e49af9c170b211df92975470e1682",
+      "exact_declared_transport_of_source": true,
+      "pooled_aliases_verified": 1
+    },
+    "engineering/interconnect/index.html": {
+      "bytes": 26980,
+      "sha256": "eebdcaa4977c11262544c59dba119cf35dababf43250ce5b2521d66c7ae777c8",
+      "exact_declared_transport_of_source": true,
+      "pooled_aliases_verified": 1,
+      "previous_demo_source_unchanged": true
+    },
+    "engineering/solar-cad.html": {
+      "bytes": 48844,
+      "sha256": "eb272a98a27f3323fde89b638a002ab5ffc03f6aab25ccd4b39916fc1f13656e",
+      "exact_declared_transport_of_source": true,
+      "pooled_aliases_verified": 79,
+      "previous_demo_source_unchanged": true
+    },
+    "history/graph.html": {
+      "bytes": 146814,
+      "sha256": "ebc5bf240518bad274d2bb121e45c881ca372ef08c3fc5801184a3b3bd751643",
+      "exact_declared_transport_of_source": true,
+      "pooled_aliases_verified": 52
+    },
+    "engineering/mechanical-r2/app.js": {
+      "bytes": 16227,
+      "sha256": "9ba3b323b96402c48ceb9fa74e27452794fd4498bac52fc52abdacd7b3cc47e6",
+      "exact_source_bytes": true
+    },
+    "engineering/mechanical-r2/style.css": {
+      "bytes": 4650,
+      "sha256": "ff3c3fb045777a721d564bfa956e864231903f8cff28eb28541d28c489aff80d",
+      "exact_source_bytes": true
+    },
+    "assets/showcase.js": {
+      "bytes": 568,
+      "sha256": "a727429fbacb7c588f5e676a6ab4e01ef72ff61f3ffaedc6732c3268e0b91923",
+      "exact_source_bytes": true
+    }
+  },
+  "asset_heads": [
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/favicon.png",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/pages-transport-8baf467cf9201b0342e51fb7f8190613c5c44667.js",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/0c28e4f42c87cb1b9f2d351ed0f81874eb1069b235dc15b561d57d16e7d0853c.png",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/1838629e854ce9622ef332a424e844649a01a77b94f7577a4663d197a17c06f1.png",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024.png",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/22981e1052c6373300588e9e346e1b0b6def1684dcb3e744811dda05ffaa2deb.png",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/26ec7434b85536b05a68f8468e03306a831a0e0b9381d1f60a57eced553ba980.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/45ae2fc1b091723ba04eed3d218216f62bd8fc2ad9edf911419637a2da2a5f6a.png",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/5fc0a120a81b4dab59ba0343f4e38ff3e21c353c7d12b11b47e6a90de857eb1d.png",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/7bbbb8fbfe659ccea6a9c8702095851c380d7d64b5f9be6e42176dbf3728f413.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/7bd896c08dc3cade6050d1ab22bd197239dea8c15de474b2ab7820f0b2659326.png",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/814e195cb9d4472a4baf5ee5460b6781d306e99fae3d52aef658057678cc88d6.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/8c7378067a267206fb71d0fa7c30d592d84e8a9b2ab4020032a27e30b92c2fee.png",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/9bd1fd0de990225d7b3fe2194fc239fd6ce3894fbd562d709cc0e702141c62f0.png",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/b27bc2a90fe6592b67c512f03e9dc9688e6059975fbd27a7a18d2c70a9911216.png",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/b6c7ec035b37660995034ff84d8a217b1f7f3b90bde8df50007af0a4240cba0d.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/b79f881af54eb00ebba6167ebc0c3da6cf3aeab32d3af17df78352f46c3be424.svg",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/bdc37b24069e1939ad03ecf2be75270abf03cfbc37efa4f85b9d5aaaa9832dbd.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/c2ad31da2e0173715130f9ea48712743b790f228da0689146fea05fdba1290eb.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/preserved/c81d4f877d009b56f1b6b71e0f8b8e8b2451310c833e832430396fb31679a9e5.jpg",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/showcase.js",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/assets/site.css",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/assets/engineering.css",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/assets/lab/results/solar-packaging/expanded-solar-custom-P126/dimensions-top.svg",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/assets/lab/results/solar-routed-clearance/revision-P126-camera100-upright/dimensions-top.svg",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/assets/lab/web/solar/cad.html",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/assets/lab/web/solar/revision-cad.html?revision=023",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/assets/lab/web/solar/revision-cad.html?revision=028",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/assets/lab/web/solar/vendor/OrbitControls.js",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/assets/lab/web/solar/vendor/three.core.js",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/assets/lab/web/solar/vendor/three.module.js",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/assets/tables.js",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/interconnect/app.js",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/interconnect/costs.js",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/interconnect/style.css",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/mechanical-r2/app.js",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/engineering/mechanical-r2/style.css",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/results/integrated-electronics/overview.svg",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/showcase/archive/pre-curated-r2-20261208/index.html",
+      "status": 200
+    },
+    {
+      "url": "https://pwdel.github.io/autonomous-crawler-docs/showcase/archive/pre-solar-f2b6349/results/integrated-electronics/overview.svg",
+      "status": 200
+    }
+  ],
+  "large_aliases_not_independently_rehashed": [
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P126-camera100-upright/assembly.step.gz",
+      "target": "assets/preserved/0bcc4bf9b38262c2b18aee97891d5f85d04e01eed423867ffb3587e7eb54f2f6.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P126-camera100-upright/assembly.glb.gz",
+      "target": "assets/preserved/12e849b1928d4a60fda7a949753c755becccbf717862958222f0d747f0dbf65f.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P126-camera50-upright/assembly.step.gz",
+      "target": "assets/preserved/47470da3d4d00bc9294b349c4c1c9e509461b332c1e5a948571afdbda25df341.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P126-camera50-upright/assembly.glb.gz",
+      "target": "assets/preserved/dbaa2abfda367de5cc9221d7bdf1dc38eeec25cab7c7282b9bcf44ae91dcac58.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P126-camera100-folded/assembly.step.gz",
+      "target": "assets/preserved/8d299b43463917a0615906f72c4dc76431865c603857774a7edf57779a2c24e9.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P126-camera100-folded/assembly.glb.gz",
+      "target": "assets/preserved/f88e22d78826c1d4c0cdbc7e3bec21502a7b8c632251957ff81c0bb7ec368fd8.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P105-camera100-upright/assembly.step.gz",
+      "target": "assets/preserved/f316263457ef3cd365069383535ea788cb59d7aaf030d811dbeda376cd7bf302.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P105-camera100-upright/assembly.glb.gz",
+      "target": "assets/preserved/7bdd42187d878764c92e368b745633c87ef00db28b3821b91a04677f0e7ca4bc.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P105-camera50-upright/assembly.step.gz",
+      "target": "assets/preserved/091abb639ea68fbacf36505157311b43a5f33c99ce5190f34795fd7d92088a09.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P105-camera50-upright/assembly.glb.gz",
+      "target": "assets/preserved/4f1be5ac48e9b383d30df7f051768de6c1bf0e6df6c34773942b73bb564c7641.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P105-camera100-folded/assembly.step.gz",
+      "target": "assets/preserved/4ad03156cfcd29b3bbed5dcea3f377b22c141b19b026b3d380b05c2f037dc938.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-routed-clearance/revision-P105-camera100-folded/assembly.glb.gz",
+      "target": "assets/preserved/cfcfc5d24a65b6a5fe86e9ccaabd4d8b5c4d8fb7a8804ec17bd07cc0f99b34d7.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P126-camera100-upright/assembly.step.gz",
+      "target": "assets/preserved/229f1ba2db3b45d48351151817719a64f5dcfdd42519f846b870b2935b76a639.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P126-camera100-upright/assembly.glb.gz",
+      "target": "assets/preserved/3e3d764f02bab930d704329d2b4c7a4782c4e0f4b0e422bafbb070667a326808.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P126-camera50-upright/assembly.step.gz",
+      "target": "assets/preserved/bb4af916467547e468eb83f814317a289642ac8237f058d14b8347f6e73b7187.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P126-camera50-upright/assembly.glb.gz",
+      "target": "assets/preserved/04ddfa8b4556ed44e1142ab295d9ff63088040ec37d260c423aeadbf939fd201.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P126-camera100-folded/assembly.step.gz",
+      "target": "assets/preserved/77d0d81657cede7cb93320d58c30ec3139ad267967859ec8ddeda1bd12f6011e.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P126-camera100-folded/assembly.glb.gz",
+      "target": "assets/preserved/6531805b58c68a2c448f88f59dcdb6fa0cb0c59b77a4f8c62c68b36464dc9a96.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P105-camera100-upright/assembly.step.gz",
+      "target": "assets/preserved/bd1b5d33aa3f80f6ced0ed8dff175cab10783efe5819ae377ab6fe2792201552.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P105-camera100-upright/assembly.glb.gz",
+      "target": "assets/preserved/f8c217afca3139b22e6fae29f17533074b032922172f5f2cc2e11cab88bd19a8.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P105-camera50-upright/assembly.step.gz",
+      "target": "assets/preserved/464788f2054850667e77cb5e7c61a0022c4434ad52e7397b2f221b16bb5310c7.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P105-camera50-upright/assembly.glb.gz",
+      "target": "assets/preserved/b07a9c892c20b52fc94d25c44adc2062418973caca81d1ba4d5431ad96632965.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P105-camera100-folded/assembly.step.gz",
+      "target": "assets/preserved/42cf14a18530c376dfca1a83230537752738fc88eae8d159c1f60fe257a7401b.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-service-revision/revision-P105-camera100-folded/assembly.glb.gz",
+      "target": "assets/preserved/824ff20df01bb16c33a9248fc16137839dc305492364f4a1736a00671aadf9f5.gz",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-packaging/constrained-old-box-control-P126/assembly.step",
+      "target": "assets/preserved/fd01618edca721cf9ad263182a63eac0a8beab8f9b2754f70281e49b1ac63da3.step",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-packaging/constrained-old-box-control-P126/assembly.glb",
+      "target": "assets/preserved/b98f05116edafcd07d109e9d17796202082131286b759fd8ab19a1640eab921f.glb",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-packaging/expanded-solar-custom-P126/assembly.step",
+      "target": "assets/preserved/63c5b5a3704eb3ea1efc08a056b5073e725c249259d32507e16d2f94fe3de748.step",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-packaging/expanded-solar-custom-P126/assembly.glb",
+      "target": "assets/preserved/e6248dcc87ac79403ec522320b4849f6cca9d426873c2fba6eecec5ab9eef1b4.glb",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-packaging/constrained-old-box-control-P105/assembly.step",
+      "target": "assets/preserved/a771f4ea050a88befdf5a70ed03a8b3381d59d0769bc0e12003812376079b902.step",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-packaging/constrained-old-box-control-P105/assembly.glb",
+      "target": "assets/preserved/37765cfde583978c7da9f19b180141937d69140b2a597645bb9b93d07614fe85.glb",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-packaging/expanded-solar-custom-P105/assembly.step",
+      "target": "assets/preserved/d4d3727560e3cc763ea0e6fb36a262e4b5a02792e094eeaa44dd23116cf86b7e.step",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/lab/results/solar-packaging/expanded-solar-custom-P105/assembly.glb",
+      "target": "assets/preserved/5c95adca6ebdaacbd70f8e722ac3c6e55a6505590091cd302a1ed150e71df3ce.glb",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "engineering/assets/publication-manifest.json",
+      "target": "assets/preserved/89ec46a8ee1a4f535cfcfd93bd3b45378210e7fb0f978a183ad719e479c0aca8.json",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/afton-mission-20261202/results/afton/route-overview.png",
+      "target": "assets/preserved/1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/afton-mission-20261202/results/afton/terrain/qgis_layout.png",
+      "target": "assets/preserved/7bd896c08dc3cade6050d1ab22bd197239dea8c15de474b2ab7820f0b2659326.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/pre-afton72-bba03e6/results/afton/route-overview.png",
+      "target": "assets/preserved/1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/pre-afton72-bba03e6/results/afton/terrain/qgis_layout.png",
+      "target": "assets/preserved/7bd896c08dc3cade6050d1ab22bd197239dea8c15de474b2ab7820f0b2659326.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/afton72-feasibility-20261203/results/afton/route-overview.png",
+      "target": "assets/preserved/1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/afton72-feasibility-20261203/results/afton/terrain/qgis_layout.png",
+      "target": "assets/preserved/7bd896c08dc3cade6050d1ab22bd197239dea8c15de474b2ab7820f0b2659326.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/pre-piwake-dcff38a/results/afton/route-overview.png",
+      "target": "assets/preserved/1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/pre-piwake-dcff38a/results/afton/terrain/qgis_layout.png",
+      "target": "assets/preserved/7bd896c08dc3cade6050d1ab22bd197239dea8c15de474b2ab7820f0b2659326.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/pi-wake-battery-20261203/results/afton/route-overview.png",
+      "target": "assets/preserved/1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/pi-wake-battery-20261203/results/afton/terrain/qgis_layout.png",
+      "target": "assets/preserved/7bd896c08dc3cade6050d1ab22bd197239dea8c15de474b2ab7820f0b2659326.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/pre-pi-policy-9571313/results/afton/route-overview.png",
+      "target": "assets/preserved/1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/pre-pi-policy-9571313/results/afton/terrain/qgis_layout.png",
+      "target": "assets/preserved/7bd896c08dc3cade6050d1ab22bd197239dea8c15de474b2ab7820f0b2659326.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/pi-policy-clarity-20261203/results/afton/route-overview.png",
+      "target": "assets/preserved/1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/pi-policy-clarity-20261203/results/afton/terrain/qgis_layout.png",
+      "target": "assets/preserved/7bd896c08dc3cade6050d1ab22bd197239dea8c15de474b2ab7820f0b2659326.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/rover-interconnect-20261205/results/afton/route-overview.png",
+      "target": "assets/preserved/1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    },
+    {
+      "original": "showcase/archive/pre-curated-r2-20261208/results/afton/route-overview.png",
+      "target": "assets/preserved/1d83eea5b5f8298d6fad79db11e7af1a99ae7591c0745a8a7d4a6b6b74dc1024.png",
+      "verification": "Validated package alias; live HEAD; raw asset exceeds bounded source read and was not downloaded"
+    }
+  ],
+  "native_mesh": "HEAD200 andCORS*; notdownloaded",
+  "actual_browser": "HostedUI48238423817; all9criticalsourcehashesmatchdeployedsource; desktopmobilecapturessaved",
+  "research_resumed": false,
+  "new_native_runs": 0
+}

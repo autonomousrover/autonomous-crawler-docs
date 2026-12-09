@@ -1,0 +1,41 @@
+{
+  "saved_at": "2026-12-09T06:13:52.012381+00:00",
+  "scope": "Authorized homepage re-curation only; research paused; no new CAD/simulation",
+  "published": {
+    "source": "8baf467cf9201b0342e51fb7f8190613c5c44667",
+    "pr": 17,
+    "run": 48239720998,
+    "deployment": 8401211538,
+    "published_at": "2026-12-09T06:05:38Z",
+    "url": "https://pwdel.github.io/autonomous-crawler-docs/",
+    "bundle_bytes": 896463029,
+    "live_pages_and_code": 10,
+    "live_asset_heads": 41,
+    "ui_run": 48238423817,
+    "ui_controls": 23,
+    "inventory_rows": 823,
+    "native_input_files": 15,
+    "research_resumed": false
+  },
+  "history": {
+    "state": "BLOCKED; draft saved, not deployed",
+    "source": "8e6cca15eb6bc2588a8031b51991eba359620ac3",
+    "run": 48241539144,
+    "artifact": 16254603953,
+    "artifact_sha256": "e64e858b2c135eccd6c6c44a503c252400ae170e3112640e57dd7cb425a03c1c",
+    "bundle_bytes": 903360045,
+    "cap_bytes": 900000000,
+    "excess_bytes": 3360045,
+    "scratch_removed": true,
+    "next": "Review retained package-shape and confirmed-edition archive closure; reduce repeated transport bytes only under unchanged resource and size guards, then validate and publish History. Do not rerun CAD or rebuild completed evidence. No further package implementation authorized by this checkpoint."
+  },
+  "mcp": {
+    "exported": "NONE; admission denied",
+    "installed": "unchanged; stat-only99,350,337B; no promotion/reconnect",
+    "active_payload_sha256": "2f6ba813dc4241edadbd744311322b292a7105c3e79f36202edb5773ee594f87",
+    "active_state": "usable but Docs/workflow stale; Lab df07/84 correct",
+    "handoff": "mcp-published-first/HANDOFF.json"
+  },
+  "local_unused_checkpoint": "efa1452375885c5874c58b2a73ee3d010c7c3c68 contains 2KiB archive threshold; unpublished. Actual published source retains tested4KiB.",
+  "limits_relaxed": false
+}
