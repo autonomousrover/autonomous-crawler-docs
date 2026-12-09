@@ -33,6 +33,8 @@ class PinnedExternalArchive(unittest.TestCase):
   p=Path(__file__).resolve().parents[1]/'engineering/mechanical-r2/app.js';raw=p.read_bytes()
   self.assertEqual(hashlib.sha256(raw).hexdigest(),VERIFIED_EXTERNAL_MODULES['engineering/mechanical-r2/app.js'])
   self.assertIsNotNone(pinned_external_runtime(raw.decode()))
+  orbit='engineering/assets/lab/web/solar/vendor/OrbitControls.js'
+  self.assertEqual(dependencies('engineering/mechanical-r2/app.js',raw,{orbit},{orbit}),[orbit])
  def test_dynamic_suffix_binds_only_real_selected_files(self):
   selected={'results/run/a-steps.csv.gz','results/run/b-steps.csv.gz'}
   d=dependencies('viewer/app.js',b"const suffix=initial ? '.csv' : '-steps.csv.gz';",selected,selected)
@@ -41,4 +43,12 @@ class PinnedExternalArchive(unittest.TestCase):
   selected={'results/run/a-steps.csv.gz'}
   d=dependencies('viewer/app.js',b"fetch('-steps.csv.gz');",selected,selected)
   self.assertEqual(d,['viewer/-steps.csv.gz'])
+ def test_inline_slash_string_operations_are_not_urls(self):
+  s=b"<script>const id=family+'/'+name;const parts=id.split('/');</script>"
+  self.assertEqual(dependencies('viewer/index.html',s,set(),set()),[])
+ def test_root_image_url_remains_fatal(self):
+  with self.assertRaises(ValueError):dependencies('viewer/index.html',b'<img src="/">',set(),set())
+ def test_dynamic_dotted_suffix_uses_concrete_selected_files(self):
+  selected={'results/cases/one.json.gz'}
+  self.assertEqual(dependencies('viewer/app.js',b"const ending=compressed ? '.json.gz' : '.json';",selected,selected),list(selected))
 if __name__=='__main__':unittest.main()

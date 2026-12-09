@@ -91,6 +91,8 @@ def dependencies(path,content,committed_paths=None,runtime_paths=None):
     # Dynamic path construction also needs the owning viewer tree or --extra-path.
     for match in re.finditer(r'[\"\']([^\"\'\n]+)[\"\']',text):
         value=match[1]
+        if value=='/' and re.search(r'\.(?:split|lastIndexOf|join)\s*\(\s*$',text[:match.start()]):continue
+        if reviewed and value.endswith('/') and re.search(r'\.id\.startsWith\(\s*$',text[:match.start()]):continue
         if '\\' in value:continue
         if text[max(0,match.start()-80):match.start()].rstrip().endswith('+'):continue
         if value.startswith(('./','../','/')) or ('/' in value and (value.endswith('/') or PurePosixPath(urlsplit(value).path).suffix.lower() in ASSET_EXTENSIONS)):
@@ -141,7 +143,7 @@ def dependencies(path,content,committed_paths=None,runtime_paths=None):
                 else:
                     # Helper arguments may retain a nested result-relative path.
                     # Match only already selected runtime assets; imports stay strict.
-                    matches=sorted(p for p in (runtime_paths or ()) if not prior_archive(p) and (any(p.endswith('/'+candidate) for candidate in {basename,basename+'.gz'}) or (basename.startswith('-') and p.endswith(basename))))
+                    matches=sorted(p for p in (runtime_paths or ()) if not prior_archive(p) and (any(p.endswith('/'+candidate) for candidate in {basename,basename+'.gz'}) or (basename.startswith(('-', '.')) and p.endswith(basename))))
                 if matches:result.extend(matches);continue
         result.append(target)
     return result
