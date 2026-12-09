@@ -44,7 +44,7 @@ def main():
  assert sha(launcher)=="517c65631de83c6cda2888d627b73a36398658af0cdf1cd1ef61271d9ef1f604"
  assert sha(policy)=="12ccda62bc573d85c306944df271e160747b75fa0bb5764f70314649c4400ea8"
  assert subprocess.check_output(["git","rev-parse","HEAD"],text=True,cwd=ROOT).strip()==os.environ["GITHUB_SHA"]
- write("source.json",{"source_commit":os.environ["GITHUB_SHA"],"run":os.environ["GITHUB_RUN_ID"],"attempt":1,"new_cad_or_research_run":False,"files":{p:sha(ROOT/p) for p in ["index.html","engineering/mechanical-r2/index.html","engineering/mechanical-r2/app.js","engineering/mechanical-r2/style.css","engineering/ai-mechanical-review.html","assets/showcase.js","assets/site.css"]}})
+ write("source.json",{"source_commit":os.environ["GITHUB_SHA"],"run":os.environ["GITHUB_RUN_ID"],"attempt":1,"new_cad_or_research_run":False,"files":{p:sha(ROOT/p) for p in ["index.html","engineering/mechanical-r2/index.html","engineering/mechanical-r2/app.js","engineering/mechanical-r2/style.css","engineering/ai-mechanical-review.html","assets/showcase.js","assets/site.css","scripts/package_pages.py","scripts/pages_transport_runtime.js"]}})
  args=["--workspace",str(ROOT),"--policy",str(policy)]
  check=subprocess.run([sys.executable,"-B",str(launcher),"check",*args],capture_output=True,text=True)
  (OUT/"admission.json").write_text(check.stdout);assert check.returncode==0,"Shared admission denied"

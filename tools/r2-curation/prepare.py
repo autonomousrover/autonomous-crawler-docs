@@ -7,6 +7,7 @@ def git(*a,env=None):return subprocess.check_output(['git','-c','gc.auto=0','-c'
 def child():
  assert os.environ['RUNNER_ENVIRONMENT']=='github-hosted' and git('rev-parse','HEAD')==os.environ['GITHUB_SHA']
  subprocess.run([sys.executable,'-B','-m','unittest','discover','-s','tests','-p','test_archive_pinned_external.py','-v'],cwd=ROOT,check=True)
+ subprocess.run([sys.executable,'-B','-m','unittest','discover','-s','tests','-p','test_pages_package.py','-v'],cwd=ROOT,check=True)
  from configure import configure
  if not any(n['id']=='mechanical-r2-publication-v1' for n in json.loads((ROOT/'research/registry.json').read_text())['nodes']):configure()
  subprocess.run([sys.executable,'-B','scripts/build_research.py'],cwd=ROOT,check=True,env={**os.environ,'GIT_NO_LAZY_FETCH':'1'})

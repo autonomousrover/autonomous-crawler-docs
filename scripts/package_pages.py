@@ -26,7 +26,8 @@ LEAVES={'.json','.gz','.txt','.step','.stl','.glb','.png','.jpg','.jpeg','.webp'
 THRESHOLD=16*1024
 ARCHIVE_THRESHOLD=4*1024
 NATIVE_DOWNLOADS={'.stp','.zip','.fzz'}
-DOWNLOADS={'.tif','.gpkg','.npz','.step','.stl','.glb','.gz','.bin','.pdf','.csv','.stp','.zip','.fzz'}
+ARCHIVE_SOURCE_LEAVES={'.md','.log','.py','.geojson','.gpx','.qgz'}
+DOWNLOADS={'.tif','.gpkg','.npz','.step','.stl','.glb','.gz','.bin','.pdf','.csv','.stp','.zip','.fzz','.py','.geojson','.gpx','.qgz'}
 LIMIT=900_000_000
 MARKER='.pages-package-owned.json'
 RUNTIME='assets/pages-transport.js'
@@ -35,6 +36,20 @@ ATTRIBUTE=re.compile(r'''(?P<prefix>(?<![\w:-])(?:src|href|poster|data)\s*=\s*)(
 CSS_URL=re.compile(r'''url\(\s*(?:(?P<q>["'])(?P<quoted>.*?)(?P=q)|(?P<bare>[^\s)'";]+))\s*\)''',re.I|re.S)
 
 def sha(raw):return hashlib.sha256(raw).hexdigest()
+
+def compact_alias_config(aliases):
+    """Lossless directory/target sharing; public manifest retains the full map."""
+    targets=sorted(set(aliases.values()));indices={p:i for i,p in enumerate(targets)};groups={}
+    for original,target in sorted(aliases.items()):
+        directory,_,name=original.rpartition('/');prefix=directory+'/' if directory else ''
+        groups.setdefault(prefix,[]).append([name,indices[target]])
+    return {'targets':targets,'groups':[[p,items] for p,items in sorted(groups.items())]}
+
+def compatibility_bootstrap(runtime_path):
+    name=PurePosixPath(runtime_path).name
+    if not re.fullmatch(r'pages-transport-[a-f0-9]{40}\.js',name):raise ValueError('Unpinned compatibility bootstrap')
+    return '(function(){const src=new URL('+json.dumps(name)+',document.currentScript.src).href;document.write(\'<script src="\'+src.replace(/&/g,"&amp;").replace(/"/g,"&quot;")+\'"><\\/script>\');}());\n'
+
 
 # Only relocate the static drawing vocabulary used in our exported figures.
 # Keep unfamiliar extensions, documents and styles at their original URLs.
@@ -232,12 +247,12 @@ def build(root,output,source='HEAD',max_bytes=LIMIT):
         svg_counts=Counter(archive_drawings.values())
         portable={oid for oid,count in svg_counts.items() if count>1 and portable_svg(blob.read(oid))}
         archive_counts=Counter(m['oid'] for p,m in selected.items() if p.startswith('showcase/archive/')
-                               and PurePosixPath(p).suffix.lower()in LEAVES and m['bytes']>=ARCHIVE_THRESHOLD)
+                               and PurePosixPath(p).suffix.lower()in (LEAVES|ARCHIVE_SOURCE_LEAVES) and m['bytes']>=ARCHIVE_THRESHOLD)
         for path,meta in sorted(selected.items()):
             suffix=PurePosixPath(path).suffix.lower()
             legacy=meta['bytes']>=THRESHOLD and suffix in LEAVES-NATIVE_DOWNLOADS
             repeated_archive=(path.startswith('showcase/archive/') and meta['bytes']>=ARCHIVE_THRESHOLD
-                              and suffix in LEAVES and archive_counts[meta['oid']]>1)
+                              and suffix in (LEAVES|ARCHIVE_SOURCE_LEAVES) and archive_counts[meta['oid']]>1)
             if not (legacy or repeated_archive):continue
             oid=meta['oid']
             drawing=suffix=='.svg'
@@ -268,20 +283,23 @@ def build(root,output,source='HEAD',max_bytes=LIMIT):
         runtime=blob.read(tree['scripts/pages_transport_runtime.js']['oid']).decode('utf-8')
         marker='/*__PAGES_TRANSPORT_CONFIG__*/ null'
         if runtime.count(marker)!=1:raise ValueError('Invalid pinned runtime config marker')
-        runtime=runtime.replace(marker,json.dumps({'aliases':aliases},separators=(',',':'),ensure_ascii=True))
+        wire=compact_alias_config(aliases)
+        expanded={prefix+name:wire['targets'][index] for prefix,items in wire['groups'] for name,index in items}
+        if expanded!=aliases:raise ValueError('Compact alias encoding changed a mapping')
+        runtime=runtime.replace(marker,json.dumps(wire,separators=(',',':'),ensure_ascii=True))
         (output/runtime_path).write_text(runtime,encoding='utf-8')
         # Compatibility for HTML cached before versioned bootstrap URLs.
-        (output/RUNTIME).write_text(runtime,encoding='utf-8')
+        (output/RUNTIME).write_text(compatibility_bootstrap(runtime_path),encoding='utf-8')
     finally:blob.close()
     counts={'source_files':len(selected),'source_bytes':sum(m['bytes']for m in selected.values()),'pooled_original_paths':len(aliases),'unique_pool_files':len(hash_pool),'transformed_files':len(transformed),'bundle_bytes':0}
     manifest={'schema_version':1,'source_commit':commit,'source_kind':'Tracked Git blobs only; no working or untracked bytes','aliases':aliases,'assets':assets,'transformed':transformed,'counts':counts,
-              'transport_policy':{'runtime_path':runtime_path,'legacy_runtime_path':RUNTIME,'threshold_bytes':THRESHOLD,'repeated_archive_threshold_bytes':ARCHIVE_THRESHOLD,'native_archive_extensions':sorted(NATIVE_DOWNLOADS),'extensions':sorted(LEAVES),'excluded_root_directories':sorted(EXCLUDED),'queries':'Preserved with fragments; aliases match normalized same-origin site-relative path only','payloads':'Byte-identical; no recompression, JSON rewriting or image conversion','archives':'Repository archive bytes remain unchanged. Deployment HTML/CSS are declared transport variants; source Git blobs retain scientific evidence. All HTML URLs remain stable.','runtime':'Synchronous classic bootstrap before page scripts, same-origin known GET/HEAD fetch/Request/XHR aliases and dynamic image src aliases; no external CDN/service worker/service.'}}
+              'transport_policy':{'runtime_path':runtime_path,'legacy_runtime_path':RUNTIME,'threshold_bytes':THRESHOLD,'repeated_archive_threshold_bytes':ARCHIVE_THRESHOLD,'native_archive_extensions':sorted(NATIVE_DOWNLOADS),'extensions':sorted(LEAVES),'archive_source_extensions':sorted(ARCHIVE_SOURCE_LEAVES),'excluded_root_directories':sorted(EXCLUDED),'queries':'Preserved with fragments; aliases match normalized same-origin site-relative path only','payloads':'Byte-identical; no recompression, JSON rewriting or image conversion','archives':'Repository archive bytes remain unchanged. Deployment HTML/CSS are declared transport variants; source Git blobs retain scientific evidence. All HTML URLs remain stable.','runtime':'Synchronous classic bootstrap before page scripts, same-origin known GET/HEAD fetch/Request/XHR aliases and dynamic image src aliases; no external CDN/service worker/service.'}}
     manifest['transport_policy']['svg']='Only identical static drawings repeated under showcase/archive/ with self-contained rendering references'
     # Include the manifest itself in the recorded budget, converging its digit count.
     for _ in range(4):
-        (output/MANIFEST).write_text(json.dumps(manifest,indent=2,ensure_ascii=True)+'\n')
+        (output/MANIFEST).write_text(json.dumps(manifest,separators=(',',':'),ensure_ascii=True)+'\n')
         size=sum(p.stat().st_size for p in output.rglob('*')if p.is_file());counts['bundle_bytes']=size
-    (output/MANIFEST).write_text(json.dumps(manifest,indent=2,ensure_ascii=True)+'\n')
+    (output/MANIFEST).write_text(json.dumps(manifest,separators=(',',':'),ensure_ascii=True)+'\n')
     if counts['bundle_bytes']>min(int(max_bytes),LIMIT):raise ValueError(f'Deployment bundle exceeds byte budget: {counts["bundle_bytes"]} > {min(int(max_bytes),LIMIT)}')
     return manifest
 

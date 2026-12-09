@@ -16,6 +16,8 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /scripts/package_pages.py
+            /scripts/pages_transport_runtime.js
             /tools/r2-publication/
             /tools/pages-dispatch-v0.8.0/
             /configs/pages-dispatch-policy.json

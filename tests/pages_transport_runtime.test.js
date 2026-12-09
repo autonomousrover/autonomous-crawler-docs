@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import {webcrypto} from 'node:crypto';
 const source = fs.readFileSync(process.argv[2], 'utf8');
-async function run(prefix) {
+async function run(prefix, compact=false) {
   const root = 'https://example.test' + prefix;
   const calls = [];
   class Element { setAttribute(name, value) { this.attributes ??= {}; this.attributes[name] = String(value); } getAttribute(name) {return this.attributes?.[name] ?? null;} }
@@ -19,8 +19,9 @@ async function run(prefix) {
     location:{href:root+'showcase/archive/edition/page.html'},HTMLElement:Element,HTMLImageElement:ImageElement,HTMLAnchorElement:Anchor,XMLHttpRequest:XHR,
     fetch:async (...args)=>{calls.push(args);return new Response(bytes);}});
   context.window=context;
-  const config={aliases:{'assets/original.bin':'assets/preserved/abc.bin','assets/next.bin':'assets/preserved/def.bin'}};
+  let config={aliases:{'assets/original.bin':'assets/preserved/abc.bin','assets/next.bin':'assets/preserved/def.bin'}};
   for(const ext of ['stp','zip','fzz'])config.aliases['assets/native.'+ext]='assets/preserved/native.'+ext;
+  if(compact){const keys=Object.keys(config.aliases).sort();const targets=keys.map(k=>config.aliases[k]);config={targets,groups:[['assets/',keys.map((k,i)=>[k.slice(7),i])]]};}
   vm.runInContext(source.replace('/*__PAGES_TRANSPORT_CONFIG__*/ null',JSON.stringify(config)),context);
   const original=root+'assets/original.bin?cache=7#frame';const pooled=root+'assets/preserved/abc.bin?cache=7#frame';
   const response=await context.fetch('../../../assets/original.bin?cache=7#frame');
@@ -37,4 +38,4 @@ async function run(prefix) {
   for(const ext of ['stp','zip','fzz']){const a=new context.HTMLAnchorElement();a.href=root+'assets/native.'+ext;assert.equal(a.getAttribute('download'),'native.'+ext);a.setAttribute('href',root+'assets/native.'+ext);assert.equal(a.getAttribute('download'),'native.'+ext);}
   const link=new context.HTMLElement();link.setAttribute('src',original);assert.equal(link.attributes.src,original);
 }
-(async()=>{await run('/project/');await run('/');console.log('Runtime GET/HEAD, Request, XHR, image and exact-byte invariants passed.');})().catch(error=>{console.error(error);process.exitCode=1;});
+(async()=>{await run('/project/');await run('/');await run('/project/',true);await run('/',true);console.log('Runtime GET/HEAD, Request, XHR, image and exact-byte invariants passed.');})().catch(error=>{console.error(error);process.exitCode=1;});
