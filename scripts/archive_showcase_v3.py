@@ -20,7 +20,7 @@ REPOSITORY='https://github.com/pwdel/autonomous-crawler-docs'
 def prior_archive(path):return path=='showcase/archive' or path.startswith('showcase/archive/')
 
 
-ASSET_EXTENSIONS={'.js','.mjs','.json','.css','.svg','.png','.jpg','.jpeg','.webp','.gif','.ico','.woff','.woff2','.ttf','.glb','.gltf','.stl','.obj','.mtl','.csv','.bin','.wasm','.txt','.mp4','.webm'}
+ASSET_EXTENSIONS={'.gz','.js','.mjs','.json','.css','.svg','.png','.jpg','.jpeg','.webp','.gif','.ico','.woff','.woff2','.ttf','.glb','.gltf','.stl','.obj','.mtl','.csv','.bin','.wasm','.txt','.mp4','.webm'}
 
 
 def relative(path,value):

@@ -1,0 +1,3 @@
+# Preserved failing archive guard fixtures
+
+Run [48228627794](https://github.com/pwdel/autonomous-crawler-docs/actions/runs/48228627794) ran nine focused fixtures under the unchanged dispatcher. Three passed and six negative cases exposed inherited omission of bare .gz result names from dependency scanning. It stopped before configuration, archive, source commit or push. The successor adds .gz to recognized result extensions, preserving strict local imports/fetches/URLs and the exact reviewed R2 SHA exception. Original artifact16249112450/6336B/SHAa07bc615fc9daff2119118715ca77c2e347ffd03abb06af50fc0eae04a387366 retained. No resource or acceptance gates changed.
