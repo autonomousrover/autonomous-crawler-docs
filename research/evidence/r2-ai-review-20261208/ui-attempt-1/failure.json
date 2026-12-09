@@ -1,0 +1,24 @@
+{
+  "run": 48209086669,
+  "job": 147980410103,
+  "source": "8d512363098cf158aab46f1bc0ab794ccd55bc98",
+  "state": "failed-before-browser",
+  "reason": "git sparse-checkout add rejects --no-cone; checkout was already explicitly configured non-cone",
+  "actual_child_exit": 1,
+  "actual_launcher_exit": 2,
+  "resource_stop": false,
+  "actual_admission": "ready",
+  "actual_cleanup": {
+    "scratch_removed": true,
+    "owned_group_alive": false,
+    "reservation_present": false,
+    "short_alias_removed": true
+  },
+  "native_or_browser_started": false,
+  "correction": "Remove only the unsupported --no-cone flag from add; retain existing non-cone checkout mode, shared state, policy and data/acceptance checks.",
+  "original_zip": {
+    "bytes": 4203,
+    "sha256": "922cbf371901dd84c6130ad3b7720682acc02320938c61da3c6232cd3b4430c6"
+  },
+  "new_cad_or_research_run": false
+}

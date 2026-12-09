@@ -79,7 +79,9 @@ class ShowcasePublicationTests(unittest.TestCase):
         self.assertLess(text.index('id="demonstrations"'),text.index('data-milestone-overview'))
         self.assertLess(text.index('id="simulation-software"'),text.index('data-milestone-overview'))
         self.assertIn('engineering/afton/mission.html',text)
-        self.assertNotIn('Load interactive CAD',text)
+        self.assertNotIn('data-open-cad',text.split('id="mechanical-r2"')[0])
+        self.assertEqual(text.count('data-open-cad'),1)
+        self.assertIn('data-demo-src="engineering/mechanical-r2/index.html"',text)
         self.assertEqual(text.count('data-afton-phase='),5)
         phases=['afton-imagery-route-030','afton-terrain-gis-031','afton-colmap-032','afton-camera-tunnel-033','afton-rover-replay-034']
         positions=[text.index('data-afton-phase=\"'+ident+'\"') for ident in phases]
@@ -96,7 +98,9 @@ class ShowcasePublicationTests(unittest.TestCase):
         data['selection']['cards'][0]['results_page']='engineering/afton/mission.html'
         with patch.object(site,'presentation',return_value=data):
             text=site.homepage((ROOT/'index.html').read_text(),ROOT,data['registry'])
-        self.assertNotIn('Load interactive CAD',text)
+        self.assertNotIn('data-open-cad',text.split('id="mechanical-r2"')[0])
+        self.assertEqual(text.count('data-open-cad'),1)
+        self.assertIn('data-demo-src="engineering/mechanical-r2/index.html"',text)
         self.assertIn('href="engineering/afton/mission.html"',text)
 
     def test_non_cad_feature_keeps_the_existing_cad_demo(self):

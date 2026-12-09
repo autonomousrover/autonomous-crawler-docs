@@ -1,0 +1,15 @@
+{
+  "run": 48209599024,
+  "source": "1d3383ff4e43136ff3495f551db1eaf82b4cd692",
+  "artifact": 16239009153,
+  "artifact_sha256": "670cb096f7544fe8132320dd109781a73ea3fd919283b118a74ae880426a7fe4",
+  "failure": "Ubuntu 24.04 AppArmor denied unprivileged user namespaces; sandbox-enabled Chromium could not start. No viewer controls were exercised.",
+  "response": "Use hosted Ubuntu 22.04 with the same pinned unbranded Chromium, sandbox enabled and unchanged dispatcher policy. No no-sandbox flag, no global security setting changed.",
+  "cleanup": {
+    "scratch_removed": true,
+    "owned_group_alive": false,
+    "reservation_present": false,
+    "short_alias_removed": true
+  },
+  "research_execution": false
+}

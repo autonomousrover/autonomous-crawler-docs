@@ -77,6 +77,14 @@ def afton_series(root,data):
     return '<section class="section wrap afton-series" id="afton-mission"><h2>A real trail, in five experiments.</h2><p>Follow the photographed Afton route from source images through measured terrain, a partial reconstruction, camera presets and an ideal rover replay. Each phase keeps its evidence and limits.</p><ol>'+''.join(items)+'</ol><p>Images: allen / Mapillary / CC BY-SA 4.0. <a href="https://www.mapillary.com/developer/api-documentation/">Mapillary API</a> is an imagery service; QGIS, GDAL and COLMAP are processing tools. Terrain and trail references: Minnesota DNR and MnGeo. <a href="engineering/afton/route.html">Start with the source route</a>.</p></section>'
 
 
+def r2_review(root):
+    path=root/"research/r2-homepage.json"
+    if not path.exists():return ""
+    record=json.loads(path.read_text())
+    if record.get("publication_only") is not True or record.get("research_resumed") is not False:raise ValueError("R2 preview must remain publication-only")
+    return record["section_html"]
+
+
 def homepage(text,root,registry):
     data=presentation(root)
     text=BLOCK.sub('',text)
@@ -90,7 +98,7 @@ def homepage(text,root,registry):
             parts.append('<button class="button demo-launch" type="button" data-open-cad aria-expanded="false" aria-controls="homepage-cad">Load interactive CAD</button><div id="homepage-cad" class="homepage-cad" hidden data-demo-src="showcase/demos/cad.html"></div>')
         else:parts.append('<a class="demo-action" href="'+card['interactive']['path']+'">Open demonstration <span aria-hidden="true">↗</span></a>')
         parts.append('<p class="demo-evidence"><a href="'+card['experiment_page']+'">Experiment notebook</a> · <a href="history/graph.html">Research history</a></p></div></article>')
-    block=START+'<section class="section wrap demonstrations" id="demonstrations" aria-labelledby="demo-title"><div class="showcase-heading"><h2 id="demo-title">See the rover take shape.</h2><p>Explore the designs, replay the models, and follow each finding back to its experiment.</p></div><div class="demo-grid">'+''.join(parts)+'</div><p class="showcase-boundary">These are engineering models and recorded experiments. Physical system acceptance remains open.</p></section>'+afton_series(root,data)+software_table(data)+'<section class="section wrap" id="earlier-workbench"><h2>Earlier on the workbench.</h2><p>Trace the controller breadboard guide, planned GNSS wiring and integrated logical breadboard into the current design. Diagrams and simulations retain their original evidence scope.</p><p><a class="button" href="engineering/breadboards.html">Explore breadboard research</a></p></section>'+END
+    block=START+'<section class="section wrap demonstrations" id="demonstrations" aria-labelledby="demo-title"><div class="showcase-heading"><h2 id="demo-title">See the rover take shape.</h2><p>Explore the designs, replay the models, and follow each finding back to its experiment.</p></div><div class="demo-grid">'+''.join(parts)+'</div><p class="showcase-boundary">These are engineering models and recorded experiments. Physical system acceptance remains open.</p></section>'+r2_review(root)+afton_series(root,data)+software_table(data)+'<section class="section wrap" id="earlier-workbench"><h2>Earlier on the workbench.</h2><p>Trace the controller breadboard guide, planned GNSS wiring and integrated logical breadboard into the current design. Diagrams and simulations retain their original evidence scope.</p><p><a class="button" href="engineering/breadboards.html">Explore breadboard research</a></p></section>'+END
     anchor='<!-- milestone-overview:start -->'
     if anchor not in text:raise ValueError('Missing system hierarchy insertion point')
     text=text.replace(anchor,block+'\n'+anchor,1)
