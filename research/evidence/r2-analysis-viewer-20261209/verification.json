@@ -1,0 +1,24 @@
+{
+  "scope": "Page placement of existing R2 replay; no engineering execution",
+  "displayed_source": "6aed65665213f7c722ce172c66899779944e837d",
+  "capture_run": 48327845323,
+  "status": "passed",
+  "controls": 25,
+  "inventory_rows": 823,
+  "distinct_pinned_inputs": 15,
+  "native_data_source": "3c6a9e56c2b2158010849db401d04a96ad3782e5",
+  "actual_first_load_captures": [
+    "analysis-desktop.jpg",
+    "analysis-mobile.jpg"
+  ],
+  "review": "Actual screenshots inspected; viewport anchor exposes model before any interaction. All original analysis text retained. Homepage/nativeviewer/oldarchives unchanged.",
+  "diagnostic": {
+    "run": 48327569682,
+    "status": "failed initial visibility assertion; preserved",
+    "desktop_canvas_y": 1092.515625,
+    "fix": "Existing #viewport anchor, not geometry or native-data change"
+  },
+  "resource_guards": "Default shared hosted state; unchanged Pages policy and900000000Bcap; sandbox-enabled unbranded Chromium. No local build/browser/install.",
+  "research_paused": true,
+  "unrelated_history_draft": "66fd6df15e084b6b44b0fc3331c393ee772b8c6c remains separate and unpublished"
+}
