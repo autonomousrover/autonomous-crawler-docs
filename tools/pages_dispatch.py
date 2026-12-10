@@ -25,7 +25,9 @@ VENDOR_HASHES = {
 GIT = ("git", "-c", "gc.auto=0", "-c", "maintenance.auto=false")
 HISTORICAL_BRANCHES = "+refs/heads/*:refs/remotes/origin/*"
 LAB = Path("_sources/autonomous-crawler-lab")
+# The imported record's evidence identity remains immutable after an owner transfer.
 LAB_REPO = "https://github.com/pwdel/autonomous-crawler-lab"
+LAB_TRANSPORT = "https://github.com/autonomousrover/autonomous-crawler-lab"
 GENERATED_PATHS = {
     "engineering/ai-mechanical-review.html",
     "engineering/mechanical-r2/index.html",
@@ -124,12 +126,12 @@ def hydrate_docs(root, evidence, docs_sha, full):
 
 def hydrate_lab(root, evidence, docs_sha):
     lab_sha = read_lab_pin(root, docs_sha)
-    request = {"docs_sha": docs_sha, "lab_sha": lab_sha, "lab_repository": LAB_REPO}
+    request = {"docs_sha": docs_sha, "lab_sha": lab_sha, "lab_repository": LAB_REPO, "lab_transport": LAB_TRANSPORT}
     write_json(evidence / "sources-request.json", request)
     lab = root / LAB
     lab.mkdir(parents=True, exist_ok=False)
     run(lab, *GIT, "init", "--quiet")
-    run(lab, *GIT, "remote", "add", "origin", LAB_REPO)
+    run(lab, *GIT, "remote", "add", "origin", LAB_TRANSPORT)
     run(lab, *GIT, "fetch", "--quiet", "--tags", "origin", lab_sha, HISTORICAL_BRANCHES)
     run(lab, *GIT, "checkout", "--quiet", "--detach", lab_sha)
     if git_output(lab, "rev-parse", "--is-shallow-repository") != "false":

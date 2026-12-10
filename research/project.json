@@ -5,11 +5,11 @@
   "repositories": [
     {
       "role": "documentation",
-      "url": "https://github.com/pwdel/autonomous-crawler-docs"
+      "url": "https://github.com/autonomousrover/autonomous-crawler-docs"
     },
     {
       "role": "lab",
-      "url": "https://github.com/pwdel/autonomous-crawler-lab"
+      "url": "https://github.com/autonomousrover/autonomous-crawler-lab"
     }
   ],
   "home_page": "index.html",
