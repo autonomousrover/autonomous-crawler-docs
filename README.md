@@ -4,7 +4,7 @@
 
 <p align="center">A small rover. A measured path to autonomy.</p>
 
-<p align="center"><a href="https://pwdel.github.io/autonomous-crawler-docs/">Planning website</a> · <a href="https://pwdel.github.io/autonomous-crawler-docs/visuals/">3-D gallery</a> · <a href="docs/engineering-handoff.md">Engineering brief</a> · <a href="https://github.com/pwdel/autonomous-crawler-docs/issues">Engineering questions</a></p>
+<p align="center"><a href="https://autonomousrover.github.io/autonomous-crawler-docs/">Planning website</a> · <a href="https://autonomousrover.github.io/autonomous-crawler-docs/visuals/">3-D gallery</a> · <a href="docs/engineering-handoff.md">Engineering brief</a> · <a href="https://github.com/autonomousrover/autonomous-crawler-docs/issues">Engineering questions</a></p>
 
 ---
 
@@ -12,23 +12,23 @@ We're planning a solar-powered autonomous RC crawler for rough outdoor trails, u
 
 The work brings together vehicle mechanics, camera perception, route following, energy management, and wireless positioning. A connected digital twin will help compare design choices against measurements from the real vehicle and terrain.
 
-**Current stage: numerical engineering experiments.** Hardware choices, performance, radio coverage, and cost estimates remain hypotheses to validate. This repository contains planning documents and the website; the [experiment notebook](https://pwdel.github.io/autonomous-crawler-docs/experiments/) presents executed simulations. Physical measurements and vehicle firmware remain future work.
+**Current stage: numerical engineering experiments.** Hardware choices, performance, radio coverage, and cost estimates remain hypotheses to validate. This repository contains planning documents and the website; the [experiment notebook](https://autonomousrover.github.io/autonomous-crawler-docs/experiments/) presents executed simulations. Physical measurements and vehicle firmware remain future work.
 
 ## Research history and build organization
 
-Start with the [system overview](https://pwdel.github.io/autonomous-crawler-docs/systems/),
-[milestone graph](https://pwdel.github.io/autonomous-crawler-docs/systems/graph.html)
-and [classified evidence](https://pwdel.github.io/autonomous-crawler-docs/systems/evidence.html).
+Start with the [system overview](https://autonomousrover.github.io/autonomous-crawler-docs/systems/),
+[milestone graph](https://autonomousrover.github.io/autonomous-crawler-docs/systems/graph.html)
+and [classified evidence](https://autonomousrover.github.io/autonomous-crawler-docs/systems/evidence.html).
 The main navigation follows Project, Systems, Evidence and History. Detailed work
-includes the [controller-centered experiment program](https://pwdel.github.io/autonomous-crawler-docs/experiments/controller-program.html)
-and [open-source software reference](https://pwdel.github.io/autonomous-crawler-docs/software/).
+includes the [controller-centered experiment program](https://autonomousrover.github.io/autonomous-crawler-docs/experiments/controller-program.html)
+and [open-source software reference](https://autonomousrover.github.io/autonomous-crawler-docs/software/).
 EXP-001 has executed a host command-state replay; the next registered protocols
 cover Pi wake/power, direct GNSS, camera capture and edge/cloud/hybrid processing.
 They preserve the proposed local ESP32 actuator owner and distinguish future
 physical work from software-model results.
 
-Follow the [directed research history](https://pwdel.github.io/autonomous-crawler-docs/history/graph.html)
-or [stage notebook index](https://pwdel.github.io/autonomous-crawler-docs/history/)
+Follow the [directed research history](https://autonomousrover.github.io/autonomous-crawler-docs/history/graph.html)
+or [stage notebook index](https://autonomousrover.github.io/autonomous-crawler-docs/history/)
 from the original question through requirements, sourced hardware, executed
 models, CAD and visual exports, publication and planned physical measurements.
 Every existing page includes registered stage facts, recorded tool versions or
@@ -40,13 +40,13 @@ installed Codex plugin/project agents. Existing public URLs remain available.
 
 ## ESP32 steering and throttle controller
 
-The [controller guide](https://pwdel.github.io/autonomous-crawler-docs/controller/) explains the ESP32's role, a worked brushed Redcat Ascent-18 HS conversion, a numbered breadboard and signal schematic, and a proposed local Wi-Fi remote. Its interactive command model illustrates arming, bounded pulses and loss of link; it does not control hardware. The owned vehicle/revision and physical compatibility remain unconfirmed.
+The [controller guide](https://autonomousrover.github.io/autonomous-crawler-docs/controller/) explains the ESP32's role, a worked brushed Redcat Ascent-18 HS conversion, a numbered breadboard and signal schematic, and a proposed local Wi-Fi remote. Its interactive command model illustrates arming, bounded pulses and loss of link; it does not control hardware. The owned vehicle/revision and physical compatibility remain unconfirmed.
 
 Run `npm test` for replay/controller tests and `npm run build:controller` to regenerate SVG/CSV from `controller/wiring.json`. No flashed controller firmware is claimed.
 
 ## Start here
 
-Read the [executed simulation reports](https://pwdel.github.io/autonomous-crawler-docs/experiments/) and inspect the [reproducible lab](https://github.com/pwdel/autonomous-crawler-lab).
+Read the [executed simulation reports](https://autonomousrover.github.io/autonomous-crawler-docs/experiments/) and inspect the [reproducible lab](https://github.com/autonomousrover/autonomous-crawler-lab).
 
 | Document | What you'll find |
 | --- | --- |
@@ -106,7 +106,7 @@ The renderer refuses a dirty lab checkout, copies notes into `docs/experiments/`
 
 ## Publish simulation visuals
 
-The [3-D gallery](https://pwdel.github.io/autonomous-crawler-docs/visuals/) contains 21 recorded MuJoCo mechanics cases, eight kinematic navigation replays, an orbitable native KiCad carrier, four static 3-D renditions, and six scientific plots. Playback interpolates exported states; it does not rerun physics in the browser. Navigation vehicle geometry is explanatory. The carrier shows a preliminary bare board.
+The [3-D gallery](https://autonomousrover.github.io/autonomous-crawler-docs/visuals/) contains 21 recorded MuJoCo mechanics cases, eight kinematic navigation replays, an orbitable native KiCad carrier, four static 3-D renditions, and six scientific plots. Playback interpolates exported states; it does not rerun physics in the browser. Navigation vehicle geometry is explanatory. The carrier shows a preliminary bare board.
 
 Commit and push updated lab exports first. With both repositories checked out side by side:
 
@@ -121,12 +121,12 @@ npm run build:visuals
 `sync_visuals.py` requires a clean lab checkout, verifies poster hashes and pins the source commit in `visuals/provenance.json`. It copies the data, native GLB and static renditions. Rendering/export commands and their limits are documented in the lab's `notes/visual-replays.md` and `notes/pcb-3d.md`. Commit the generated bundle and assets; Pages requires no Node runtime or external CDN.
 ## Visual experiment review
 
-Open the [visual review and screenshot gallery](https://pwdel.github.io/autonomous-crawler-docs/review/)
+Open the [visual review and screenshot gallery](https://autonomousrover.github.io/autonomous-crawler-docs/review/)
 for sixteen full-resolution browser captures of the resulting work. The
-[EXP-001 visual results](https://pwdel.github.io/autonomous-crawler-docs/controller/results.html)
+[EXP-001 visual results](https://autonomousrover.github.io/autonomous-crawler-docs/controller/results.html)
 include eight trace figures and all 466 recorded event rows. Rendering is separate
 from the original Node replay; producing versions and hashes are recorded in the
-[visual publication notebook](https://pwdel.github.io/autonomous-crawler-docs/history/stages/controller-results-visuals-v1.html).
+[visual publication notebook](https://autonomousrover.github.io/autonomous-crawler-docs/history/stages/controller-results-visuals-v1.html).
 
 
 ## Publishing major interactive experiments
@@ -139,7 +139,8 @@ python3 scripts/build_integrated_engineering.py --lab ../autonomous-crawler-lab 
 python3 scripts/build_solar_engineering.py --lab ../autonomous-crawler-lab --revision FULL_LAB_COMMIT
 python3 scripts/build_research.py
 python3 scripts/build_research.py --check
-python3 scripts/check_research.py --source-repo https://github.com/pwdel/autonomous-crawler-lab=../autonomous-crawler-lab
+python3 scripts/check_research.py --source-repo https://github.com/autonomousrover/autonomous-crawler-lab=../autonomous-crawler-lab
+# research/project.json maps legacy docs/lab evidence URLs to these current clones.
 ```
 
 Before the build, update `research/publication-plan.json` for each new executed interactive experiment, including a completed planned stage. Record a reasoned feature or retain-current decision and reconcile software usage. Update the three or four cards in `research/showcase-selection.json` when the evidence warrants it. Previews must be registered experiment artifacts, with exact hashes and pinned viewer sources.
@@ -147,3 +148,11 @@ Before the build, update `research/publication-plan.json` for each new executed 
 The builder enforces this review and automatically preserves the confirmed outgoing showcase when the display fingerprint changes. Its deployment source, timestamp and evidence must come from an observed successful Pages deployment. Copies come from Git objects; frozen pages and native viewers retain their original bytes. A prepared plan always reports `published:false`.
 
 After deployment, verify the hosted controls and responsive layout, capture actual pages with source/time/tool provenance, and record the new confirmed edition. Keep that gallery and its directed replacement history above the full research DAG. Do not rewrite prior runs or imply physical validation. Older breadboard evidence remains linked separately from the featured demonstrations.
+
+## Repository move
+
+This repository moved from `pwdel` to `autonomousrover` on December 9, 2026.
+Current repository and website links use the organization. Historical notebooks,
+commit-pinned artifact URLs, import manifests and preserved showcase editions
+retain their original provenance identities and hashes; GitHub redirects their
+repository links. The documentation-selected lab commit is unchanged by the move.

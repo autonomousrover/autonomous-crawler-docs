@@ -77,8 +77,27 @@ class PagesDispatchTest(unittest.TestCase):
         self.assertEqual(str(lab), builder.call_args.args[2]["CRAWLER_LAB_REPO"])
         for call in run.call_args_list:
             self.assertEqual(str(lab), call.kwargs["env"]["CRAWLER_LAB_REPO"])
+        audit = next(call for call in run.call_args_list if "scripts/check_research.py" in call.args)
+        self.assertIn(f"https://github.com/pwdel/autonomous-crawler-docs={ROOT}", audit.args)
         install = next(call for call in run.call_args_list if call.args[1:3] == ("npm", "ci"))
         self.assertIn("--ignore-scripts", install.args)
+
+    def test_transferred_lab_uses_new_transport_without_changing_import_identity(self):
+        lab_sha = "b" * 40
+        root = self.evidence / "docs"
+        root.mkdir()
+        with patch.object(pages, "read_lab_pin", return_value=lab_sha), \
+                patch.object(pages, "git_output", return_value="false"), \
+                patch.object(pages, "verify_head") as verify, \
+                patch.object(pages, "run") as run:
+            pages.hydrate_lab(root, self.evidence, self.sha)
+        lab = root / pages.LAB
+        commands = [call.args for call in run.call_args_list]
+        self.assertIn((lab, *pages.GIT, "remote", "add", "origin",
+                       "https://github.com/autonomousrover/autonomous-crawler-lab"), commands)
+        self.assertIn((lab, *pages.GIT, "checkout", "--quiet", "--detach", lab_sha), commands)
+        self.assertEqual("https://github.com/pwdel/autonomous-crawler-lab", pages.LAB_REPO)
+        verify.assert_called_once_with(lab, lab_sha)
 
     def test_generation_refuses_unexpected_files_and_fails_with_receipt_for_allowed_patch(self):
         allowed = "engineering/solar-cad.html"

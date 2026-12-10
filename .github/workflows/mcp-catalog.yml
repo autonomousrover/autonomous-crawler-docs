@@ -1,0 +1,41 @@
+name: Build research MCP catalog
+on:
+  workflow_dispatch:
+    inputs:
+      expected_docs_commit:
+        description: Exact published main commit to export; preserve its lab import
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  catalog:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Check out only the committed export bootstrap
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/mcp-catalog/
+            /tools/pages-dispatch-v0.8.0/
+            /configs/pages-dispatch-policy.json
+      - name: Verify migration identity policy
+        run: python3 -B tools/mcp-catalog/test_export.py
+      - name: Admit, validate and export the exact published research snapshot
+        env:
+          EXPECTED_DOCS_COMMIT: ${{ inputs.expected_docs_commit }}
+        run: python3 -B tools/mcp-catalog/export.py run "$EXPECTED_DOCS_COMMIT"
+      - name: Preserve catalog and verification receipts
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: research-mcp-catalog-${{ github.run_id }}
+          path: ${{ runner.temp }}/mcp-catalog-evidence/
+          retention-days: 14
+          if-no-files-found: error
