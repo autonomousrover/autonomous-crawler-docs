@@ -16,8 +16,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
-SERVER_COMMIT = 'fe22f87eec7e2d734bcb9cdb8464869b3e626a97'
-SERVER_REPO = 'https://github.com/pwdel/research-mcp'
+SERVER_COMMIT = '02b5615dd5a9b5e181ea76ae46ea96776fe7f484'
+SERVER_REPO = 'https://github.com/autonomousrover/research-mcp'
 LEGACY_DOCS = 'https://github.com/pwdel/autonomous-crawler-docs'
 LEGACY_LAB = 'https://github.com/pwdel/autonomous-crawler-lab'
 TRANSPORT = {
