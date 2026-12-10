@@ -77,6 +77,8 @@ class PagesDispatchTest(unittest.TestCase):
         self.assertEqual(str(lab), builder.call_args.args[2]["CRAWLER_LAB_REPO"])
         for call in run.call_args_list:
             self.assertEqual(str(lab), call.kwargs["env"]["CRAWLER_LAB_REPO"])
+        audit = next(call for call in run.call_args_list if "scripts/check_research.py" in call.args)
+        self.assertIn(f"https://github.com/pwdel/autonomous-crawler-docs={ROOT}", audit.args)
         install = next(call for call in run.call_args_list if call.args[1:3] == ("npm", "ci"))
         self.assertIn("--ignore-scripts", install.args)
 

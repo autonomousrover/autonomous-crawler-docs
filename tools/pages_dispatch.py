@@ -180,7 +180,8 @@ def validate_site(root, evidence, docs_sha):
                        npm_config_cache=str(Path(os.environ["TMPDIR"]) / "npm-cache"))
     run(root, sys.executable, "scripts/sync_research.py", "--lab", str(lab), "--check", env=environment)
     run(root, sys.executable, "scripts/check_research.py", "--source-repo",
-        f"{LAB_REPO}={lab}", env=environment)
+        f"{LAB_REPO}={lab}", "--source-repo",
+        f"https://github.com/pwdel/autonomous-crawler-docs={root}", env=environment)
     check_build(root, evidence, environment)
     run(root, sys.executable, "-m", "unittest", "discover", "-s", "tests", "-v", env=environment)
     run(root, sys.executable, "-m", "unittest", "discover", "-s", "engineering/tests", "-v", env=environment)
