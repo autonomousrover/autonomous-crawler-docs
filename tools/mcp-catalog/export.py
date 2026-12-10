@@ -141,9 +141,8 @@ def regression(candidate, server, paths, docs_sha, imported, report):
         raise ValueError('Unknown ID did not fail')
     new_record = fetch(value, 'crawler:stage:mechanical-r2-publication-v1')
     if new_record['source']['commit'] != docs_sha:
-        raise ValueError('New publication record has the wrong docs snapshot')
-    report['new_record'] = new_record['id']
-    report.update(payload_sha256=value['payload_sha256'], sources=value['sources'],
+        raise ValueError('New publication record does not cite the selected Docs source')
+    report.update(new_record=new_record['id'], payload_sha256=value['payload_sha256'], sources=value['sources'],
         exporter_version=value['exporter_version'], records=len(value['records']),
         documents=len(value['documents']), external=len(value['external']), edges=len(value['edges']),
         source_freshness=fresh, exact_import_preserved=True, record_ids_deduplicated=True,
@@ -152,16 +151,31 @@ def regression(candidate, server, paths, docs_sha, imported, report):
         refreshed_record_source=positive_fetch['source'])
 
 
-def work(evidence, docs_sha):
-    sources = evidence.parent / 'mcp-catalog-sources'
-    sources.mkdir(exist_ok=False)
-    report = {'status': 'running', 'server_commit': SERVER_COMMIT,
+def checkout_measurements(path):
+    allocated = int(subprocess.check_output(['du', '-sk', str(path)], text=True).split()[0]) * 1024
+    return {'path': str(path), 'allocated_bytes': allocated, 'filesystem_free_bytes': shutil.disk_usage(path).free}
+
+
+def hydrate(evidence, docs_sha):
+    # These explicitly recorded committed input stores live in the checkout's
+    # ignored _sources subtree, matching the existing Pages hydration workflow.
+    sources = ROOT / '_sources/mcp-catalog'
+    sources.mkdir(parents=True, exist_ok=False)
+    report = {'status': 'hydrating', 'server_commit': SERVER_COMMIT,
         'github_run_id': os.environ['GITHUB_RUN_ID'], 'github_run_attempt': os.environ['GITHUB_RUN_ATTEMPT'],
-        'transport_repositories': TRANSPORT, 'python_version': sys.version}
+        'transport_repositories': TRANSPORT, 'python_version': sys.version,
+        'durable_inputs': {'root': str(sources), 'filesystem_free_before': shutil.disk_usage(sources).free,
+                           'checkouts': {}}, 'selected_docs_commit': docs_sha}
     report_path = evidence / 'refresh-report.json'
     write_json(report_path, report)
+    def remember(alias, path, transport):
+        report['durable_inputs']['checkouts'][alias] = checkout_measurements(path) | {
+            'commit': git(path, 'rev-parse', 'HEAD'), 'transport_repository': transport,
+            'evidence_identity': git(path, 'remote', 'get-url', 'origin')}
+        write_json(report_path, report)
     try:
         docs = clone(sources, 'docs', TRANSPORT['docs'], docs_sha, LEGACY_DOCS)
+        remember('docs', docs, TRANSPORT['docs'])
         if git(docs, 'rev-parse', 'origin/main') != docs_sha:
             raise ValueError('Published docs main changed before catalog export')
         import_bytes = (docs / 'research/lab-import.json').read_bytes()
@@ -169,14 +183,42 @@ def work(evidence, docs_sha):
         project = migration_project(json.loads((HERE / 'project.json').read_text()), imported)
         write_json(evidence / 'refresh-project.json', project)
         lab = clone(sources, 'lab', TRANSPORT['lab'], imported['commit'], LEGACY_LAB)
+        remember('lab', lab, TRANSPORT['lab'])
         workflow = clone(sources, 'workflow', TRANSPORT['workflow'], 'origin/main')
+        remember('workflow', workflow, TRANSPORT['workflow'])
         server = clone(sources, 'server', SERVER_REPO, SERVER_COMMIT)
+        remember('server', server, SERVER_REPO)
         if git(server, 'rev-parse', 'origin/main') != SERVER_COMMIT:
             raise ValueError('Published server main differs from the selected runtime pin; review before upgrade')
-        paths = {'docs': docs, 'lab': lab, 'workflow': workflow}
         report.update(lab_import_sha256=hashlib.sha256(import_bytes).hexdigest(), lab_import_commit=imported['commit'],
-            workflow_commit=git(workflow, 'rev-parse', 'HEAD'), source_checks='running')
+            workflow_commit=git(workflow, 'rev-parse', 'HEAD'), status='hydrated-inputs')
+        report['durable_inputs']['total_allocated_bytes'] = checkout_measurements(sources)['allocated_bytes']
+        report['durable_inputs']['filesystem_free_after'] = shutil.disk_usage(sources).free
+    except Exception as error:
+        report.update(status='failed', error=str(error))
+        raise
+    finally:
         write_json(report_path, report)
+
+
+def work(evidence, docs_sha):
+    report_path = evidence / 'refresh-report.json'
+    report = json.loads(report_path.read_text())
+    if report['status'] != 'hydrated-inputs' or report['selected_docs_commit'] != docs_sha:
+        raise ValueError('Catalog requires the exact completed source hydration checkpoint')
+    checkout_records = report['durable_inputs']['checkouts']
+    all_paths = {alias: Path(row['path']) for alias, row in checkout_records.items()}
+    for alias, path in all_paths.items():
+        if git(path, 'rev-parse', 'HEAD') != checkout_records[alias]['commit']:
+            raise ValueError('Hydrated source changed before export: ' + alias)
+    paths = {alias: all_paths[alias] for alias in ('docs', 'lab', 'workflow')}
+    server, docs = all_paths['server'], paths['docs']
+    imported = json.loads((docs / 'research/lab-import.json').read_text())
+    if sha256(docs / 'research/lab-import.json') != report['lab_import_sha256']:
+        raise ValueError('Published Lab import changed after hydration')
+    report.update(status='validating', source_checks='running')
+    write_json(report_path, report)
+    try:
         source_checks(paths)
         report['source_checks'] = 'passed: docs/lab Git-object audits, graph, visual policy, exact lab import, hierarchy, marketplace'
         write_json(report_path, report)
@@ -184,7 +226,10 @@ def work(evidence, docs_sha):
         common = [sys.executable, '-B', '-m', 'research_mcp', 'build', '--project', evidence / 'refresh-project.json']
         for alias, path in paths.items():
             common.extend(['--repo', f'{alias}={path}'])
-        candidate, repeated = evidence / 'research.json', evidence.parent / 'research.repeat.json'
+        # Full candidate and repeated exports stay inside the dispatcher's owned,
+        # measured scratch; only the bounded gzip and receipts survive outside it.
+        scratch = Path(os.environ['TMPDIR']).resolve(strict=True)
+        candidate, repeated = scratch / 'research.json', scratch / 'research.repeat.json'
         run(server, *common, '--output', candidate, env=environment)
         run(server, *common, '--output', repeated, env=environment)
         first_hash = sha256(candidate)
@@ -203,11 +248,11 @@ def work(evidence, docs_sha):
         report.update(file_sha256=first_hash, bytes=candidate.stat().st_size,
             gzip_sha256=sha256(compressed), gzip_bytes=compressed.stat().st_size,
             deterministic_repeated_export_bytes=True, status='validated-export')
-        candidate.unlink()
     except Exception as error:
         report.update(status='failed', error=str(error))
         raise
     finally:
+        report['durable_inputs']['filesystem_free_after_export'] = shutil.disk_usage(docs).free
         write_json(report_path, report)
 
 
@@ -223,37 +268,40 @@ def orchestrate(docs_sha):
     sys.path.insert(0, str((ROOT / LAUNCHER).parent))
     from job_dispatch import main as dispatch
     options = ['--workspace', str(ROOT), '--policy', str(ROOT / POLICY)]
-    for phase, args in [('admission', ['check', *options]), ('terminal', ['run', *options,
-        '--job-id', f'mcp-catalog-{os.environ["GITHUB_RUN_ID"]}-{os.environ["GITHUB_RUN_ATTEMPT"]}',
-        '--', sys.executable, '-B', str(HERE / 'export.py'), '_work', str(evidence), docs_sha])]:
-        output = io.StringIO()
-        with contextlib.redirect_stdout(output):
-            code = dispatch(args)
-        result = json.loads(output.getvalue())
-        result['launcher_exit'] = code
-        write_json(evidence / f'{phase}.json', result)
-        if result.get('checkpoint'):
-            checkpoint = Path(result['checkpoint'])
-            for source, name in [(checkpoint, 'checkpoint.json'), (checkpoint.with_name('output.log'), 'output.log')]:
-                if source.is_file():
-                    shutil.copyfile(source, evidence / name)
-        if code or result['status'] not in {'ready', 'succeeded'}:
-            log = evidence / 'output.log'
-            if log.exists():
-                print(log.read_text(errors='replace')[-16000:])
-            raise RuntimeError(f'Catalog {phase} failed; inspect retained receipts: {result}')
+    for phase in ('hydrate', 'export'):
+        for stage, args in [('admission', ['check', *options]), ('terminal', ['run', *options,
+            '--job-id', f'mcp-catalog-{os.environ["GITHUB_RUN_ID"]}-{os.environ["GITHUB_RUN_ATTEMPT"]}-{phase}',
+            '--', sys.executable, '-B', str(HERE / 'export.py'), '_phase', phase, str(evidence), docs_sha])]:
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                code = dispatch(args)
+            result = json.loads(output.getvalue())
+            result['launcher_exit'] = code
+            write_json(evidence / f'{phase}-{stage}.json', result)
+            if result.get('checkpoint'):
+                checkpoint = Path(result['checkpoint'])
+                for source, name in [(checkpoint, f'{phase}-checkpoint.json'),
+                                     (checkpoint.with_name('output.log'), f'{phase}-output.log')]:
+                    if source.is_file():
+                        shutil.copyfile(source, evidence / name)
+            if code or result['status'] not in {'ready', 'succeeded'}:
+                log = evidence / f'{phase}-output.log'
+                if log.exists():
+                    print(log.read_text(errors='replace')[-16000:])
+                raise RuntimeError(f'Catalog {phase} {stage} failed; inspect retained receipts: {result}')
     print(json.dumps(json.loads((evidence / 'refresh-report.json').read_text()), sort_keys=True))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('mode', choices=['run', '_work'])
+    parser.add_argument('mode', choices=['run', '_phase'])
     parser.add_argument('args', nargs='+')
     args = parser.parse_args()
     if args.mode == 'run':
         orchestrate(require_sha(args.args[0]))
     else:
-        work(Path(args.args[0]), require_sha(args.args[1]))
+        phase, evidence, docs_sha = args.args
+        {'hydrate': hydrate, 'export': work}[phase](Path(evidence), require_sha(docs_sha))
 
 if __name__ == '__main__':
     main()
