@@ -140,6 +140,7 @@ python3 scripts/build_solar_engineering.py --lab ../autonomous-crawler-lab --rev
 python3 scripts/build_research.py
 python3 scripts/build_research.py --check
 python3 scripts/check_research.py --source-repo https://github.com/autonomousrover/autonomous-crawler-lab=../autonomous-crawler-lab
+# research/project.json maps legacy docs/lab evidence URLs to these current clones.
 ```
 
 Before the build, update `research/publication-plan.json` for each new executed interactive experiment, including a completed planned stage. Record a reasoned feature or retain-current decision and reconcile software usage. Update the three or four cards in `research/showcase-selection.json` when the evidence warrants it. Previews must be registered experiment artifacts, with exact hashes and pinned viewer sources.

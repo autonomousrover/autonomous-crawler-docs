@@ -63,5 +63,9 @@
       "lab-recorded-replays-v1",
       "controller-command-replay-001"
     ]
+  },
+  "repository_aliases": {
+    "https://github.com/pwdel/autonomous-crawler-docs": "https://github.com/autonomousrover/autonomous-crawler-docs",
+    "https://github.com/pwdel/autonomous-crawler-lab": "https://github.com/autonomousrover/autonomous-crawler-lab"
   }
 }
