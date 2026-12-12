@@ -1479,6 +1479,23 @@
         "system-vehicle"
       ],
       "rationale": "Inspect the existing failed mechanical result and task lessons; documentary publication does not close fit/manufacturing/physical gates."
+    },
+    "portable-perception-design-program-v1": {
+      "kind": "breadcrumb",
+      "milestones": [
+        "product-rover",
+        "system-navigation-compute",
+        "system-vehicle"
+      ],
+      "rationale": "Approved bounded design/publication program; no physical acceptance or new experiment result claimed."
+    },
+    "portable-perception-gaphor-v1": {
+      "kind": "evidence",
+      "milestones": [
+        "system-navigation-compute",
+        "capability-position-perception"
+      ],
+      "rationale": "Preregistered native model/documentary proof; does not validate physical perception."
     }
   }
 }
