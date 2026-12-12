@@ -6,7 +6,7 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 
 from gaphor.application import Session
-from gaphor.storage import storage
+from gaphor import storage
 
 source = Path(os.environ['PERCEPTION_MODEL'])
 out = Path(os.environ['PERCEPTION_RESULT'])

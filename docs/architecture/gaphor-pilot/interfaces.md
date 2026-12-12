@@ -27,3 +27,7 @@ One native verification attempt and at most one correction across this milestone
 5. Demonstrate real capture, transport and observation freshness before physical qualification.
 
 Each later story needs its own inputs, deliverable, acceptance evidence and stop condition. The original six stories remain parent/backlog records, not completion claims for this pilot.
+
+## Correction ledger
+
+Initial native attempt failed before loading the model: the verifier imported `storage` from `gaphor.storage`, as shown by newer documentation, but release 3.4.0 exports load/save on the package itself. The single correction changes that import to `from gaphor import storage`, confirmed against the pinned release source. No model or acceptance threshold was changed. Attempt 2 is final; any remaining failure is retained and ends verification.
