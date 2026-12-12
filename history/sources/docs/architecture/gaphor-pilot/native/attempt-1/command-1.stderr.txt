@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "__main__.py", line 6, in <module>
+  File "gaphor/main.py", line 26, in main
+  File "gaphor/main.py", line 159, in execute_script
+  File "<frozen runpy>", line 292, in run_path
+  File "<frozen runpy>", line 97, in _run_module_code
+  File "<frozen runpy>", line 87, in _run_code
+  File "/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-docs/scripts/verify_portable_perception.py", line 9, in <module>
+    from gaphor.storage import storage
+ImportError: cannot import name 'storage' from 'gaphor.storage' (/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-lab/.tools/gaphor-3.4.0/Gaphor.app/Contents/Frameworks/gaphor/storage/__init__.py)
+[PYI-25028:ERROR] Failed to execute script '__main__' due to unhandled exception: cannot import name 'storage' from 'gaphor.storage' (/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-lab/.tools/gaphor-3.4.0/Gaphor.app/Contents/Frameworks/gaphor/storage/__init__.py)
+[PYI-25028:ERROR] Traceback:
+Traceback (most recent call last):
+  File "__main__.py", line 6, in <module>
+  File "gaphor/main.py", line 26, in main
+  File "gaphor/main.py", line 159, in execute_script
+  File "<frozen runpy>", line 292, in run_path
+  File "<frozen runpy>", line 97, in _run_module_code
+  File "<frozen runpy>", line 87, in _run_code
+  File "/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-docs/scripts/verify_portable_perception.py", line 9, in <module>
+    from gaphor.storage import storage
+ImportError: cannot import name 'storage' from 'gaphor.storage' (/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-lab/.tools/gaphor-3.4.0/Gaphor.app/Contents/Frameworks/gaphor/storage/__init__.py)
+
