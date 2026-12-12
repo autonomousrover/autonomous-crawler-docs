@@ -8743,6 +8743,10 @@
       "pi-service-priority-042",
       "afton-solar-mission-038",
       "afton-imagery-route-030"
+    ],
+    "engineering/perception/index.html": [
+      "portable-perception-design-program-v1",
+      "portable-perception-gaphor-v1"
     ]
   }
 }

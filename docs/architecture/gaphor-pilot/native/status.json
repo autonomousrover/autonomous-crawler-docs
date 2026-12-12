@@ -1,0 +1,14 @@
+{
+  "status": "inconclusive",
+  "native_verification": "failed verifier; native model validity unproven",
+  "attempts": 2,
+  "corrections_used": 1,
+  "further_verification_authorized": false,
+  "attempt_1": "ImportError before model load",
+  "attempt_2": "Native loader reached record-count assertion; verifier counted 139 metadata records against expected 56 semantic records. No save/reopen or export reached.",
+  "native_exports": false,
+  "physical_qualification": "pending",
+  "cad": "deferred to separately approved stories",
+  "captured_at": "2026-12-12T20:04:26.643980+00:00",
+  "screenshot": "Not captured; no native rendered result exists. XML-derived previews are diagrams only."
+}

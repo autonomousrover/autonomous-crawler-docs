@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-12T19:44:48.083902+00:00",
+  "source": "https://github.com/gaphor/gaphor/releases/download/3.4.0/Gaphor-3.4.0-arm.dmg",
+  "sha256": "4495e1ee2961e38ae17e6fd0b466acf6be39a8fd4851d43b7ac2151a74d42ea5",
+  "application": "/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-lab/.tools/gaphor-3.4.0/Gaphor.app",
+  "copy_flags": [
+    "--norsrc",
+    "--noextattr"
+  ],
+  "codesign_returncode": 0,
+  "codesign_output": ""
+}

@@ -490,6 +490,17 @@
       "repository_url": "https://github.com/qt/qtbase",
       "documentation_url": "https://doc.qt.io/archives/qt-5.15/qtcore-index.html",
       "license_evidence": "https://doc.qt.io/archives/qt-5.15/lgpl.html"
+    },
+    {
+      "id": "gaphor",
+      "name": "Gaphor",
+      "matches": [
+        "Gaphor"
+      ],
+      "overview": "Systems and architecture modeling",
+      "repository_url": "https://github.com/gaphor/gaphor",
+      "documentation_url": "https://docs.gaphor.org/",
+      "license_evidence": "https://github.com/gaphor/gaphor/blob/3.4.0/LICENSE"
     }
   ],
   "excluded_software": {

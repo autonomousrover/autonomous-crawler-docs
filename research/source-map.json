@@ -267,6 +267,29 @@
     ],
     "research/notebooks/mechanical-r2-publication-v1.md": [
       "mechanical-r2-publication-v1"
+    ],
+    "docs/architecture/gaphor-pilot/README.md": [
+      "portable-perception-design-program-v1",
+      "portable-perception-gaphor-v1"
+    ],
+    "docs/architecture/gaphor-pilot/interfaces.md": [
+      "portable-perception-design-program-v1",
+      "portable-perception-gaphor-v1"
+    ],
+    "docs/architecture/gaphor-pilot/stories.md": [
+      "portable-perception-design-program-v1",
+      "portable-perception-gaphor-v1"
+    ],
+    "docs/architecture/gaphor-pilot/current-user-source.md": [
+      "portable-perception-design-program-v1",
+      "portable-perception-gaphor-v1"
+    ],
+    "docs/architecture/gaphor-pilot/system-map.md": [
+      "portable-perception-design-program-v1",
+      "portable-perception-gaphor-v1"
+    ],
+    "docs/plans/2026-12-12-portable-perception-execution.md": [
+      "portable-perception-design-program-v1"
     ]
   }
 }
