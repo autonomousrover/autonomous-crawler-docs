@@ -1,0 +1,25 @@
+{
+  "attempt": 1,
+  "correction_maximum": 1,
+  "started_at": "2026-12-12T20:01:24.925439+00:00",
+  "source_commit": "7a99fd9782aefb24308febbc4dbaae488a0b032d",
+  "app": "/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-lab/.tools/gaphor-3.4.0/Gaphor.app/Contents/MacOS/gaphor",
+  "input_sha256": "20262627ccc06b55db6e8670ff06d50bf19667fcd123f64c400bb3aa28332612",
+  "commands": [
+    {
+      "argv": [
+        "/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-lab/.tools/gaphor-3.4.0/Gaphor.app/Contents/MacOS/gaphor",
+        "exec",
+        "/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-docs/scripts/verify_portable_perception.py"
+      ],
+      "exit_code": 1
+    }
+  ],
+  "status": "failed",
+  "error": "Native command 1 failed: age' (/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-lab/.tools/gaphor-3.4.0/Gaphor.app/Contents/Frameworks/gaphor/storage/__init__.py)\n[PYI-25028:ERROR] Failed to execute script '__main__' due to unhandled exception: cannot import name 'storage' from 'gaphor.storage' (/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-lab/.tools/gaphor-3.4.0/Gaphor.app/Contents/Frameworks/gaphor/storage/__init__.py)\n[PYI-25028:ERROR] Traceback:\nTraceback (most recent call last):\n  File \"__main__.py\", line 6, in <module>\n  File \"gaphor/main.py\", line 26, in main\n  File \"gaphor/main.py\", line 159, in execute_script\n  File \"<frozen runpy>\", line 292, in run_path\n  File \"<frozen runpy>\", line 97, in _run_module_code\n  File \"<frozen runpy>\", line 87, in _run_code\n  File \"/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-docs/scripts/verify_portable_perception.py\", line 9, in <module>\n    from gaphor.storage import storage\nImportError: cannot import name 'storage' from 'gaphor.storage' (/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-lab/.tools/gaphor-3.4.0/Gaphor.app/Contents/Frameworks/gaphor/storage/__init__.py)\n\n",
+  "finished_at": "2026-12-12T20:01:25.383473+00:00",
+  "artifacts": {
+    "command-1.stderr.txt": "dd080fe2445bed9e8543f0f2ec36e2302bdafc94173734f1e344f8e65e04edb5",
+    "command-1.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

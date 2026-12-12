@@ -1,0 +1,25 @@
+{
+  "attempt": 2,
+  "correction_maximum": 1,
+  "started_at": "2026-12-12T20:02:15.123749+00:00",
+  "source_commit": "83201a6316e807b1ca9fece3d171c2bb6214f04d",
+  "app": "/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-lab/.tools/gaphor-3.4.0/Gaphor.app/Contents/MacOS/gaphor",
+  "input_sha256": "20262627ccc06b55db6e8670ff06d50bf19667fcd123f64c400bb3aa28332612",
+  "commands": [
+    {
+      "argv": [
+        "/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-lab/.tools/gaphor-3.4.0/Gaphor.app/Contents/MacOS/gaphor",
+        "exec",
+        "/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-docs/scripts/verify_portable_perception.py"
+      ],
+      "exit_code": 1
+    }
+  ],
+  "status": "failed",
+  "error": "Native command 1 failed: ozen runpy>\", line 97, in _run_module_code\n  File \"<frozen runpy>\", line 87, in _run_code\n  File \"/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-docs/scripts/verify_portable_perception.py\", line 46, in <module>\n    assert len(projects) == 56, f'Expected 56 project identities, got {len(projects)}'\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError: Expected 56 project identities, got 139\n[PYI-25181:ERROR] Failed to execute script '__main__' due to unhandled exception: Expected 56 project identities, got 139\n[PYI-25181:ERROR] Traceback:\nTraceback (most recent call last):\n  File \"__main__.py\", line 6, in <module>\n  File \"gaphor/main.py\", line 26, in main\n  File \"gaphor/main.py\", line 159, in execute_script\n  File \"<frozen runpy>\", line 292, in run_path\n  File \"<frozen runpy>\", line 97, in _run_module_code\n  File \"<frozen runpy>\", line 87, in _run_code\n  File \"/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-docs/scripts/verify_portable_perception.py\", line 46, in <module>\n    assert len(projects) == 56, f'Expected 56 project identities, got {len(projects)}'\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError: Expected 56 project identities, got 139\n\n",
+  "finished_at": "2026-12-12T20:02:15.721223+00:00",
+  "artifacts": {
+    "command-1.stderr.txt": "940c8cae6df7ca95f692da3b1c7c627f415b19dbfc92871dca8f79e60f6a4096",
+    "command-1.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

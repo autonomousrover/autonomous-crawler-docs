@@ -56457,6 +56457,238 @@
           }
         }
       ]
+    },
+    {
+      "id": "portable-perception-design-program-v1",
+      "title": "Portable perception bounded information milestone",
+      "stage": "requirements",
+      "status": "completed",
+      "evidence_kind": "documentation",
+      "created_at": "2026-12-12T19:47:46.092434Z",
+      "updated_at": "2026-12-12T20:04:26.643980+00:00",
+      "question": "Can the architecture be isolated with explicit module/interface boundaries and a finite stop condition?",
+      "outcome": "Frozen model and interface contract recorded. Native proof remains inconclusive after its one correction. CAD/replay/hardware work deferred to separately approved stories.",
+      "notebook": "research/notebooks/portable-perception-design-program-v1.md",
+      "software": [
+        {
+          "name": "Gaphor",
+          "version": "3.4.0",
+          "role": "native architecture loader; verifier failed before roundtrip/export",
+          "evidence": "Checksum-pinned official macOS ARM installation receipt and two preserved native command logs; no native export or successful proof claimed."
+        }
+      ],
+      "parts": [],
+      "sources": [
+        {
+          "repository": "https://github.com/autonomousrover/autonomous-crawler-docs",
+          "commit": "7a99fd9782aefb24308febbc4dbaae488a0b032d",
+          "path": "docs/architecture/gaphor-pilot/rover-perception.gaphor"
+        },
+        {
+          "repository": "https://github.com/autonomousrover/autonomous-crawler-docs",
+          "commit": "83201a6316e807b1ca9fece3d171c2bb6214f04d",
+          "path": "scripts/verify_portable_perception.py"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "docs/architecture/gaphor-pilot/rover-perception.gaphor",
+          "sha256": "20262627ccc06b55db6e8670ff06d50bf19667fcd123f64c400bb3aa28332612",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/interfaces.md",
+          "sha256": "38851a1b32f4c12155e48670a9e61926d32b79c412910313dba79a86b56585ea",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/previews/03-portable-context.svg",
+          "sha256": "c3bf7e20602f4587cb4dcbbbaa4b959b012d189f47626ca5b6fa34db37eeca5f",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-1/command-1.stderr.txt",
+          "sha256": "dd080fe2445bed9e8543f0f2ec36e2302bdafc94173734f1e344f8e65e04edb5",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-1/command-1.stdout.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-1/dispatch-checkpoint.json",
+          "sha256": "9c9119ed1b5973fee707eda6ca357f51e6ad66dd4ace25e7b6442e558ee93094",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-1/manifest.json",
+          "sha256": "e1e1ca7ed39b0534fedefd22ba93e8c793840c819ab7a7e2fe64c041948b6581",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-2/command-1.stderr.txt",
+          "sha256": "940c8cae6df7ca95f692da3b1c7c627f415b19dbfc92871dca8f79e60f6a4096",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-2/command-1.stdout.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-2/dispatch-checkpoint.json",
+          "sha256": "90e8b59fe89cc7b338bbc811195a3de581e0e84aa7a3678ebf1b56e4fb6c9011",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-2/manifest.json",
+          "sha256": "55d118aaa89f425b0f5ffcccb6304487d650e14d91d75c96424b7667545d56d0",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/runtime-install-receipt.json",
+          "sha256": "00f28fa0fae35628b4229ff215d6640237ba06ff1db614f789a63addc69ad432",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/status.json",
+          "sha256": "25b64afce4609acc693db1acf69a6f3403b789ab97b16ce798d3d0378904e154",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        }
+      ],
+      "metadata_notes": "Documentary architecture pilot; Pi Zero 2 W user-selected, camera candidate/variants unresolved. No procurement or physical/CAD claims. No native screenshot/export exists; retained XML previews are diagrams only.",
+      "next_steps": "Publish documentary pilot. Approve later stories separately; original engineering story parents remain pending.",
+      "visuals": [
+        {
+          "kind": "diagram",
+          "artifact": "docs/architecture/gaphor-pilot/previews/03-portable-context.svg",
+          "alt": "Proposed portable perception subsystem and external fixtures",
+          "caption": "XML-derived architecture preview, not native Gaphor rendering or hardware evidence. Dimensions and physical tests are unresolved."
+        }
+      ],
+      "links": [
+        {
+          "label": "Portable perception pilot and verification status",
+          "url": "https://autonomousrover.github.io/autonomous-crawler-docs/engineering/perception/"
+        }
+      ]
+    },
+    {
+      "id": "portable-perception-gaphor-v1",
+      "title": "Native Gaphor portable perception information proof",
+      "stage": "design",
+      "status": "failed",
+      "evidence_kind": "documentation",
+      "created_at": "2026-12-12T19:51:08.587486Z",
+      "updated_at": "2026-12-12T20:04:26.643980+00:00",
+      "question": "Does the frozen model preserve its information through native Gaphor load/save/reopen/export within one attempt and one correction?",
+      "outcome": "Inconclusive native proof: initial import failure, then verifier counted 139 metadata records against 56 semantic records. No save/reopen/export reached. One correction exhausted; verification stopped.",
+      "notebook": "research/notebooks/portable-perception-gaphor-v1.md",
+      "software": [
+        {
+          "name": "Gaphor",
+          "version": "3.4.0",
+          "role": "native architecture loader; verifier failed before roundtrip/export",
+          "evidence": "Checksum-pinned official macOS ARM installation receipt and two preserved native command logs; no native export or successful proof claimed."
+        }
+      ],
+      "parts": [],
+      "sources": [
+        {
+          "repository": "https://github.com/autonomousrover/autonomous-crawler-docs",
+          "commit": "7a99fd9782aefb24308febbc4dbaae488a0b032d",
+          "path": "docs/architecture/gaphor-pilot/rover-perception.gaphor"
+        },
+        {
+          "repository": "https://github.com/autonomousrover/autonomous-crawler-docs",
+          "commit": "83201a6316e807b1ca9fece3d171c2bb6214f04d",
+          "path": "scripts/verify_portable_perception.py"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "docs/architecture/gaphor-pilot/rover-perception.gaphor",
+          "sha256": "20262627ccc06b55db6e8670ff06d50bf19667fcd123f64c400bb3aa28332612",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/interfaces.md",
+          "sha256": "38851a1b32f4c12155e48670a9e61926d32b79c412910313dba79a86b56585ea",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/previews/03-portable-context.svg",
+          "sha256": "c3bf7e20602f4587cb4dcbbbaa4b959b012d189f47626ca5b6fa34db37eeca5f",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-1/command-1.stderr.txt",
+          "sha256": "dd080fe2445bed9e8543f0f2ec36e2302bdafc94173734f1e344f8e65e04edb5",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-1/command-1.stdout.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-1/dispatch-checkpoint.json",
+          "sha256": "9c9119ed1b5973fee707eda6ca357f51e6ad66dd4ace25e7b6442e558ee93094",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-1/manifest.json",
+          "sha256": "e1e1ca7ed39b0534fedefd22ba93e8c793840c819ab7a7e2fe64c041948b6581",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-2/command-1.stderr.txt",
+          "sha256": "940c8cae6df7ca95f692da3b1c7c627f415b19dbfc92871dca8f79e60f6a4096",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-2/command-1.stdout.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-2/dispatch-checkpoint.json",
+          "sha256": "90e8b59fe89cc7b338bbc811195a3de581e0e84aa7a3678ebf1b56e4fb6c9011",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/attempt-2/manifest.json",
+          "sha256": "55d118aaa89f425b0f5ffcccb6304487d650e14d91d75c96424b7667545d56d0",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/runtime-install-receipt.json",
+          "sha256": "00f28fa0fae35628b4229ff215d6640237ba06ff1db614f789a63addc69ad432",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        },
+        {
+          "path": "docs/architecture/gaphor-pilot/native/status.json",
+          "sha256": "25b64afce4609acc693db1acf69a6f3403b789ab97b16ce798d3d0378904e154",
+          "description": "Frozen architecture input, interface contract, XML-derived preview or preserved bounded native verification evidence."
+        }
+      ],
+      "metadata_notes": "Documentary architecture pilot; Pi Zero 2 W user-selected, camera candidate/variants unresolved. No procurement or physical/CAD claims. No native screenshot/export exists; retained XML previews are diagrams only.",
+      "next_steps": "Publish failure/status without another verification attempt. Any future native investigation or CAD requires separate approval.",
+      "visuals": [
+        {
+          "kind": "diagram",
+          "artifact": "docs/architecture/gaphor-pilot/previews/03-portable-context.svg",
+          "alt": "Proposed portable perception subsystem and external fixtures",
+          "caption": "XML-derived architecture preview, not native Gaphor rendering or hardware evidence. Dimensions and physical tests are unresolved."
+        }
+      ],
+      "links": [
+        {
+          "label": "Portable perception pilot and verification status",
+          "url": "https://autonomousrover.github.io/autonomous-crawler-docs/engineering/perception/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -57431,6 +57663,18 @@
       "to": "mechanical-r2-publication-v1",
       "relation": "informs",
       "rationale": "Later documentary replay publication follows earlier visual publication practice; neither grants mechanical or physical acceptance."
+    },
+    {
+      "from": "mechanical-r2-publication-v1",
+      "to": "portable-perception-design-program-v1",
+      "relation": "informs",
+      "rationale": "Explicitly selected predecessor for this planned stage."
+    },
+    {
+      "from": "portable-perception-design-program-v1",
+      "to": "portable-perception-gaphor-v1",
+      "relation": "informs",
+      "rationale": "Explicitly selected predecessor for this planned stage."
     }
   ]
 }

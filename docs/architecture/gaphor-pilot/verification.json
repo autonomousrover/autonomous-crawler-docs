@@ -1,0 +1,82 @@
+{
+  "scope": "stdlib native-XML and information integrity checks; not Gaphor application validation",
+  "checks": [
+    {
+      "check": "unique native identities",
+      "result": "pass"
+    },
+    {
+      "check": "all native references resolve",
+      "result": "pass"
+    },
+    {
+      "check": "unique project identities",
+      "result": "pass"
+    },
+    {
+      "check": "bounded pilot",
+      "result": "pass"
+    },
+    {
+      "check": "all recorded architecture nodes appear in a view",
+      "result": "pass"
+    },
+    {
+      "check": "four existing systems and seven subsystems preserved",
+      "result": "pass"
+    },
+    {
+      "check": "source IDs and local references resolve",
+      "result": "pass"
+    },
+    {
+      "check": "pilot requirements remain unverified",
+      "result": "pass"
+    },
+    {
+      "check": "Pi selection fixed",
+      "result": "pass"
+    },
+    {
+      "check": "unlimited power and external hotspot scoped",
+      "result": "pass"
+    },
+    {
+      "check": "Pi reused across at least three views",
+      "result": "pass"
+    },
+    {
+      "check": "unchanged authority: research/hierarchy.json",
+      "result": "pass"
+    },
+    {
+      "check": "unchanged authority: research/registry.json",
+      "result": "pass"
+    },
+    {
+      "check": "unchanged authority: research/lab-import.json",
+      "result": "pass"
+    },
+    {
+      "check": "unchanged authority: docs/architecture.md",
+      "result": "pass"
+    },
+    {
+      "check": "unchanged authority: docs/engineering-handoff.md",
+      "result": "pass"
+    },
+    {
+      "check": "XML round-trip retains renamed shared identity",
+      "result": "pass"
+    },
+    {
+      "check": "camera review query reaches carrier and capture requirement",
+      "result": "pass"
+    }
+  ],
+  "semantic_nodes": 56,
+  "relationships": 83,
+  "views": 7,
+  "gaphor_application_open_save_export": "pending: resource admission denied",
+  "hardware_perception_validation": "not executed"
+}

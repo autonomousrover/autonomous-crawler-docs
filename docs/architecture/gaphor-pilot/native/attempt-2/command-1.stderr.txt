@@ -1,0 +1,26 @@
+gaphor.storage.load INFO Read 273 elements from file
+Traceback (most recent call last):
+  File "__main__.py", line 6, in <module>
+  File "gaphor/main.py", line 26, in main
+  File "gaphor/main.py", line 159, in execute_script
+  File "<frozen runpy>", line 292, in run_path
+  File "<frozen runpy>", line 97, in _run_module_code
+  File "<frozen runpy>", line 87, in _run_code
+  File "/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-docs/scripts/verify_portable_perception.py", line 46, in <module>
+    assert len(projects) == 56, f'Expected 56 project identities, got {len(projects)}'
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected 56 project identities, got 139
+[PYI-25181:ERROR] Failed to execute script '__main__' due to unhandled exception: Expected 56 project identities, got 139
+[PYI-25181:ERROR] Traceback:
+Traceback (most recent call last):
+  File "__main__.py", line 6, in <module>
+  File "gaphor/main.py", line 26, in main
+  File "gaphor/main.py", line 159, in execute_script
+  File "<frozen runpy>", line 292, in run_path
+  File "<frozen runpy>", line 97, in _run_module_code
+  File "<frozen runpy>", line 87, in _run_code
+  File "/Users/patrick/.codex/worktrees/portable-perception/autonomous-crawler-docs/scripts/verify_portable_perception.py", line 46, in <module>
+    assert len(projects) == 56, f'Expected 56 project identities, got {len(projects)}'
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected 56 project identities, got 139
+

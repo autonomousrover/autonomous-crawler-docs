@@ -2218,15 +2218,15 @@
         },
         {
           "path": "research/registry.json",
-          "sha256": "cd73e7cec2b746a52d5fbc014b5e7c2fa5acbe789e9a634bfd5c9970cd91f4e4"
+          "sha256": "0d0c1750b142a13857846a45ca0f8309a8d9afbaf63b098ac3034b01ba2530fd"
         },
         {
           "path": "research/pages.json",
-          "sha256": "9cdeac35254aa73a019eedf920382faf1f088b52f196c3b02bb8f05601bcb0ac"
+          "sha256": "2ae591e228be38ec863b6ce09d8594f3317fc0ce152ab2a9d6ceba08e6a247d6"
         },
         {
           "path": "research/hierarchy.json",
-          "sha256": "34964f09dc5468639cab1e9bdaa8d06a54bff3f2b085a7088f24756f5c257c96"
+          "sha256": "a15901396f6697846bc57f229900212f6ae6e921e1f732e5e1e7ae7ccff07480"
         },
         {
           "path": "assets/afton-integration.css",
