@@ -1,0 +1,20 @@
+project_id,name,status,quantity,dimensions_mm,cad_status,selection_or_decision,source_ids
+PER-ASM-01,Portable perception assembly,pilot scope,unresolved,unresolved / not applicable,not a new CAD design,"Carried camera and Pi assembly; observations only, independent of chassis.",
+PER-MOD-PI,Removable compute carrier,proposed,unresolved,unresolved / not applicable,not a new CAD design,"Pi, plate, mounting hardware, power lead and retention. Geometry not designed.",
+PER-MOD-CAMERA,Removable camera head,proposed,unresolved,unresolved / not applicable,not a new CAD design,"Camera, bracket, hardware and ribbon restraint. Pose not yet frozen.",
+PER-COMP-PI,Raspberry Pi Zero 2 W,user selected,1,unresolved / not applicable,no isolated pilot CAD accepted,user-selected Raspberry Pi Zero 2 W,current-user-source.md;integrated-electronics-009
+PER-COMP-CAMERA,Camera: Module 3 Standard candidate,unresolved,1,unresolved / not applicable,legacy references only; isolated mount not designed,inherited candidate; user confirmation pending,integrated-electronics-009
+PER-COMP-RIBBON,Camera ribbon cable,unresolved,unresolved,unresolved / not applicable,not designed,"Exact Pi/camera connector compatibility, length, bend allowance and route unresolved.",current-user-source.md
+PER-COMP-PI-PLATE,Compute carrier plate,unresolved,unresolved,unresolved / not applicable,not designed,"New removable plate: datum, hole pattern, material and dimensions unresolved.",current-user-source.md
+PER-COMP-PI-HARDWARE,Compute mounting hardware,unresolved,unresolved,unresolved / not applicable,not designed,"Standoffs, screws and any inserts: sizes and quantities unresolved.",current-user-source.md
+PER-COMP-CAM-BRACKET,Camera bracket / mast,unresolved,unresolved,unresolved / not applicable,not designed,"New head bracket: height, tilt, adjustment, rigidity and attachment unresolved.",current-user-source.md
+PER-COMP-CAM-HARDWARE,Camera mounting hardware,unresolved,unresolved,unresolved / not applicable,not designed,Fasteners and any inserts: exact variants and quantities unresolved.,current-user-source.md
+PER-COMP-STRAIN-PI,Ribbon restraint at compute carrier,unresolved,unresolved,unresolved / not applicable,not designed,Retain ribbon without exceeding supplier bend or clamp limits; design pending.,current-user-source.md
+PER-COMP-STRAIN-CAM,Ribbon restraint at camera head,unresolved,unresolved,unresolved / not applicable,not designed,Provide motion and service allowance; design pending.,current-user-source.md
+PER-COMP-POWER-LEAD,External power lead / connector,unresolved,unresolved,unresolved / not applicable,not designed,Fixture supplies continuous power; connector access and lead retention remain physical requirements.,current-user-source.md
+PER-COMP-COOLING,Cooling provision / reserved space,unresolved,unresolved,unresolved / not applicable,not designed,Evaluate need and occupied space; no heat sink or fan selection assumed.,current-user-source.md
+PER-EXT-HOTSPOT,External cellular hotspot,test assumption,unresolved,unresolved / not applicable,not a new CAD design,"External fixture, not onboard payload. Model/coverage not qualified.",
+PER-EXT-POWER,Continuous external power,test assumption,unresolved,unresolved / not applicable,not a new CAD design,Unlimited energy assumed for this pilot only. Voltage quality and heat are not thereby validated.,
+PER-EXT-HUMAN,Human carrier / reviewer,test assumption,unresolved,unresolved / not applicable,not a new CAD design,Supplies transport and independent labels; no actuator connection.,
+PER-EXT-TERRAIN,Real terrain / lighting,test assumption,unresolved,unresolved / not applicable,not a new CAD design,External scenes; collect at intended rover lens pose.,
+PER-EXT-CLOUD,Claude interpretation service,unresolved,unresolved,unresolved / not applicable,not a new CAD design,"Optional offboard inference. Exact model, API configuration, accuracy, cost and latency unselected.",edge-cloud-hybrid-005

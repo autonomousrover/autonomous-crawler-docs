@@ -1,0 +1,2147 @@
+{
+  "scope": {
+    "title": "Whole-rover map and portable-perception information pilot",
+    "date": "2026-12-12",
+    "status": "local documentary draft; engineering not executed",
+    "selected_pi": "Raspberry Pi Zero 2 W",
+    "power": "continuous unlimited external energy for first demonstrator only",
+    "local_docs_head": "57c262297b0b18eefff0b037e491f31439a850ac",
+    "local_inputs": [
+      {
+        "path": "research/hierarchy.json",
+        "sha256": "aaf324632ffc96607c56a73714d7422404ab3c1920c22802edc9e22ad4c8f821"
+      },
+      {
+        "path": "research/registry.json",
+        "sha256": "a27299334f60d5b2f079200018edff2161f4a338e086395973062ec5c106831c"
+      },
+      {
+        "path": "research/lab-import.json",
+        "sha256": "05823a497e9f00b4e209ed6e6087b761fb777db5e38d721816c335d56af7497d"
+      },
+      {
+        "path": "docs/architecture.md",
+        "sha256": "1cb4576b8fcbd61dbc74eebf4455af65830d1f23f3ea2f2d2c01049687f82665"
+      },
+      {
+        "path": "docs/engineering-handoff.md",
+        "sha256": "4a2c71d148a8ba797019db2c6fdd87678b5355c2dbffffa7f1ebea65dc970298"
+      }
+    ],
+    "active_mcp_payload_sha256": "d734b26be8c6f21d8567a41fac914a46ff18f57160e237f5b22e09304d9455bb",
+    "active_mcp_docs_commit": "01553f07172108708b69395cf44c6b6136d27fc6",
+    "active_mcp_lab_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e",
+    "provenance_note": "Local source files and active MCP snapshot differ in publication age. Gate/ID map comes from hashed local hierarchy; newer R2 reference comes from MCP. No live-ref freshness claim or catalog replacement.",
+    "format_target": "Gaphor 3.4.0 file format 4",
+    "authoring": "Python stdlib XML, based on inspected pinned release source; not saved/exported by Gaphor runtime",
+    "gaphor_wheel_sha256": "e6a24faee4d1db6c2fbaf19a55898d7436ad1a7a527ad621ebc144e2501471bf",
+    "publication": "not deployed; no existing registry or acceptance changed"
+  },
+  "nodes": [
+    {
+      "id": "product-rover",
+      "name": "Autonomous solar trail rover",
+      "kind": "product",
+      "description": "Complete a defined outdoor route with verified navigation, power, motion and communications behavior under an agreed operating envelope.",
+      "status": "existing target; acceptance incomplete",
+      "parent": null,
+      "gates": [
+        {
+          "id": "mission-envelope",
+          "criterion": "Define and record the actual vehicle, route, terrain, speed, energy reserve, positioning accuracy and permitted interventions before field acceptance.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "integrated-mission",
+          "criterion": "Demonstrate the agreed route and recovery cases against those recorded limits, with synchronized field evidence from all contributing systems.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "system-navigation-compute",
+      "name": "Navigation and compute",
+      "kind": "system",
+      "description": "Turn fresh location and perception into bounded local motion decisions, waking secondary compute only when useful.",
+      "status": "existing target; acceptance incomplete",
+      "parent": "product-rover",
+      "gates": [
+        {
+          "id": "freshness-contract",
+          "criterion": "Define frames, timing, observation-age limits and local command ownership for the selected vehicle and route.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "integrated-navigation",
+          "criterion": "Exercise localization, camera/compute availability, stale observations and local control recovery on an integrated physical bench before route qualification.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "route-qualification",
+          "criterion": "Meet the declared route accuracy, hazard handling and intervention limits on representative terrain.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "system-energy",
+      "name": "Energy system",
+      "kind": "system",
+      "description": "Supply driving, sensing, computing and communication loads while preserving a measured mission reserve and controlled power transitions.",
+      "status": "existing target; acceptance incomplete",
+      "parent": "product-rover",
+      "gates": [
+        {
+          "id": "measured-budget",
+          "criterion": "Reconcile measured load profiles, battery behavior and solar input with the agreed mission envelope and reserve.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "power-recovery",
+          "criterion": "Demonstrate brownout, low-energy, secondary-compute switching and recovery behavior with actual selected supplies and loads.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "system-vehicle",
+      "name": "Vehicle and motion",
+      "kind": "system",
+      "description": "Carry the selected payload, steer and stop predictably within the measured terrain and operating limits.",
+      "status": "existing target; acceptance incomplete",
+      "parent": "product-rover",
+      "gates": [
+        {
+          "id": "platform-envelope",
+          "criterion": "Measure actual geometry, payload, traction, steering travel, clearances and load/current limits.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "motion-and-stop",
+          "criterion": "Measure command-to-motion, stop/restart, low-traction and slope behavior against preregistered limits on the actual platform.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "system-communications",
+      "name": "Communications",
+      "kind": "system",
+      "description": "Keep operator and optional offboard observation links useful within declared coverage, latency and outage limits while local control retains its deadlines.",
+      "status": "existing target; acceptance incomplete",
+      "parent": "product-rover",
+      "gates": [
+        {
+          "id": "link-envelope",
+          "criterion": "Specify authenticated command/observation interfaces, maximum useful age and outage behavior for the selected link.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "coverage-and-outage",
+          "criterion": "Measure range, upload/response age, losses and recovery at intended mounting heights and representative route locations.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "capability-controller",
+      "name": "Local controller and command path",
+      "kind": "subsystem",
+      "description": "Keep startup, command freshness, neutral requests and stop/rearm behavior bounded at the actuator owner.",
+      "status": "existing target; acceptance incomplete",
+      "parent": "system-navigation-compute",
+      "gates": [
+        {
+          "id": "host-state-contract",
+          "criterion": "Recorded host replay meets all eight declared startup, synchronization, release, freshness and stop/rearm checks.",
+          "minimum_evidence": "simulation",
+          "verdict": "pass",
+          "evidence": [
+            "controller-command-replay-001"
+          ],
+          "rationale": "EXP-001 passed all eight declared checks with 466 preserved event rows; this gate is limited to the archived host state model."
+        },
+        {
+          "id": "physical-outputs",
+          "criterion": "Measure real pulse timing, reset/interlock defaults and actuator response under faults on the selected hardware.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "capability-position-perception",
+      "name": "Location and perception",
+      "kind": "subsystem",
+      "description": "Provide valid, timestamped position and image observations with known uncertainty and useful age.",
+      "status": "existing target; acceptance incomplete",
+      "parent": "system-navigation-compute",
+      "gates": [
+        {
+          "id": "sensor-contract",
+          "criterion": "Select camera/GNSS revisions, frames, acquisition timing and observation rejection limits before evaluation.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "sensor-integration",
+          "criterion": "Exercise real fix validity, stale/no-fix behavior, camera capture and observation timing against selected acceptance limits.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "capability-compute-lifecycle",
+      "name": "On-demand compute lifecycle",
+      "kind": "subsystem",
+      "description": "Wake, use, shut down and electrically switch secondary compute with explicit readiness and fault behavior.",
+      "status": "existing target; acceptance incomplete",
+      "parent": "system-navigation-compute",
+      "gates": [
+        {
+          "id": "lifecycle-policy",
+          "criterion": "Preregister schedule/request, ready/heartbeat/shutdown-complete signals, retry limits and the offboard/local workload comparison.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "switched-compute",
+          "criterion": "Measure selected Pi startup/capture/shutdown timing, power removal, off-domain paths and recovery on a physical bench.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "capability-generation-storage",
+      "name": "Solar generation and storage",
+      "kind": "subsystem",
+      "description": "Characterize actual charging, storage, load duty and reserve across the intended mission conditions.",
+      "status": "existing target; acceptance incomplete",
+      "parent": "system-energy",
+      "gates": [
+        {
+          "id": "battery-solar-measurements",
+          "criterion": "Measure solar input, charge behavior, usable battery energy and load profiles with exact hardware/configuration.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "reserve-validation",
+          "criterion": "Demonstrate the agreed reserve and low-energy policy for the intended mission/environment envelope.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "capability-power-distribution",
+      "name": "Power distribution and interfaces",
+      "kind": "subsystem",
+      "description": "Connect regulators, switching, loads and signal domains without conflicting pins, unsafe off-domain paths or uncontrolled reset behavior.",
+      "status": "existing target; acceptance incomplete",
+      "parent": "system-energy",
+      "gates": [
+        {
+          "id": "native-design-review",
+          "criterion": "Review selected parts/manuals, native schematic/layout, current paths, pin map and declared electrical assumptions.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "physical-power-paths",
+          "criterion": "Measure rails, current, startup/discharge and fault behavior of the selected assembled interfaces.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "capability-mobility",
+      "name": "Mechanical platform and actuation",
+      "kind": "subsystem",
+      "description": "Fit and retain the payload while providing measured steering, motion and stop behavior on the actual rover.",
+      "status": "existing target; acceptance incomplete",
+      "parent": "system-vehicle",
+      "gates": [
+        {
+          "id": "geometry-loads",
+          "criterion": "Capture actual vehicle dimensions, payload mounting, wiring/harness fit, current and temperature limits.",
+          "minimum_evidence": "bench",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "terrain-tests",
+          "criterion": "Measure traction, clearance, steering and stop/restart behavior within the agreed terrain envelope.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "capability-wireless",
+      "name": "Command and observation links",
+      "kind": "subsystem",
+      "description": "Exchange authenticated fresh commands and optional image observations while handling losses and unavailable servers locally.",
+      "status": "existing target; acceptance incomplete",
+      "parent": "system-communications",
+      "gates": [
+        {
+          "id": "transport-contract",
+          "criterion": "Specify packet identity/order, command lease, observation freshness, authentication and bounded retries.",
+          "minimum_evidence": "documentation",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        },
+        {
+          "id": "link-measurement",
+          "criterion": "Measure actual command/image transport and rejection/recovery under dropouts and route coverage conditions.",
+          "minimum_evidence": "field",
+          "verdict": "pending",
+          "evidence": [],
+          "rationale": "Required measurements and acceptance review have not been completed."
+        }
+      ],
+      "source": "research/hierarchy.json"
+    },
+    {
+      "id": "PER-ASM-01",
+      "name": "Portable perception assembly",
+      "kind": "assembly",
+      "description": "Carried camera and Pi assembly; observations only, independent of chassis.",
+      "status": "pilot scope",
+      "parent": "capability-position-perception"
+    },
+    {
+      "id": "PER-MOD-PI",
+      "name": "Removable compute carrier",
+      "kind": "module",
+      "description": "Pi, plate, mounting hardware, power lead and retention. Geometry not designed.",
+      "status": "proposed"
+    },
+    {
+      "id": "PER-MOD-CAMERA",
+      "name": "Removable camera head",
+      "kind": "module",
+      "description": "Camera, bracket, hardware and ribbon restraint. Pose not yet frozen.",
+      "status": "proposed"
+    },
+    {
+      "id": "PER-COMP-PI",
+      "name": "Raspberry Pi Zero 2 W",
+      "kind": "component",
+      "description": "User-selected compute board. Exact received revision remains unmeasured.",
+      "status": "user selected",
+      "selection": "user-selected Raspberry Pi Zero 2 W",
+      "bom_status": "selected board; revision confirmation pending",
+      "quantity": 1,
+      "sources": [
+        "current-user-source.md",
+        "integrated-electronics-009"
+      ],
+      "cad_status": "no isolated pilot CAD accepted",
+      "manufacturer_url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/"
+    },
+    {
+      "id": "PER-COMP-CAMERA",
+      "name": "Camera: Module 3 Standard candidate",
+      "kind": "component",
+      "description": "Inherited EXP-009 candidate, not a new camera selection. Verify exact camera and optics first.",
+      "status": "unresolved",
+      "selection": "inherited candidate; user confirmation pending",
+      "quantity": 1,
+      "sources": [
+        "integrated-electronics-009"
+      ],
+      "cad_status": "legacy references only; isolated mount not designed",
+      "manufacturer_url": "https://www.raspberrypi.com/products/camera-module-3/"
+    },
+    {
+      "id": "PER-COMP-RIBBON",
+      "name": "Camera ribbon cable",
+      "kind": "component",
+      "description": "Exact Pi/camera connector compatibility, length, bend allowance and route unresolved.",
+      "status": "unresolved",
+      "quantity": null,
+      "dimensions_mm": null,
+      "cad_status": "not designed",
+      "bom_status": "open selection or design",
+      "sources": [
+        "current-user-source.md"
+      ]
+    },
+    {
+      "id": "PER-COMP-PI-PLATE",
+      "name": "Compute carrier plate",
+      "kind": "component",
+      "description": "New removable plate: datum, hole pattern, material and dimensions unresolved.",
+      "status": "unresolved",
+      "quantity": null,
+      "dimensions_mm": null,
+      "cad_status": "not designed",
+      "bom_status": "open selection or design",
+      "sources": [
+        "current-user-source.md"
+      ],
+      "legacy_cad_reference": {
+        "record_id": "solar-routed-clearance-028",
+        "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+        "commit": "6618553118a2a04b0a71a9648430219d5cd50bea",
+        "path": "results/solar-routed-clearance/revision-P105-camera100-folded/tray.step",
+        "scope": "Historical assembly geometry; not an accepted isolated pilot design. Reuse requires review."
+      }
+    },
+    {
+      "id": "PER-COMP-PI-HARDWARE",
+      "name": "Compute mounting hardware",
+      "kind": "component",
+      "description": "Standoffs, screws and any inserts: sizes and quantities unresolved.",
+      "status": "unresolved",
+      "quantity": null,
+      "dimensions_mm": null,
+      "cad_status": "not designed",
+      "bom_status": "open selection or design",
+      "sources": [
+        "current-user-source.md"
+      ]
+    },
+    {
+      "id": "PER-COMP-CAM-BRACKET",
+      "name": "Camera bracket / mast",
+      "kind": "component",
+      "description": "New head bracket: height, tilt, adjustment, rigidity and attachment unresolved.",
+      "status": "unresolved",
+      "quantity": null,
+      "dimensions_mm": null,
+      "cad_status": "not designed",
+      "bom_status": "open selection or design",
+      "sources": [
+        "current-user-source.md"
+      ],
+      "legacy_cad_reference": {
+        "record_id": "solar-routed-clearance-028",
+        "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+        "commit": "6618553118a2a04b0a71a9648430219d5cd50bea",
+        "path": "results/solar-routed-clearance/revision-P105-camera100-folded/camera-frame-left.step",
+        "scope": "Historical assembly geometry; not an accepted isolated pilot design. Reuse requires review."
+      }
+    },
+    {
+      "id": "PER-COMP-CAM-HARDWARE",
+      "name": "Camera mounting hardware",
+      "kind": "component",
+      "description": "Fasteners and any inserts: exact variants and quantities unresolved.",
+      "status": "unresolved",
+      "quantity": null,
+      "dimensions_mm": null,
+      "cad_status": "not designed",
+      "bom_status": "open selection or design",
+      "sources": [
+        "current-user-source.md"
+      ]
+    },
+    {
+      "id": "PER-COMP-STRAIN-PI",
+      "name": "Ribbon restraint at compute carrier",
+      "kind": "component",
+      "description": "Retain ribbon without exceeding supplier bend or clamp limits; design pending.",
+      "status": "unresolved",
+      "quantity": null,
+      "dimensions_mm": null,
+      "cad_status": "not designed",
+      "bom_status": "open selection or design",
+      "sources": [
+        "current-user-source.md"
+      ]
+    },
+    {
+      "id": "PER-COMP-STRAIN-CAM",
+      "name": "Ribbon restraint at camera head",
+      "kind": "component",
+      "description": "Provide motion and service allowance; design pending.",
+      "status": "unresolved",
+      "quantity": null,
+      "dimensions_mm": null,
+      "cad_status": "not designed",
+      "bom_status": "open selection or design",
+      "sources": [
+        "current-user-source.md"
+      ]
+    },
+    {
+      "id": "PER-COMP-POWER-LEAD",
+      "name": "External power lead / connector",
+      "kind": "component",
+      "description": "Fixture supplies continuous power; connector access and lead retention remain physical requirements.",
+      "status": "unresolved",
+      "quantity": null,
+      "dimensions_mm": null,
+      "cad_status": "not designed",
+      "bom_status": "open selection or design",
+      "sources": [
+        "current-user-source.md"
+      ]
+    },
+    {
+      "id": "PER-COMP-COOLING",
+      "name": "Cooling provision / reserved space",
+      "kind": "component",
+      "description": "Evaluate need and occupied space; no heat sink or fan selection assumed.",
+      "status": "unresolved",
+      "quantity": null,
+      "dimensions_mm": null,
+      "cad_status": "not designed",
+      "bom_status": "open selection or design",
+      "sources": [
+        "current-user-source.md"
+      ]
+    },
+    {
+      "id": "PER-EXT-HOTSPOT",
+      "name": "External cellular hotspot",
+      "kind": "external",
+      "description": "External fixture, not onboard payload. Model/coverage not qualified.",
+      "status": "test assumption",
+      "scope": "external test fixture"
+    },
+    {
+      "id": "PER-EXT-POWER",
+      "name": "Continuous external power",
+      "kind": "external",
+      "description": "Unlimited energy assumed for this pilot only. Voltage quality and heat are not thereby validated.",
+      "status": "test assumption",
+      "scope": "external test fixture"
+    },
+    {
+      "id": "PER-EXT-HUMAN",
+      "name": "Human carrier / reviewer",
+      "kind": "external",
+      "description": "Supplies transport and independent labels; no actuator connection.",
+      "status": "test assumption",
+      "scope": "external test fixture"
+    },
+    {
+      "id": "PER-EXT-TERRAIN",
+      "name": "Real terrain / lighting",
+      "kind": "external",
+      "description": "External scenes; collect at intended rover lens pose.",
+      "status": "test assumption",
+      "scope": "external test fixture"
+    },
+    {
+      "id": "PER-EXT-CLOUD",
+      "name": "Claude interpretation service",
+      "kind": "external",
+      "description": "Optional offboard inference. Exact model, API configuration, accuracy, cost and latency unselected.",
+      "status": "unresolved",
+      "scope": "external service",
+      "sources": [
+        "edge-cloud-hybrid-005"
+      ]
+    },
+    {
+      "id": "PER-FN-CAPTURE",
+      "name": "Timestamped image acquisition",
+      "kind": "function",
+      "description": "Acquire and identify an image on the Pi.",
+      "status": "proposed"
+    },
+    {
+      "id": "PER-FN-INTERPRET",
+      "name": "Scene interpretation",
+      "kind": "function",
+      "description": "Produce a bounded clear/blocked/uncertain judgment; task remains proposed.",
+      "status": "proposed"
+    },
+    {
+      "id": "PER-FN-VALIDATE",
+      "name": "Result freshness and identity check",
+      "kind": "function",
+      "description": "Use locally recorded capture time and request/frame identity; reject late/mismatched results.",
+      "status": "proposed"
+    },
+    {
+      "id": "PER-FN-LOG",
+      "name": "Observation and failure logging",
+      "kind": "function",
+      "description": "Store exact input, output, timing and failures for review.",
+      "status": "proposed"
+    },
+    {
+      "id": "PER-REQ-CONFIG",
+      "name": "Freeze the pilot configuration",
+      "kind": "requirement",
+      "description": "Use Raspberry Pi Zero 2 W, continuously powered and awake. The human carries the demonstrator; hotspot/cloud remain external.",
+      "status": "user-fixed scope",
+      "verification": "pending",
+      "milestone_gate": "capability-compute-lifecycle/lifecycle-policy"
+    },
+    {
+      "id": "PER-REQ-CAPTURE",
+      "name": "Acquire representative images",
+      "kind": "requirement",
+      "description": "Select and record camera revision, dimensions, lens pose, image settings and frame identity. Collect real scenes at intended rover camera height.",
+      "status": "limits require bounded research",
+      "verification": "pending",
+      "milestone_gate": "capability-position-perception/sensor-contract"
+    },
+    {
+      "id": "PER-REQ-MECHANICAL",
+      "name": "Provide removable physical modules",
+      "kind": "requirement",
+      "description": "Declare dimensions in mm, mounting datums, fasteners, connector/service space, cable exits and removal paths. No dimensions or strength thresholds are invented.",
+      "status": "limits require bounded research",
+      "verification": "pending",
+      "milestone_gate": "capability-mobility/geometry-loads"
+    },
+    {
+      "id": "PER-REQ-INTERFACE",
+      "name": "Document observation and power interfaces",
+      "kind": "requirement",
+      "description": "Define frame/request identity, local timestamps, result status and external power connection. No cloud actuator authority.",
+      "status": "proposed contract",
+      "verification": "pending",
+      "milestone_gate": "system-navigation-compute/freshness-contract"
+    },
+    {
+      "id": "PER-REQ-FRESHNESS",
+      "name": "Reject unusable responses",
+      "kind": "requirement",
+      "description": "Preregister maximum observation age in seconds and reject late, missing, duplicate or mismatched results. The numerical limit is unresolved.",
+      "status": "age threshold unresolved",
+      "verification": "pending",
+      "milestone_gate": "system-navigation-compute/freshness-contract"
+    },
+    {
+      "id": "PER-REQ-INTERPRET",
+      "name": "Evaluate a bounded terrain judgment",
+      "kind": "requirement",
+      "description": "Define corridor and hazard classes, independently label development and held-out scenes, and preregister error limits before qualification. No recognition success claimed.",
+      "status": "task and error limits unresolved",
+      "verification": "pending",
+      "milestone_gate": "capability-position-perception/sensor-integration"
+    },
+    {
+      "id": "PER-REQ-TRACE",
+      "name": "Preserve component-to-evidence identity",
+      "kind": "requirement",
+      "description": "One project identity per component across views; record BOM/CAD revision references, missing decisions and related experiment/story IDs.",
+      "status": "information contract",
+      "verification": "pending",
+      "milestone_gate": "system-vehicle/platform-envelope"
+    },
+    {
+      "id": "PER-REQ-SAFE",
+      "name": "Report uncertainty and unavailability",
+      "kind": "requirement",
+      "description": "For insufficient image evidence or unavailable cloud service, report uncertain/unavailable. No vehicle driving or autonomous route acceptance in this pilot.",
+      "status": "proposed contract",
+      "verification": "pending",
+      "milestone_gate": "system-communications/link-envelope"
+    },
+    {
+      "id": "camera-capture-options-004",
+      "name": "EXP-004: Pi camera versus ESP32 camera capture",
+      "kind": "evidence_reference",
+      "description": "Planned; no execution or physical validation claimed.",
+      "status": "planned / planned",
+      "record_id": "camera-capture-options-004",
+      "notebook": "research/notebooks/camera-capture-options-004.md",
+      "evidence_kind": "planned",
+      "sources": [
+        "research/notebooks/camera-capture-options-004.md"
+      ],
+      "accepts_pilot": false
+    },
+    {
+      "id": "edge-cloud-hybrid-005",
+      "name": "EXP-005: local, offboard and hybrid perception tradeoff",
+      "kind": "evidence_reference",
+      "description": "Planned; no execution or physical validation claimed.",
+      "status": "planned / planned",
+      "record_id": "edge-cloud-hybrid-005",
+      "notebook": "research/notebooks/edge-cloud-hybrid-005.md",
+      "evidence_kind": "planned",
+      "sources": [
+        "research/notebooks/edge-cloud-hybrid-005.md"
+      ],
+      "accepts_pilot": false
+    },
+    {
+      "id": "fresh-observation-fusion-006",
+      "name": "EXP-006: fresh position and perception at the local controller",
+      "kind": "evidence_reference",
+      "description": "Planned; no execution or physical validation claimed.",
+      "status": "planned / planned",
+      "record_id": "fresh-observation-fusion-006",
+      "notebook": "research/notebooks/fresh-observation-fusion-006.md",
+      "evidence_kind": "planned",
+      "sources": [
+        "research/notebooks/fresh-observation-fusion-006.md"
+      ],
+      "accepts_pilot": false
+    },
+    {
+      "id": "integrated-electronics-009",
+      "name": "EXP-009: full navigation electronics and power lifecycle",
+      "kind": "evidence_reference",
+      "description": "Executed nine ngspice 47 circuits, 20 host lifecycle scenarios and six observation checks. All host properties and observation contracts were accepted. The low-tolerance rail, source-sag rail and 6800 µF passive-discharge cases failed their declared criteria. Full 132-reference BOM, 429-pin map and 81 logical buses are preserved. These are generic circuit and host-model results, not assembled hardware validation.",
+      "status": "completed / simulation",
+      "record_id": "integrated-electronics-009",
+      "notebook": "research/notebooks/integrated-electronics-009.md",
+      "evidence_kind": "simulation",
+      "sources": [
+        "research/notebooks/integrated-electronics-009.md"
+      ],
+      "accepts_pilot": false
+    },
+    {
+      "id": "solar-routed-clearance-028",
+      "name": "Routed solar cables and printed clearance repair",
+      "kind": "evidence_reference",
+      "description": "All six represented hard/keepout gates pass after bounded printed passages and length-preserving routes; 151 input rows plus 22 native parts reconcile. Physical qualification remains open.",
+      "status": "completed / simulation",
+      "record_id": "solar-routed-clearance-028",
+      "notebook": "research/notebooks/solar-routed-clearance-028.md",
+      "evidence_kind": "simulation",
+      "sources": [
+        "research/notebooks/solar-routed-clearance-028.md"
+      ],
+      "accepts_pilot": false
+    },
+    {
+      "id": "mechanical-r2-publication-v1",
+      "name": "Unfinished R2: documentary reference",
+      "kind": "evidence_reference",
+      "description": "Loaded MCP record retains six failed study cases. No new isolated carrier acceptance. Local checkout does not contain this newer notebook.",
+      "status": "documentation only",
+      "record_id": "mechanical-r2-publication-v1",
+      "evidence_kind": "documentation",
+      "source_url": "https://github.com/pwdel/autonomous-crawler-docs/blob/01553f07172108708b69395cf44c6b6136d27fc6/research/notebooks/mechanical-r2-publication-v1.md",
+      "accepts_pilot": false
+    },
+    {
+      "id": "PER-TEST-APP",
+      "name": "Native application open/save/export check",
+      "kind": "test_plan",
+      "description": "Open this XML in pinned Gaphor, inspect diagrams, rename a shared element on a copy, save/reopen, export and inspect.",
+      "status": "blocked by admission",
+      "verification": "pending"
+    },
+    {
+      "id": "PER-STORY-01",
+      "name": "Freeze interfaces and parts",
+      "kind": "story",
+      "description": "One approved configuration and a complete parts/unknowns register.",
+      "status": "proposed",
+      "story_file": "stories.md#per-story-01"
+    },
+    {
+      "id": "PER-STORY-02",
+      "name": "Design removable compute carrier",
+      "kind": "story",
+      "description": "Editable CAD, STEP, mm dimensions, mounting and service clearance evidence.",
+      "status": "proposed",
+      "story_file": "stories.md#per-story-02"
+    },
+    {
+      "id": "PER-STORY-03",
+      "name": "Design removable camera head",
+      "kind": "story",
+      "description": "Camera pose, bracket, fasteners, cable route and removal evidence.",
+      "status": "proposed",
+      "story_file": "stories.md#per-story-03"
+    },
+    {
+      "id": "PER-STORY-04",
+      "name": "Evaluate carried perception",
+      "kind": "story",
+      "description": "Independent labeled scenes, exact model/prompt and retained accuracy/timing/outage results.",
+      "status": "proposed",
+      "story_file": "stories.md#per-story-04"
+    },
+    {
+      "id": "PER-STORY-05",
+      "name": "Review integration envelope",
+      "kind": "story",
+      "description": "Coarse rover-envelope review of attachment, motion, removal, mass and cable routing.",
+      "status": "proposed",
+      "story_file": "stories.md#per-story-05"
+    },
+    {
+      "id": "PER-STORY-06",
+      "name": "Verify Gaphor information management",
+      "kind": "story",
+      "description": "Native app round-trip, shared identities, dependency query and export verified.",
+      "status": "proposed",
+      "story_file": "stories.md#per-story-06"
+    }
+  ],
+  "edges": [
+    {
+      "id": "hierarchy-system-navigation-compute",
+      "from": "system-navigation-compute",
+      "to": "product-rover",
+      "label": "part of",
+      "impact": true,
+      "kind": "part_of",
+      "status": "proposed",
+      "status_source": "existing hierarchy"
+    },
+    {
+      "id": "hierarchy-system-energy",
+      "from": "system-energy",
+      "to": "product-rover",
+      "label": "part of",
+      "impact": true,
+      "kind": "part_of",
+      "status": "proposed",
+      "status_source": "existing hierarchy"
+    },
+    {
+      "id": "hierarchy-system-vehicle",
+      "from": "system-vehicle",
+      "to": "product-rover",
+      "label": "part of",
+      "impact": true,
+      "kind": "part_of",
+      "status": "proposed",
+      "status_source": "existing hierarchy"
+    },
+    {
+      "id": "hierarchy-system-communications",
+      "from": "system-communications",
+      "to": "product-rover",
+      "label": "part of",
+      "impact": true,
+      "kind": "part_of",
+      "status": "proposed",
+      "status_source": "existing hierarchy"
+    },
+    {
+      "id": "hierarchy-capability-controller",
+      "from": "capability-controller",
+      "to": "system-navigation-compute",
+      "label": "part of",
+      "impact": true,
+      "kind": "part_of",
+      "status": "proposed",
+      "status_source": "existing hierarchy"
+    },
+    {
+      "id": "hierarchy-capability-position-perception",
+      "from": "capability-position-perception",
+      "to": "system-navigation-compute",
+      "label": "part of",
+      "impact": true,
+      "kind": "part_of",
+      "status": "proposed",
+      "status_source": "existing hierarchy"
+    },
+    {
+      "id": "hierarchy-capability-compute-lifecycle",
+      "from": "capability-compute-lifecycle",
+      "to": "system-navigation-compute",
+      "label": "part of",
+      "impact": true,
+      "kind": "part_of",
+      "status": "proposed",
+      "status_source": "existing hierarchy"
+    },
+    {
+      "id": "hierarchy-capability-generation-storage",
+      "from": "capability-generation-storage",
+      "to": "system-energy",
+      "label": "part of",
+      "impact": true,
+      "kind": "part_of",
+      "status": "proposed",
+      "status_source": "existing hierarchy"
+    },
+    {
+      "id": "hierarchy-capability-power-distribution",
+      "from": "capability-power-distribution",
+      "to": "system-energy",
+      "label": "part of",
+      "impact": true,
+      "kind": "part_of",
+      "status": "proposed",
+      "status_source": "existing hierarchy"
+    },
+    {
+      "id": "hierarchy-capability-mobility",
+      "from": "capability-mobility",
+      "to": "system-vehicle",
+      "label": "part of",
+      "impact": true,
+      "kind": "part_of",
+      "status": "proposed",
+      "status_source": "existing hierarchy"
+    },
+    {
+      "id": "hierarchy-capability-wireless",
+      "from": "capability-wireless",
+      "to": "system-communications",
+      "label": "part of",
+      "impact": true,
+      "kind": "part_of",
+      "status": "proposed",
+      "status_source": "existing hierarchy"
+    },
+    {
+      "id": "pilot-parent",
+      "from": "PER-ASM-01",
+      "to": "capability-position-perception",
+      "label": "scoped under",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "assembly-PER-MOD-PI",
+      "from": "PER-ASM-01",
+      "to": "PER-MOD-PI",
+      "label": "contains module",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "assembly-PER-MOD-CAMERA",
+      "from": "PER-ASM-01",
+      "to": "PER-MOD-CAMERA",
+      "label": "contains module",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "carrier-PI",
+      "from": "PER-MOD-PI",
+      "to": "PER-COMP-PI",
+      "label": "contains / reserves",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "carrier-PI-PLATE",
+      "from": "PER-MOD-PI",
+      "to": "PER-COMP-PI-PLATE",
+      "label": "contains / reserves",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "carrier-PI-HARDWARE",
+      "from": "PER-MOD-PI",
+      "to": "PER-COMP-PI-HARDWARE",
+      "label": "contains / reserves",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "carrier-STRAIN-PI",
+      "from": "PER-MOD-PI",
+      "to": "PER-COMP-STRAIN-PI",
+      "label": "contains / reserves",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "carrier-POWER-LEAD",
+      "from": "PER-MOD-PI",
+      "to": "PER-COMP-POWER-LEAD",
+      "label": "contains / reserves",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "carrier-COOLING",
+      "from": "PER-MOD-PI",
+      "to": "PER-COMP-COOLING",
+      "label": "contains / reserves",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "head-CAMERA",
+      "from": "PER-MOD-CAMERA",
+      "to": "PER-COMP-CAMERA",
+      "label": "contains",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "head-CAM-BRACKET",
+      "from": "PER-MOD-CAMERA",
+      "to": "PER-COMP-CAM-BRACKET",
+      "label": "contains",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "head-CAM-HARDWARE",
+      "from": "PER-MOD-CAMERA",
+      "to": "PER-COMP-CAM-HARDWARE",
+      "label": "contains",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "head-STRAIN-CAM",
+      "from": "PER-MOD-CAMERA",
+      "to": "PER-COMP-STRAIN-CAM",
+      "label": "contains",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "assembly-ribbon",
+      "from": "PER-ASM-01",
+      "to": "PER-COMP-RIBBON",
+      "label": "contains interconnect",
+      "impact": true,
+      "kind": "contains",
+      "status": "proposed"
+    },
+    {
+      "id": "system-interface-25",
+      "from": "system-navigation-compute",
+      "to": "system-vehicle",
+      "label": "uses measured platform state",
+      "impact": true,
+      "kind": "conceptual_interface",
+      "status": "proposed"
+    },
+    {
+      "id": "system-interface-26",
+      "from": "system-vehicle",
+      "to": "system-navigation-compute",
+      "label": "uses bounded local commands",
+      "impact": true,
+      "kind": "conceptual_interface",
+      "status": "proposed"
+    },
+    {
+      "id": "system-interface-27",
+      "from": "system-navigation-compute",
+      "to": "system-communications",
+      "label": "uses optional offboard link",
+      "impact": true,
+      "kind": "conceptual_interface",
+      "status": "proposed"
+    },
+    {
+      "id": "system-interface-28",
+      "from": "system-navigation-compute",
+      "to": "system-energy",
+      "label": "uses regulated power / policy",
+      "impact": true,
+      "kind": "conceptual_interface",
+      "status": "proposed"
+    },
+    {
+      "id": "system-interface-29",
+      "from": "system-communications",
+      "to": "system-energy",
+      "label": "uses regulated power",
+      "impact": true,
+      "kind": "conceptual_interface",
+      "status": "proposed"
+    },
+    {
+      "id": "system-interface-30",
+      "from": "system-vehicle",
+      "to": "system-energy",
+      "label": "uses drive power",
+      "impact": true,
+      "kind": "conceptual_interface",
+      "status": "proposed"
+    },
+    {
+      "id": "system-interface-31",
+      "from": "system-communications",
+      "to": "PER-EXT-HUMAN",
+      "label": "operator interaction",
+      "impact": true,
+      "kind": "conceptual_interface",
+      "status": "proposed"
+    },
+    {
+      "id": "system-interface-32",
+      "from": "system-vehicle",
+      "to": "PER-EXT-TERRAIN",
+      "label": "operates within terrain envelope",
+      "impact": true,
+      "kind": "conceptual_interface",
+      "status": "proposed"
+    },
+    {
+      "id": "system-interface-33",
+      "from": "system-communications",
+      "to": "PER-EXT-CLOUD",
+      "label": "optional offboard service",
+      "impact": true,
+      "kind": "conceptual_interface",
+      "status": "proposed"
+    },
+    {
+      "id": "context-34",
+      "from": "PER-ASM-01",
+      "to": "PER-EXT-HUMAN",
+      "label": "carried and reviewed by",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "context-35",
+      "from": "PER-ASM-01",
+      "to": "PER-EXT-POWER",
+      "label": "powered by",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "context-36",
+      "from": "PER-ASM-01",
+      "to": "PER-EXT-HOTSPOT",
+      "label": "uses external link",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "context-37",
+      "from": "PER-ASM-01",
+      "to": "PER-EXT-CLOUD",
+      "label": "uses optional interpretation",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "context-38",
+      "from": "PER-ASM-01",
+      "to": "PER-EXT-TERRAIN",
+      "label": "observes",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "context-39",
+      "from": "PER-EXT-CLOUD",
+      "to": "PER-EXT-HOTSPOT",
+      "label": "reached through cellular path",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "functional-40",
+      "from": "PER-COMP-PI",
+      "to": "PER-COMP-CAMERA",
+      "label": "receives images from",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "functional-41",
+      "from": "PER-COMP-PI",
+      "to": "PER-COMP-RIBBON",
+      "label": "uses camera cable",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "functional-42",
+      "from": "PER-FN-CAPTURE",
+      "to": "PER-COMP-CAMERA",
+      "label": "depends on",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "functional-43",
+      "from": "PER-FN-CAPTURE",
+      "to": "PER-COMP-PI",
+      "label": "runs on",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "functional-44",
+      "from": "PER-FN-INTERPRET",
+      "to": "PER-EXT-CLOUD",
+      "label": "candidate implementation",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "functional-45",
+      "from": "PER-FN-INTERPRET",
+      "to": "PER-FN-CAPTURE",
+      "label": "uses identified image",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "functional-46",
+      "from": "PER-FN-VALIDATE",
+      "to": "PER-FN-INTERPRET",
+      "label": "checks returned observation",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "functional-47",
+      "from": "PER-FN-VALIDATE",
+      "to": "PER-COMP-PI",
+      "label": "runs on",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "functional-48",
+      "from": "PER-FN-LOG",
+      "to": "PER-FN-VALIDATE",
+      "label": "records accepted/rejected result",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "functional-49",
+      "from": "PER-COMP-PI",
+      "to": "PER-EXT-HOTSPOT",
+      "label": "uses Wi-Fi to external hotspot",
+      "impact": true,
+      "kind": "dependency",
+      "status": "proposed"
+    },
+    {
+      "id": "req-CONFIG-PER-COMP-PI",
+      "from": "PER-REQ-CONFIG",
+      "to": "PER-COMP-PI",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-CONFIG-PER-EXT-POWER",
+      "from": "PER-REQ-CONFIG",
+      "to": "PER-EXT-POWER",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-CAPTURE-PER-COMP-CAMERA",
+      "from": "PER-REQ-CAPTURE",
+      "to": "PER-COMP-CAMERA",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-CAPTURE-PER-FN-CAPTURE",
+      "from": "PER-REQ-CAPTURE",
+      "to": "PER-FN-CAPTURE",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-MECHANICAL-PER-MOD-PI",
+      "from": "PER-REQ-MECHANICAL",
+      "to": "PER-MOD-PI",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-MECHANICAL-PER-MOD-CAMERA",
+      "from": "PER-REQ-MECHANICAL",
+      "to": "PER-MOD-CAMERA",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-MECHANICAL-PER-COMP-RIBBON",
+      "from": "PER-REQ-MECHANICAL",
+      "to": "PER-COMP-RIBBON",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-INTERFACE-PER-FN-VALIDATE",
+      "from": "PER-REQ-INTERFACE",
+      "to": "PER-FN-VALIDATE",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-FRESHNESS-PER-FN-VALIDATE",
+      "from": "PER-REQ-FRESHNESS",
+      "to": "PER-FN-VALIDATE",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-FRESHNESS-PER-EXT-HOTSPOT",
+      "from": "PER-REQ-FRESHNESS",
+      "to": "PER-EXT-HOTSPOT",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-INTERPRET-PER-FN-INTERPRET",
+      "from": "PER-REQ-INTERPRET",
+      "to": "PER-FN-INTERPRET",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-TRACE-PER-ASM-01",
+      "from": "PER-REQ-TRACE",
+      "to": "PER-ASM-01",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-SAFE-PER-FN-VALIDATE",
+      "from": "PER-REQ-SAFE",
+      "to": "PER-FN-VALIDATE",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "req-SAFE-PER-EXT-HOTSPOT",
+      "from": "PER-REQ-SAFE",
+      "to": "PER-EXT-HOTSPOT",
+      "label": "constrains / reviews",
+      "impact": true,
+      "kind": "requirement_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "reference-CAPTURE",
+      "from": "PER-REQ-CAPTURE",
+      "to": "camera-capture-options-004",
+      "label": "background; does not accept pilot",
+      "impact": false,
+      "kind": "background_reference",
+      "status": "proposed"
+    },
+    {
+      "id": "reference-FRESHNESS",
+      "from": "PER-REQ-FRESHNESS",
+      "to": "fresh-observation-fusion-006",
+      "label": "background; does not accept pilot",
+      "impact": false,
+      "kind": "background_reference",
+      "status": "proposed"
+    },
+    {
+      "id": "reference-INTERPRET",
+      "from": "PER-REQ-INTERPRET",
+      "to": "edge-cloud-hybrid-005",
+      "label": "background; does not accept pilot",
+      "impact": false,
+      "kind": "background_reference",
+      "status": "proposed"
+    },
+    {
+      "id": "reference-INTERFACE",
+      "from": "PER-REQ-INTERFACE",
+      "to": "integrated-electronics-009",
+      "label": "background; does not accept pilot",
+      "impact": false,
+      "kind": "background_reference",
+      "status": "proposed"
+    },
+    {
+      "id": "reference-MECHANICAL",
+      "from": "PER-REQ-MECHANICAL",
+      "to": "solar-routed-clearance-028",
+      "label": "background; does not accept pilot",
+      "impact": false,
+      "kind": "background_reference",
+      "status": "proposed"
+    },
+    {
+      "id": "reference-TRACE",
+      "from": "PER-REQ-TRACE",
+      "to": "mechanical-r2-publication-v1",
+      "label": "background; does not accept pilot",
+      "impact": false,
+      "kind": "background_reference",
+      "status": "proposed"
+    },
+    {
+      "id": "story-01-CONFIG",
+      "from": "PER-STORY-01",
+      "to": "PER-REQ-CONFIG",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "story-01-CAPTURE",
+      "from": "PER-STORY-01",
+      "to": "PER-REQ-CAPTURE",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "story-01-INTERFACE",
+      "from": "PER-STORY-01",
+      "to": "PER-REQ-INTERFACE",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "story-02-MECHANICAL",
+      "from": "PER-STORY-02",
+      "to": "PER-REQ-MECHANICAL",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "story-03-MECHANICAL",
+      "from": "PER-STORY-03",
+      "to": "PER-REQ-MECHANICAL",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "story-03-CAPTURE",
+      "from": "PER-STORY-03",
+      "to": "PER-REQ-CAPTURE",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "story-04-INTERPRET",
+      "from": "PER-STORY-04",
+      "to": "PER-REQ-INTERPRET",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "story-04-FRESHNESS",
+      "from": "PER-STORY-04",
+      "to": "PER-REQ-FRESHNESS",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "story-04-SAFE",
+      "from": "PER-STORY-04",
+      "to": "PER-REQ-SAFE",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "story-05-MECHANICAL",
+      "from": "PER-STORY-05",
+      "to": "PER-REQ-MECHANICAL",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "story-05-INTERFACE",
+      "from": "PER-STORY-05",
+      "to": "PER-REQ-INTERFACE",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "story-06-TRACE",
+      "from": "PER-STORY-06",
+      "to": "PER-REQ-TRACE",
+      "label": "addresses proposed requirement",
+      "impact": true,
+      "kind": "work_scope",
+      "status": "proposed"
+    },
+    {
+      "id": "app-check",
+      "from": "PER-STORY-06",
+      "to": "PER-TEST-APP",
+      "label": "requires actual Gaphor check",
+      "impact": false,
+      "kind": "dependency",
+      "status": "proposed"
+    }
+  ],
+  "views": [
+    {
+      "id": "01-system-hierarchy",
+      "title": "1. Whole-rover system hierarchy",
+      "description": "Existing target IDs and parents. Only the archived host-state gate is passed; no physical system is accepted.",
+      "boxes": {
+        "product-rover": [
+          560,
+          110,
+          350,
+          100
+        ],
+        "system-navigation-compute": [
+          35,
+          320,
+          310,
+          120
+        ],
+        "capability-controller": [
+          35,
+          540,
+          310,
+          120
+        ],
+        "capability-position-perception": [
+          35,
+          730,
+          310,
+          120
+        ],
+        "capability-compute-lifecycle": [
+          35,
+          920,
+          310,
+          120
+        ],
+        "system-energy": [
+          405,
+          320,
+          310,
+          120
+        ],
+        "capability-generation-storage": [
+          405,
+          540,
+          310,
+          120
+        ],
+        "capability-power-distribution": [
+          405,
+          730,
+          310,
+          120
+        ],
+        "system-vehicle": [
+          775,
+          320,
+          310,
+          120
+        ],
+        "capability-mobility": [
+          775,
+          540,
+          310,
+          120
+        ],
+        "system-communications": [
+          1145,
+          320,
+          310,
+          120
+        ],
+        "capability-wireless": [
+          1145,
+          540,
+          310,
+          120
+        ]
+      },
+      "edges": [
+        "hierarchy-system-navigation-compute",
+        "hierarchy-system-energy",
+        "hierarchy-system-vehicle",
+        "hierarchy-system-communications",
+        "hierarchy-capability-controller",
+        "hierarchy-capability-position-perception",
+        "hierarchy-capability-compute-lifecycle",
+        "hierarchy-capability-generation-storage",
+        "hierarchy-capability-power-distribution",
+        "hierarchy-capability-mobility",
+        "hierarchy-capability-wireless"
+      ]
+    },
+    {
+      "id": "02-system-interfaces",
+      "title": "2. High-level system interfaces",
+      "description": "Conceptual dependency arrows point from consumer to provider; they are not electrical schematics. Operator, terrain and cloud are external.",
+      "boxes": {
+        "system-navigation-compute": [
+          45,
+          110,
+          310,
+          120
+        ],
+        "system-energy": [
+          430,
+          110,
+          310,
+          120
+        ],
+        "system-vehicle": [
+          815,
+          110,
+          310,
+          120
+        ],
+        "system-communications": [
+          45,
+          320,
+          310,
+          120
+        ],
+        "PER-EXT-HUMAN": [
+          430,
+          320,
+          310,
+          120
+        ],
+        "PER-EXT-TERRAIN": [
+          815,
+          320,
+          310,
+          120
+        ],
+        "PER-EXT-CLOUD": [
+          45,
+          530,
+          310,
+          120
+        ]
+      },
+      "edges": [
+        "system-interface-25",
+        "system-interface-26",
+        "system-interface-27",
+        "system-interface-28",
+        "system-interface-29",
+        "system-interface-30",
+        "system-interface-31",
+        "system-interface-32",
+        "system-interface-33"
+      ]
+    },
+    {
+      "id": "03-portable-context",
+      "title": "3. Portable perception boundary",
+      "description": "Human carries the assembly; power, cellular hotspot and cloud remain outside its physical boundary.",
+      "boxes": {
+        "PER-ASM-01": [
+          45,
+          110,
+          310,
+          120
+        ],
+        "PER-EXT-HUMAN": [
+          430,
+          110,
+          310,
+          120
+        ],
+        "PER-EXT-POWER": [
+          815,
+          110,
+          310,
+          120
+        ],
+        "PER-EXT-HOTSPOT": [
+          45,
+          320,
+          310,
+          120
+        ],
+        "PER-EXT-CLOUD": [
+          430,
+          320,
+          310,
+          120
+        ],
+        "PER-EXT-TERRAIN": [
+          815,
+          320,
+          310,
+          120
+        ],
+        "PER-COMP-PI": [
+          45,
+          530,
+          310,
+          120
+        ]
+      },
+      "edges": [
+        "context-34",
+        "context-35",
+        "context-36",
+        "context-37",
+        "context-38",
+        "context-39"
+      ]
+    },
+    {
+      "id": "04-physical-parts",
+      "title": "4. Physical modules and parts register",
+      "description": "Component classes are accounted for; exact fastener quantities, variants and isolated CAD remain unresolved.",
+      "boxes": {
+        "PER-ASM-01": [
+          45,
+          110,
+          310,
+          120
+        ],
+        "PER-MOD-PI": [
+          430,
+          110,
+          310,
+          120
+        ],
+        "PER-MOD-CAMERA": [
+          815,
+          110,
+          310,
+          120
+        ],
+        "PER-COMP-PI": [
+          1200,
+          110,
+          310,
+          120
+        ],
+        "PER-COMP-PI-PLATE": [
+          45,
+          320,
+          310,
+          120
+        ],
+        "PER-COMP-PI-HARDWARE": [
+          430,
+          320,
+          310,
+          120
+        ],
+        "PER-COMP-CAMERA": [
+          815,
+          320,
+          310,
+          120
+        ],
+        "PER-COMP-CAM-BRACKET": [
+          1200,
+          320,
+          310,
+          120
+        ],
+        "PER-COMP-CAM-HARDWARE": [
+          45,
+          530,
+          310,
+          120
+        ],
+        "PER-COMP-RIBBON": [
+          430,
+          530,
+          310,
+          120
+        ],
+        "PER-COMP-STRAIN-PI": [
+          815,
+          530,
+          310,
+          120
+        ],
+        "PER-COMP-STRAIN-CAM": [
+          1200,
+          530,
+          310,
+          120
+        ],
+        "PER-COMP-POWER-LEAD": [
+          45,
+          740,
+          310,
+          120
+        ],
+        "PER-COMP-COOLING": [
+          430,
+          740,
+          310,
+          120
+        ]
+      },
+      "edges": [
+        "assembly-PER-MOD-PI",
+        "assembly-PER-MOD-CAMERA",
+        "carrier-PI",
+        "carrier-PI-PLATE",
+        "carrier-PI-HARDWARE",
+        "carrier-STRAIN-PI",
+        "carrier-POWER-LEAD",
+        "carrier-COOLING",
+        "head-CAMERA",
+        "head-CAM-BRACKET",
+        "head-CAM-HARDWARE",
+        "head-STRAIN-CAM",
+        "assembly-ribbon"
+      ]
+    },
+    {
+      "id": "05-functional-dependencies",
+      "title": "5. Acquisition, interpretation and validation",
+      "description": "Dependency arrows point toward prerequisites. The Pi is the same element reused in physical and functional views.",
+      "boxes": {
+        "PER-COMP-CAMERA": [
+          45,
+          110,
+          310,
+          120
+        ],
+        "PER-COMP-PI": [
+          430,
+          110,
+          310,
+          120
+        ],
+        "PER-COMP-RIBBON": [
+          815,
+          110,
+          310,
+          120
+        ],
+        "PER-EXT-HOTSPOT": [
+          45,
+          320,
+          310,
+          120
+        ],
+        "PER-EXT-CLOUD": [
+          430,
+          320,
+          310,
+          120
+        ],
+        "PER-FN-CAPTURE": [
+          815,
+          320,
+          310,
+          120
+        ],
+        "PER-FN-INTERPRET": [
+          45,
+          530,
+          310,
+          120
+        ],
+        "PER-FN-VALIDATE": [
+          430,
+          530,
+          310,
+          120
+        ],
+        "PER-FN-LOG": [
+          815,
+          530,
+          310,
+          120
+        ]
+      },
+      "edges": [
+        "functional-40",
+        "functional-41",
+        "functional-42",
+        "functional-43",
+        "functional-44",
+        "functional-45",
+        "functional-46",
+        "functional-47",
+        "functional-48",
+        "functional-49"
+      ]
+    },
+    {
+      "id": "06-requirements-evidence",
+      "title": "6. Requirements and evidence references",
+      "description": "Every pilot requirement is unverified. Prior experiments are background only; app verification is explicitly pending.",
+      "boxes": {
+        "PER-REQ-CONFIG": [
+          45,
+          110,
+          310,
+          120
+        ],
+        "PER-REQ-CAPTURE": [
+          430,
+          110,
+          310,
+          120
+        ],
+        "PER-REQ-MECHANICAL": [
+          815,
+          110,
+          310,
+          120
+        ],
+        "PER-REQ-INTERFACE": [
+          1200,
+          110,
+          310,
+          120
+        ],
+        "PER-REQ-FRESHNESS": [
+          45,
+          320,
+          310,
+          120
+        ],
+        "PER-REQ-INTERPRET": [
+          430,
+          320,
+          310,
+          120
+        ],
+        "PER-REQ-TRACE": [
+          815,
+          320,
+          310,
+          120
+        ],
+        "PER-REQ-SAFE": [
+          1200,
+          320,
+          310,
+          120
+        ],
+        "camera-capture-options-004": [
+          45,
+          530,
+          310,
+          120
+        ],
+        "edge-cloud-hybrid-005": [
+          430,
+          530,
+          310,
+          120
+        ],
+        "fresh-observation-fusion-006": [
+          815,
+          530,
+          310,
+          120
+        ],
+        "integrated-electronics-009": [
+          1200,
+          530,
+          310,
+          120
+        ],
+        "solar-routed-clearance-028": [
+          45,
+          740,
+          310,
+          120
+        ],
+        "mechanical-r2-publication-v1": [
+          430,
+          740,
+          310,
+          120
+        ],
+        "PER-TEST-APP": [
+          815,
+          740,
+          310,
+          120
+        ]
+      },
+      "edges": [
+        "reference-CAPTURE",
+        "reference-FRESHNESS",
+        "reference-INTERPRET",
+        "reference-INTERFACE",
+        "reference-MECHANICAL",
+        "reference-TRACE"
+      ]
+    },
+    {
+      "id": "07-bounded-work",
+      "title": "7. Bounded development stories",
+      "description": "Draft work packages. Task completion, engineering experiment execution and milestone acceptance are different claims.",
+      "boxes": {
+        "PER-STORY-01": [
+          45,
+          110,
+          310,
+          120
+        ],
+        "PER-STORY-02": [
+          430,
+          110,
+          310,
+          120
+        ],
+        "PER-STORY-03": [
+          815,
+          110,
+          310,
+          120
+        ],
+        "PER-STORY-04": [
+          45,
+          320,
+          310,
+          120
+        ],
+        "PER-STORY-05": [
+          430,
+          320,
+          310,
+          120
+        ],
+        "PER-STORY-06": [
+          815,
+          320,
+          310,
+          120
+        ]
+      },
+      "edges": []
+    }
+  ]
+}

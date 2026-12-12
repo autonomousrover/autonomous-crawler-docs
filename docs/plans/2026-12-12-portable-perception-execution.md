@@ -1,21 +1,11 @@
-# Portable perception execution plan
+# Portable perception execution — revised scope
 
-Approved December 12, 2026. Parent goal: native Gaphor verification, bounded removable perception design and GitHub Pages publication. Physical qualification remains pending.
+User approved the five-step plan on December 12, 2026 with one correction maximum. This supersedes the previous CAD/replay execution scope for this milestone.
 
-## Frozen constraints
+1. Freeze the existing model and subsystem interfaces.
+2. Make one native Gaphor load/save/reopen/export attempt; permit at most one correction across the milestone. Preserve failed evidence. No tooling or clearance loop.
+3. If verification still fails, record the failure and stop verification.
+4. Publish the documentary pilot and honest verification status through the existing Pages workflow, resource checks, evidence audit and MCP handoff. Retain the docs-selected lab import; no lab experiment was executed.
+5. Leave each physical module CAD and later integration/replay in separately approved stories.
 
-Pi Zero 2 W; continuous external power and awake Pi; external hotspot/cloud; human carrier; two removable modules. Preserve four systems/seven subsystems and all prior failed evidence. One nominal carrier/head configuration, at most two local mounting variants. No paid inference, purchases, whole-rover redesign, new cloud account or fabricated measurements. Native Gaphor proof precedes CAD. One expensive local job through shared packaged dispatcher. Two diagnosed attempts or 30 minutes per tooling blocker, retaining failures and exact next command.
-
-## File ownership and tasks
-
-- [ ] **T1 Native Gaphor proof.** Lab `configs/portable-perception/initial-model.gaphor`, `scripts/verify_perception_gaphor.py`, `tests/test_perception_gaphor.py`, `results/portable-perception/gaphor/`. Use official signed/checksummed Gaphor 3.4.0; execute Python through its native `exec` entrypoint. Load, save/reopen, preserve all project IDs and requirements, rename shared Pi on a copy, inspect a representation-removal copy, run impact/unverified queries, export seven native views and a working HTML report. Record runtime/source hashes. Review spec and quality before marking done.
-- [ ] **T2 Freeze inputs.** Lab `configs/portable-perception/parts.json`, `sources.json`, `interfaces.json`; `research/sources/portable-perception/`. Official Pi/camera drawings and cable/fastener manuals; label dimensions as supplier specifications, measured inputs or assumptions. Freeze Module 3 Standard as inherited candidate only after compatibility review. Resolve or declare unknown manufacturing/strength/thermal/pose limits.
-- [ ] **T3 Module CAD.** Lab `experiments/portable_perception_cad.py`, focused tests, protocol and `results/portable-perception/cad/`. One compute carrier then camera head. Native editable/source-parametric CAD and STEP/STL/drawings; all scoped parts and exact selected fasteners or honest declared envelopes. Check unintended overlaps, screw/head/tool access, connector and removal envelopes, ribbon routing and shared mounting datum. Do not substitute projected AABBs for native solid checks. Record failed cases.
-- [ ] **T4 Replay and coarse integration.** Lab `experiments/portable_perception_observation.py`, tests/protocol/results. Deterministic fresh/stale/missing/mismatched/duplicate/disconnect/recovery cases, no model accuracy or measured latency claims. Coarse platform/module clearance verdict with unknown platform dimensions visible; no full-fit pass based on assumptions.
-- [ ] **T5 Evidence/visual review.** Register planned nodes before producing runs; integration owner alone writes registries. Fill notebooks, exact versions/commits/hashes, result figures and separate actual screenshots. Preserve engineering vs documentary vs physical claims. Complete bounded story children; original hardware parents remain pending. Read-only spec/quality review of commits; resolve material issues.
-- [ ] **T6 Publish.** Commit/push reviewed lab branch, merge through checks, pin exact source import in docs. Docs builder/route integration under `engineering/perception/`; native Gaphor HTML/download and CAD/replay viewers, parts and story statuses. Validate links, visual policy, evidence hashes, hierarchy, showcase plan/software table and archive immutability. Run full builds/captures under admitted hosted/local jobs. Merge reviewed docs PR and verify actual Pages deployment on desktop/mobile.
-- [ ] **T7 MCP handoff.** Configured maintainer refresh from committed docs-selected lab input, rollback and atomic promotion; native hash verification or bounded SDK check closed/reaped in finally. No persistent fallback or shared-host termination. Report exported, installed and active-client states separately.
-
-## Handoff and progress
-
-Each task records owned files, input/source refs, actual run IDs, output hashes, failures, check results and exact resume command. Lab implementation uses focused tests; whole-source validators/builds use existing guarded workflows. The sparse checkout may need exact historical files for registry validation; this is a checkout prerequisite, not new research. Detailed story ancestry remains PER-01 / PER-STORY-01..06, split into design children and pending physical children during recording.
+No physical, perception-accuracy, network-performance or mechanical-fit acceptance is established. No representation-removal or rename experiment is required in this milestone. Native exports are generated views, distinct from actual screenshots. A publication workflow failure ends at a checkpoint rather than opening an investigation.
